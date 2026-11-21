@@ -1,0 +1,13 @@
+# per-machine, recreated by setup.bat
+.venv/
+voices/
+backups/
+dist/
+samples/
+__pycache__/
+*.pyc
+tools/autosync.log
+tools/autosync.lock
+# Anki writes these into the add-on folder (it is a junction into this repo)
+anki-addon/english_trainer_tts/user_files/
+anki-addon/english_trainer_tts/meta.json

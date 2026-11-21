@@ -1,0 +1,4 @@
+genanki
+anki==26.9.4
+piper-tts
+lameenc
