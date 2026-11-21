@@ -20,7 +20,8 @@ import sys
 import time
 
 from aqt import gui_hooks, mw
-from aqt.qt import QAction, QEvent, QMenu, QObject, QSystemTrayIcon, Qt, QTimer
+from aqt.qt import (QAction, QEvent, QHBoxLayout, QLabel, QMenu, QObject, QSystemTrayIcon, Qt,
+                    QTimer, QWidget)
 
 DECK = "English Trainer"
 PROJECT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.realpath(__file__))))
@@ -31,8 +32,46 @@ CHECK_MS = 60_000
 IDLE_LIMIT = 60            # s without input = away from the computer
 GAP_AFTER_LESSON = 10 * 60 # let a few learning cards gather before the next pop-up
 SYNC_EVERY = 15 * 60       # background collection sync while in the tray
-WIDGET_W, WIDGET_H = 360, 560
-WIDGET_ZOOM = 0.85
+WIDGET_W, WIDGET_H = 380, 600
+HEADER_H = 30
+
+# Compact layout for the widget only (scoped by html.et-w; phone and normal Anki unaffected)
+WIDGET_CSS = """
+html.et-w, html.et-w body { overflow-x: hidden; }
+html.et-w ::-webkit-scrollbar { width: 5px; }
+html.et-w ::-webkit-scrollbar-thumb { background: rgba(128,128,128,.35); border-radius: 3px; }
+html.et-w ::-webkit-scrollbar-track { background: transparent; }
+html.et-w body { margin: 0 !important; padding: 0 !important; }
+html.et-w .et { padding: 6px 12px 14px !important; max-width: none !important; }
+html.et-w .et-seg { margin-bottom: 8px !important; padding: 2px !important; border-radius: 11px !important; }
+html.et-w .et-seg button { font-size: 12px !important; padding: 6px 4px !important; border-radius: 9px !important; }
+html.et-w .et-seg button svg { width: 13px !important; height: 13px !important; }
+html.et-w .et-glass { border-radius: 16px !important; }
+html.et-w .et-prompt { padding: 12px 14px !important; margin-bottom: 8px !important; }
+html.et-w .et-label { font-size: 11.5px !important; margin-bottom: 4px !important; }
+html.et-w .et-chip { font-size: 10.5px !important; }
+html.et-w .et-word { font-size: 22px !important; line-height: 1.22 !important; letter-spacing: -.01em !important; }
+html.et-w .et-qline { font-size: 13px !important; margin-bottom: 4px !important; }
+html.et-w .et-hint, html.et-w .et-mask { font-size: 14px !important; }
+html.et-w .et-options { gap: 6px !important; }
+html.et-w .et-opt { min-height: 42px !important; padding: 8px 12px !important; gap: 10px !important; border-radius: 13px !important; font-size: 15px !important; }
+html.et-w .et-opt-text { font-size: 15px !important; font-weight: 600 !important; line-height: 1.25 !important; }
+html.et-w .et-opt-key { width: 24px !important; height: 24px !important; border-radius: 8px !important; font-size: 11.5px !important; }
+html.et-w .et-type, html.et-w .et-recall { padding: 12px !important; }
+html.et-w .et-input { font-size: 17px !important; padding: 10px 12px !important; }
+html.et-w .et-row { margin-top: 8px !important; gap: 8px !important; }
+html.et-w .et-btn { font-size: 14px !important; padding: 9px 12px !important; }
+html.et-w .et-btn-block { margin-top: 8px !important; }
+html.et-w .et-kbd { display: none !important; }
+html.et-w .et-section { padding: 10px 12px !important; margin-bottom: 8px !important; }
+html.et-w .et-section h4 { font-size: 11px !important; margin-bottom: 4px !important; }
+html.et-w .et-example { font-size: 15px !important; }
+html.et-w .et-expl, html.et-w .et-fb-note { font-size: 13px !important; }
+html.et-w .et-fb { margin-top: 8px !important; }
+html.et-w .et-fb-line { font-size: 15px !important; }
+html.et-w .et-res { padding: 10px 12px !important; }
+html.et-w .et-audio-slot .replay-button svg { width: 34px !important; height: 34px !important; }
+"""
 
 
 # ---------- Windows helpers (no-ops elsewhere) ----------
@@ -74,6 +113,34 @@ def _fullscreen_app() -> bool:
     return r.left <= m.left and r.top <= m.top and r.right >= m.right and r.bottom >= m.bottom
 
 
+def _night() -> bool:
+    try:
+        from aqt.theme import theme_manager
+        return theme_manager.night_mode
+    except Exception:
+        return True
+
+
+def _round_corners(win) -> None:
+    """Windows 11 rounded corners for the frameless widget."""
+    if sys.platform != "win32":
+        return
+    try:
+        pref = ctypes.c_int(2)  # DWMWCP_ROUND
+        ctypes.windll.dwmapi.DwmSetWindowAttribute(int(win.winId()), 33, ctypes.byref(pref), 4)
+    except Exception:
+        pass
+
+
+class _DragStrip(QWidget):
+    """Top strip of the frameless widget: drag it to move the window."""
+
+    def mousePressEvent(self, event) -> None:
+        handle = self.window().windowHandle()
+        if event.button() == Qt.MouseButton.LeftButton and handle:
+            handle.startSystemMove()
+
+
 # ---------- scheduler ----------
 def _deck_id():
     return mw.col.decks.id_for_name(DECK) if mw.col else None
@@ -97,7 +164,8 @@ class Trainer(QObject):
         self.last_lesson_end = 0.0
         self.last_sync = time.time()
         self.saved_geometry = None
-        self.saved_zoom = 1.0
+        self.header: QWidget | None = None
+        self.counts: QLabel | None = None
         self.tray: QSystemTrayIcon | None = None
         self.timer = QTimer(mw)
         self.timer.timeout.connect(self.tick)
@@ -202,19 +270,18 @@ class Trainer(QObject):
         self.widget = True
         self.saved_geometry = mw.saveGeometry()
         mw.hide()
+        mw.setWindowFlag(Qt.WindowType.FramelessWindowHint, True)
         mw.setWindowFlag(Qt.WindowType.WindowStaysOnTopHint, True)
-        mw.setWindowFlag(Qt.WindowType.WindowMinimizeButtonHint, False)
-        mw.setWindowFlag(Qt.WindowType.WindowCloseButtonHint, False)
         mw.form.menubar.setVisible(False)
         mw.toolbarWeb.hide()
         mw.bottomWeb.hide()  # the card has its own buttons
-        self.saved_zoom = mw.web.zoomFactor()
-        mw.web.setZoomFactor(WIDGET_ZOOM)
+        self.ensure_header().show()
         area = mw.screen().availableGeometry()
         w, h = min(WIDGET_W, area.width()), min(WIDGET_H, area.height() - 40)
         mw.setGeometry(area.right() - w - 16, area.bottom() - h - 16, w, h)
         mw.setAttribute(Qt.WidgetAttribute.WA_ShowWithoutActivating, not activate)
         mw.showNormal()
+        _round_corners(mw)
         if activate:
             mw.activateWindow()
         self.start_review()
@@ -230,16 +297,59 @@ class Trainer(QObject):
     def leave_widget(self) -> None:
         self.widget = False
         mw.hide()
+        mw.web.eval("document.documentElement.classList.remove('et-w')")
+        mw.setWindowFlag(Qt.WindowType.FramelessWindowHint, False)
         mw.setWindowFlag(Qt.WindowType.WindowStaysOnTopHint, False)
-        mw.setWindowFlag(Qt.WindowType.WindowMinimizeButtonHint, True)
-        mw.setWindowFlag(Qt.WindowType.WindowCloseButtonHint, True)
         mw.setAttribute(Qt.WidgetAttribute.WA_ShowWithoutActivating, False)
         mw.form.menubar.setVisible(True)
         mw.toolbarWeb.show()
         mw.bottomWeb.show()
-        mw.web.setZoomFactor(self.saved_zoom)
+        if self.header:
+            self.header.hide()
         if self.saved_geometry:
             mw.restoreGeometry(self.saved_geometry)
+
+    # --- widget chrome: drag strip with the counts ---
+    def ensure_header(self) -> QWidget:
+        if self.header:
+            return self.header
+        bg, muted = ("#1a1a1c", "#8d92ad") if _night() else ("#f1f1f2", "#676c8a")
+        h = _DragStrip()
+        h.setFixedHeight(HEADER_H)
+        h.setAttribute(Qt.WidgetAttribute.WA_StyledBackground, True)
+        h.setStyleSheet(f"background:{bg}; color:{muted}; font-size:12px; font-weight:600;")
+        lay = QHBoxLayout(h)
+        lay.setContentsMargins(14, 0, 14, 0)
+        title = QLabel("English Trainer")
+        self.counts = QLabel("")
+        lay.addWidget(title)
+        lay.addStretch(1)
+        lay.addWidget(self.counts)
+        for lbl in (title, self.counts):
+            lbl.setAttribute(Qt.WidgetAttribute.WA_TransparentForMouseEvents)
+        mw.mainLayout.insertWidget(0, h)
+        self.header = h
+        return h
+
+    def on_card_shown(self, *_args) -> None:
+        if not self.widget:
+            return
+        QTimer.singleShot(0, mw.bottomWeb.hide)  # the reviewer shows it again for every card
+        try:
+            new, lrn, rev = mw.col.sched.counts()
+            sep = '<span style="color:#666"> · </span>'
+            self.counts.setText(f'<span style="color:#7aa2f7">{new}</span>{sep}'
+                                f'<span style="color:#ff6b70">{lrn}</span>{sep}'
+                                f'<span style="color:#3ddc97">{rev}</span>')
+        except Exception:
+            pass
+
+    def on_webview(self, web_content, context) -> None:
+        if type(context).__name__ != "Reviewer":
+            return
+        web_content.head += f"<style>{WIDGET_CSS}</style>"
+        if self.widget:
+            web_content.head += "<script>document.documentElement.classList.add('et-w')</script>"
 
     def on_state(self, new_state, old_state) -> None:
         if not self.widget or new_state not in ("overview", "deckBrowser"):
@@ -276,3 +386,6 @@ TRAINER = Trainer()
 gui_hooks.profile_did_open.append(TRAINER.on_open)
 gui_hooks.profile_will_close.append(TRAINER.on_close)
 gui_hooks.state_did_change.append(TRAINER.on_state)
+gui_hooks.reviewer_did_show_question.append(TRAINER.on_card_shown)
+gui_hooks.reviewer_did_show_answer.append(TRAINER.on_card_shown)
+gui_hooks.webview_will_set_content.append(TRAINER.on_webview)
