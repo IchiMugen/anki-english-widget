@@ -595,6 +595,7 @@ class Trainer(QObject):
 
     @_safe
     def on_state(self, new_state, old_state) -> None:
+        _log(f"state {old_state} -> {new_state} (lesson={self.lesson}, chrome={self.chrome})")
         self.update_header()
         if self.chrome and new_state == "deckBrowser" and not self.lesson:
             QTimer.singleShot(0, self.show_deck)  # the widget shows our deck, not the deck list
