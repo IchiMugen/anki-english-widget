@@ -1,14 +1,15 @@
-"""Persistent trainer: Anki lives in the tray and pops up as a floating lesson widget.
+"""Persistent trainer: Anki is a floating widget by default and lives in the tray.
 
-* Closing the main window hides Anki to the tray (real exit: tray menu «Выход»).
-* Every minute, while Anki sits in the tray: if English Trainer cards are due (Anki's own
-  scheduler), you are at the computer and nothing runs fullscreen, it syncs and then shows
-  the main window as a compact always-on-top widget straight in the review.
-* The widget cannot be closed or minimised until the lesson is over: when the reviewer
-  leaves while cards are still due (Esc, deck screen…), it goes back to the review.
-  When nothing is due any more it syncs and hides to the tray again.
-* It never takes keyboard focus when it pops up — click it to start answering.
-* Normal Anki is one click away: tray menu «Открыть Anki».
+* View: "widget" (default) — the main window as a compact, frameless, always-on-top card of a
+  fixed size; or "window" — normal Anki. Switch: tray menu, the ⧉ button on the widget,
+  Tools → «Показать как виджет». The choice is remembered (add-on config "view").
+* Closing hides Anki to the tray (real exit: tray menu «Выход»).
+* Every minute: if English Trainer cards are due (Anki's own scheduler), you are at the
+  computer and nothing runs fullscreen, a lesson starts in the widget (it pops up from the
+  tray without taking focus; it doesn't interrupt the normal Anki window).
+* During a lesson the window can't be closed, minimised or sent to the tray; leaving the
+  review while cards are due (Esc…) goes straight back. A pop-up lesson hides itself when done.
+* The widget never changes size: a taller card is scaled down to fit (no scrolling).
 
 Grading, intervals and sync are Anki's own; this module only shows/hides the window.
 """
@@ -32,14 +33,13 @@ CHECK_MS = 60_000
 IDLE_LIMIT = 60            # s without input = away from the computer
 GAP_AFTER_LESSON = 10 * 60 # let a few learning cards gather before the next pop-up
 SYNC_EVERY = 15 * 60       # background collection sync while in the tray
-WIDGET_W, WIDGET_H = 380, 460
-MIN_H = 260
+WIDGET_W, WIDGET_H = 380, 620   # card area; the header strip comes on top
 RADIUS = 12
 HEADER_H = 30
 
 # Compact layout for the widget only (scoped by html.et-w; phone and normal Anki unaffected)
 WIDGET_CSS = """
-html.et-w, html.et-w body { overflow-x: hidden; }
+html.et-w, html.et-w body { overflow: hidden !important; }
 html.et-w ::-webkit-scrollbar { width: 5px; }
 html.et-w ::-webkit-scrollbar-thumb { background: rgba(128,128,128,.35); border-radius: 3px; }
 html.et-w ::-webkit-scrollbar-track { background: transparent; }
@@ -163,22 +163,33 @@ class _DragStrip(QWidget):
 FIT_JS = r'''<script>
 document.documentElement.classList.add('et-w');
 (function () {
-  var last = 0, t = null;
-  function report() {
+  // The widget keeps a fixed size; a card taller than the window is scaled down to fit,
+  // so nothing ever scrolls and the window never jumps.
+  var t = null;
+  function fit() {
     var et = document.querySelector('.et');
     if (!et) return;
-    var h = Math.ceil(et.getBoundingClientRect().bottom + window.scrollY);
-    if (Math.abs(h - last) > 2 && window.pycmd) { last = h; pycmd('etw:h:' + h); }
+    et.style.transform = ''; et.style.width = '';
+    var h = et.offsetHeight, avail = window.innerHeight;
+    if (h > avail + 1) {
+      var s = avail / h;
+      et.style.transformOrigin = 'top left';
+      et.style.width = (100 / s) + '%';
+      s = avail / et.offsetHeight;  // wider layout is a bit shorter — measure again
+      et.style.width = (100 / s) + '%';
+      et.style.transform = 'scale(' + s + ')';
+    }
   }
-  function soon() { clearTimeout(t); t = setTimeout(report, 60); }
-  new MutationObserver(soon).observe(document.documentElement, {childList: true, subtree: true, attributes: true});
+  function soon() { clearTimeout(t); t = setTimeout(fit, 30); }
+  new MutationObserver(soon).observe(document.documentElement,
+    {childList: true, subtree: true, attributes: true, attributeFilter: ['class', 'hidden']});
+  window.addEventListener('resize', soon);
   window.addEventListener('load', soon);
-  setInterval(report, 1000);
 })();
 </script>'''
 
 
-# ---------- scheduler ----------
+# ---------- scheduler & settings ----------
 def _deck_id():
     return mw.col.decks.id_for_name(DECK) if mw.col else None
 
@@ -193,54 +204,119 @@ def due_count() -> int:
     return 0
 
 
+ADDON = __name__.split(".")[0]
+
+
+def _cfg() -> dict:
+    return mw.addonManager.getConfig(ADDON) or {}
+
+
+def _cfg_set(key, value) -> None:
+    c = _cfg()
+    c[key] = value
+    mw.addonManager.writeConfig(ADDON, c)
+
+
+def _when_ready(fn, tries: int = 200) -> None:
+    """Run fn once the collection is loaded and no sync/progress dialog is busy."""
+    if mw.col and not mw.progress.busy() and mw.state in ("deckBrowser", "overview", "review"):
+        fn()
+    elif tries > 0:
+        QTimer.singleShot(300, lambda: _when_ready(fn, tries - 1))
+
+
+class _HeaderButton(QLabel):
+    def __init__(self, text: str, tip: str, slot) -> None:
+        super().__init__(text)
+        self.slot = slot
+        self.setToolTip(tip)
+        self.setCursor(Qt.CursorShape.PointingHandCursor)
+        self.setContentsMargins(6, 0, 6, 0)
+
+    def mousePressEvent(self, event) -> None:
+        if event.button() == Qt.MouseButton.LeftButton:
+            self.slot()
+
+
 class Trainer(QObject):
     def __init__(self) -> None:
         super().__init__(mw)
-        self.widget = False       # lesson widget on screen
+        self.chrome = False        # main window currently dressed as the widget
+        self.lesson = False        # a lesson is running (window can't be closed)
+        self.popped = False        # the lesson was started by the timer, not by you
         self.quitting = False
         self.last_lesson_end = 0.0
         self.last_sync = time.time()
         self.saved_geometry = None
+        self.widget_pos = None
         self.header: QWidget | None = None
         self.counts: QLabel | None = None
+        self.btn_tray: QLabel | None = None
         self.tray: QSystemTrayIcon | None = None
+        self.toggle_act: QAction | None = None
+        self.use_mask = False
+        self.filters_on_bars = False
         self.timer = QTimer(mw)
         self.timer.timeout.connect(self.tick)
         mw.installEventFilter(self)
-        self.use_mask = False
-        self.filters_on_bars = False
         # Windows logoff/shutdown: let Anki close normally
         mw.app.commitDataRequest.connect(lambda *_: setattr(self, "quitting", True))
 
-    # --- tray ---
-    def setup_tray(self) -> None:
+    # ----- view mode: "widget" (default) or "window" -----
+    @property
+    def mode(self) -> str:
+        return _cfg().get("view", "widget")
+
+    def set_mode(self, mode: str) -> None:
+        _cfg_set("view", mode)
+        self.update_toggle_text()
+        self.present(activate=True)
+
+    def toggle_mode(self) -> None:
+        self.set_mode("window" if self.mode == "widget" else "widget")
+
+    def update_toggle_text(self) -> None:
+        text = "Показать как окно" if self.mode == "widget" else "Показать как виджет"
+        if self.toggle_act:
+            self.toggle_act.setText(text)
+
+    # ----- tray & menus -----
+    def setup_menus(self) -> None:
         if self.tray or not QSystemTrayIcon.isSystemTrayAvailable():
             return
         self.tray = QSystemTrayIcon(mw.windowIcon(), mw)
         self.tray.setToolTip("Anki — English Trainer")
         menu = QMenu(mw)
-        for text, slot in (("Занятие сейчас", self.lesson_now), ("Открыть Anki", self.open_anki),
-                           ("Синхронизировать", self.sync), (None, None), ("Выход", self.quit)):
-            if text is None:
+        self.toggle_act = QAction("", menu)
+        self.toggle_act.triggered.connect(self.toggle_mode)
+        for item in (("Занятие сейчас", self.lesson_now), ("Показать", self.show_ui), self.toggle_act,
+                     ("Синхронизировать", self.sync), None, ("Выход", self.quit)):
+            if item is None:
                 menu.addSeparator()
-                continue
-            act = QAction(text, menu)
-            act.triggered.connect(slot)
-            menu.addAction(act)
+            elif isinstance(item, QAction):
+                menu.addAction(item)
+            else:
+                act = QAction(item[0], menu)
+                act.triggered.connect(item[1])
+                menu.addAction(act)
         self.tray.setContextMenu(menu)
         self.tray.activated.connect(self.on_tray_click)
         self.tray.show()
+        # Anki's own menu (window mode): Tools → «Показать как виджет»
+        act = QAction("Показать как виджет", mw)
+        act.triggered.connect(lambda: self.set_mode("widget"))
+        mw.form.menuTools.addAction(act)
+        self.update_toggle_text()
 
     def on_tray_click(self, reason) -> None:
         if reason == QSystemTrayIcon.ActivationReason.Trigger:
-            self.lesson_now() if due_count() else self.open_anki()
+            self.show_ui()
 
-    def open_anki(self) -> None:
-        if self.widget:
-            self.leave_widget()
-        mw.show()
-        mw.activateWindow()
-        mw.raise_()
+    def show_ui(self) -> None:
+        if due_count() > 0 and mw.state != "review":
+            self.lesson_now()
+        else:
+            self.present(activate=True)
 
     def quit(self) -> None:
         self.quitting = True
@@ -254,102 +330,55 @@ class Trainer(QObject):
         mw.close()  # Anki's normal exit: sync on close, backup, unload
 
     def hide_to_tray(self) -> None:
-        if self.widget:
-            self.leave_widget()
+        if self.lesson:
+            return
         mw.hide()
         self.sync()
 
-    # --- window events ---
-    def eventFilter(self, obj, event) -> bool:
-        if self.widget and obj in (getattr(mw, "bottomWeb", None), getattr(mw, "toolbarWeb", None)):
-            if event.type() == QEvent.Type.Show:
-                QTimer.singleShot(0, lambda: QWidget.setVisible(obj, False))  # re-shown by the reviewer
-            return False
-        if obj is mw and self.widget and event.type() == QEvent.Type.Resize and self.use_mask:
-            _apply_mask(mw)
-        if obj is mw and not self.quitting and mw.col and self.tray:
-            et = event.type()
-            if et == QEvent.Type.Close:
-                event.ignore()
-                if not self.widget:  # during a lesson the widget stays
-                    self.hide_to_tray()
-                return True
-            if et == QEvent.Type.WindowStateChange and self.widget and mw.isMinimized():
-                QTimer.singleShot(0, mw.showNormal)
-        return False
-
-    # --- sync ---
-    def sync(self) -> None:
-        try:
-            if mw.col and mw.pm.sync_auth() and mw.state != "review":
-                self.last_sync = time.time()
-                mw.on_sync_button_clicked()
-        except Exception:
-            pass
-
-    # --- lesson widget ---
-    def tick(self) -> None:
-        try:
-            if self.widget or mw.isVisible() or not mw.col:
-                return
-            now = time.time()
-            if now - self.last_lesson_end < GAP_AFTER_LESSON:
-                return
-            if _idle_seconds() > IDLE_LIMIT or _fullscreen_app():
-                return
-            if now - self.last_sync > SYNC_EVERY:
-                self.sync()  # phone reviews first; due cards are checked on the next tick
-                return
-            if due_count() > 0:
-                self.enter_widget()
-        except Exception:
-            pass
-
-    def lesson_now(self) -> None:
-        if due_count() > 0:
-            self.enter_widget(activate=True)
+    # ----- presenting the main window -----
+    def present(self, activate: bool = True, lesson: bool = False) -> None:
+        if self.mode == "widget" or lesson:
+            self.apply_chrome(activate)
         else:
-            self.open_anki()
+            self.remove_chrome()
+            mw.showNormal()
+        if activate:
+            mw.activateWindow()
+            mw.raise_()
 
-    def enter_widget(self, activate: bool = False) -> None:
-        self.widget = True
-        self.saved_geometry = mw.saveGeometry()
-        mw.hide()
-        mw.setWindowFlag(Qt.WindowType.FramelessWindowHint, True)
-        mw.setWindowFlag(Qt.WindowType.WindowStaysOnTopHint, True)
-        mw.form.menubar.setVisible(False)
-        # Anki's bars override hide() (CSS class / height animation) and keep their space —
-        # hide them at the Qt level instead; the card has its own buttons
-        _set_bars_visible(False)
-        self.ensure_header().show()
-        if not self.filters_on_bars:
-            mw.bottomWeb.installEventFilter(self)
-            mw.toolbarWeb.installEventFilter(self)
-            self.filters_on_bars = True
-        area = mw.screen().availableGeometry()
-        w, h = min(WIDGET_W, area.width()), min(WIDGET_H, area.height() - 40)
-        mw.setGeometry(area.right() - w - 16, area.bottom() - h - 16, w, h)
+    def apply_chrome(self, activate: bool) -> None:
+        if not self.chrome:
+            self.chrome = True
+            if mw.isVisible():
+                self.saved_geometry = mw.saveGeometry()
+            mw.hide()
+            mw.setWindowFlag(Qt.WindowType.FramelessWindowHint, True)
+            mw.setWindowFlag(Qt.WindowType.WindowStaysOnTopHint, True)
+            mw.form.menubar.setVisible(False)
+            _set_bars_visible(False)
+            self.ensure_header().show()
+            if not self.filters_on_bars:
+                mw.bottomWeb.installEventFilter(self)
+                mw.toolbarWeb.installEventFilter(self)
+                self.filters_on_bars = True
+            area = mw.screen().availableGeometry()
+            w, h = min(WIDGET_W, area.width()), min(WIDGET_H + HEADER_H, area.height() - 32)
+            x, y = self.widget_pos or (area.right() - w - 16, area.bottom() - h - 16)
+            mw.setGeometry(x, y, w, h)
+            self.reload_page()
         mw.setAttribute(Qt.WidgetAttribute.WA_ShowWithoutActivating, not activate)
         mw.showNormal()
         self.use_mask = not _round_corners(mw)  # Windows 10 has no system rounding -> window mask
         if self.use_mask:
             _apply_mask(mw)
-        if activate:
-            mw.activateWindow()
-        self.start_review()
+        self.update_header()
 
-    def start_review(self) -> None:
-        did = _deck_id()
-        if not did:
+    def remove_chrome(self) -> None:
+        if not self.chrome:
             return
-        mw.col.decks.select(did)
-        mw.col.startTimebox()
-        mw.moveToState("review")
-
-    def leave_widget(self) -> None:
-        self.widget = False
+        self.chrome = False
+        self.widget_pos = (mw.x(), mw.y())
         mw.hide()
-        mw.web.eval("document.documentElement.classList.remove('et-w')")
         mw.clearMask()
         mw.setWindowFlag(Qt.WindowType.FramelessWindowHint, False)
         mw.setWindowFlag(Qt.WindowType.WindowStaysOnTopHint, False)
@@ -360,8 +389,16 @@ class Trainer(QObject):
             self.header.hide()
         if self.saved_geometry:
             mw.restoreGeometry(self.saved_geometry)
+        self.reload_page()
 
-    # --- widget chrome: drag strip with the counts ---
+    def reload_page(self) -> None:
+        """Re-render the current screen so its page gets / loses the widget styles."""
+        if mw.state == "review":
+            mw.moveToState("review")   # same card again (it hasn't been answered)
+        elif mw.state in ("overview", "deckBrowser"):
+            mw.moveToState(mw.state)
+
+    # ----- widget header: drag strip with counts and buttons -----
     def ensure_header(self) -> QWidget:
         if self.header:
             return self.header
@@ -371,87 +408,161 @@ class Trainer(QObject):
         h.setAttribute(Qt.WidgetAttribute.WA_StyledBackground, True)
         h.setStyleSheet(f"background:{bg}; color:{muted}; font-size:12px; font-weight:600;")
         lay = QHBoxLayout(h)
-        lay.setContentsMargins(14, 0, 14, 0)
+        lay.setContentsMargins(14, 0, 8, 0)
+        lay.setSpacing(4)
         title = QLabel("English Trainer")
+        title.setAttribute(Qt.WidgetAttribute.WA_TransparentForMouseEvents)
         self.counts = QLabel("")
+        self.counts.setAttribute(Qt.WidgetAttribute.WA_TransparentForMouseEvents)
         lay.addWidget(title)
         lay.addStretch(1)
         lay.addWidget(self.counts)
-        for lbl in (title, self.counts):
-            lbl.setAttribute(Qt.WidgetAttribute.WA_TransparentForMouseEvents)
+        lay.addSpacing(6)
+        lay.addWidget(_HeaderButton("⧉", "Показать как обычное окно Anki", lambda: self.set_mode("window")))
+        self.btn_tray = _HeaderButton("—", "Спрятать в трей", self.hide_to_tray)
+        lay.addWidget(self.btn_tray)
         mw.mainLayout.insertWidget(0, h)
         self.header = h
         return h
 
-    def on_card_shown(self, *_args) -> None:
-        if not self.widget:
+    def update_header(self) -> None:
+        if self.btn_tray:
+            self.btn_tray.setVisible(not self.lesson)  # no way out until the lesson is done
+        if not self.counts:
             return
-        QTimer.singleShot(0, lambda: _set_bars_visible(False))
         try:
-            new, lrn, rev = mw.col.sched.counts()
-            sep = '<span style="color:#666"> · </span>'
-            self.counts.setText(f'<span style="color:#7aa2f7">{new}</span>{sep}'
-                                f'<span style="color:#ff6b70">{lrn}</span>{sep}'
-                                f'<span style="color:#3ddc97">{rev}</span>')
+            if mw.state == "review":
+                new, lrn, rev = mw.col.sched.counts()
+                sep = '<span style="color:#666"> · </span>'
+                self.counts.setText(f'<span style="color:#7aa2f7">{new}</span>{sep}'
+                                    f'<span style="color:#ff6b70">{lrn}</span>{sep}'
+                                    f'<span style="color:#3ddc97">{rev}</span>')
+            else:
+                self.counts.setText("")
         except Exception:
             pass
 
-    def on_js(self, handled, message, context):
-        if not isinstance(message, str) or not message.startswith("etw:h:"):
-            return handled
-        if self.widget:
-            try:
-                self.fit_height(int(message[6:]))
-            except ValueError:
-                pass
-        return (True, None)
+    # ----- window events -----
+    def eventFilter(self, obj, event) -> bool:
+        if self.chrome and obj in (getattr(mw, "bottomWeb", None), getattr(mw, "toolbarWeb", None)):
+            if event.type() == QEvent.Type.Show:
+                QTimer.singleShot(0, lambda: QWidget.setVisible(obj, False))  # re-shown by Anki
+            return False
+        if obj is not mw or self.quitting or not mw.col or not self.tray:
+            return False
+        et = event.type()
+        if et == QEvent.Type.Close:
+            event.ignore()
+            self.hide_to_tray()  # during a lesson the window simply stays
+            return True
+        if et == QEvent.Type.WindowStateChange and self.lesson and mw.isMinimized():
+            QTimer.singleShot(0, mw.showNormal)
+        if et == QEvent.Type.Resize and self.chrome and self.use_mask:
+            _apply_mask(mw)
+        if et == QEvent.Type.Move and self.chrome and mw.isVisible():
+            self.widget_pos = (mw.x(), mw.y())
+        return False
 
-    def fit_height(self, content_h: int) -> None:
-        area = mw.screen().availableGeometry()
-        h = max(MIN_H, min(content_h + HEADER_H + 2, area.height() - 32))
-        g = mw.geometry()
-        if abs(g.height() - h) < 3:
+    # ----- sync -----
+    def sync(self) -> None:
+        try:
+            if mw.col and mw.pm.sync_auth() and mw.state != "review":
+                self.last_sync = time.time()
+                mw.on_sync_button_clicked()
+        except Exception:
+            pass
+
+    # ----- lessons -----
+    def tick(self) -> None:
+        try:
+            if self.lesson or not mw.col:
+                return
+            if mw.isVisible() and not self.chrome:
+                return  # you're working in the normal Anki window — don't interrupt
+            now = time.time()
+            if now - self.last_lesson_end < GAP_AFTER_LESSON:
+                return
+            if _idle_seconds() > IDLE_LIMIT or _fullscreen_app():
+                return
+            if not mw.isVisible() and now - self.last_sync > SYNC_EVERY:
+                self.sync()  # phone reviews first; due cards are checked on the next tick
+                return
+            if due_count() > 0:
+                self.start_lesson(activate=False, popped=not mw.isVisible())
+        except Exception:
+            pass
+
+    def lesson_now(self) -> None:
+        if due_count() > 0:
+            self.start_lesson(activate=True, popped=False)
+        else:
+            self.present(activate=True)
+
+    def start_lesson(self, activate: bool, popped: bool) -> None:
+        self.lesson = True
+        self.popped = popped
+        self.present(activate=activate, lesson=True)
+        self.start_review()
+        self.update_header()
+
+    def start_review(self) -> None:
+        did = _deck_id()
+        if not did:
             return
-        bottom = g.y() + g.height()
-        y = max(area.top() + 16, min(bottom, area.bottom() - 16) - h)
-        mw.setGeometry(g.x(), y, g.width(), h)
+        mw.col.decks.select(did)
+        mw.col.startTimebox()
+        mw.moveToState("review")
+
+    def on_state(self, new_state, old_state) -> None:
+        self.update_header()
+        if not self.lesson or new_state not in ("overview", "deckBrowser"):
+            return
+        if due_count() > 0:
+            QTimer.singleShot(300, self.start_review)  # the lesson isn't over yet
+            return
+        self.lesson = False
+        self.last_lesson_end = time.time()
+        self.update_header()
+        if self.popped:
+            mw.hide()  # it came by itself — it leaves by itself
+        elif self.mode == "window":
+            self.present(activate=True)
+        self.sync()
+
+    def on_card_shown(self, *_args) -> None:
+        if self.chrome:
+            QTimer.singleShot(0, lambda: _set_bars_visible(False))
+        self.update_header()
 
     def on_webview(self, web_content, context) -> None:
         if type(context).__name__ != "Reviewer":
             return
         web_content.head += f"<style>{WIDGET_CSS}</style>"
-        if self.widget:
+        if self.chrome:
             web_content.head += FIT_JS
 
-    def on_state(self, new_state, old_state) -> None:
-        if not self.widget or new_state not in ("overview", "deckBrowser"):
-            return
-        if due_count() > 0:
-            QTimer.singleShot(300, self.start_review)  # the lesson isn't over yet
-        else:
-            self.last_lesson_end = time.time()
-            self.leave_widget()
-            self.sync()
-
-    # --- profile ---
+    # ----- profile -----
     def on_open(self) -> None:
         self.quitting = False
-        self.setup_tray()
+        self.setup_menus()
         self.timer.start(CHECK_MS)
+        background = False
         try:
             if os.path.exists(TRAY_FLAG):
-                fresh = time.time() - os.path.getmtime(TRAY_FLAG) < 600
+                background = time.time() - os.path.getmtime(TRAY_FLAG) < 600
                 os.remove(TRAY_FLAG)
-                if fresh:  # started in the background by tools/reminder.py
-                    QTimer.singleShot(0, mw.hide)
-                    QTimer.singleShot(5000, self.tick)
         except OSError:
             pass
+        if background:  # started by tools/reminder.py: stay in the tray, the timer decides
+            QTimer.singleShot(0, mw.hide)
+            QTimer.singleShot(5000, self.tick)
+        else:           # opened by you: lesson if cards are due, otherwise your chosen view
+            _when_ready(self.show_ui)
 
     def on_close(self) -> None:
         self.timer.stop()
-        if self.widget:
-            self.leave_widget()
+        self.lesson = False
+        self.remove_chrome()
 
 
 TRAINER = Trainer()
@@ -461,4 +572,3 @@ gui_hooks.state_did_change.append(TRAINER.on_state)
 gui_hooks.reviewer_did_show_question.append(TRAINER.on_card_shown)
 gui_hooks.reviewer_did_show_answer.append(TRAINER.on_card_shown)
 gui_hooks.webview_will_set_content.append(TRAINER.on_webview)
-gui_hooks.webview_did_receive_js_message.append(TRAINER.on_js)
