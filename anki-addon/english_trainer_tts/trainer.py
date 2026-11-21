@@ -193,42 +193,48 @@ def _apply_mask(win) -> None:
 
 
 class _ResizeGrip(QWidget):
-    """Bottom-right corner of the widget: drag to make the whole widget bigger or smaller."""
-    SIZE = 18
+    """A corner of the widget: drag it to make the whole widget bigger or smaller.
+    Proportions are kept and the opposite corner stays where it is."""
+    SIZE = 16
+    CURSORS = {"tl": Qt.CursorShape.SizeFDiagCursor, "br": Qt.CursorShape.SizeFDiagCursor,
+               "tr": Qt.CursorShape.SizeBDiagCursor, "bl": Qt.CursorShape.SizeBDiagCursor}
 
-    def __init__(self, trainer) -> None:
+    def __init__(self, trainer, corner: str) -> None:
         super().__init__(mw)
-        self.trainer = trainer
+        self.trainer, self.corner = trainer, corner
         self.setFixedSize(self.SIZE, self.SIZE)
-        self.setCursor(Qt.CursorShape.SizeFDiagCursor)
+        self.setCursor(self.CURSORS[corner])
         self.setToolTip("Потяни, чтобы изменить размер")
         self.start = None
 
     def paintEvent(self, event) -> None:
+        if self.corner != "br":
+            return  # the other corners work the same, just without the visible hatch
         pen = QPen(QColor(150, 152, 165, 150))
         pen.setWidthF(1.3)
         qp = QPainter(self)
         qp.setRenderHint(QPainter.RenderHint.Antialiasing)
         qp.setPen(pen)
         s = self.SIZE
-        for k in (5, 9, 13):
-            qp.drawLine(s - 4, s - 4 - k + 4, s - 4 - k + 4, s - 4)
+        for k in (4, 8, 12):
+            qp.drawLine(s - 3, s - 3 - k, s - 3 - k, s - 3)
         qp.end()
 
     def mousePressEvent(self, event) -> None:
         if event.button() == Qt.MouseButton.LeftButton:
-            self.start = (event.globalPosition().toPoint(), mw.width())
+            self.start = (event.globalPosition().toPoint(), mw.geometry())
 
     def mouseMoveEvent(self, event) -> None:
-        if self.start:
-            origin, w0 = self.start
-            d = event.globalPosition().toPoint() - origin
-            # follow whichever direction you pull more (height converted to width)
-            ratio = (WIDGET_H + HEADER_H) / WIDGET_W
-            dw = max(d.x(), int(d.y() / ratio)) if abs(d.x()) < abs(d.y() / ratio) else d.x()
-            if abs(d.y() / ratio) >= abs(d.x()):
-                dw = int(d.y() / ratio)
-            self.trainer.set_scale((w0 + dw) / WIDGET_W)
+        if not self.start:
+            return
+        origin, g0 = self.start
+        d = event.globalPosition().toPoint() - origin
+        sx = -1 if self.corner in ("tl", "bl") else 1   # pulling outwards = bigger
+        sy = -1 if self.corner in ("tl", "tr") else 1
+        ratio = g0.height() / g0.width()
+        by_w, by_h = sx * d.x(), sy * d.y() / ratio
+        dw = by_w if abs(by_w) >= abs(by_h) else by_h      # whichever way you pull more
+        self.trainer.resize_from(self.corner, g0, (g0.width() + dw) / WIDGET_W)
 
     def mouseReleaseEvent(self, event) -> None:
         if self.start:
@@ -363,7 +369,7 @@ class Trainer(QObject):
         self.use_mask = False
         self.filters_on_bars = False
         self.pending_open = False
-        self.grip: _ResizeGrip | None = None
+        self.grips: list = []
         self.title: QLabel | None = None
         self.scale = 1.0
         self.timer = QTimer(mw)
@@ -484,7 +490,7 @@ class Trainer(QObject):
             x, y = self.widget_pos or (area.right() - w - 16, area.bottom() - h - 16)
             mw.setGeometry(x, y, w, h)
             self.apply_scale()
-            self.ensure_grip().show()
+            self.show_grips(True)
             self.reload_page()
         prev = _foreground()
         mw.setAttribute(Qt.WidgetAttribute.WA_ShowWithoutActivating, not activate)
@@ -511,8 +517,7 @@ class Trainer(QObject):
         _set_bars_visible(True)
         if self.header:
             self.header.hide()
-        if self.grip:
-            self.grip.hide()
+        self.show_grips(False)
         mw.web.setZoomFactor(1.0)
         if self.saved_geometry:
             mw.restoreGeometry(self.saved_geometry)
@@ -538,10 +543,12 @@ class Trainer(QObject):
     def size_for(self, s: float) -> tuple[int, int]:
         return round(WIDGET_W * s), round((WIDGET_H + HEADER_H) * s)
 
-    def set_scale(self, s: float) -> None:
+    def resize_from(self, corner: str, g0, s: float) -> None:
         self.scale = self.clamp_scale(s)
         w, h = self.size_for(self.scale)
-        mw.setGeometry(mw.x(), mw.y(), w, h)  # top-left corner stays put
+        x = g0.x() + g0.width() - w if corner in ("tl", "bl") else g0.x()   # opposite corner fixed
+        y = g0.y() + g0.height() - h if corner in ("tl", "tr") else g0.y()
+        mw.setGeometry(x, y, w, h)
         self.apply_scale()
 
     def apply_scale(self) -> None:
@@ -557,17 +564,21 @@ class Trainer(QObject):
         cfg["widget_scale"] = round(self.scale, 3)
         mw.addonManager.writeConfig(ADDON, cfg)
 
-    def ensure_grip(self) -> "_ResizeGrip":
-        if not self.grip:
-            self.grip = _ResizeGrip(self)
+    def show_grips(self, on: bool) -> None:
+        if on and not self.grips:
+            self.grips = [_ResizeGrip(self, c) for c in ("tl", "tr", "bl", "br")]
             mw.web.loadFinished.connect(lambda *_: self.chrome and mw.web.setZoomFactor(self.scale))
+        for g in self.grips:
+            g.setVisible(on)
         self.place_grip()
-        return self.grip
 
     def place_grip(self) -> None:
-        if self.grip:
-            self.grip.move(mw.width() - _ResizeGrip.SIZE - 3, mw.height() - _ResizeGrip.SIZE - 3)
-            self.grip.raise_()
+        m, s = 1, _ResizeGrip.SIZE
+        for g in self.grips:
+            x = m if g.corner in ("tl", "bl") else mw.width() - s - m
+            y = m if g.corner in ("tl", "tr") else mw.height() - s - m
+            g.move(x, y)
+            g.raise_()
 
     def header_css(self, s: float) -> str:
         bg, muted = ("#1a1a1c", "#8d92ad") if _night() else ("#f1f1f2", "#676c8a")
@@ -582,7 +593,7 @@ class Trainer(QObject):
         h.setAttribute(Qt.WidgetAttribute.WA_StyledBackground, True)
         h.setStyleSheet(self.header_css(self.scale))
         lay = QHBoxLayout(h)
-        lay.setContentsMargins(14, 0, 8, 0)
+        lay.setContentsMargins(18, 0, 18, 0)
         lay.setSpacing(4)
         title = QLabel("English Trainer")
         title.setAttribute(Qt.WidgetAttribute.WA_TransparentForMouseEvents)
