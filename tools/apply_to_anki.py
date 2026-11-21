@@ -3,6 +3,7 @@
 * only when Anki is closed (otherwise: tells you to import the package by hand)
 * backs up the collection first (keeps the last 5 backups in backups/)
 * imports the package: updates existing words by GUID, adds new ones
+* removes words that were deleted from data/words.csv (words.csv is the single source)
 * keeps every English Trainer card in ONE deck "English Trainer" (removes empty leftovers)
 * orders NEW cards exactly like data/words.csv; studied cards and their progress are untouched
 
@@ -99,6 +100,23 @@ def progress(col, nt_id):
     return {r[0]: tuple(r[1:]) for r in rows}
 
 
+def remove_deleted_words(col, keep_guids):
+    """Delete notes of our note type whose GUID is no longer in words.csv. Returns their card ids."""
+    nids = col.find_notes(f'"note:{NOTETYPE}"')
+    gone = [n for n in nids if col.get_note(n).guid not in keep_guids]
+    if not gone:
+        return []
+    if len(gone) > max(30, len(nids) // 4):  # looks like a GUID mismatch, not a deliberate deletion
+        print(f"ВНИМАНИЕ: {len(gone)} слов в Anki нет в words.csv — слишком много, ничего не удаляю.")
+        return []
+    words = sorted(col.get_note(n)["English"] for n in gone)
+    cids = [c for n in gone for c in col.card_ids_of_note(n)]
+    col.remove_notes(gone)
+    print(f"удалено слов, которых больше нет в words.csv: {len(gone)} ({', '.join(words[:12])}"
+          f"{' …' if len(words) > 12 else ''})")
+    return cids
+
+
 def apply(path):
     path = Path(path)
     print("резервная копия:", backup(path))
@@ -124,6 +142,9 @@ def apply(path):
 
         with open(ROOT / "data" / "words.csv", encoding="utf-8-sig", newline="") as f:
             order = {r["GUID"]: i for i, r in enumerate(csv.DictReader(f)) if r.get("GUID")}
+        removed = remove_deleted_words(col, set(order))
+        for c in removed:
+            before.pop(c, None)
         new = [col.get_card(c) for c in col.find_cards(f'"note:{NOTETYPE}" is:new')]
         new.sort(key=lambda c: (order.get(c.note().guid, 10**6), c.ord))
         col.sched.reposition_new_cards([c.id for c in new], starting_from=0, step_size=1,
