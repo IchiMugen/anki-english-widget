@@ -33,7 +33,7 @@ CHECK_MS = 60_000
 IDLE_LIMIT = 60            # s without input = away from the computer
 GAP_AFTER_LESSON = 10 * 60 # let a few learning cards gather before the next pop-up
 SYNC_EVERY = 15 * 60       # background collection sync while in the tray
-WIDGET_W, WIDGET_H = 380, 620   # card area; the header strip comes on top
+WIDGET_W, WIDGET_H = 380, 580   # card area; the header strip comes on top
 RADIUS = 12
 HEADER_H = 30
 
@@ -76,6 +76,7 @@ html.et-w .et-fb { margin-top: 8px !important; }
 html.et-w .et-fb-line { font-size: 15px !important; }
 html.et-w .et-res { padding: 10px 12px !important; }
 html.et-w .et-audio-slot .replay-button svg { width: 34px !important; height: 34px !important; }
+html.et-w .et.et-static .et-options { display: none !important; }  /* answer side: the result block says it all */
 """
 
 
