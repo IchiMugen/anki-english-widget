@@ -475,8 +475,10 @@ class Trainer(QObject):
                 self.saved_geometry = mw.saveGeometry()
             mw.hide()
             mw.setWindowState(Qt.WindowState.WindowNoState)  # a maximised window ignores setGeometry
-            self.saved_min = mw.minimumSize()
-            mw.setMinimumSize(1, 1)  # Anki's window has a minimum width bigger than the widget
+            # Anki's window, central area and web view all carry minimum sizes bigger than a small widget
+            self.saved_mins = [(w, w.minimumSize()) for w in (mw, mw.form.centralwidget, mw.web)]
+            for w, _ in self.saved_mins:
+                w.setMinimumSize(1, 1)
             mw.setWindowFlag(Qt.WindowType.FramelessWindowHint, True)
             mw.setWindowFlag(Qt.WindowType.WindowStaysOnTopHint, True)
             mw.form.menubar.setVisible(False)
@@ -521,8 +523,8 @@ class Trainer(QObject):
             self.header.hide()
         self.show_grips(False)
         mw.web.setZoomFactor(1.0)
-        if getattr(self, "saved_min", None) is not None:
-            mw.setMinimumSize(self.saved_min)
+        for w, size in getattr(self, "saved_mins", []):
+            w.setMinimumSize(size)
         if self.saved_geometry:
             mw.restoreGeometry(self.saved_geometry)
         self.reload_page()
