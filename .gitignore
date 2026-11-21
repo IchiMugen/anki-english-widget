@@ -18,3 +18,4 @@ tools/.start_review
 tools/reminder.log
 tools/.start_tray
 tools/.user_quit
+tools/trainer.log

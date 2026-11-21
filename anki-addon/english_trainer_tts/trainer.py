@@ -28,6 +28,32 @@ DECK = "English Trainer"
 PROJECT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.realpath(__file__))))
 TRAY_FLAG = os.path.join(PROJECT, "tools", ".start_tray")   # set by tools/reminder.py
 QUIT_FLAG = os.path.join(PROJECT, "tools", ".user_quit")    # read by tools/reminder.py
+LOG = os.path.join(PROJECT, "tools", "trainer.log")          # per machine, not in git
+
+
+def _log(msg: str) -> None:
+    try:
+        if os.path.exists(LOG) and os.path.getsize(LOG) > 300_000:
+            os.remove(LOG)
+        with open(LOG, "a", encoding="utf-8") as f:
+            f.write(time.strftime("%Y-%m-%d %H:%M:%S ") + msg + chr(10))
+    except OSError:
+        pass
+
+
+def _safe(fn):
+    """Hook/timer entry points never break Anki; errors go to tools/trainer.log."""
+    import functools
+    import traceback
+
+    @functools.wraps(fn)
+    def wrapper(*a, **kw):
+        try:
+            return fn(*a, **kw)
+        except Exception:
+            _log(f"{fn.__name__}: " + traceback.format_exc())
+            return a[1] if fn.__name__ == "on_js" and len(a) > 1 else None
+    return wrapper
 
 CHECK_MS = 60_000
 IDLE_LIMIT = 60            # s without input = away from the computer
@@ -303,11 +329,13 @@ class Trainer(QObject):
     def mode(self) -> str:
         return _cfg().get("view", "widget")
 
+    @_safe
     def set_mode(self, mode: str) -> None:
         _cfg_set("view", mode)
         self.update_toggle_text()
         self.present(activate=True)
 
+    @_safe
     def toggle_mode(self) -> None:
         self.set_mode("window" if self.mode == "widget" else "widget")
 
@@ -317,6 +345,7 @@ class Trainer(QObject):
             self.toggle_act.setText(text)
 
     # ----- tray & menus -----
+    @_safe
     def setup_menus(self) -> None:
         if self.tray or not QSystemTrayIcon.isSystemTrayAvailable():
             return
@@ -348,6 +377,7 @@ class Trainer(QObject):
         if reason == QSystemTrayIcon.ActivationReason.Trigger:
             self.show_ui()
 
+    @_safe
     def show_ui(self) -> None:
         if due_count() > 0 and mw.state != "review":
             self.lesson_now()
@@ -365,6 +395,7 @@ class Trainer(QObject):
             self.tray.hide()
         mw.close()  # Anki's normal exit: sync on close, backup, unload
 
+    @_safe
     def hide_to_tray(self) -> None:
         if self.lesson:
             return
@@ -372,6 +403,7 @@ class Trainer(QObject):
         self.sync()
 
     # ----- presenting the main window -----
+    @_safe
     def present(self, activate: bool = True, lesson: bool = False) -> None:
         if self.mode == "widget" or lesson:
             self.apply_chrome(activate)
@@ -506,6 +538,7 @@ class Trainer(QObject):
         return False
 
     # ----- sync -----
+    @_safe
     def sync(self) -> None:
         try:
             if mw.col and mw.pm.sync_auth() and mw.state != "review":
@@ -515,6 +548,7 @@ class Trainer(QObject):
             pass
 
     # ----- lessons -----
+    @_safe
     def tick(self) -> None:
         try:
             if self.lesson or not mw.col or mw.progress.busy():
@@ -534,19 +568,23 @@ class Trainer(QObject):
         except Exception:
             pass
 
+    @_safe
     def lesson_now(self) -> None:
         if due_count() > 0:
             self.start_lesson(activate=True, popped=False)
         else:
             self.present(activate=True)
 
+    @_safe
     def start_lesson(self, activate: bool, popped: bool) -> None:
+        _log(f"lesson start (popped={popped}, state={mw.state}, due={due_count()})")
         self.lesson = True
         self.popped = popped
         self.present(activate=activate, lesson=True)
         self.start_review()
         self.update_header()
 
+    @_safe
     def start_review(self) -> None:
         did = _deck_id()
         if not did:
@@ -555,6 +593,7 @@ class Trainer(QObject):
         mw.col.startTimebox()
         mw.moveToState("review")
 
+    @_safe
     def on_state(self, new_state, old_state) -> None:
         self.update_header()
         if self.chrome and new_state == "deckBrowser" and not self.lesson:
@@ -580,12 +619,14 @@ class Trainer(QObject):
             self.present(activate=True)
         self.sync()
 
+    @_safe
     def show_deck(self) -> None:
         did = _deck_id()
         if did and mw.state == "deckBrowser" and self.chrome:
             mw.col.decks.select(did)
             mw.moveToState("overview")
 
+    @_safe
     def on_sync_done(self, *_args) -> None:
         if self.pending_open:
             self.pending_open = False
@@ -593,11 +634,13 @@ class Trainer(QObject):
         elif self.lesson and mw.state != "review":
             _when_ready(lambda: self.start_review() if due_count() > 0 else self.on_state(mw.state, None))
 
+    @_safe
     def on_card_shown(self, *_args) -> None:
         if self.chrome:
             QTimer.singleShot(0, lambda: _set_bars_visible(False))
         self.update_header()
 
+    @_safe
     def on_webview(self, web_content, context) -> None:
         kind = type(context).__name__
         if kind == "Reviewer":
@@ -608,6 +651,7 @@ class Trainer(QObject):
             web_content.head += PAGE_FIT
 
     # ----- profile -----
+    @_safe
     def on_open(self) -> None:
         self.quitting = False
         self.setup_menus()
@@ -633,6 +677,7 @@ class Trainer(QObject):
             else:
                 _when_ready(self.show_ui)
 
+    @_safe
     def on_close(self) -> None:
         self.timer.stop()
         self.lesson = False
