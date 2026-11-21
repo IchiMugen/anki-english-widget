@@ -5,9 +5,7 @@ after every answer/sync; on close it writes the final state with "alive": false.
 The reminder reads it to know when cards fall due — all numbers come from Anki's own
 scheduler, nothing is computed here.
 
-It also handles "Начать" from the widget: the widget drops tools/.start_review and
-launches Anki; once the profile is open (and the startup sync is done) we open the review
-of the English Trainer deck.
+(The lesson widget itself lives in trainer.py.)
 """
 from __future__ import annotations
 
@@ -21,7 +19,6 @@ from aqt.qt import QTimer
 DECK = "English Trainer"
 PROJECT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.realpath(__file__))))
 DUE_FILE = os.path.join(PROJECT, "tools", "due.json")
-START_FLAG = os.path.join(PROJECT, "tools", ".start_review")
 DAYS_AHEAD = 30
 
 
@@ -72,48 +69,20 @@ def _write(alive: bool = True) -> None:
         pass
 
 
-def _maybe_start_review() -> bool:
-    """Open the review if the widget asked for it. Returns True when done/not needed."""
-    try:
-        if not os.path.exists(START_FLAG):
-            return True
-        if time.time() - os.path.getmtime(START_FLAG) > 600:
-            os.remove(START_FLAG)
-            return True
-        if not mw.col or mw.progress.busy() or mw.state not in ("deckBrowser", "overview"):
-            return False
-        os.remove(START_FLAG)
-        did = mw.col.decks.id_for_name(DECK)
-        if did:
-            mw.col.decks.select(did)
-            mw.col.startTimebox()
-            mw.moveToState("review")
-        return True
-    except Exception:
-        return True
-
-
 _timer: QTimer | None = None
-_tick = 0
 
 
 def _on_tick() -> None:
-    global _tick
-    _tick += 1
-    if _tick <= 120 and not _maybe_start_review():
-        return  # keep checking every 0.5 s for up to a minute until startup sync is done
-    if _tick % 120 == 0:  # once a minute: heartbeat + fresh numbers
-        _write()
+    _write()  # heartbeat + fresh numbers
 
 
 def _on_open() -> None:
-    global _timer, _tick
-    _tick = 0
+    global _timer
     _write()
     if _timer is None:
         _timer = QTimer(mw)
         _timer.timeout.connect(_on_tick)
-    _timer.start(500)
+    _timer.start(60_000)
 
 
 def _on_close() -> None:

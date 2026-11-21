@@ -223,3 +223,4 @@ gui_hooks.profile_will_close.append(ENGINE.shutdown)
 
 from . import stats  # noqa: E402,F401  (progress by level on the deck screen)
 from . import due  # noqa: E402,F401  (due-card snapshot for the desktop reminder)
+from . import trainer  # noqa: E402,F401  (tray + floating lesson widget)

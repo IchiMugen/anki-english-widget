@@ -100,6 +100,8 @@ class Trainer(QObject):
         self.timer = QTimer(mw)
         self.timer.timeout.connect(self.tick)
         mw.installEventFilter(self)
+        # Windows logoff/shutdown: let Anki close normally
+        mw.app.commitDataRequest.connect(lambda *_: setattr(self, "quitting", True))
 
     # --- tray ---
     def setup_tray(self) -> None:
