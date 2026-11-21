@@ -21,8 +21,8 @@ import sys
 import time
 
 from aqt import gui_hooks, mw
-from aqt.qt import (QAction, QEvent, QHBoxLayout, QLabel, QMenu, QObject, QPainterPath, QRectF,
-                    QRegion, QSystemTrayIcon, Qt, QTimer, QWidget)
+from aqt.qt import (QAction, QColor, QEvent, QHBoxLayout, QLabel, QMenu, QObject, QPainter,
+                    QPainterPath, QPen, QRectF, QRegion, QSystemTrayIcon, Qt, QTimer, QWidget)
 
 DECK = "English Trainer"
 PROJECT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.realpath(__file__))))
@@ -61,6 +61,7 @@ GAP_AFTER_LESSON = 10 * 60 # let a few learning cards gather before the next pop
 SYNC_EVERY = 15 * 60       # background collection sync while in the tray
 WIDGET_W, WIDGET_H = 380, 580   # card area; the header strip comes on top
 RADIUS = 12
+MIN_W = 300            # smaller is unreadable
 HEADER_H = 30
 
 # Compact layout for the widget only (scoped by html.et-w; phone and normal Anki unaffected)
@@ -191,6 +192,50 @@ def _apply_mask(win) -> None:
     win.setMask(QRegion(path.toFillPolygon().toPolygon()))
 
 
+class _ResizeGrip(QWidget):
+    """Bottom-right corner of the widget: drag to make the whole widget bigger or smaller."""
+    SIZE = 18
+
+    def __init__(self, trainer) -> None:
+        super().__init__(mw)
+        self.trainer = trainer
+        self.setFixedSize(self.SIZE, self.SIZE)
+        self.setCursor(Qt.CursorShape.SizeFDiagCursor)
+        self.setToolTip("Потяни, чтобы изменить размер")
+        self.start = None
+
+    def paintEvent(self, event) -> None:
+        pen = QPen(QColor(150, 152, 165, 150))
+        pen.setWidthF(1.3)
+        qp = QPainter(self)
+        qp.setRenderHint(QPainter.RenderHint.Antialiasing)
+        qp.setPen(pen)
+        s = self.SIZE
+        for k in (5, 9, 13):
+            qp.drawLine(s - 4, s - 4 - k + 4, s - 4 - k + 4, s - 4)
+        qp.end()
+
+    def mousePressEvent(self, event) -> None:
+        if event.button() == Qt.MouseButton.LeftButton:
+            self.start = (event.globalPosition().toPoint(), mw.width())
+
+    def mouseMoveEvent(self, event) -> None:
+        if self.start:
+            origin, w0 = self.start
+            d = event.globalPosition().toPoint() - origin
+            # follow whichever direction you pull more (height converted to width)
+            ratio = (WIDGET_H + HEADER_H) / WIDGET_W
+            dw = max(d.x(), int(d.y() / ratio)) if abs(d.x()) < abs(d.y() / ratio) else d.x()
+            if abs(d.y() / ratio) >= abs(d.x()):
+                dw = int(d.y() / ratio)
+            self.trainer.set_scale((w0 + dw) / WIDGET_W)
+
+    def mouseReleaseEvent(self, event) -> None:
+        if self.start:
+            self.start = None
+            self.trainer.save_scale()
+
+
 class _DragStrip(QWidget):
     """Top strip of the frameless widget: drag it to move the window."""
 
@@ -318,6 +363,9 @@ class Trainer(QObject):
         self.use_mask = False
         self.filters_on_bars = False
         self.pending_open = False
+        self.grip: _ResizeGrip | None = None
+        self.title: QLabel | None = None
+        self.scale = 1.0
         self.timer = QTimer(mw)
         self.timer.timeout.connect(self.tick)
         mw.installEventFilter(self)
@@ -430,10 +478,13 @@ class Trainer(QObject):
                 mw.bottomWeb.installEventFilter(self)
                 mw.toolbarWeb.installEventFilter(self)
                 self.filters_on_bars = True
+            self.scale = self.clamp_scale(float(_cfg().get("widget_scale", 1.0)))
             area = mw.screen().availableGeometry()
-            w, h = min(WIDGET_W, area.width()), min(WIDGET_H + HEADER_H, area.height() - 32)
+            w, h = self.size_for(self.scale)
             x, y = self.widget_pos or (area.right() - w - 16, area.bottom() - h - 16)
             mw.setGeometry(x, y, w, h)
+            self.apply_scale()
+            self.ensure_grip().show()
             self.reload_page()
         prev = _foreground()
         mw.setAttribute(Qt.WidgetAttribute.WA_ShowWithoutActivating, not activate)
@@ -460,6 +511,9 @@ class Trainer(QObject):
         _set_bars_visible(True)
         if self.header:
             self.header.hide()
+        if self.grip:
+            self.grip.hide()
+        mw.web.setZoomFactor(1.0)
         if self.saved_geometry:
             mw.restoreGeometry(self.saved_geometry)
         self.reload_page()
@@ -475,15 +529,58 @@ class Trainer(QObject):
         elif mw.state in ("overview", "deckBrowser"):
             mw.moveToState(mw.state)
 
+    # ----- size: one number scales the window and everything in it -----
+    def clamp_scale(self, s: float) -> float:
+        area = mw.screen().availableGeometry()
+        max_s = min(area.width() / WIDGET_W, (area.height() - 32) / (WIDGET_H + HEADER_H))
+        return max(MIN_W / WIDGET_W, min(s, max_s))
+
+    def size_for(self, s: float) -> tuple[int, int]:
+        return round(WIDGET_W * s), round((WIDGET_H + HEADER_H) * s)
+
+    def set_scale(self, s: float) -> None:
+        self.scale = self.clamp_scale(s)
+        w, h = self.size_for(self.scale)
+        mw.setGeometry(mw.x(), mw.y(), w, h)  # top-left corner stays put
+        self.apply_scale()
+
+    def apply_scale(self) -> None:
+        s = self.scale
+        mw.web.setZoomFactor(s)
+        if self.header:
+            self.header.setFixedHeight(round(HEADER_H * s))
+            self.header.setStyleSheet(self.header_css(s))
+        self.place_grip()
+
+    def save_scale(self) -> None:
+        cfg = _cfg()
+        cfg["widget_scale"] = round(self.scale, 3)
+        mw.addonManager.writeConfig(ADDON, cfg)
+
+    def ensure_grip(self) -> "_ResizeGrip":
+        if not self.grip:
+            self.grip = _ResizeGrip(self)
+            mw.web.loadFinished.connect(lambda *_: self.chrome and mw.web.setZoomFactor(self.scale))
+        self.place_grip()
+        return self.grip
+
+    def place_grip(self) -> None:
+        if self.grip:
+            self.grip.move(mw.width() - _ResizeGrip.SIZE - 3, mw.height() - _ResizeGrip.SIZE - 3)
+            self.grip.raise_()
+
+    def header_css(self, s: float) -> str:
+        bg, muted = ("#1a1a1c", "#8d92ad") if _night() else ("#f1f1f2", "#676c8a")
+        return f"background:{bg}; color:{muted}; font-size:{12 * s:.1f}px; font-weight:600;"
+
     # ----- widget header: drag strip with counts and buttons -----
     def ensure_header(self) -> QWidget:
         if self.header:
             return self.header
-        bg, muted = ("#1a1a1c", "#8d92ad") if _night() else ("#f1f1f2", "#676c8a")
         h = _DragStrip()
         h.setFixedHeight(HEADER_H)
         h.setAttribute(Qt.WidgetAttribute.WA_StyledBackground, True)
-        h.setStyleSheet(f"background:{bg}; color:{muted}; font-size:12px; font-weight:600;")
+        h.setStyleSheet(self.header_css(self.scale))
         lay = QHBoxLayout(h)
         lay.setContentsMargins(14, 0, 8, 0)
         lay.setSpacing(4)
@@ -535,8 +632,10 @@ class Trainer(QObject):
             return True
         if et == QEvent.Type.WindowStateChange and self.lesson and mw.isMinimized():
             QTimer.singleShot(0, mw.showNormal)
-        if et == QEvent.Type.Resize and self.chrome and self.use_mask:
-            _apply_mask(mw)
+        if et == QEvent.Type.Resize and self.chrome:
+            if self.use_mask:
+                _apply_mask(mw)
+            self.place_grip()
         if et == QEvent.Type.Move and self.chrome and mw.isVisible():
             self.widget_pos = (mw.x(), mw.y())
         return False
