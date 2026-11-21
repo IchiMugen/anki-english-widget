@@ -5,11 +5,13 @@
 * imports the package: updates existing words by GUID, adds new ones
 * removes words that were deleted from data/words.csv (words.csv is the single source)
 * keeps every English Trainer card in ONE deck "English Trainer" (removes empty leftovers)
-* orders NEW cards exactly like data/words.csv; studied cards and their progress are untouched
+* orders NEW cards like data/words.csv, then mixes in advanced words at the adaptive pace
+  (anki-addon/english_trainer_tts/pacing.py); studied cards and their progress are untouched
 
     .venv/Scripts/python.exe tools/apply_to_anki.py [path/to/collection.anki2]
 """
 import csv
+import importlib.util
 import os
 import shutil
 import subprocess
@@ -23,6 +25,10 @@ ROOT = Path(__file__).resolve().parent.parent
 DECK = "English Trainer"
 NOTETYPE = "English Trainer"
 KEEP_BACKUPS = 5
+_spec = importlib.util.spec_from_file_location(
+    "et_pacing", ROOT / "anki-addon" / "english_trainer_tts" / "pacing.py")
+pacing = importlib.util.module_from_spec(_spec)
+_spec.loader.exec_module(pacing)
 
 # Deck options, set ONCE when the preset is created (later changes in Anki are kept).
 PRESET = "English Trainer"
@@ -149,6 +155,8 @@ def apply(path):
         new.sort(key=lambda c: (order.get(c.note().guid, 10**6), c.ord))
         col.sched.reposition_new_cards([c.id for c in new], starting_from=0, step_size=1,
                                        randomize=False, shift_existing=False)
+        pace = pacing.apply(col)
+        new.sort(key=lambda c: col.get_card(c.id).due)
 
         after = progress(col, nt["id"])
         changed = [c for c in before if before[c] != after.get(c)]
@@ -163,6 +171,9 @@ def apply(path):
                 break
         print(f"колода '{DECK}': {n_after} слов ({n_after - n_before:+d}), изучается {len(after)} карточек — прогресс сохранён")
         print("следующие новые слова:", ", ".join(nxt))
+        if pace:
+            print(f"сложные слова (B2-C1): примерно каждое {pace['every']}-е новое"
+                  f"{' (приторможено: сейчас даются тяжело)' if pace['braked'] else ''}")
         if preset_note:
             print(preset_note)
         if col.db.scalar("select scm from col") != schema_before:
