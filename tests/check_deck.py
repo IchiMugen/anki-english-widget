@@ -39,6 +39,30 @@ def load(path):
         return list(csv.DictReader(f))
 
 
+# --- transliteration guard: a Russian variant that just spells the English answer gives it away
+_TR = dict(zip("абвгдеёжзийклмнопрстуфхцчшщъыьэюя",
+               ["a", "b", "v", "g", "d", "e", "e", "g", "z", "i", "y", "k", "l", "m", "n", "o", "p", "r",
+                "s", "t", "u", "f", "h", "ts", "ch", "sh", "sh", "", "y", "", "e", "yu", "ya"]))
+# real Russian words of the same origin (the only natural translation) — allowed
+COGNATES = {"проблема", "интересный", "приоритет"}
+
+
+def _skel(s):
+    s = s.lower()
+    for a, b in (("dzh", "g"), ("dg", "g"), ("j", "g"), ("ph", "f"), ("ck", "k"), ("c", "k"),
+                 ("q", "k"), ("x", "ks"), ("th", "t"), ("w", "v")):
+        s = s.replace(a, b)
+    return "".join(ch for ch in s if ch.isalpha() and ch not in "aeiouyh")
+
+
+def translit_of(en, ru):
+    if ru.lower() in COGNATES or not any("а" <= ch <= "я" for ch in ru.lower()):
+        return False
+    words = [w for w in re.split(r"[\s-]+", en.lower()) if w not in STOP]
+    a, b = _skel("".join(_TR.get(ch, ch) for ch in ru.lower())), _skel("".join(words))
+    return len(a) >= 3 and len(b) >= 3 and (a in b or b in a or a[:4] == b[:4])
+
+
 def main(paths):
     rows = load(paths[0])
     errors, warns = [], []
@@ -54,6 +78,9 @@ def main(paths):
             errors.append(f"{tag}: дубликат строки {seen[key]}")
         seen[key] = i
         en_alts, ru_alts = alts(en), alts(ru)
+        for v in ru_alts:
+            if translit_of(en, v):
+                errors.append(f"{tag}: «{v}» — транслит английского, выдаёт ответ (термины не переводим)")
         wen, wru = alts(r["WrongEN"]), alts(r["WrongRU"])
         if len(wen) < 3 or len(wru) < 3:
             errors.append(f"{tag}: нужно 3 неправильных варианта (EN {len(wen)}, RU {len(wru)})")
