@@ -8,4 +8,3 @@
 #   sneaky
 #   to be in the loop | созвон с продюсером
 
-# sync test from 'second machine'
