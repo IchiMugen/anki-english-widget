@@ -84,8 +84,17 @@ def setup_addon():
     print("ok:", ADDON_DST, "->", ADDON_SRC)
 
 
+def setup_git_identity():
+    """Commits are made by the auto-sync daemon, so the repo needs an author on every machine."""
+    have = subprocess.run(["git", "config", "user.email"], cwd=ROOT, capture_output=True, text=True).stdout.strip()
+    if not have:
+        subprocess.check_call(["git", "config", "user.name", "IchiMugen"], cwd=ROOT)
+        subprocess.check_call(["git", "config", "user.email", "192695970+IchiMugen@users.noreply.github.com"], cwd=ROOT)
+
+
 def setup_autosync():
     step("Автосинхронизация с GitHub")
+    setup_git_identity()
     vbs = (
         'Set sh = CreateObject("WScript.Shell")\r\n'
         "Do\r\n"
