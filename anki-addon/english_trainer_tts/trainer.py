@@ -137,6 +137,14 @@ def _round_corners(win) -> bool:
         return False
 
 
+def _set_bars_visible(on: bool) -> None:
+    for bar in (mw.toolbarWeb, mw.bottomWeb):
+        QWidget.setVisible(bar, on)  # plain Qt, bypassing Anki's animated hide()/show()
+    if on:
+        mw.toolbarWeb.show()
+        mw.bottomWeb.show()
+
+
 def _apply_mask(win) -> None:
     path = QPainterPath()
     path.addRoundedRect(QRectF(win.rect()), RADIUS, RADIUS)
@@ -255,7 +263,7 @@ class Trainer(QObject):
     def eventFilter(self, obj, event) -> bool:
         if self.widget and obj in (getattr(mw, "bottomWeb", None), getattr(mw, "toolbarWeb", None)):
             if event.type() == QEvent.Type.Show:
-                QTimer.singleShot(0, obj.hide)  # the reviewer re-shows Anki's own bars
+                QTimer.singleShot(0, lambda: QWidget.setVisible(obj, False))  # re-shown by the reviewer
             return False
         if obj is mw and self.widget and event.type() == QEvent.Type.Resize and self.use_mask:
             _apply_mask(mw)
@@ -310,8 +318,9 @@ class Trainer(QObject):
         mw.setWindowFlag(Qt.WindowType.FramelessWindowHint, True)
         mw.setWindowFlag(Qt.WindowType.WindowStaysOnTopHint, True)
         mw.form.menubar.setVisible(False)
-        mw.toolbarWeb.hide()
-        mw.bottomWeb.hide()  # the card has its own buttons
+        # Anki's bars override hide() (CSS class / height animation) and keep their space —
+        # hide them at the Qt level instead; the card has its own buttons
+        _set_bars_visible(False)
         self.ensure_header().show()
         if not self.filters_on_bars:
             mw.bottomWeb.installEventFilter(self)
@@ -346,8 +355,7 @@ class Trainer(QObject):
         mw.setWindowFlag(Qt.WindowType.WindowStaysOnTopHint, False)
         mw.setAttribute(Qt.WidgetAttribute.WA_ShowWithoutActivating, False)
         mw.form.menubar.setVisible(True)
-        mw.toolbarWeb.show()
-        mw.bottomWeb.show()
+        _set_bars_visible(True)
         if self.header:
             self.header.hide()
         if self.saved_geometry:
@@ -378,7 +386,7 @@ class Trainer(QObject):
     def on_card_shown(self, *_args) -> None:
         if not self.widget:
             return
-        QTimer.singleShot(0, mw.bottomWeb.hide)  # the reviewer shows it again for every card
+        QTimer.singleShot(0, lambda: _set_bars_visible(False))
         try:
             new, lrn, rev = mw.col.sched.counts()
             sep = '<span style="color:#666"> · </span>'
