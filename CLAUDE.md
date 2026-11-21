@@ -10,6 +10,12 @@ Anki — часть его системы (ещё фильмы, подкасты
 - Задачи: `C:\vault\wiki\tasks.md` (фильтр `#english-trainer`); лог: `C:\vault\wiki\logs\YYYY-MM-DD.md`
 - Коммит vault — тихо, сразу в оба удалённых: `git -C C:/vault push github main && git -C C:/vault push origin main`
 
+## Синхронизация между компьютерами
+- Проект — приватный репо `IchiMugen/english-trainer`; `tools/autosync.py` сам коммитит и пушит изменения
+  (через ~5 с) и подтягивает чужие (раз в 2 мин). Руками git не трогать — не мешать демону.
+- `.bat` — только ASCII и CRLF (кириллица в батнике ломает cmd); весь текст и логика — в Python (`tools/`).
+- Машинное (`.venv`, `voices`, `backups`, `dist`) — не в git, создаётся `setup.bat` на каждом компьютере.
+
 ## Неизменные правила
 - ОДНА колода «English Trainer», ОДИН список `data/words.csv`. Новые колоды не создавать никогда.
   Уровень и тема — только теги: `level::A1-A2|B1-B2|B2-C1|Pro`, `pos::*`, `domain::3d|techart|it|ai|work`.
