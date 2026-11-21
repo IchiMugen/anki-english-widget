@@ -32,7 +32,7 @@ CHECK_MS = 60_000
 IDLE_LIMIT = 60            # s without input = away from the computer
 GAP_AFTER_LESSON = 10 * 60 # let a few learning cards gather before the next pop-up
 SYNC_EVERY = 15 * 60       # background collection sync while in the tray
-WIDGET_W, WIDGET_H = 380, 600
+WIDGET_W, WIDGET_H = 380, 520
 HEADER_H = 30
 
 # Compact layout for the widget only (scoped by html.et-w; phone and normal Anki unaffected)
