@@ -161,7 +161,7 @@ def apply(path):
                 nxt.append(w)
             if len(nxt) == 5:
                 break
-        print(f"колода '{DECK}': {n_after} слов (+{n_after - n_before} новых), изучается {len(after)} карточек — прогресс сохранён")
+        print(f"колода '{DECK}': {n_after} слов ({n_after - n_before:+d}), изучается {len(after)} карточек — прогресс сохранён")
         print("следующие новые слова:", ", ".join(nxt))
         if preset_note:
             print(preset_note)
