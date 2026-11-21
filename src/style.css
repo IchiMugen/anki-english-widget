@@ -583,3 +583,11 @@ mark {
 .et-reveal:disabled { opacity: .45; cursor: default; }
 .et-hidden { display: none; margin-top: 10px; font-size: 15px; color: var(--text); }
 .et-hidden.is-open { display: block; animation: et-rise .3s ease both; }
+
+/* Anki Desktop's reviewer styles every <button> (margin: 1em .5em; .isWin button { font-size: 12px }),
+   which beats single-class rules — restore our sizes with higher specificity. */
+.et button { margin: 0; }
+.et .et-opt { font-size: 17px; }
+.et .et-seg button { font-size: 13px; }
+.et .et-btn { font-size: 16px; }
+.et .et-reveal { font-size: 13px; }
