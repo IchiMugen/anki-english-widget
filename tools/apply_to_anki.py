@@ -179,6 +179,6 @@ if __name__ == "__main__":
     if anki_running() and "--ignore-running" not in sys.argv:
         print("Anki открыт — коллекцию не трогаю.")
         print("Либо импортируй вручную: Файл → Импорт → dist\\English_Trainer.apkg")
-        print("Либо закрой Anki и запусти update.bat ещё раз (тогда и порядок новых слов обновится).")
+        print("Либо выйди из Anki (значок Anki в трее → «Выход») и запусти update.bat ещё раз (тогда и порядок новых слов обновится).")
         sys.exit(0)
     apply(args[0] if args else find_collection())
