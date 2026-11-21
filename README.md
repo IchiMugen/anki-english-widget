@@ -16,7 +16,7 @@
 **Новый компьютер (один раз):**
 1. Установи Anki, войди в AnkiWeb, синхронизируй.
 2. Закрой Anki.
-3. В консоли: `git clone https://github.com/IchiMugen/english-trainer.git "<папка>"` (папка любая и на каждом компе своя, например `C:nglishAnki Trainer` или `D:Anki`), затем запусти `<папка>setup.bat`.
+3. В консоли: `git clone https://github.com/IchiMugen/english-trainer.git "<папка>"` (папка любая и на каждом компе своя, например `C:\English\Anki Trainer` или `D:\Anki`), затем запусти `<папка>\setup.bat`.
 
 `setup.bat` создаст Python-окружение, скачает голоса, подключит дополнение и включит автосинхронизацию. Дальше ничего руками делать не нужно. Путь лучше оставить тем же (`C:\English\Anki Trainer`), тогда и Claude Code узнаёт проект одинаково на обоих компьютерах.
 
