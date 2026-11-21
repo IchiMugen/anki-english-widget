@@ -4,6 +4,8 @@
 * every 2 min: pull from GitHub
 * one instance per machine (localhost port as a mutex); started at logon by the
   Startup-folder watchdog that setup.bat installs. Runs windowless (pythonw).
+* keeps the study reminder (tools/reminder.py) running
+* exits when its own code changes after a pull; the watchdog restarts it with the new code
 
 Log: tools/autosync.log (not synced).
 """
@@ -17,6 +19,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 LOG = ROOT / "tools" / "autosync.log"
 PORT = 47613              # single-instance mutex
+REMINDER_PORT = 47614     # tools/reminder.py holds this one
+SELF = Path(__file__).resolve()
 CHECK, DEBOUNCE, PULL_EVERY = 2, 5, 120
 NO_WINDOW = getattr(subprocess, "CREATE_NO_WINDOW", 0)
 
@@ -66,6 +70,20 @@ def commit_and_push():
     log("pushed" if code == 0 else "push failed: " + out[-300:])
 
 
+def ensure_reminder():
+    s = socket.socket()
+    try:
+        s.bind(("127.0.0.1", REMINDER_PORT))
+    except OSError:
+        return  # running
+    finally:
+        s.close()
+    pyw = Path(sys.executable).with_name("pythonw.exe")
+    subprocess.Popen([str(pyw if pyw.exists() else sys.executable), str(ROOT / "tools" / "reminder.py")],
+                     cwd=ROOT, creationflags=NO_WINDOW | getattr(subprocess, "DETACHED_PROCESS", 0))
+    log("reminder started")
+
+
 def main():
     try:
         mutex = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
@@ -73,9 +91,11 @@ def main():
     except OSError:
         return  # already running on this machine
     log("started")
+    code_stamp = SELF.stat().st_mtime
     pull()
     if dirty():
         commit_and_push()
+    ensure_reminder()
     last_change, last_pull = None, time.time()
     while True:
         time.sleep(CHECK)
@@ -90,6 +110,10 @@ def main():
             if time.time() - last_pull >= PULL_EVERY:
                 pull()
                 last_pull = time.time()
+                ensure_reminder()
+            if SELF.stat().st_mtime != code_stamp:
+                log("code updated - restarting")
+                return
         except Exception as e:  # never die; the watchdog would restart us anyway
             log(f"error: {e}")
 

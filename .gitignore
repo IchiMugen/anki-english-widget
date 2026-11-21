@@ -11,3 +11,8 @@ tools/autosync.lock
 # Anki writes these into the add-on folder (it is a junction into this repo)
 anki-addon/english_trainer_tts/user_files/
 anki-addon/english_trainer_tts/meta.json
+# study reminder (per machine)
+tools/due.json
+tools/due.json.tmp
+tools/.start_review
+tools/reminder.log
