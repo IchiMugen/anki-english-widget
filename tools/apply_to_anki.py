@@ -29,6 +29,8 @@ _spec = importlib.util.spec_from_file_location(
     "et_pacing", ROOT / "anki-addon" / "english_trainer_tts" / "pacing.py")
 pacing = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(pacing)
+sys.path.insert(0, str(ROOT))
+from build import note_guid  # noqa: E402  (same GUID as the package: explicit or derived from English)
 
 # Deck options, set ONCE when the preset is created (later changes in Anki are kept).
 PRESET = "English Trainer"
@@ -147,7 +149,7 @@ def apply(path):
         preset_note = ensure_preset(col, did)
 
         with open(ROOT / "data" / "words.csv", encoding="utf-8-sig", newline="") as f:
-            order = {r["GUID"]: i for i, r in enumerate(csv.DictReader(f)) if r.get("GUID")}
+            order = {note_guid(r): i for i, r in enumerate(csv.DictReader(f))}
         removed = remove_deleted_words(col, set(order))
         for c in removed:
             before.pop(c, None)
