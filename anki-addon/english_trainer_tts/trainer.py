@@ -31,7 +31,8 @@ CHECK_MS = 60_000
 IDLE_LIMIT = 60            # s without input = away from the computer
 GAP_AFTER_LESSON = 10 * 60 # let a few learning cards gather before the next pop-up
 SYNC_EVERY = 15 * 60       # background collection sync while in the tray
-WIDGET_W, WIDGET_H = 460, 760
+WIDGET_W, WIDGET_H = 360, 560
+WIDGET_ZOOM = 0.85
 
 
 # ---------- Windows helpers (no-ops elsewhere) ----------
@@ -96,6 +97,7 @@ class Trainer(QObject):
         self.last_lesson_end = 0.0
         self.last_sync = time.time()
         self.saved_geometry = None
+        self.saved_zoom = 1.0
         self.tray: QSystemTrayIcon | None = None
         self.timer = QTimer(mw)
         self.timer.timeout.connect(self.tick)
@@ -205,6 +207,9 @@ class Trainer(QObject):
         mw.setWindowFlag(Qt.WindowType.WindowCloseButtonHint, False)
         mw.form.menubar.setVisible(False)
         mw.toolbarWeb.hide()
+        mw.bottomWeb.hide()  # the card has its own buttons
+        self.saved_zoom = mw.web.zoomFactor()
+        mw.web.setZoomFactor(WIDGET_ZOOM)
         area = mw.screen().availableGeometry()
         w, h = min(WIDGET_W, area.width()), min(WIDGET_H, area.height() - 40)
         mw.setGeometry(area.right() - w - 16, area.bottom() - h - 16, w, h)
@@ -231,6 +236,8 @@ class Trainer(QObject):
         mw.setAttribute(Qt.WidgetAttribute.WA_ShowWithoutActivating, False)
         mw.form.menubar.setVisible(True)
         mw.toolbarWeb.show()
+        mw.bottomWeb.show()
+        mw.web.setZoomFactor(self.saved_zoom)
         if self.saved_geometry:
             mw.restoreGeometry(self.saved_geometry)
 
