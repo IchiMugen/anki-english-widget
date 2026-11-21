@@ -420,6 +420,7 @@ class Trainer(QObject):
             if mw.isVisible():
                 self.saved_geometry = mw.saveGeometry()
             mw.hide()
+            mw.setWindowState(Qt.WindowState.WindowNoState)  # a maximised window ignores setGeometry
             mw.setWindowFlag(Qt.WindowType.FramelessWindowHint, True)
             mw.setWindowFlag(Qt.WindowType.WindowStaysOnTopHint, True)
             mw.form.menubar.setVisible(False)
@@ -466,7 +467,7 @@ class Trainer(QObject):
     def reload_page(self) -> None:
         """Re-render the current screen so its page gets / loses the widget styles."""
         if mw.state == "review":
-            mw.moveToState("review")   # same card again (it hasn't been answered)
+            self.start_review(force=True)   # same card again (it hasn't been answered)
         elif mw.state == "deckBrowser" and self.chrome:
             self.show_deck()
         elif mw.state in ("overview", "deckBrowser"):
@@ -585,7 +586,9 @@ class Trainer(QObject):
         self.update_header()
 
     @_safe
-    def start_review(self) -> None:
+    def start_review(self, force: bool = False) -> None:
+        if mw.state == "review" and not force:
+            return  # already there — a second load would cut the first one off mid-way
         did = _deck_id()
         if not did:
             return
