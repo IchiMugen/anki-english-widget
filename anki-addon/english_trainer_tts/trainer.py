@@ -203,6 +203,27 @@ document.documentElement.classList.add('et-w');
 </script>'''
 
 
+PAGE_FIT = r"""<style>
+html, body { overflow: hidden !important; }
+body { margin: 10px 12px !important; }
+</style><script>
+(function () {
+  var t = null;
+  function fit() {
+    var b = document.body;
+    if (!b) return;
+    b.style.zoom = '';
+    var s = Math.min(1, window.innerWidth / b.scrollWidth, window.innerHeight / b.scrollHeight);
+    if (s < 1) b.style.zoom = s;
+  }
+  function soon() { clearTimeout(t); t = setTimeout(fit, 30); }
+  new MutationObserver(soon).observe(document.documentElement, {childList: true, subtree: true});
+  window.addEventListener('resize', soon);
+  window.addEventListener('load', soon);
+})();
+</script>"""
+
+
 # ---------- scheduler & settings ----------
 def _deck_id():
     return mw.col.decks.id_for_name(DECK) if mw.col else None
@@ -270,6 +291,7 @@ class Trainer(QObject):
         self.toggle_act: QAction | None = None
         self.use_mask = False
         self.filters_on_bars = False
+        self.pending_open = False
         self.timer = QTimer(mw)
         self.timer.timeout.connect(self.tick)
         mw.installEventFilter(self)
@@ -413,6 +435,8 @@ class Trainer(QObject):
         """Re-render the current screen so its page gets / loses the widget styles."""
         if mw.state == "review":
             mw.moveToState("review")   # same card again (it hasn't been answered)
+        elif mw.state == "deckBrowser" and self.chrome:
+            self.show_deck()
         elif mw.state in ("overview", "deckBrowser"):
             mw.moveToState(mw.state)
 
@@ -493,7 +517,7 @@ class Trainer(QObject):
     # ----- lessons -----
     def tick(self) -> None:
         try:
-            if self.lesson or not mw.col:
+            if self.lesson or not mw.col or mw.progress.busy():
                 return
             if mw.isVisible() and not self.chrome:
                 return  # you're working in the normal Anki window — don't interrupt
@@ -533,8 +557,17 @@ class Trainer(QObject):
 
     def on_state(self, new_state, old_state) -> None:
         self.update_header()
+        if self.chrome and new_state == "deckBrowser" and not self.lesson:
+            QTimer.singleShot(0, self.show_deck)  # the widget shows our deck, not the deck list
+            return
+        if self.chrome and new_state == "review" and not self.lesson:
+            self.lesson = True  # studying in the widget is a lesson: no way out until it's done
+            self.popped = False
+            self.update_header()
         if not self.lesson or new_state not in ("overview", "deckBrowser"):
             return
+        if not mw.col or mw.progress.busy():
+            return  # a sync is running — the lesson continues after it (on_sync_done)
         if due_count() > 0:
             QTimer.singleShot(300, self.start_review)  # the lesson isn't over yet
             return
@@ -547,17 +580,32 @@ class Trainer(QObject):
             self.present(activate=True)
         self.sync()
 
+    def show_deck(self) -> None:
+        did = _deck_id()
+        if did and mw.state == "deckBrowser" and self.chrome:
+            mw.col.decks.select(did)
+            mw.moveToState("overview")
+
+    def on_sync_done(self, *_args) -> None:
+        if self.pending_open:
+            self.pending_open = False
+            _when_ready(self.show_ui)
+        elif self.lesson and mw.state != "review":
+            _when_ready(lambda: self.start_review() if due_count() > 0 else self.on_state(mw.state, None))
+
     def on_card_shown(self, *_args) -> None:
         if self.chrome:
             QTimer.singleShot(0, lambda: _set_bars_visible(False))
         self.update_header()
 
     def on_webview(self, web_content, context) -> None:
-        if type(context).__name__ != "Reviewer":
-            return
-        web_content.head += f"<style>{WIDGET_CSS}</style>"
-        if self.chrome:
-            web_content.head += FIT_JS
+        kind = type(context).__name__
+        if kind == "Reviewer":
+            web_content.head += f"<style>{WIDGET_CSS}</style>"
+            if self.chrome:
+                web_content.head += FIT_JS
+        elif kind in ("Overview", "DeckBrowser") and self.chrome:
+            web_content.head += PAGE_FIT
 
     # ----- profile -----
     def on_open(self) -> None:
@@ -575,7 +623,15 @@ class Trainer(QObject):
             QTimer.singleShot(0, mw.hide)
             QTimer.singleShot(5000, self.tick)
         else:           # opened by you: lesson if cards are due, otherwise your chosen view
-            _when_ready(self.show_ui)
+            try:
+                will_sync = bool(mw.can_auto_sync())
+            except Exception:
+                will_sync = False
+            if will_sync:
+                self.pending_open = True  # on_sync_done takes over; fallback if it never comes
+                QTimer.singleShot(20000, lambda: self.on_sync_done() if self.pending_open else None)
+            else:
+                _when_ready(self.show_ui)
 
     def on_close(self) -> None:
         self.timer.stop()
@@ -590,3 +646,4 @@ gui_hooks.state_did_change.append(TRAINER.on_state)
 gui_hooks.reviewer_did_show_question.append(TRAINER.on_card_shown)
 gui_hooks.reviewer_did_show_answer.append(TRAINER.on_card_shown)
 gui_hooks.webview_will_set_content.append(TRAINER.on_webview)
+gui_hooks.sync_did_finish.append(TRAINER.on_sync_done)
