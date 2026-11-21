@@ -584,6 +584,9 @@ class Trainer(QObject):
         self.present(activate=activate, lesson=True)
         self.start_review()
         self.update_header()
+        QTimer.singleShot(4000, lambda: mw.web.evalWithCallback(
+            "document.body.className + ' | ' + (document.querySelector('#qa') ? 'qa' : 'no-qa') + ' | ' + document.title",
+            lambda r: _log(f"web after 4s: {r}; visible={mw.web.isVisible()} geom={mw.geometry()}")))
 
     @_safe
     def start_review(self, force: bool = False) -> None:
@@ -640,6 +643,7 @@ class Trainer(QObject):
 
     @_safe
     def on_card_shown(self, *_args) -> None:
+        _log("card shown")
         if self.chrome:
             QTimer.singleShot(0, lambda: _set_bars_visible(False))
         self.update_header()
@@ -647,6 +651,7 @@ class Trainer(QObject):
     @_safe
     def on_webview(self, web_content, context) -> None:
         kind = type(context).__name__
+        _log(f"page {kind} (chrome={self.chrome})")
         if kind == "Reviewer":
             web_content.head += f"<style>{WIDGET_CSS}</style>"
             if self.chrome:
