@@ -641,7 +641,8 @@ class Trainer(QObject):
             self.pending_open = False
             _when_ready(self.show_ui)
         elif self.lesson and mw.state != "review":
-            _when_ready(lambda: self.start_review() if due_count() > 0 else self.on_state(mw.state, None))
+            # via the deck screen: on_overview returns to the cards after it has rendered
+            _when_ready(lambda: self.show_deck() if mw.state == "deckBrowser" else mw.moveToState("overview"))
 
     @_safe
     def on_overview(self, *_args) -> None:
