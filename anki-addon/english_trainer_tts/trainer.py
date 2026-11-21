@@ -355,7 +355,7 @@ class Trainer(QObject):
         self.toggle_act = QAction("", menu)
         self.toggle_act.triggered.connect(self.toggle_mode)
         for item in (("Занятие сейчас", self.lesson_now), ("Показать", self.show_ui), self.toggle_act,
-                     ("Синхронизировать", self.sync), None, ("Выход", self.quit)):
+                     ("Синхронизировать", self.sync_now), None, ("Выход", self.quit)):
             if item is None:
                 menu.addSeparator()
             elif isinstance(item, QAction):
@@ -495,6 +495,7 @@ class Trainer(QObject):
         lay.addStretch(1)
         lay.addWidget(self.counts)
         lay.addSpacing(6)
+        lay.addWidget(_HeaderButton("⟳", "Синхронизировать", self.sync_now))
         lay.addWidget(_HeaderButton("⧉", "Показать как обычное окно Anki", lambda: self.set_mode("window")))
         self.btn_tray = _HeaderButton("—", "Спрятать в трей", self.hide_to_tray)
         lay.addWidget(self.btn_tray)
@@ -541,6 +542,12 @@ class Trainer(QObject):
         return False
 
     # ----- sync -----
+    @_safe
+    def sync_now(self) -> None:
+        """Your click: sync right away, even mid-lesson (the lesson resumes after it)."""
+        self.last_sync = time.time()
+        mw.on_sync_button_clicked()
+
     @_safe
     def sync(self) -> None:
         try:
