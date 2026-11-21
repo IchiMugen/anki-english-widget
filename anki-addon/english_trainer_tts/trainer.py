@@ -20,8 +20,8 @@ import sys
 import time
 
 from aqt import gui_hooks, mw
-from aqt.qt import (QAction, QEvent, QHBoxLayout, QLabel, QMenu, QObject, QSystemTrayIcon, Qt,
-                    QTimer, QWidget)
+from aqt.qt import (QAction, QEvent, QHBoxLayout, QLabel, QMenu, QObject, QPainterPath, QRectF,
+                    QRegion, QSystemTrayIcon, Qt, QTimer, QWidget)
 
 DECK = "English Trainer"
 PROJECT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.realpath(__file__))))
@@ -32,7 +32,9 @@ CHECK_MS = 60_000
 IDLE_LIMIT = 60            # s without input = away from the computer
 GAP_AFTER_LESSON = 10 * 60 # let a few learning cards gather before the next pop-up
 SYNC_EVERY = 15 * 60       # background collection sync while in the tray
-WIDGET_W, WIDGET_H = 380, 520
+WIDGET_W, WIDGET_H = 380, 460
+MIN_H = 260
+RADIUS = 12
 HEADER_H = 30
 
 # Compact layout for the widget only (scoped by html.et-w; phone and normal Anki unaffected)
@@ -41,7 +43,10 @@ html.et-w, html.et-w body { overflow-x: hidden; }
 html.et-w ::-webkit-scrollbar { width: 5px; }
 html.et-w ::-webkit-scrollbar-thumb { background: rgba(128,128,128,.35); border-radius: 3px; }
 html.et-w ::-webkit-scrollbar-track { background: transparent; }
-html.et-w body { margin: 0 !important; padding: 0 !important; }
+html.et-w body, html.et-w body.card { margin: 0 !important; padding: 0 !important; }
+html.et-w #qa { margin: 0 !important; padding: 0 !important; }
+html.et-w .et button { margin: 0 !important; }
+html.et-w body:not(.isMac)::-webkit-scrollbar { width: 0 !important; }
 html.et-w .et { padding: 6px 12px 14px !important; max-width: none !important; }
 html.et-w .et-seg { margin-bottom: 8px !important; padding: 2px !important; border-radius: 11px !important; }
 html.et-w .et-seg button { font-size: 12px !important; padding: 6px 4px !important; border-radius: 9px !important; }
@@ -121,15 +126,21 @@ def _night() -> bool:
         return True
 
 
-def _round_corners(win) -> None:
-    """Windows 11 rounded corners for the frameless widget."""
-    if sys.platform != "win32":
-        return
+def _round_corners(win) -> bool:
+    """Windows 11 system-rounded corners (antialiased). False where unsupported (Windows 10)."""
+    if sys.platform != "win32" or sys.getwindowsversion().build < 22000:
+        return False
     try:
         pref = ctypes.c_int(2)  # DWMWCP_ROUND
-        ctypes.windll.dwmapi.DwmSetWindowAttribute(int(win.winId()), 33, ctypes.byref(pref), 4)
+        return ctypes.windll.dwmapi.DwmSetWindowAttribute(int(win.winId()), 33, ctypes.byref(pref), 4) == 0
     except Exception:
-        pass
+        return False
+
+
+def _apply_mask(win) -> None:
+    path = QPainterPath()
+    path.addRoundedRect(QRectF(win.rect()), RADIUS, RADIUS)
+    win.setMask(QRegion(path.toFillPolygon().toPolygon()))
 
 
 class _DragStrip(QWidget):
@@ -139,6 +150,24 @@ class _DragStrip(QWidget):
         handle = self.window().windowHandle()
         if event.button() == Qt.MouseButton.LeftButton and handle:
             handle.startSystemMove()
+
+
+FIT_JS = r'''<script>
+document.documentElement.classList.add('et-w');
+(function () {
+  var last = 0, t = null;
+  function report() {
+    var et = document.querySelector('.et');
+    if (!et) return;
+    var h = Math.ceil(et.getBoundingClientRect().bottom + window.scrollY);
+    if (Math.abs(h - last) > 2 && window.pycmd) { last = h; pycmd('etw:h:' + h); }
+  }
+  function soon() { clearTimeout(t); t = setTimeout(report, 60); }
+  new MutationObserver(soon).observe(document.documentElement, {childList: true, subtree: true, attributes: true});
+  window.addEventListener('load', soon);
+  setInterval(report, 1000);
+})();
+</script>'''
 
 
 # ---------- scheduler ----------
@@ -170,6 +199,8 @@ class Trainer(QObject):
         self.timer = QTimer(mw)
         self.timer.timeout.connect(self.tick)
         mw.installEventFilter(self)
+        self.use_mask = False
+        self.filters_on_bars = False
         # Windows logoff/shutdown: let Anki close normally
         mw.app.commitDataRequest.connect(lambda *_: setattr(self, "quitting", True))
 
@@ -222,6 +253,12 @@ class Trainer(QObject):
 
     # --- window events ---
     def eventFilter(self, obj, event) -> bool:
+        if self.widget and obj in (getattr(mw, "bottomWeb", None), getattr(mw, "toolbarWeb", None)):
+            if event.type() == QEvent.Type.Show:
+                QTimer.singleShot(0, obj.hide)  # the reviewer re-shows Anki's own bars
+            return False
+        if obj is mw and self.widget and event.type() == QEvent.Type.Resize and self.use_mask:
+            _apply_mask(mw)
         if obj is mw and not self.quitting and mw.col and self.tray:
             et = event.type()
             if et == QEvent.Type.Close:
@@ -276,12 +313,18 @@ class Trainer(QObject):
         mw.toolbarWeb.hide()
         mw.bottomWeb.hide()  # the card has its own buttons
         self.ensure_header().show()
+        if not self.filters_on_bars:
+            mw.bottomWeb.installEventFilter(self)
+            mw.toolbarWeb.installEventFilter(self)
+            self.filters_on_bars = True
         area = mw.screen().availableGeometry()
         w, h = min(WIDGET_W, area.width()), min(WIDGET_H, area.height() - 40)
         mw.setGeometry(area.right() - w - 16, area.bottom() - h - 16, w, h)
         mw.setAttribute(Qt.WidgetAttribute.WA_ShowWithoutActivating, not activate)
         mw.showNormal()
-        _round_corners(mw)
+        self.use_mask = not _round_corners(mw)  # Windows 10 has no system rounding -> window mask
+        if self.use_mask:
+            _apply_mask(mw)
         if activate:
             mw.activateWindow()
         self.start_review()
@@ -298,6 +341,7 @@ class Trainer(QObject):
         self.widget = False
         mw.hide()
         mw.web.eval("document.documentElement.classList.remove('et-w')")
+        mw.clearMask()
         mw.setWindowFlag(Qt.WindowType.FramelessWindowHint, False)
         mw.setWindowFlag(Qt.WindowType.WindowStaysOnTopHint, False)
         mw.setAttribute(Qt.WidgetAttribute.WA_ShowWithoutActivating, False)
@@ -344,12 +388,32 @@ class Trainer(QObject):
         except Exception:
             pass
 
+    def on_js(self, handled, message, context):
+        if not isinstance(message, str) or not message.startswith("etw:h:"):
+            return handled
+        if self.widget:
+            try:
+                self.fit_height(int(message[6:]))
+            except ValueError:
+                pass
+        return (True, None)
+
+    def fit_height(self, content_h: int) -> None:
+        area = mw.screen().availableGeometry()
+        h = max(MIN_H, min(content_h + HEADER_H + 2, area.height() - 32))
+        g = mw.geometry()
+        if abs(g.height() - h) < 3:
+            return
+        bottom = g.y() + g.height()
+        y = max(area.top() + 16, min(bottom, area.bottom() - 16) - h)
+        mw.setGeometry(g.x(), y, g.width(), h)
+
     def on_webview(self, web_content, context) -> None:
         if type(context).__name__ != "Reviewer":
             return
         web_content.head += f"<style>{WIDGET_CSS}</style>"
         if self.widget:
-            web_content.head += "<script>document.documentElement.classList.add('et-w')</script>"
+            web_content.head += FIT_JS
 
     def on_state(self, new_state, old_state) -> None:
         if not self.widget or new_state not in ("overview", "deckBrowser"):
@@ -389,3 +453,4 @@ gui_hooks.state_did_change.append(TRAINER.on_state)
 gui_hooks.reviewer_did_show_question.append(TRAINER.on_card_shown)
 gui_hooks.reviewer_did_show_answer.append(TRAINER.on_card_shown)
 gui_hooks.webview_will_set_content.append(TRAINER.on_webview)
+gui_hooks.webview_did_receive_js_message.append(TRAINER.on_js)
