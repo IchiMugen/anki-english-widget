@@ -177,13 +177,12 @@ class App:
         x = wa.right - w.winfo_reqwidth() - 16
         y = wa.bottom - w.winfo_reqheight() - 16
         w.geometry(f"+{x}+{y}")
+        # tool window (no taskbar button) that never takes focus; set before it is shown
         hwnd = user32.GetParent(w.winfo_id()) or w.winfo_id()
-        # tool window (no taskbar button) that never takes focus
-        GWL_EXSTYLE, WS_EX_NOACTIVATE, WS_EX_TOOLWINDOW, WS_EX_TOPMOST = -20, 0x08000000, 0x80, 0x8
+        GWL_EXSTYLE, WS_EX_NOACTIVATE, WS_EX_TOOLWINDOW = -20, 0x08000000, 0x80
         style = user32.GetWindowLongW(hwnd, GWL_EXSTYLE)
-        user32.SetWindowLongW(hwnd, GWL_EXSTYLE, style | WS_EX_NOACTIVATE | WS_EX_TOOLWINDOW | WS_EX_TOPMOST)
-        user32.ShowWindow(hwnd, 4)  # SW_SHOWNOACTIVATE
-        user32.SetWindowPos(hwnd, -1, x, y, 0, 0, 0x0001 | 0x0010)  # TOPMOST, NOSIZE|NOACTIVATE
+        user32.SetWindowLongW(hwnd, GWL_EXSTYLE, style | WS_EX_NOACTIVATE | WS_EX_TOOLWINDOW)
+        w.deiconify()
         self.win = w
         self.timeout = self.root.after(SHOW_FOR, self.ignored)
         log(f"shown: {n} due")
