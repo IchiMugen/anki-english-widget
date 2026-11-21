@@ -138,6 +138,19 @@ def _round_corners(win) -> bool:
         return False
 
 
+def _foreground() -> int:
+    return ctypes.windll.user32.GetForegroundWindow() if sys.platform == "win32" else 0
+
+
+def _give_focus_back(prev: int) -> None:
+    """Keep typing in the window you were working in when the widget pops up."""
+    if sys.platform != "win32" or not prev:
+        return
+    u = ctypes.windll.user32
+    if u.GetForegroundWindow() == int(mw.winId()) and prev != int(mw.winId()) and u.IsWindow(prev):
+        u.SetForegroundWindow(prev)
+
+
 def _set_bars_visible(on: bool) -> None:
     for bar in (mw.toolbarWeb, mw.bottomWeb):
         QWidget.setVisible(bar, on)  # plain Qt, bypassing Anki's animated hide()/show()
@@ -367,8 +380,12 @@ class Trainer(QObject):
             x, y = self.widget_pos or (area.right() - w - 16, area.bottom() - h - 16)
             mw.setGeometry(x, y, w, h)
             self.reload_page()
+        prev = _foreground()
         mw.setAttribute(Qt.WidgetAttribute.WA_ShowWithoutActivating, not activate)
-        mw.showNormal()
+        mw.showNormal() if mw.isMinimized() else mw.show()
+        if not activate:  # Windows may still re-activate a window that was active before hiding
+            for ms in (0, 150, 600):
+                QTimer.singleShot(ms, lambda: _give_focus_back(prev))
         self.use_mask = not _round_corners(mw)  # Windows 10 has no system rounding -> window mask
         if self.use_mask:
             _apply_mask(mw)
