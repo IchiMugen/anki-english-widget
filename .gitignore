@@ -16,3 +16,5 @@ tools/due.json
 tools/due.json.tmp
 tools/.start_review
 tools/reminder.log
+tools/.start_tray
+tools/.user_quit
