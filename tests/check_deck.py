@@ -60,7 +60,7 @@ def translit_of(en, ru):
         return False
     words = [w for w in re.split(r"[\s-]+", en.lower()) if w not in STOP]
     a, b = _skel("".join(_TR.get(ch, ch) for ch in ru.lower())), _skel("".join(words))
-    return len(a) >= 3 and len(b) >= 3 and (a in b or b in a or a[:4] == b[:4])
+    return len(a) >= 3 and len(b) >= 3 and (a.startswith(b) or b.startswith(a) or a[:4] == b[:4])
 
 
 def main(paths):
