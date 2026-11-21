@@ -552,6 +552,9 @@ class Trainer(QObject):
         w, h = self.size_for(self.scale)
         x = g0.x() + g0.width() - w if corner in ("tl", "bl") else g0.x()   # opposite corner fixed
         y = g0.y() + g0.height() - h if corner in ("tl", "tr") else g0.y()
+        area = mw.screen().availableGeometry()  # never off the screen
+        x = max(area.left(), min(x, area.left() + area.width() - w))
+        y = max(area.top(), min(y, area.top() + area.height() - h))
         mw.setGeometry(x, y, w, h)
         self.apply_scale()
 
