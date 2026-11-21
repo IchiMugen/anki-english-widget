@@ -468,6 +468,8 @@ class Trainer(QObject):
         """Re-render the current screen so its page gets / loses the widget styles."""
         if mw.state == "review":
             self.start_review(force=True)   # same card again (it hasn't been answered)
+        elif self.lesson:
+            return  # start_lesson opens the review itself — don't start a slow deck-screen render
         elif mw.state == "deckBrowser" and self.chrome:
             self.show_deck()
         elif mw.state in ("overview", "deckBrowser"):
@@ -584,9 +586,6 @@ class Trainer(QObject):
         self.present(activate=activate, lesson=True)
         self.start_review()
         self.update_header()
-        QTimer.singleShot(4000, lambda: mw.web.evalWithCallback(
-            "document.body.className + ' | ' + (document.querySelector('#qa') ? 'qa' : 'no-qa') + ' | ' + document.title",
-            lambda r: _log(f"web after 4s: {r}; visible={mw.web.isVisible()} geom={mw.geometry()}")))
 
     @_safe
     def start_review(self, force: bool = False) -> None:
@@ -615,7 +614,10 @@ class Trainer(QObject):
         if not mw.col or mw.progress.busy():
             return  # a sync is running — the lesson continues after it (on_sync_done)
         if due_count() > 0:
-            QTimer.singleShot(300, self.start_review)  # the lesson isn't over yet
+            # the lesson isn't over yet: back to the cards once the deck screen has rendered
+            # (it renders asynchronously and would otherwise cover the cards) — see on_overview
+            if new_state == "deckBrowser":
+                QTimer.singleShot(0, self.show_deck)
             return
         self.lesson = False
         self.last_lesson_end = time.time()
@@ -642,8 +644,12 @@ class Trainer(QObject):
             _when_ready(lambda: self.start_review() if due_count() > 0 else self.on_state(mw.state, None))
 
     @_safe
+    def on_overview(self, *_args) -> None:
+        if self.lesson and mw.state == "overview" and due_count() > 0:
+            QTimer.singleShot(0, self.start_review)
+
+    @_safe
     def on_card_shown(self, *_args) -> None:
-        _log("card shown")
         if self.chrome:
             QTimer.singleShot(0, lambda: _set_bars_visible(False))
         self.update_header()
@@ -651,7 +657,6 @@ class Trainer(QObject):
     @_safe
     def on_webview(self, web_content, context) -> None:
         kind = type(context).__name__
-        _log(f"page {kind} (chrome={self.chrome})")
         if kind == "Reviewer":
             web_content.head += f"<style>{WIDGET_CSS}</style>"
             if self.chrome:
@@ -701,3 +706,4 @@ gui_hooks.reviewer_did_show_question.append(TRAINER.on_card_shown)
 gui_hooks.reviewer_did_show_answer.append(TRAINER.on_card_shown)
 gui_hooks.webview_will_set_content.append(TRAINER.on_webview)
 gui_hooks.sync_did_finish.append(TRAINER.on_sync_done)
+gui_hooks.overview_did_refresh.append(TRAINER.on_overview)
