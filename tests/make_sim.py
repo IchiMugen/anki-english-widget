@@ -15,7 +15,7 @@ import build  # noqa: E402
 
 js, css, front, back = build.load_sources()
 templates = build.build_templates(js, front, back)
-note = build.read_rows(ROOT / "data" / "words.csv")[0]  # reluctant
+note = next(r for r in build.read_rows(ROOT / "data" / "words.csv") if r["English"] == "reluctant")
 t = templates[0]  # RU -> EN
 q = build.render_mustache(t["qfmt"], note).replace("{{tts", "")
 a = build.render_mustache(t["afmt"], note)
@@ -42,13 +42,14 @@ function show(html) {  // like Anki: set HTML, then re-create scripts so they ex
 }
 if (SIDE === 'front' && !P.get('keep')) { sessionStorage.clear(); try { localStorage.clear(); } catch (e) {} }
 if (P.get('autooff')) localStorage.setItem('et-auto', '0');
-if (P.get('mode')) localStorage.setItem('et-mode', P.get('mode'));
+if (P.get('mode')) localStorage.setItem('et-mode2', P.get('mode'));
+if (P.get('addon')) window.ET_CARD = { type: 0, ivl: 0 };   // the add-on is installed (desktop)
 var shown = 'front';
 if (host === 'desktop') {
   window.pycmd = function (c) {
     log(c);
     if (c === 'ans') { if (shown !== 'front') return; shown = 'back'; show(A); window.__backAct(); }
-    else if (c.indexOf('ease') === 0) { if (shown !== 'back') { log('IGNORED:not-answer-state'); return; } shown = 'next'; show('<p>NEXT CARD</p>'); }
+    else if (c.indexOf('ease') === 0 || c.indexOf('et_auto_ease') === 0) { if (shown !== 'back') { log('IGNORED:not-answer-state'); return; } shown = 'next'; show('<p>NEXT CARD</p>'); }
   };
 } else {
   // AnkiDroid: answer side = page reload. A4: no JS API, only "signal:" links. A5: API answers {success:false}.
@@ -96,6 +97,8 @@ var ACT = {
   D7: [function () { $('#et-input').value = ' Reluctant '; $('#et-check').click(); }, null], // ans, ease3 (auto)
   D8: [function () { $('#et-skip').click(); }, function () { tap('[data-ease="1"]'); }],
   D9: [function () { opt(true).click(); }, function () { tap('.et-res'); }],         // tap during "Верно" -> ease3 once
+  E1: [function () { opt(true).click(); }, null],                                    // addon=1: et_auto_ease3 (add-on waits for audio)
+  E2: [function () { opt(true).click(); }, function () { setTimeout(function () { tap('.et-res'); }, 3000); }], // addon=1: tap while waiting -> ease3 once
   A1: [function () { opt(true).click(); }, null],
   A2: [function () { $('#et-input').value = 'relevant'; $('#et-check').click(); }, function () { tap('[data-ease="1"]'); }],
   A3: [function () { tap('[data-act="reveal"]'); }, function () { tap('[data-ease="1"]'); }],
