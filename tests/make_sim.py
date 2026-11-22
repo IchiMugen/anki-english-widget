@@ -49,7 +49,8 @@ if (host === 'desktop') {
   window.pycmd = function (c) {
     log(c);
     if (c === 'ans') { if (shown !== 'front') return; shown = 'back'; show(A); window.__backAct(); }
-    else if (c.indexOf('ease') === 0 || c.indexOf('et_auto_ease') === 0) { if (shown !== 'back') { log('IGNORED:not-answer-state'); return; } shown = 'next'; show('<p>NEXT CARD</p>'); }
+    else if (c.indexOf('et_auto_ease') === 0) { return; }   // the add-on answers later, after the audio
+    else if (c.indexOf('ease') === 0) { if (shown !== 'back') { log('IGNORED:not-answer-state'); return; } shown = 'next'; show('<p>NEXT CARD</p>'); }
   };
 } else {
   // AnkiDroid: answer side = page reload. A4: no JS API, only "signal:" links. A5: API answers {success:false}.
