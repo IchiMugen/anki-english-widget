@@ -111,6 +111,10 @@ def report(rows, U, errors, warns, per) -> str:
     ex_ru = sum(i["with_ru"] for i in per.values())
     poly = sum(1 for i in per.values() if i["meanings"] > 1)
     review = sum(i["review"] for i in per.values())
+    Q = units.load_corpus()
+    allq = units._jsonl(units.CORPUS_EXAMPLES)
+    q_words = sum(1 for g in per if Q.get(g))
+    synth = sum(i["examples"] for g, i in per.items() if not Q.get(g))
     lines = [
         "# Отчёт о качестве данных — English Trainer",
         "",
@@ -118,9 +122,16 @@ def report(rows, U, errors, warns, per) -> str:
         "",
         "Статусы: **rich** — значения, 5+ примеров (6+ для фразовых глаголов и многозначных) с переводом, формы; "
         "**migrated** — только старые данные (один пример, одно значение), ещё не обработано.",
-        "Все примеры написаны для колоды (сгенерированы, это не цитаты) и проверены автоматически: "
-        "целевая форма есть в предложении, пропуск не оставляет подсказку, есть перевод, нет повторов. "
-        "**Ни один пример не помечен как проверенный человеком**; сомнительное — в разделе ниже.",
+        "Два вида примеров — их нельзя путать:",
+        "",
+        "- **реальные** (извлечённые) — цитаты из фильмов, сериалов, выступлений TED, книг и новостей "
+        "(`data/corpus/`, подробности и метрики по партиям — `data/corpus/reports/`). Скрипт сверил текст с "
+        "источником (verified_source); значение в контексте и перевод проверены моделью; человеком — нет;",
+        "- **синтетические** — написаны для колоды (это не цитаты), проверены только автоматически: "
+        "целевая форма есть в предложении, пропуск не оставляет подсказку, есть перевод, нет повторов.",
+        "",
+        "Если у слова есть реальные примеры, карточка показывает **только их**; синтетические остаются в данных, "
+        "пока слово не обработано корпусом. **Ни один пример не помечен как проверенный человеком.**",
         "",
         "## Итог",
         "",
@@ -129,7 +140,14 @@ def report(rows, U, errors, warns, per) -> str:
         f"| Учебных единиц (слова и выражения) | {total} |",
         f"| Обработано (rich) | {rich} ({100 * rich // max(total, 1)}%) |",
         f"| Ещё не обработано (migrated) | {total - rich} |",
-        f"| Примеров в карточках | {ex_all} (с переводом: {ex_ru}) |",
+        f"| Слов на реальных примерах | {q_words} |",
+        f"| Реальных примеров в карточках | {sum(len(v) for v in Q.values())} "
+        f"(всего извлечено {len(allq)}, на проверке {sum('needs_review' in e['status'] for e in allq)}) |",
+        f"| — из них сверено с источником скриптом | {sum('verified_source' in e['status'] for e in allq)} |",
+        f"| — перевод из источника / перевод модели | {sum(e.get('ru_by') == 'source' for e in allq)} / "
+        f"{sum(e.get('ru_by') == 'model' for e in allq)} |",
+        f"| Синтетических примеров в карточках (слова без корпуса) | {synth} |",
+        f"| Проверено человеком | 0 |",
         f"| Многозначных единиц | {poly} |",
         f"| Примеров отложено на проверку | {review} |",
         f"| Ошибок | {len(errors)} |",
@@ -140,13 +158,17 @@ def report(rows, U, errors, warns, per) -> str:
         lines += ["## Ошибки", ""] + [f"- {e}" for e in errors] + [""]
     if warns:
         lines += ["## Нужно посмотреть человеку", ""] + [f"- {w}" for w in warns] + [""]
-    lines += ["## По каждой единице", "", "| # | English | Уровень | Статус | Значений | Примеров | С переводом | Заметки |",
+    lines += ["## По каждой единице", "",
+              "| # | English | Уровень | Статус | Значений | Примеры в карточке | С переводом | Заметки |",
               "|---|---|---|---|---|---|---|---|"]
     for n, (r) in enumerate(rows, 1):
         i = per[build.note_guid(r)]
         notes = "; ".join(i["issues"]).replace("|", "/")
+        q = Q.get(build.note_guid(r))
+        shown = f"реальные {len(q)}" if q else f"синтетические {i['examples']}"
+        with_ru = sum(1 for x in q if x["ru"]) if q else i["with_ru"]
         lines.append(f"| {n} | {r['English'].replace('|', '/')} | {i['level']} | {i['status']} | {i['meanings']} | "
-                     f"{i['examples']} | {i['with_ru']} | {notes} |")
+                     f"{shown} | {with_ru} | {notes} |")
     return "\n".join(lines) + "\n"
 
 
