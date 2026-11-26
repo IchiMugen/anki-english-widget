@@ -76,10 +76,17 @@ def fetch_gutenberg() -> None:
         if p.exists():
             continue
         print(f"gutenberg: {gid} {label}")
-        try:
-            p.write_bytes(get(f"https://www.gutenberg.org/cache/epub/{gid}/pg{gid}.txt"))
-        except Exception as e:                      # a missing book is not fatal
-            print(f"  failed: {e}")
+        # the official mirror (gutenberg.org itself answers 503 to scripts); path = digits without the last
+        s = str(gid)
+        base = "https://gutenberg.pglaf.org/" + ("/".join(s[:-1]) if len(s) > 1 else "0") + f"/{gid}/"
+        for name in (f"{gid}-0.txt", f"{gid}.txt", f"{gid}-8.txt"):
+            try:
+                p.write_bytes(get(base + name))
+                break
+            except Exception:
+                time.sleep(1)
+        else:
+            print("  not found on the mirror")
         time.sleep(2)                               # be polite
 
 
