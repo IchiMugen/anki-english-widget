@@ -23,6 +23,9 @@ def strip_wikitext(t: str) -> str:
     t = re.sub(r"<!--.*?-->", "", t, flags=re.S)
     t = re.sub(r"<ref[^>/]*/>|<ref[^>]*>.*?</ref>", "", t, flags=re.S | re.I)
     t = re.sub(r"\{\|.*?\|\}", "", t, flags=re.S)                         # tables
+    # inline link templates render as their text: {{w|Hu Jintao}}, {{w|President|president}}
+    t = re.sub(r"\{\{\s*(?:w|wikipedia|wp)\s*\|([^{}|]*)(?:\|([^{}|]*))?[^{}]*\}\}",
+               lambda m: (m.group(2) or m.group(1)).strip(), t, flags=re.I)
     for _ in range(6):                                                     # nested templates
         t2 = re.sub(r"\{\{[^{}]*\}\}", "", t)
         if t2 == t:
