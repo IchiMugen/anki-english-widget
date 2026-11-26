@@ -166,7 +166,13 @@ def scan_parallel(kind: str, pats: dict[str, re.Pattern], cap: int = 3000) -> di
 
 
 # ----------------------------------------------------------------------------- books / news
-SENT = re.compile(r"(?<=[.!?][\"'”’)]?)\s+(?=[\"'“‘(]?[A-Z])")
+SENT_END = re.compile(r"([.!?][\"'”’)]?)\s+(?=[\"'“‘(]?[A-Z])")
+ABBR = re.compile(r"\b(Mr|Mrs|Ms|Dr|St|Mt|Jr|Sr|vs|etc|e\.g|i\.e)\.\x00", re.I)
+
+
+def sentences(para: str) -> list[str]:
+    s = ABBR.sub(lambda m: m.group(0)[:-1] + " ", SENT_END.sub("\\1\x00", para))
+    return [x.strip() for x in s.split("\x00") if x.strip()]
 
 
 def gutenberg_text(gid: int) -> str:
@@ -185,7 +191,7 @@ def scan_texts(kind: str, docs: list[tuple[str, str]], pats: dict[str, re.Patter
     out = defaultdict(list)
     for sid, text in docs:
         for para in paragraphs(text):
-            sents = SENT.split(para)
+            sents = sentences(para)
             for k, s in enumerate(sents):
                 for g, p in pats.items():
                     m = p.search(s)
