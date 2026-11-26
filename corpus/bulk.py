@@ -43,7 +43,9 @@ L = lang.get("en")
 
 
 def reviewed(u: dict) -> bool:
-    return str(u.get("corpus", {}).get("batch", "")).startswith("pilot")
+    """Read by the model (pilotNN, manualNN… picks): never overwritten by automatic selection."""
+    b = str(u.get("corpus", {}).get("batch", ""))
+    return bool(b) and not b.startswith("auto")
 
 
 def todo_units() -> list[dict]:
