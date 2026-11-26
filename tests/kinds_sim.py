@@ -123,7 +123,7 @@ def main():
         nonlocal fails
         flat = " ".join(log)
         ok = all(w in flat for w in want) and not any(f in flat for f in forbid) and "ERROR:" not in flat
-        print(("ok  " if ok else "FAIL") + f" {name}: " + (" | ".join(x[:70] for x in log) if not ok else ""))
+        print(("ok  " if ok else "FAIL") + f" {name}: " + (" | ".join(x[:300] for x in log) if not ok else ""))
         fails += not ok
 
     n = 0
