@@ -10,6 +10,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 STEPS = [
     ("Проверка слов", ["tests/check_deck.py"]),
+    ("Только реальные примеры", ["tests/check_authentic.py"]),
     ("Сборка колоды", ["build.py"]),
     ("Применение к Anki", ["tools/apply_to_anki.py"]),
 ]
