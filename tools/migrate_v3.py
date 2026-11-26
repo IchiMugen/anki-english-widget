@@ -58,6 +58,7 @@ def archive_synthetic() -> int:
                 a = json.loads(line)
                 old[a["guid"]] = a
     n = 0
+    Q = units.load_corpus()
     for g, u in U.items():
         if "examples" in u or g not in old:
             a = old.get(g, {"guid": g, "en": u["en"], "status": "synthetic_legacy", "examples": []})
@@ -68,8 +69,7 @@ def archive_synthetic() -> int:
             u.pop("examples", None)
         if u.get("status") in ("rich", "migrated"):
             u["legacy_status"] = u["status"]
-        q = units.load_corpus().get(g, [])
-        u["status"] = quality.coverage(q, u.get("meanings", []))
+        u["status"] = quality.coverage(Q.get(g, []), u.get("meanings", []))
     ARCHIVE.parent.mkdir(parents=True, exist_ok=True)
     order = list(U)
     ARCHIVE.write_text("".join(json.dumps(old[g], ensure_ascii=False, separators=(",", ":")) + "\n"
