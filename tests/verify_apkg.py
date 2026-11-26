@@ -26,7 +26,7 @@ try:
     nt = col.models.by_name("English Trainer")
     assert nt, "note type missing"
     fields = [f["name"] for f in nt["flds"]]
-    assert fields == ["English", "Russian", "Example", "Audio", "WrongEN", "WrongRU", "Explanation", "Hint"], fields
+    assert fields == ["English", "Russian", "Example", "Audio", "WrongEN", "WrongRU", "Explanation", "Hint", "Data"], fields
     assert [t["name"] for t in nt["tmpls"]] == ["RU → EN", "EN → RU", "Контекст"]
     did = col.decks.id_for_name("English Trainer")
     cids = col.find_cards(f"did:{did}")
