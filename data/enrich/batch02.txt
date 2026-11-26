@@ -289,7 +289,7 @@ c only | только | only — «только, единственный»; jus
 @ also | pos=adv | def=in addition; too
 m1 | тоже; также | in addition | also + verb
 x m1 | She also works on weekends. | Она работает и по выходным тоже. | also | work | before verb
-x m1 | I'm also from Kyiv. | Я тоже из Киева. | also | personal | after be
+x m1 | I'm also new here. | Я тоже здесь новенький. | also | personal | after be
 x m1 | The app is fast and also very cheap. | Приложение быстрое и к тому же очень дешёвое. | also | tech | and also
 x m1 | We can also meet online. | Мы также можем встретиться онлайн. | also | work | after modal
 x m1 | He speaks French and also a little Spanish. | Он говорит по-французски и ещё немного по-испански. | also | study | and also
