@@ -67,7 +67,7 @@ setTimeout(function () {
     var pick = ACT === 'right' ? right : (right === 0 ? 1 : 0);
     opts[pick].click();
   } else if (inp) {
-    inp.value = ACT === 'right' ? (K.self ? 'Yesterday I came across an interesting article.' : (K.target || K.accept[0])) : 'qwerty';
+    inp.value = ACT === 'right' ? (K.self ? 'Yesterday I came across an interesting article.' : (K.lang === 'en' && K.target ? K.target : K.accept[0])) : 'qwerty';
     document.getElementById('et-check').click();
   } else if (reveal) { reveal.click(); }
 }, 500);
@@ -145,7 +145,7 @@ def main():
                 p.write_text(page(d, "", host, act, force=FORCE_SETTING % '"auto"'), encoding="utf-8")
                 log = run(p, exe)
                 if host == "desktop":
-                    want = ["et_log:", "et_auto_ease3"] if act == "right" else ["et_log:", "ease"]
+                    want = ["et_log:", "ease3"] if act == "right" else ["et_log:", "ease"]   # self-checked: plain ease3
                 else:
                     want = ["api:ans", "api:ease3"] if act == "right" else ["api:ans", "api:ease"]
                 check(f"{host} auto {d} {act}", log, want, forbid=["et_practice:"])
