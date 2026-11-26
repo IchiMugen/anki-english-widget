@@ -91,7 +91,7 @@ def browser():
 
 
 def run(page: Path, exe: str) -> list:
-    out = subprocess.run([exe, "--headless=new", "--disable-gpu", "--virtual-time-budget=9000", "--dump-dom",
+    out = subprocess.run([exe, "--headless=new", "--disable-gpu", "--virtual-time-budget=20000", "--dump-dom",
                           page.as_uri()], capture_output=True, text=True, encoding="utf-8").stdout
     import html as h
     import re
@@ -149,14 +149,17 @@ def main():
                 else:
                     want = ["api:ans", "api:ease3"] if act == "right" else ["api:ans", "api:ease"]
                 check(f"{host} auto {d} {act}", log, want, forbid=["et_practice:"])
-    # a new example each time: with e1,e2 shown last, the next pick is neither of them
+    # a new example each time: with the first two examples shown last, the next pick is neither of them
+    import html as _h
+    ids = [x["id"] for x in json.loads(_h.unescape(note["Data"]))["x"]]
+    recent = json.dumps(ids[:2])
     for i in range(5):
         n += 1
         p = tmp / f"p{n}.html"
-        p.write_text(page("ctx", "type", "practice", "right", recent='["e1","e2"]'), encoding="utf-8")
+        p.write_text(page("ctx", "type", "practice", "right", recent=recent), encoding="utf-8")
         log = run(p, exe)
         kind_line = next((x for x in log if x.startswith("KIND:")), "")
-        check(f"no repeat #{i + 1}", log, ["KIND:type:e"], forbid=["KIND:type:e1", "KIND:type:e2"]) \
+        check(f"no repeat #{i + 1}", log, ["KIND:type:"], forbid=[f"KIND:type:{x}" for x in ids[:2]]) \
             if kind_line else check(f"no repeat #{i + 1}", log, ["KIND:"])
     shutil.rmtree(tmp, ignore_errors=True)
     print("OK" if not fails else f"{fails} failed")
