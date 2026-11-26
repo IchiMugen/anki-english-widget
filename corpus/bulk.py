@@ -201,9 +201,14 @@ def pick(u: dict, rows: list[dict]) -> list[dict]:
     ms = u.get("meanings") or [{"id": "m1", "ru": []}]
     one_word = " " not in re.sub(r"^to ", "", u["en"].strip()) and u.get("pos") not in ("phrasal", "phrase", "idiom")
     cands = []
+    pat = L.pattern(u)
     for r in rows:
         if HOLES.search(r["quote"]) or not L.clean_enough(r["quote"], r.get("ru", "")):
             continue
+        mt = pat.search(r["quote"]) if pat else None     # re-check with the current rules of the profile
+        if not mt:
+            continue
+        r = dict(r, form=mt.group(0))
         if r["kind"] in ("ted", "sub"):
             hit = [m["id"] for m in ms if m.get("ru") and L.ru_matches(r["ru"], m["ru"])]
             if len(hit) != 1:
