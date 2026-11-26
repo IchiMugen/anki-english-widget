@@ -108,7 +108,6 @@ def plan(col) -> tuple[list[dict], dict, bool]:
         counts = {"context": len(items)}
     random.shuffle(items)
     # the same word not twice in a row
-    items.sort(key=lambda it: 0)
     out, last = [], None
     pool = items[:]
     while pool:
