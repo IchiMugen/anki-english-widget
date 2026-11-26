@@ -36,7 +36,7 @@ from corpus import lang, quality, search, sources, ted  # noqa: E402
 RAW = ROOT / "corpus_raw"
 OUT = RAW / "bulk"
 CAPS = {"sub": 150, "ted": 80, "gut": 40, "wn": 40}
-QUOTA = {"ted": 3, "sub": 4, "gut": 1, "wn": 1}
+QUOTA = {"ted": 3, "sub": 4, "gut": 0, "wn": 1}   # books: only in model-reviewed batches (old usage ≠ modern meaning)
 MAX_PER_UNIT = 8
 BATCH = "auto1"
 L = lang.get("en")
