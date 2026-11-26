@@ -31,6 +31,7 @@ PAGE = """<!doctype html><html><head><meta charset="utf-8"><style>%(css)s</style
 <body class="card"><div id="qa"></div><pre id="log"></pre><script>
 var L = [];
 function log(x) { L.push(x); document.getElementById('log').textContent = JSON.stringify(L); }
+window.onerror = function (m, src, line) { log('ERROR:js ' + m + ' @' + line); };
 function show(h) {
   var qa = document.getElementById('qa'); qa.innerHTML = h;
   [].slice.call(qa.querySelectorAll('script')).forEach(function (s) {
