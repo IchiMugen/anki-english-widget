@@ -150,7 +150,7 @@ def main(batch: str) -> None:
     for t in sorted(need_ted - {s.split(":")[1] for s in src if s.startswith("ted:")}, key=int):
         src[f"ted:{t}"] = sources.ted(int(t))
     unresolved = {s.split(":")[1] for s, v in src.items() if s.startswith("sub:")
-                  and ("not resolved" in (v.get("title") or "") or re.fullmatch(r"Q\d+", v.get("title") or ""))}
+                  and ("not resolved" in (v.get("title") or "") or re.match(r"Q[0-9]+(:|$)", v.get("title") or ""))}
     new_sub = sorted((need_sub - {s.split(":")[1] for s in src if s.startswith("sub:")}) | unresolved)
     src.update(sources.subtitles(new_sub))
     for e in ex.values():

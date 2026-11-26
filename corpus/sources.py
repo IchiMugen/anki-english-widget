@@ -176,7 +176,8 @@ def subtitles(imdb_ids: list[str]) -> dict[str, dict]:
                 base("sub", sid, title=f"IMDb tt{imdb.zfill(7)} (title not resolved)", url=url)
             continue
         series = any("episode" in t or "series" in t for t in o["types"])
-        title = f'{o["series"]}: {o["title"]}' if o["series"] else o["title"]
+        ser = o["series"] if o["series"] and not re.fullmatch(r"Q[0-9]+", o["series"]) else None
+        title = f'{ser}: {o["title"]}' if ser else o["title"]
         country = sorted(o["countries"])
         variety = ("en-US" if "United States" in country[:1] or country == ["United States of America"]
                    else "en-GB" if "United Kingdom" in country else "")
