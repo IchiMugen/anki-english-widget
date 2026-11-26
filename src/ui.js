@@ -636,9 +636,13 @@
   function section(title, body, cls) {
     return '<section class="et-glass et-section et-in' + (cls ? ' ' + cls : '') + '">' + (title ? '<h4>' + title + '</h4>' : '') + body + '</section>';
   }
+  // a real quote carries its source (x.s): "TED · Al Gore", "фильм · Title (1999)"…
+  function srcLine(x) {
+    return x && x.s ? '<div class="et-src">— ' + esc(x.s) + '</div>' : '';
+  }
   function exampleRow(x) {
     return '<div class="et-example-row"><div class="et-example" lang="en">' + C.markTarget(x.en, x.t, EN) +
-      (x.ru ? '<div class="et-example-ru" lang="ru">' + esc(x.ru) + '</div>' : '') + '</div>' + sayBtn(x.en) + '</div>';
+      (x.ru ? '<div class="et-example-ru" lang="ru">' + esc(x.ru) + '</div>' : '') + srcLine(x) + '</div>' + sayBtn(x.en) + '</div>';
   }
   // one more context, only on request (never all examples at once)
   function moreExamplesHtml(n) {
@@ -680,7 +684,7 @@
     }
     if (CTX || kind === 'situation' || kind === 'listen' || kind === 'meaning' || kind === 'contrast') {
       // the sentence is already on screen; show its translation (and the word's meaning)
-      var tr = (x && x.ru ? '<div class="et-expl" lang="ru">' + esc(x.ru) + '</div>' : '') +
+      var tr = (x && x.ru ? '<div class="et-expl" lang="ru">' + esc(x.ru) + '</div>' : '') + srcLine(x) +
         '<div class="et-expl" lang="ru">' + (meaningCard ? '' : '<b lang="en">' + esc(EN[0]) + '</b> — ') + altsHtml(RU) + '</div>' + sense;
       if (brief) return section('Перевод', tr) + (HARD ? hint : '');
       h += section('Перевод', tr) + hint;
