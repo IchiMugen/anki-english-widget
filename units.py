@@ -124,7 +124,8 @@ def load_corpus(public: bool = False) -> dict[str, list[dict]]:
     for e in _jsonl(CORPUS_EXAMPLES):
         s = src.get(e.get("src", ""))
         st = e.get("status", [])
-        if (not s or not s.get("license") or "source_verified" not in st or "rejected" in st
+        if (not s or not s.get("license") or "not resolved" in (s.get("title") or "")   # unknown work = no attribution
+                or "source_verified" not in st or "rejected" in st
                 or e.get("origin") == "synthetic" or e.get("doubt")
                 or (public and not s.get("public"))):
             continue
