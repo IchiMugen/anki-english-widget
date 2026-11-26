@@ -175,9 +175,9 @@
   }
   // auto: the add-on answers only after the word and example audio finished.
   // Practice: the result goes to the add-on, never to Anki's scheduler.
-  function sendGrade(ease, auto, st) {
+  function sendGrade(ease, auto, st, noLog) {
     var h = host();
-    if (h === 'desktop' && ADDON) {
+    if (h === 'desktop' && ADDON && !noLog) {
       window.pycmd((PRACTICE ? 'et_practice:' : 'et_log:') + JSON.stringify(logEntry(st, ease)));
       if (PRACTICE) return;
     }
@@ -608,7 +608,7 @@
     autoPending = !!auto;
     if (st) { st.graded = true; saveResult(st); }
     if (!auto) root.classList.add('is-leaving');
-    if (first || !PRACTICE) sendGrade(ease, auto, st);
+    if (first || !PRACTICE) sendGrade(ease, auto, st, !first);
   }
 
   // Desktop only: on views where Anki's own Space/Enter would mean "Good",
