@@ -19,3 +19,5 @@ tools/reminder.log
 tools/.start_tray
 tools/.user_quit
 tools/trainer.log
+# raw corpora (downloaded by corpus/fetch.py, large, licensed per source; never committed)
+corpus_raw/
