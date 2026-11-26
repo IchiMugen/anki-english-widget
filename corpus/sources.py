@@ -72,10 +72,20 @@ BOOKS = {
 }
 
 
-def get(url: str) -> bytes:
-    req = urllib.request.Request(url, headers={"User-Agent": UA})
-    with urllib.request.urlopen(req, timeout=60) as r:
-        return r.read()
+def get(url: str, tries: int = 5) -> bytes:
+    """GET with polite retries: on 429/503 wait as the server asks (Retry-After) or back off."""
+    import urllib.error
+    for k in range(tries):
+        req = urllib.request.Request(url, headers={"User-Agent": UA})
+        try:
+            with urllib.request.urlopen(req, timeout=60) as r:
+                return r.read()
+        except urllib.error.HTTPError as e:
+            if e.code not in (429, 503) or k == tries - 1:
+                raise
+            wait = e.headers.get("Retry-After")
+            time.sleep(int(wait) if wait and wait.isdigit() else 10 * (k + 1))
+    raise RuntimeError("unreachable")
 
 
 def load() -> dict[str, dict]:

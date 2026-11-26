@@ -218,19 +218,23 @@ def wikinews_docs(queries: list[str], per_query: int = 12) -> list[tuple[str, st
             ids += [r["pageid"] for r in json.loads(sources.get(url))["query"]["search"]]
         except Exception as e:
             print(f"wikinews search failed for {q}: {e}")
-        time.sleep(0.5)
+        time.sleep(1.5)
     docs = []
     for pid in dict.fromkeys(ids):
         p = d / f"{pid}.json"
         if not p.exists():
             url = api + f"action=query&prop=extracts|revisions&rvprop=ids|timestamp&explaintext=1&pageids={pid}"
-            pg = json.loads(sources.get(url))["query"]["pages"][0]
+            try:
+                pg = json.loads(sources.get(url))["query"]["pages"][0]
+            except Exception as e:                       # one article is not worth the whole run
+                print(f"wikinews page {pid} skipped: {e}")
+                continue
             text = pg.get("extract", "")
             first = text.split("\n", 1)[0].strip()
             rec = {"pageid": pid, "title": pg["title"], "revid": pg["revisions"][0]["revid"],
                    "date": first if re.match(r"^\w+day, \w+ \d+, \d{4}$", first) else None, "text": text}
             p.write_text(json.dumps(rec, ensure_ascii=False), encoding="utf-8")
-            time.sleep(0.5)
+            time.sleep(1.5)
         rec = json.loads(p.read_text(encoding="utf-8"))
         body = re.split(r"\n(?:Sources|Related news|External links)\n", rec["text"])[0]
         docs.append((f"wn:{pid}", body.replace("\n", "\n\n")))
@@ -259,8 +263,18 @@ def main(batch: str, words: list[str]) -> None:
     chosen = [by_en[w.lower()] for w in words]
     pats = {u["guid"]: pattern(u) for u in chosen}
     found = defaultdict(list)
+    CAND.mkdir(parents=True, exist_ok=True)
     for kind in ("ted", "sub"):
-        for g, rows in scan_parallel(kind, pats).items():
+        cache = CAND / f"{batch}.{kind}.scan.json"           # the subtitle scan takes minutes: keep it
+        key = sorted(pats)
+        res = None
+        if cache.exists():
+            c = json.loads(cache.read_text(encoding="utf-8"))
+            res = c["rows"] if c["key"] == key else None
+        if res is None:
+            res = scan_parallel(kind, pats)
+            cache.write_text(json.dumps({"key": key, "rows": res}, ensure_ascii=False), encoding="utf-8")
+        for g, rows in res.items():
             found[g] += pick_top(rows, PER_SOURCE[kind])
     books = [(f"gut:{gid}", gutenberg_text(gid)) for gid in sources.BOOKS
              if (RAW / "gutenberg" / f"pg{gid}.txt").exists()]
