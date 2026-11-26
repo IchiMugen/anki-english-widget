@@ -64,8 +64,8 @@ def pattern(u: dict) -> re.Pattern:
         heads = noun_forms(first) if len(words) == 1 else [first]
     else:
         heads = [first]
-    heads = sorted(set(heads) | {f.split()[0].lower() for f in u.get("forms", []) if f}), len
-    head = "(?:" + "|".join(re.escape(h) for h in sorted(heads[0], key=len, reverse=True)) + ")"
+    heads = set(heads) | {f.split()[0].lower() for f in u.get("forms", []) if f}
+    head = "(?:" + "|".join(re.escape(h) for h in sorted(heads, key=len, reverse=True)) + ")"
     if len(words) == 1:
         return re.compile(r"(?<![\w'-])" + head + r"(?![\w-])", re.I)
     rest = r"\s+".join(re.escape(w) for w in words[1:])
