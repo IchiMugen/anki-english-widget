@@ -10,18 +10,20 @@
 | | |
 |---|---|
 | Учебных единиц (слова и выражения) | 1278 |
-| Обработано (rich) | 40 (3%) |
-| Ещё не обработано (migrated) | 1238 |
-| Примеров в карточках | 1482 (с переводом: 243) |
-| Многозначных единиц | 8 |
-| Примеров отложено на проверку | 0 |
+| Обработано (rich) | 80 (6%) |
+| Ещё не обработано (migrated) | 1198 |
+| Примеров в карточках | 1662 (с переводом: 463) |
+| Многозначных единиц | 15 |
+| Примеров отложено на проверку | 1 |
 | Ошибок | 0 |
-| Предупреждений | 13 |
+| Предупреждений | 15 |
 
 ## Нужно посмотреть человеку
 
+- «other»: сомнение — «the other day» обычно значит «на днях» (в прошлом), а не «в другой раз» — пример нужно заменить
 - одно предложение у разных слов (friend, to be): she is my best friend
 - одно предложение у разных слов (lunch, to have): let's have lunch together
+- одно предложение у разных слов (between, difference): what's the difference between them
 - одно предложение у разных слов (next, week): see you next week
 - одно предложение у разных слов (many, people): many people work from home now
 - одно предложение у разных слов (before, to wash): wash your hands before dinner
@@ -38,96 +40,96 @@
 
 | # | English | Уровень | Статус | Значений | Примеров | С переводом | Заметки |
 |---|---|---|---|---|---|---|---|
-| 1 | approach | B1-B2 | migrated | 1 | 1 | 0 |  |
-| 2 | issue | B1-B2 | migrated | 1 | 1 | 0 |  |
-| 3 | outcome | B1-B2 | migrated | 1 | 1 | 0 |  |
+| 1 | approach | B1-B2 | rich | 1 | 6 | 6 |  |
+| 2 | issue | B1-B2 | rich | 1 | 6 | 6 |  |
+| 3 | outcome | B1-B2 | rich | 1 | 6 | 6 |  |
 | 4 | to improve | B1-B2 | rich | 1 | 6 | 6 |  |
 | 5 | to persuade | B1-B2 | rich | 1 | 6 | 6 |  |
-| 6 | requirement | B1-B2 | migrated | 1 | 1 | 0 |  |
-| 7 | capable | B1-B2 | migrated | 1 | 1 | 0 |  |
-| 8 | purpose | B1-B2 | migrated | 1 | 1 | 0 |  |
-| 9 | consistent | B1-B2 | migrated | 1 | 1 | 0 |  |
-| 10 | trade-off | Pro | migrated | 1 | 1 | 0 |  |
-| 11 | repetitive | B1-B2 | migrated | 1 | 1 | 0 |  |
-| 12 | arrogant | B1-B2 | migrated | 1 | 1 | 0 |  |
-| 13 | constraint | B2-C1 | migrated | 1 | 1 | 0 |  |
-| 14 | pacing | B2-C1 | migrated | 1 | 1 | 0 |  |
-| 15 | reunion | B1-B2 | migrated | 1 | 1 | 0 |  |
-| 16 | consumer | B1-B2 | migrated | 1 | 1 | 0 |  |
-| 17 | to edit | B1-B2 | migrated | 1 | 1 | 0 |  |
+| 6 | requirement | B1-B2 | rich | 1 | 6 | 6 |  |
+| 7 | capable | B1-B2 | rich | 1 | 6 | 6 |  |
+| 8 | purpose | B1-B2 | rich | 1 | 6 | 6 |  |
+| 9 | consistent | B1-B2 | rich | 1 | 6 | 6 |  |
+| 10 | trade-off | Pro | rich | 1 | 6 | 6 |  |
+| 11 | repetitive | B1-B2 | rich | 1 | 5 | 5 |  |
+| 12 | arrogant | B1-B2 | rich | 1 | 5 | 5 |  |
+| 13 | constraint | B2-C1 | rich | 1 | 5 | 5 |  |
+| 14 | pacing | B2-C1 | rich | 1 | 5 | 5 |  |
+| 15 | reunion | B1-B2 | rich | 1 | 5 | 5 |  |
+| 16 | consumer | B1-B2 | rich | 1 | 5 | 5 |  |
+| 17 | to edit | B1-B2 | rich | 1 | 6 | 6 |  |
 | 18 | reluctant | B1-B2 | rich | 1 | 6 | 6 |  |
 | 19 | to come across | B2-C1 | rich | 2 | 7 | 7 |  |
 | 20 | to come up with | B1-B2 | rich | 1 | 6 | 6 |  |
 | 21 | to come down with | B2-C1 | rich | 1 | 6 | 6 |  |
 | 22 | to be | A1-A2 | rich | 1 | 6 | 6 |  |
-| 23 | to clarify | B1-B2 | migrated | 1 | 1 | 0 |  |
+| 23 | to clarify | B1-B2 | rich | 1 | 6 | 6 |  |
 | 24 | to take for granted | B1-B2 | rich | 1 | 7 | 6 |  |
 | 25 | to bring about | B2-C1 | rich | 1 | 6 | 6 |  |
 | 26 | eventually | B1-B2 | rich | 1 | 6 | 6 |  |
 | 27 | to cut down on | B2-C1 | rich | 1 | 6 | 6 |  |
 | 28 | to have | A1-A2 | rich | 2 | 7 | 7 |  |
 | 29 | to get rid of | B1-B2 | rich | 1 | 6 | 6 |  |
-| 30 | to assign | B1-B2 | migrated | 1 | 1 | 0 |  |
+| 30 | to assign | B1-B2 | rich | 1 | 6 | 6 |  |
 | 31 | to back up | B2-C1 | rich | 2 | 6 | 6 |  |
 | 32 | thorough | B1-B2 | rich | 1 | 6 | 6 |  |
 | 33 | to back out | B2-C1 | rich | 1 | 6 | 6 |  |
 | 34 | to do | A1-A2 | rich | 1 | 6 | 6 |  |
 | 35 | to figure out | B1-B2 | rich | 1 | 6 | 6 |  |
 | 36 | to stand out | B2-C1 | rich | 1 | 6 | 6 |  |
-| 37 | feedback | B1-B2 | migrated | 1 | 1 | 0 |  |
+| 37 | feedback | B1-B2 | rich | 1 | 6 | 6 |  |
 | 38 | affordable | B1-B2 | rich | 1 | 5 | 5 |  |
 | 39 | to stand up for | B2-C1 | rich | 1 | 6 | 6 |  |
 | 40 | to make | A1-A2 | rich | 2 | 7 | 7 |  |
 | 41 | to make sense | B1-B2 | rich | 1 | 6 | 6 |  |
 | 42 | to look up to | B2-C1 | rich | 1 | 6 | 6 |  |
-| 43 | other | A1-A2 | migrated | 1 | 1 | 0 |  |
+| 43 | other | A1-A2 | rich | 1 | 5 | 5 | «the other day» обычно значит «на днях» (в прошлом), а не «в другой раз» — пример нужно заменить; 1 пример(ов) на проверке |
 | 44 | nevertheless | B1-B2 | rich | 1 | 5 | 5 |  |
-| 45 | to adjust | B1-B2 | migrated | 1 | 1 | 0 |  |
-| 46 | well | A1-A2 | migrated | 1 | 1 | 0 |  |
+| 45 | to adjust | B1-B2 | rich | 2 | 6 | 6 |  |
+| 46 | well | A1-A2 | rich | 2 | 6 | 6 |  |
 | 47 | to look down on | B2-C1 | migrated | 1 | 1 | 0 |  |
 | 48 | to go | A1-A2 | rich | 1 | 6 | 6 |  |
-| 49 | because | A1-A2 | migrated | 1 | 1 | 0 |  |
+| 49 | because | A1-A2 | rich | 1 | 5 | 5 |  |
 | 50 | to give up | B1-B2 | rich | 2 | 6 | 6 |  |
 | 51 | to let down | B2-C1 | migrated | 1 | 1 | 0 |  |
-| 52 | just | A1-A2 | migrated | 1 | 1 | 0 |  |
+| 52 | just | A1-A2 | rich | 2 | 6 | 6 |  |
 | 53 | to put off | B1-B2 | rich | 1 | 6 | 6 |  |
 | 54 | to get away with | B2-C1 | migrated | 1 | 1 | 0 |  |
-| 55 | also | A1-A2 | migrated | 1 | 1 | 0 |  |
-| 56 | to align | Pro | migrated | 1 | 1 | 0 |  |
+| 55 | also | A1-A2 | rich | 1 | 5 | 5 |  |
+| 56 | to align | Pro | rich | 2 | 6 | 6 |  |
 | 57 | to come | A1-A2 | rich | 1 | 6 | 6 |  |
-| 58 | only | A1-A2 | migrated | 1 | 1 | 0 |  |
+| 58 | only | A1-A2 | rich | 1 | 5 | 5 |  |
 | 59 | to call off | B1-B2 | rich | 1 | 6 | 6 |  |
 | 60 | to get on with | B2-C1 | migrated | 1 | 1 | 0 |  |
-| 61 | most | A1-A2 | migrated | 1 | 1 | 0 |  |
+| 61 | most | A1-A2 | rich | 1 | 5 | 5 |  |
 | 62 | to turn down | B1-B2 | rich | 2 | 6 | 6 |  |
 | 63 | to get by | B2-C1 | migrated | 1 | 1 | 0 |  |
-| 64 | to mean | A1-A2 | migrated | 1 | 1 | 0 |  |
+| 64 | to mean | A1-A2 | rich | 2 | 6 | 6 |  |
 | 65 | to get | A1-A2 | rich | 3 | 7 | 7 |  |
-| 66 | flexible | B1-B2 | migrated | 1 | 1 | 0 |  |
-| 67 | even | A1-A2 | migrated | 1 | 1 | 0 |  |
+| 66 | flexible | B1-B2 | rich | 1 | 5 | 5 |  |
+| 67 | even | A1-A2 | rich | 1 | 5 | 5 |  |
 | 68 | to look forward to | B1-B2 | rich | 1 | 6 | 6 |  |
 | 69 | to go through | B2-C1 | migrated | 1 | 1 | 0 |  |
-| 70 | such | B1-B2 | migrated | 1 | 1 | 0 |  |
+| 70 | such | B1-B2 | rich | 1 | 5 | 5 |  |
 | 71 | to look after | B1-B2 | rich | 1 | 6 | 6 |  |
 | 72 | to turn out | B2-C1 | migrated | 1 | 1 | 0 |  |
-| 73 | last | A1-A2 | migrated | 1 | 1 | 0 |  |
+| 73 | last | A1-A2 | rich | 2 | 6 | 6 |  |
 | 74 | to take | A1-A2 | rich | 3 | 7 | 7 |  |
 | 75 | to find out | B1-B2 | rich | 1 | 6 | 6 |  |
-| 76 | really | A1-A2 | migrated | 1 | 1 | 0 |  |
-| 77 | to meet a deadline | Pro | migrated | 1 | 1 | 0 |  |
+| 76 | really | A1-A2 | rich | 1 | 5 | 5 |  |
+| 77 | to meet a deadline | Pro | rich | 1 | 5 | 5 |  |
 | 78 | to keep up with | B2-C1 | migrated | 1 | 1 | 0 |  |
-| 79 | between | A1-A2 | migrated | 1 | 1 | 0 |  |
+| 79 | between | A1-A2 | rich | 1 | 5 | 5 |  |
 | 80 | to run out of | B1-B2 | rich | 1 | 6 | 6 |  |
 | 81 | to make up for | B2-C1 | migrated | 1 | 1 | 0 |  |
-| 82 | a lot of | A1-A2 | migrated | 1 | 1 | 0 |  |
+| 82 | a lot of | A1-A2 | rich | 1 | 5 | 5 |  |
 | 83 | to give | A1-A2 | rich | 1 | 6 | 6 |  |
 | 84 | to get along with | B1-B2 | rich | 1 | 6 | 6 |  |
-| 85 | own | A1-A2 | migrated | 1 | 1 | 0 |  |
+| 85 | own | A1-A2 | rich | 1 | 5 | 5 |  |
 | 86 | to rule out | B2-C1 | migrated | 1 | 1 | 0 |  |
-| 87 | draft | B1-B2 | migrated | 1 | 1 | 0 |  |
-| 88 | little | A1-A2 | migrated | 1 | 1 | 0 |  |
+| 87 | draft | B1-B2 | rich | 1 | 5 | 5 |  |
+| 88 | little | A1-A2 | rich | 2 | 6 | 6 |  |
 | 89 | to get over | B1-B2 | rich | 1 | 6 | 6 |  |
-| 90 | to tweak | Pro | migrated | 1 | 1 | 0 |  |
+| 90 | to tweak | Pro | rich | 1 | 6 | 6 |  |
 | 91 | to sort out | B2-C1 | migrated | 1 | 1 | 0 |  |
 | 92 | to know | A1-A2 | migrated | 1 | 1 | 0 |  |
 | 93 | another | A1-A2 | migrated | 1 | 1 | 0 |  |

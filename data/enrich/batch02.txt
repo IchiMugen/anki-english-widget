@@ -1,0 +1,402 @@
+# Batch 02 — words already in study (part 2). Format: tools/units_import.py
+
+@ issue | pos=noun | def=a problem or an important topic people discuss
+m1 | вопрос; проблема | a problem or a subject to deal with | an issue with sth
+x m1 | This is a serious issue. | Это серьёзная проблема. | issue | general | adjective + noun
+x m1 | We have an issue with the payment system. | У нас проблема с платёжной системой. | issue | work | an issue with
+x m1 | Climate change is a global issue. | Изменение климата — глобальная проблема. | issue | news | be + noun
+x m1 | Let's discuss this issue tomorrow. | Давай обсудим этот вопрос завтра. | issue | work | discuss + noun
+x m1 | There are a few issues with your code. | В твоём коде есть несколько проблем. | issues | tech | there are + plural
+x m1 | Money was never an issue for them. | Деньги для них никогда не были проблемой. | issue | personal | never
+c problem | проблема | problem — проблема вообще; issue — мягче, нейтральнее, часто в работе
+c topic | тема | topic — тема разговора; issue — вопрос, который надо решить
+co raise an issue; a known issue; deal with an issue
+
+@ approach | pos=noun | def=a way of dealing with something
+m1 | подход | a way of dealing with a situation | an approach to sth
+x m1 | We need a new approach. | Нам нужен новый подход. | approach | work | need + noun
+x m1 | Her approach to teaching is very creative. | У неё очень творческий подход к преподаванию. | approach | study | approach to
+x m1 | This approach saves a lot of time. | Такой подход экономит много времени. | approach | work | this + noun
+x m1 | Let's try a different approach. | Давай попробуем другой подход. | approach | work | let's try
+x m1 | What's the best approach to learning a language? | Какой подход к изучению языка лучший? | approach | study | approach to + -ing
+x m1 | The team changed its approach after the first test. | После первой проверки команда изменила подход. | approach | work | past simple
+mi approach for sth → approach to sth
+c attitude | отношение | attitude — отношение к чему-то; approach — способ действовать
+
+@ outcome | pos=noun | def=the result of an action or event
+m1 | результат; исход | the final result | the outcome of sth
+x m1 | We're happy with the outcome. | Мы довольны результатом. | outcome | work | happy with
+x m1 | Nobody knows the outcome of the election yet. | Исход выборов пока никому не известен. | outcome | news | the outcome of
+x m1 | The outcome depends on you. | Результат зависит от тебя. | outcome | general | depend on
+x m1 | What was the outcome of the meeting? | Чем закончилась встреча? | outcome | work | question
+x m1 | Small changes can lead to a better outcome. | Небольшие изменения могут привести к лучшему результату. | outcome | advice | lead to
+x m1 | It was a surprising outcome for everyone. | Для всех это был неожиданный исход. | outcome | general | adjective + noun
+c output | выход; производительность | output — то, что производится; outcome — чем всё кончилось
+c income | доход | income — деньги, которые получаешь
+
+@ purpose | pos=noun | def=the reason for doing something; what something is for
+m1 | цель; назначение | the reason or aim | the purpose of sth
+x m1 | What's the purpose of your visit? | Какова цель вашего визита? | purpose | travel | question
+x m1 | The purpose of this meeting is to plan the next sprint. | Цель встречи — спланировать следующий спринт. | purpose | work | the purpose of
+x m1 | He did it on purpose! | Он сделал это нарочно! | purpose | conversation | on purpose
+x m1 | Every button should have a clear purpose. | У каждой кнопки должно быть понятное назначение. | purpose | design | should have
+x m1 | She feels she has no purpose in life. | Ей кажется, что у неё нет цели в жизни. | purpose | personal | no + noun
+x m1 | For this purpose, we use a simple form. | Для этой цели мы используем простую форму. | purpose | work | for this purpose
+c goal | цель | goal — цель, которую достигаешь; purpose — зачем это нужно
+co on purpose; the main purpose; serve a purpose
+
+@ requirement | pos=noun | def=something that is needed or demanded
+m1 | требование | something that is needed | a requirement for sth
+x m1 | What are the requirements for this job? | Какие требования к этой работе? | requirements | work | question
+x m1 | English is a basic requirement here. | Английский здесь — базовое требование. | requirement | work | adjective + noun
+x m1 | The client changed the requirements again. | Клиент снова поменял требования. | requirements | work | past simple
+x m1 | Does the project meet all the requirements? | Проект соответствует всем требованиям? | requirements | work | meet the requirements
+x m1 | There's no age requirement for this course. | Возрастных ограничений для этого курса нет. | requirement | study | there's no
+x m1 | Let's write down the main requirements first. | Давай сначала запишем основные требования. | requirements | work | let's
+co meet the requirements; minimum requirements; technical requirements
+
+@ capable | pos=adj | def=able to do something; skilled
+m1 | способный | having the ability to do something | be capable of sth / doing
+x m1 | She's capable of doing it herself. | Она способна сделать это сама. | capable | personal | capable of + -ing
+x m1 | He's a very capable engineer. | Он очень толковый инженер. | capable | work | adjective + noun
+x m1 | Is this laptop capable of running the game? | Потянет ли этот ноутбук игру? | capable | tech | question
+x m1 | I know you're capable of more. | Я знаю, что ты способен на большее. | capable | conversation | capable of
+x m1 | The team proved capable of meeting tight deadlines. | Команда доказала, что умеет укладываться в сжатые сроки. | capable | work | prove + adj
+x m1 | Leave it to Anna, she's very capable. | Оставь это Анне, она очень толковая. | capable | work | be + adj
+mi capable to do → capable of doing
+c able | способный; могущий | be able to do — мочь; be capable of doing — быть в состоянии, иметь способности
+
+@ consistent | pos=adj | def=always behaving or happening in the same way
+m1 | последовательный; постоянный | not changing; regular | be consistent in sth
+x m1 | You need to be consistent. | Тебе нужно быть последовательным. | consistent | advice | need to be
+x m1 | His results are very consistent. | У него очень стабильные результаты. | consistent | sport | be + adj
+x m1 | Keep the style consistent across all pages. | Держи стиль единым на всех страницах. | consistent | design | keep + adj
+x m1 | Consistent practice is the key to fluency. | Регулярная практика — ключ к беглости. | Consistent | study | adjective + noun
+x m1 | Her story wasn't consistent with the facts. | Её рассказ не совпадал с фактами. | consistent | news | consistent with
+x m1 | We want a consistent user experience. | Мы хотим единообразный пользовательский опыт. | consistent | design | adjective + noun
+c persistent | настойчивый | persistent — упорный, не сдаётся; consistent — постоянный, одинаковый
+co consistent with; consistently good
+
+@ to tweak | pos=verb | def=to make small changes to improve something
+m1 | подкрутить; немного подправить | to change something slightly | tweak sth
+x m1 | Let me tweak the colours a bit. | Дай я немного подкручу цвета. | tweak | design | let me
+x m1 | We tweaked the settings and it worked. | Мы подправили настройки, и всё заработало. | tweaked | tech | past simple
+x m1 | The text just needs a little tweaking. | Текст нужно чуть-чуть подправить. | tweaking | work | need + -ing
+x m1 | Can you tweak the layout before the demo? | Можешь подправить макет до демо? | tweak | work | question
+x m1 | She keeps tweaking the recipe. | Она всё время что-то меняет в рецепте. | tweaking | food | keep + -ing
+x m1 | I've tweaked the lighting in the scene. | Я подправил освещение в сцене. | tweaked | techart | present perfect
+c fix | исправить | fix — починить ошибку; tweak — слегка улучшить то, что уже работает
+
+@ trade-off | pos=noun | def=a balance between two things you cannot have at the same time
+m1 | компромисс; цена выбора | giving up one thing to get another | a trade-off between A and B
+x m1 | It's a trade-off between quality and speed. | Это компромисс между качеством и скоростью. | trade-off | work | between
+x m1 | Every decision involves some trade-offs. | Любое решение связано с компромиссами. | trade-offs | work | plural
+x m1 | Lower prices are a fair trade-off for less space. | Меньше места — разумная цена за низкие цены. | trade-off | money | adjective + noun
+x m1 | What are the trade-offs of this approach? | В чём минусы и плюсы такого подхода? | trade-offs | work | question
+x m1 | We had to make a trade-off. | Нам пришлось чем-то пожертвовать. | trade-off | work | make a trade-off
+x m1 | Performance versus image quality is a classic trade-off. | Производительность против качества картинки — классический компромисс. | trade-off | techart | be + noun
+c compromise | компромисс | compromise — договорённость между людьми; trade-off — выбор между свойствами
+
+@ repetitive | pos=adj | def=doing or saying the same thing many times, often boring
+m1 | однообразный; повторяющийся | done again and again, often boring | repetitive tasks
+x m1 | The work is a bit repetitive. | Работа немного однообразная. | repetitive | work | a bit + adj
+x m1 | We automated the most repetitive tasks. | Мы автоматизировали самые рутинные задачи. | repetitive | work | superlative
+x m1 | The music gets repetitive after a while. | Через какое-то время музыка начинает повторяться. | repetitive | music | get + adj
+x m1 | His speech was long and repetitive. | Его речь была длинной и однообразной. | repetitive | work | and
+x m1 | Is your job repetitive? | У тебя однообразная работа? | repetitive | conversation | question
+c routine | рутинный | routine — обычный, ежедневный; repetitive — повторяющийся до скуки
+
+@ arrogant | pos=adj | def=thinking you are better or more important than others
+m1 | высокомерный; надменный | proud in an unpleasant way | an arrogant person
+x m1 | He's smart but a little arrogant. | Он умный, но немного высокомерный. | arrogant | personal | but
+x m1 | Don't be so arrogant! | Не будь таким заносчивым! | arrogant | conversation | imperative
+x m1 | Her arrogant tone annoyed everyone. | Её высокомерный тон всех раздражал. | arrogant | work | adjective + noun
+x m1 | I didn't want to sound arrogant. | Я не хотел, чтобы это прозвучало высокомерно. | arrogant | conversation | sound + adj
+x m1 | Success made him arrogant. | Успех сделал его заносчивым. | arrogant | personal | make sb + adj
+c confident | уверенный | confident — уверенный (хорошо); arrogant — высокомерный (плохо)
+
+@ constraint | pos=noun | def=something that limits what you can do
+m1 | ограничение | a limit or restriction | time / budget constraints
+x m1 | We have tight time constraints. | У нас жёсткие ограничения по времени. | constraints | work | adjective + noun
+x m1 | Budget constraints forced us to cut the project. | Из-за ограниченного бюджета пришлось урезать проект. | constraints | work | past simple
+x m1 | What are the main technical constraints? | Каковы основные технические ограничения? | constraints | tech | question
+x m1 | Working within constraints can make you more creative. | Работа в рамках ограничений может сделать тебя изобретательнее. | constraints | design | within
+x m1 | Memory is the biggest constraint on mobile. | Память — главное ограничение на мобильных. | constraint | tech | superlative
+c limitation | ограничение; недостаток | limitation — чаще слабое место; constraint — внешние рамки
+co time constraints; budget constraints; under constraints
+
+@ pacing | pos=noun | def=the speed at which something happens or is done
+m1 | темп; распределение темпа | how fast events happen in a film, game, talk or work | the pacing of sth
+x m1 | The pacing of the video is too slow. | В видео слишком медленный темп. | pacing | film | the pacing of
+x m1 | Good pacing keeps the audience interested. | Хороший темп держит внимание зрителей. | pacing | film | adjective + noun
+x m1 | The game has great pacing in the first levels. | В первых уровнях у игры отличный темп. | pacing | games | have + noun
+x m1 | Work on the pacing of your presentation. | Поработай над темпом своей презентации. | pacing | work | work on
+x m1 | The book's pacing picks up in the second half. | Во второй половине книги темп нарастает. | pacing | books | picks up
+c pace | темп; скорость | pace — скорость вообще; pacing — как темп распределён
+co slow pacing; the pacing of a story
+
+@ reunion | pos=noun | def=a meeting of people who have not seen each other for a long time
+m1 | встреча; воссоединение | a meeting after a long time apart | a family / school reunion
+x m1 | We had a school reunion last summer. | Прошлым летом у нас была встреча выпускников. | reunion | personal | school reunion
+x m1 | The family reunion was very emotional. | Воссоединение семьи было очень трогательным. | reunion | family | adjective
+x m1 | Are you going to the reunion? | Ты пойдёшь на встречу? | reunion | conversation | question
+x m1 | It was a happy reunion after ten years. | Спустя десять лет это была радостная встреча. | reunion | personal | after
+x m1 | They're planning a reunion for the whole team. | Они планируют встречу для всей бывшей команды. | reunion | work | plan
+c meeting | встреча; собрание | meeting — любая встреча, совещание; reunion — встреча после долгой разлуки
+
+@ consumer | pos=noun | def=a person who buys goods or services
+m1 | потребитель | someone who buys and uses products | consumer demand
+x m1 | Consumers want cheaper products. | Потребители хотят более дешёвых товаров. | Consumers | business | plural
+x m1 | The law protects consumers. | Закон защищает потребителей. | consumers | news | plural
+x m1 | Consumer habits changed during the crisis. | Привычки потребителей изменились во время кризиса. | Consumer | business | noun + noun
+x m1 | As a consumer, I want clear prices. | Как потребитель, я хочу понятных цен. | consumer | personal | as a
+x m1 | Young consumers buy more online. | Молодые потребители больше покупают в интернете. | consumers | business | adjective + plural
+c customer | клиент; покупатель | customer — клиент конкретной компании; consumer — потребитель вообще
+
+@ to edit | pos=verb | def=to change a text, image or video to improve it
+m1 | редактировать; править | to make changes to a text, picture or video | edit sth
+x m1 | Can you edit my text before I send it? | Можешь отредактировать мой текст, прежде чем я его отправлю? | edit | work | question
+x m1 | She edits videos for a living. | Она зарабатывает монтажом видео. | edits | work | present simple
+x m1 | I edited the photo to make it brighter. | Я обработал фото, чтобы оно было ярче. | edited | design | past simple
+x m1 | The article is being edited now. | Статью сейчас редактируют. | edited | work | passive continuous
+x m1 | You can't edit this file, it's read-only. | Этот файл нельзя редактировать, он только для чтения. | edit | tech | can't
+x m1 | He's editing the final version. | Он правит финальную версию. | editing | work | present continuous
+c an edit | правка | I made a few edits — я внёс несколько правок
+
+@ to clarify | pos=verb | def=to make something clearer or easier to understand
+m1 | уточнить; прояснить | to make clear | clarify sth / clarify what...
+x m1 | Could you clarify what you mean? | Не могли бы вы уточнить, что имеете в виду? | clarify | conversation | could you
+x m1 | Let me clarify one thing. | Позвольте уточнить один момент. | clarify | work | let me
+x m1 | The manager clarified the new rules. | Менеджер разъяснил новые правила. | clarified | work | past simple
+x m1 | I'd like to clarify a few details before we start. | Хочу уточнить несколько деталей, прежде чем начнём. | clarify | work | I'd like to
+x m1 | That clarifies everything, thanks. | Это всё проясняет, спасибо. | clarifies | conversation | present simple
+x m1 | We need to clarify who is responsible. | Нужно прояснить, кто отвечает. | clarify | work | need to
+c explain | объяснять | explain — объяснить с нуля; clarify — уточнить неясное
+
+@ to assign | pos=verb | def=to give someone a task or a job
+m1 | поручить; назначить | to give a task to someone | assign sth to sb
+x m1 | I'll assign this task to Anna. | Я поручу эту задачу Анне. | assign | work | assign sth to sb
+x m1 | Who assigned you this project? | Кто поручил тебе этот проект? | assigned | work | question
+x m1 | Each student is assigned a mentor. | Каждому студенту назначают наставника. | assigned | study | passive
+x m1 | She was assigned to the new team. | Её перевели в новую команду. | assigned | work | passive + to
+x m1 | Assign the bug to whoever is free. | Назначь баг тому, кто свободен. | Assign | tech | imperative
+x m1 | We're assigning roles for the event. | Мы распределяем роли на мероприятие. | assigning | work | present continuous
+c appoint | назначить на должность | appoint — на должность официально; assign — дать задачу
+
+@ feedback | pos=noun | def=comments about how well or badly someone did something
+m1 | отзыв; обратная связь | opinion about work, used to improve it | feedback on sth
+x m1 | Thanks for the feedback! | Спасибо за отзыв! | feedback | work | thanks for
+x m1 | We got positive feedback from the client. | Мы получили от клиента положительный отзыв. | feedback | work | adjective + noun
+x m1 | Can you give me some feedback on my draft? | Дашь отзыв о моём черновике? | feedback | work | feedback on
+x m1 | Honest feedback helps you grow. | Честная обратная связь помогает расти. | feedback | advice | present simple
+x m1 | The feedback was mostly about the colours. | Замечания были в основном по цветам. | feedback | design | was about
+x m1 | I'm waiting for feedback from the team. | Жду фидбек от команды. | feedback | work | wait for
+mi a feedback → some feedback / a piece of feedback (неисчисляемое)
+
+@ to adjust | pos=verb | def=to change something slightly; to get used to a new situation
+m1 | настроить; подогнать | to change something a little to make it work better | adjust sth
+m2 | приспособиться; привыкнуть | to get used to a new situation | adjust to sth
+x m1 | You can adjust the brightness here. | Здесь можно настроить яркость. | adjust | tech | can
+x m1 | I adjusted the seat before driving. | Перед поездкой я отрегулировал сиденье. | adjusted | travel | past simple
+x m1 | We'll adjust the plan if needed. | Если нужно, мы скорректируем план. | adjust | work | future
+x m2 | It took me a month to adjust to the new job. | Мне понадобился месяц, чтобы привыкнуть к новой работе. | adjust | work | adjust to
+x m2 | Kids adjust quickly to a new school. | Дети быстро привыкают к новой школе. | adjust | family | present simple
+x m2 | Are you adjusting to the time difference? | Привыкаешь к разнице во времени? | adjusting | travel | present continuous
+c adapt | приспособиться | adapt — сильнее меняться под условия; adjust — подстроиться, привыкнуть
+
+@ to align | pos=verb | def=to agree on something; to put things in a straight line
+m1 | согласовать; договориться | to reach the same understanding | align on sth / align with sb
+m2 | выровнять | to put things in a line | align sth with sth
+x m1 | Let's align on the plan before Monday. | Давай согласуем план до понедельника. | align | work | let's
+x m1 | We need to align with the design team. | Нам нужно договориться с командой дизайна. | align | work | align with
+x m1 | Our goals are not aligned yet. | Наши цели пока не согласованы. | aligned | work | passive
+x m2 | Align the text to the left. | Выровняй текст по левому краю. | Align | design | imperative
+x m2 | The pictures aren't aligned properly. | Картинки выровнены неправильно. | aligned | design | passive
+x m1 | I just want to make sure we're aligned. | Просто хочу убедиться, что мы на одной волне. | aligned | work | be aligned
+c agree | соглашаться | agree — согласиться; align — привести к общему пониманию (рабочий жаргон)
+
+@ flexible | pos=adj | def=able to change easily; able to bend
+m1 | гибкий | able to change or adapt easily | a flexible schedule
+x m1 | I have a flexible schedule. | У меня гибкий график. | flexible | work | adjective + noun
+x m1 | We're flexible about the date. | Мы можем подстроиться по дате. | flexible | work | flexible about
+x m1 | The plan needs to be more flexible. | План должен быть гибче. | flexible | work | more + adj
+x m1 | Yoga helps you stay flexible. | Йога помогает оставаться гибким. | flexible | health | stay + adj
+x m1 | Is the start time flexible? | Время начала можно сдвинуть? | flexible | conversation | question
+c feasible | осуществимый | feasible — выполнимый; flexible — гибкий
+
+@ to meet a deadline | pos=phrase | def=to finish something by the agreed time
+m1 | уложиться в срок | to finish on time | meet the / a deadline
+x m1 | We worked late to meet the deadline. | Мы работали допоздна, чтобы уложиться в срок. | meet the deadline | work | to + verb
+x m1 | Did you meet the deadline? | Ты уложился в срок? | meet the deadline | work | question
+x m1 | She always meets her deadlines. | Она всегда укладывается в сроки. | meets her deadlines | work | present simple
+x m1 | We won't meet the deadline without help. | Без помощи мы не уложимся в срок. | meet the deadline | work | future negative
+x m1 | They met the deadline with two days to spare. | Они уложились в срок, и ещё два дня осталось. | met the deadline | work | past simple
+c miss a deadline | сорвать срок | miss — не успеть; meet — успеть
+mi do the deadline → meet the deadline
+
+@ draft | pos=noun | def=an early version of a text or design that is not finished
+m1 | черновик; набросок | an unfinished first version | a first / rough draft
+x m1 | Here's the first draft of the email. | Вот первый черновик письма. | draft | work | the first draft
+x m1 | It's just a rough draft, don't judge it yet. | Это только набросок, не суди пока. | draft | work | rough draft
+x m1 | I've saved the draft in the shared folder. | Я сохранил черновик в общей папке. | draft | work | present perfect
+x m1 | She wrote three drafts before the final version. | До финальной версии она написала три черновика. | drafts | work | plural
+x m1 | Can you look at my draft? | Посмотришь мой черновик? | draft | work | question
+c sketch | эскиз | sketch — рисунок, эскиз; draft — черновик текста или документа
+
+@ other | pos=adj | def=different from the one already mentioned; the rest
+m1 | другой; другие | different; the remaining | other + plural / the other
+x m1 | I have two other questions. | У меня ещё два вопроса. | other | conversation | number + other
+x m1 | Where are the other kids? | Где остальные дети? | other | family | the other
+x m1 | Some people like it, other people don't. | Кому-то нравится, а другим нет. | other | general | some... other
+x m1 | Do you speak any other languages? | Ты говоришь ещё на каких-нибудь языках? | other | personal | any other
+x m1 | On the other hand, it's cheaper. | С другой стороны, это дешевле. | other | general | on the other hand
+? «the other day» обычно значит «на днях» (в прошлом), а не «в другой раз» — пример нужно заменить
+x? m1 | Let's talk about it the other day. | Давай поговорим об этом в другой раз. | other | conversation | the other day
+c another | ещё один | another — ещё один (ед. ч.); other — другие, остальные
+
+@ well | pos=adv | def=in a good way; also used to start a reply
+m1 | хорошо | in a good or skilful way | do sth well
+m2 | ну | a word to start a reply or pause | Well, ...
+x m1 | She speaks English very well. | Она очень хорошо говорит по-английски. | well | study | very well
+x m1 | Did you sleep well? | Ты хорошо спал? | well | home | question
+x m1 | The meeting went well. | Встреча прошла хорошо. | well | work | go well
+x m2 | Well, I'm not sure. | Ну, я не уверен. | Well | conversation | Well,
+x m2 | Well, let's see what happens. | Ну что ж, посмотрим, что будет. | Well | conversation | Well,
+x m1 | I don't know him very well. | Я не очень хорошо его знаю. | well | personal | not very well
+mi She speaks English very good → She speaks English very well
+c good | хороший | good — прилагательное (a good book); well — наречие (speak well)
+
+@ because | pos=linking | def=for the reason that
+m1 | потому что | for the reason that | because + clause / because of + noun
+x m1 | I stayed home because it was raining. | Я остался дома, потому что шёл дождь. | because | weather | because + clause
+x m1 | She's tired because she worked all night. | Она устала, потому что работала всю ночь. | because | work | because + clause
+x m1 | We left early because of the traffic. | Мы уехали рано из-за пробок. | because | travel | because of
+x m1 | Why? Because I said so! | Почему? Потому что я так сказал! | Because | family | reply
+x m1 | I'm learning English because I need it at work. | Я учу английский, потому что он нужен мне на работе. | because | study | because + clause
+c since | так как | since — «так как», причина известна; because — прямо называет причину
+
+@ just | pos=adv | def=only; a moment ago; exactly
+m1 | только что | a very short time ago | have just done sth
+m2 | просто; только | only; simply | just + verb / noun
+x m1 | I've just finished my work. | Я только что закончил работу. | just | work | present perfect
+x m1 | She's just left the office. | Она только что ушла из офиса. | just | work | present perfect
+x m2 | Just a minute, please. | Минутку, пожалуйста. | Just | conversation | just a minute
+x m2 | I just want to sleep. | Я просто хочу спать. | just | personal | just + verb
+x m2 | It's just a game, relax. | Это просто игра, расслабься. | just | conversation | just + noun
+x m2 | Just tell me the truth. | Просто скажи мне правду. | Just | conversation | imperative
+c only | только | only — «только, единственный»; just — «просто, всего лишь»
+
+@ also | pos=adv | def=in addition; too
+m1 | тоже; также | in addition | also + verb
+x m1 | She also works on weekends. | Она работает и по выходным тоже. | also | work | before verb
+x m1 | I'm also from Kyiv. | Я тоже из Киева. | also | personal | after be
+x m1 | The app is fast and also very cheap. | Приложение быстрое и к тому же очень дешёвое. | also | tech | and also
+x m1 | We can also meet online. | Мы также можем встретиться онлайн. | also | work | after modal
+x m1 | He speaks French and also a little Spanish. | Он говорит по-французски и ещё немного по-испански. | also | study | and also
+c too | тоже | too — в конце фразы (I like it too); also — перед глаголом
+
+@ only | pos=adv | def=no more than; no one or nothing else
+m1 | только; единственный | nothing or no one else; no more than | only + noun / the only
+x m1 | It's the only way to do it. | Это единственный способ это сделать. | only | general | the only
+x m1 | I only have five minutes. | У меня всего пять минут. | only | work | only + verb
+x m1 | Only one person came to the meeting. | На встречу пришёл только один человек. | Only | work | only + noun
+x m1 | She's the only one who knows. | Только она одна знает. | only | personal | the only one
+x m1 | We only met last week. | Мы познакомились всего неделю назад. | only | personal | only + past
+c just | просто; только что | just — «просто»; only — «только, лишь, единственный»
+
+@ most | pos=adj | def=almost all; the largest amount
+m1 | большинство; самый | almost all; the biggest amount | most + plural / the most + adj
+x m1 | Most people like music. | Большинство людей любит музыку. | Most | general | most + plural
+x m1 | Most of my friends live abroad. | Большинство моих друзей живёт за границей. | Most | personal | most of
+x m1 | This is the most important part. | Это самая важная часть. | most | work | the most + adj
+x m1 | What do you like most about your job? | Что тебе больше всего нравится в работе? | most | work | like most
+x m1 | Most days I work from home. | Почти каждый день я работаю из дома. | Most | work | most days
+mi the most of people → most people / most of the people
+
+@ to mean | pos=verb | def=to have a meaning; to intend to say something
+m1 | значить | to have a meaning | sth means sth
+m2 | иметь в виду | to intend to say | I mean...
+x m1 | What does this word mean? | Что значит это слово? | mean | study | question
+x m1 | A red light means stop. | Красный свет означает «стой». | means | travel | present simple
+x m2 | I didn't mean to hurt you. | Я не хотел тебя обидеть. | mean | personal | didn't mean to
+x m2 | Do you mean tomorrow or next week? | Ты имеешь в виду завтра или на следующей неделе? | mean | conversation | question
+x m2 | I mean, it's not a big problem. | В смысле, это не большая проблема. | mean | conversation | I mean
+x m1 | This job means a lot to me. | Эта работа очень много для меня значит. | means | work | mean a lot to
+c intend | намереваться | intend — книжнее; mean to — разговорное «собираться, хотеть»
+
+@ even | pos=adv | def=used to show that something is surprising
+m1 | даже | used to stress something surprising | even + verb / even if
+x m1 | It's cold here even in summer. | Здесь холодно даже летом. | even | weather | even in
+x m1 | He didn't even say goodbye. | Он даже не попрощался. | even | personal | not even
+x m1 | Even a child can do it. | Даже ребёнок справится. | Even | general | even + noun
+x m1 | I'll go even if it rains. | Я пойду, даже если пойдёт дождь. | even | weather | even if
+x m1 | This one is even better! | Этот ещё лучше! | even | shopping | even + comparative
+c ever | когда-либо | ever — «когда-нибудь»; even — «даже»
+
+@ such | pos=adj | def=used to emphasize; of this kind
+m1 | такой | used to emphasize or to mean "of this kind" | such a + adj + noun
+x m1 | It was such a good day! | Это был такой хороший день! | such | personal | such a + adj
+x m1 | She's such a kind person. | Она такой добрый человек. | such | personal | such a + adj
+x m1 | I've never seen such beautiful flowers. | Я никогда не видел таких красивых цветов. | such | general | such + plural
+x m1 | Don't be such a baby! | Не будь таким ребёнком! | such | conversation | such a + noun
+x m1 | We don't have such problems here. | У нас тут нет таких проблем. | such | work | such + plural
+c so | так; такой | so + прилагательное (so good); such a + прил. + существительное (such a good day)
+
+@ last | pos=adj | def=the most recent; at the end
+m1 | прошлый | the most recent | last week / last year
+m2 | последний | at the end, after all others | the last one
+x m1 | I saw him last week. | Я видел его на прошлой неделе. | last | personal | last week
+x m1 | Where did you go last summer? | Куда ты ездил прошлым летом? | last | travel | last summer
+x m2 | This is the last train tonight. | Это последний поезд сегодня. | last | travel | the last
+x m2 | She was the last to leave. | Она ушла последней. | last | work | the last to
+x m1 | The last time I checked, it worked. | Когда я проверял в последний раз, всё работало. | last | tech | the last time
+x m2 | Who ate the last piece of cake? | Кто съел последний кусок торта? | last | food | the last
+mi on last week → last week (без предлога)
+c latest | последний (новейший) | latest — самый новый (latest news); last — последний по порядку или прошлый
+
+@ really | pos=adv | def=very; in fact; used to show surprise
+m1 | действительно; правда | in fact; very | really + adj / verb
+x m1 | I really like this place. | Мне правда нравится это место. | really | personal | really + verb
+x m1 | It's really cold today. | Сегодня очень холодно. | really | weather | really + adj
+x m1 | Do you really think so? | Ты правда так думаешь? | really | conversation | question
+x m1 | Really? I didn't know that. | Правда? Я этого не знал. | Really | conversation | reply
+x m1 | I'm really sorry. | Мне очень жаль. | really | conversation | really + adj
+c actually | на самом деле | actually — «на самом деле» (уточнение); really — «правда, очень»
+
+@ between | pos=linking | def=in the space or time separating two things
+m1 | между | in the middle of two things | between A and B
+x m1 | The shop is between the bank and the café. | Магазин между банком и кафе. | between | city | between A and B
+x m1 | Let's meet between two and three. | Давай встретимся между двумя и тремя. | between | work | time
+x m1 | It's just between you and me. | Это только между нами. | between | conversation | between you and me
+x m1 | What's the difference between them? | Какая между ними разница? | between | study | difference between
+x m1 | She sat between her parents. | Она сидела между родителями. | between | family | place
+c among | среди | among — среди многих; between — между двумя (или чёткими сторонами)
+
+@ a lot of | pos=phrase | def=a large amount or number
+m1 | много | a large number or amount | a lot of + noun
+x m1 | We have a lot of work today. | Сегодня у нас много работы. | a lot of | work | uncountable
+x m1 | She has a lot of friends. | У неё много друзей. | a lot of | personal | countable
+x m1 | There were a lot of people at the concert. | На концерте было много людей. | a lot of | music | there were
+x m1 | It takes a lot of time. | Это занимает много времени. | a lot of | general | uncountable
+x m1 | I learned a lot of new words this week. | На этой неделе я выучил много новых слов. | a lot of | study | countable
+c much / many | много | much / many — чаще в вопросах и отрицаниях; a lot of — в утверждениях
+
+@ own | pos=adj | def=belonging to yourself and not someone else
+m1 | собственный; свой | belonging to a particular person | my / your own
+x m1 | I want my own room. | Я хочу свою комнату. | own | home | my own
+x m1 | She started her own business. | Она открыла своё дело. | own | work | her own
+x m1 | He lives on his own. | Он живёт один. | own | personal | on his own
+x m1 | Is this your own idea? | Это твоя собственная идея? | own | work | question
+x m1 | Make your own decision. | Прими решение сам. | own | advice | your own
+c alone | один | on my own = alone, сам по себе
+
+@ little | pos=adj | def=small in size; not much
+m1 | маленький | small | a little + noun
+m2 | мало; немного | not much (a little = some; little = almost none) | a little / little + uncountable
+x m1 | They live in a little house by the sea. | Они живут в маленьком доме у моря. | little | home | adjective + noun
+x m1 | When I was little, I loved cartoons. | В детстве я обожал мультфильмы. | little | personal | when I was little
+x m2 | We have very little time. | У нас очень мало времени. | little | work | very little
+x m2 | Could I have a little more tea? | Можно мне ещё немного чаю? | little | food | a little more
+x m2 | I speak a little Spanish. | Я немного говорю по-испански. | little | study | a little
+x m2 | There's little hope now. | Надежды теперь почти нет. | little | general | little + noun
+c small | маленький | small — нейтрально о размере; little — с оттенком («маленький, милый»)
