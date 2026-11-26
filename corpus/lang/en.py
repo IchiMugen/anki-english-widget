@@ -103,8 +103,7 @@ def _clean(en: str) -> str:
 
 
 def is_verbal(u: dict) -> bool:
-    return u.get("pos") in ("verb", "phrasal", "phrase", "linking") and u["en"].lower().startswith("to ") \
-        or u.get("pos") in ("verb", "phrasal")
+    return u["en"].lower().startswith("to ") or u.get("pos") in ("verb", "phrasal")
 
 
 def heads(u: dict) -> set[str]:
