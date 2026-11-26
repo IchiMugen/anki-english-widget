@@ -101,6 +101,8 @@ def read_rows(path):
     Q = units.load_corpus()
     for r in rows:
         r["Data"] = units.card_data(U.get(note_guid(r)), Q.get(note_guid(r)))
+        # the old Example column is synthetic (archived): the card's fallback field gets a real quote or nothing
+        r["Example"] = Q[note_guid(r)][0]["en"] if Q.get(note_guid(r)) else ""
     return rows
 
 

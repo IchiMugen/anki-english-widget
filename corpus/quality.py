@@ -45,7 +45,7 @@ def coverage(examples: list[dict], meanings: list[dict]) -> str:
     if not examples:
         return "insufficient_authentic_data"
     per_m = {m["id"]: sum(1 for e in examples if e.get("m") == m["id"]) for m in meanings}
-    kinds = {e.get("src", ":").split(":")[0] for e in examples}
+    kinds = {(e.get("src") or ":").split(":")[0] if e.get("src") else e["id"].split("-")[1] for e in examples}
     if len(examples) >= 5 and all(n >= 1 for n in per_m.values()) and len(kinds) >= 2:
         return "full"
     return "partial"
