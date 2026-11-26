@@ -31,7 +31,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 import units  # noqa: E402
-from corpus import sources, ted  # noqa: E402
+from corpus import quality, sources, ted  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 CORPUS = ROOT / "data" / "corpus"
@@ -132,18 +132,18 @@ def main(batch: str) -> None:
             source_ru = c.get("ru", "") if c.get("ru_by") == "source" else ""
             ru = p["ru"] or source_ru
             ru_by = "model" if p["ru"] else ("source" if source_ru else "")
-            status = ["verified_source", "context_checked"]
-            if ru and ru_by == "source":
-                status.append("translation_checked")
-            if p["doubt"] or ru_by == "model" or not ru:
+            # six separate checks (corpus/quality.py): the model read the context and the meaning; it
+            # compared a source translation; its own translation is checked by nobody else
+            checks = {"source": "script", "context": "model", "meaning": "model", "grammar": "model",
+                      "translation": "model" if ru and ru_by == "source" else None, "human": False}
+            status = quality.status(checks)
+            if p["doubt"] and "needs_review" not in status:
                 status.append("needs_review")
             e = {"id": eid, "guid": u["guid"], "word": u["en"], "m": p["m"], "quote": c["quote"],
                  "t": c["form"], "before": c["before"], "after": c["after"], "ru": ru, "ru_by": ru_by,
                  "source_ru": source_ru if p["ru"] else "", "src": sid, "loc": c["loc"],
-                 "status": status, "doubt": p["doubt"] if p["doubt"] != "?" else "doubtful",
-                 "checked_by": {"source": "script", "context": "model",
-                                "translation": "model" if ru else "", "human": False},
-                 "batch": batch}
+                 "status": status, "checks": checks, "lang": "en",
+                 "doubt": p["doubt"] if p["doubt"] != "?" else "doubtful", "batch": batch}
             if not e["doubt"]:
                 e.pop("doubt")
             if not e["source_ru"]:

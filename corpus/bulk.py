@@ -336,11 +336,13 @@ def cmd_sources() -> None:
             src[s] = sources.wikinews(p)
     sources.save(src)
     teds = sorted((s for s in need if s.startswith("ted:")), key=lambda x: int(x.split(":")[1]))
-    for k, s in enumerate(teds, 1):
-        src[s] = sources.ted(int(s.split(":")[1]))
-        if k % 50 == 0:
-            sources.save(src)
-            print(f"  ted {k}/{len(teds)}", flush=True)
+    from concurrent.futures import ThreadPoolExecutor
+    with ThreadPoolExecutor(6) as pool:                 # 6 at a time, each with its own 1 s pause
+        for k, rec in enumerate(pool.map(lambda s: sources.ted(int(s.split(":")[1])), teds), 1):
+            src[rec["id"]] = rec
+            if k % 100 == 0:
+                sources.save(src)
+                print(f"  ted {k}/{len(teds)}", flush=True)
     for e in ex.values():
         e["register"] = src.get(e["src"], {}).get("register", "")
     sources.save(src)
