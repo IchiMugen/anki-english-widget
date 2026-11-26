@@ -174,8 +174,7 @@ def gutenberg_text(gid: int) -> str:
     a = re.search(r"\*\*\* ?START OF (THE|THIS) PROJECT GUTENBERG.*?\*\*\*", raw)
     b = re.search(r"\*\*\* ?END OF (THE|THIS) PROJECT GUTENBERG", raw)
     body = raw[a.end() if a else 0: b.start() if b else len(raw)]
-    return re.sub(r"_([^_
-]+)_", r"", body)        # _italics_ is Gutenberg markup, not text
+    return re.sub(r"_([^_\n]+)_", r"\1", body)        # _italics_ is Gutenberg markup, not text
 
 
 def paragraphs(text: str) -> list[str]:
