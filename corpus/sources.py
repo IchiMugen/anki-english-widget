@@ -170,8 +170,10 @@ def subtitles(imdb_ids: list[str]) -> dict[str, dict]:
         o = out.get(imdb.lstrip("0"))
         sid = f"sub:{imdb.lstrip('0')}"
         url = f"https://www.imdb.com/title/tt{imdb.zfill(7)}/"
-        if not o:
-            res[sid] = base("sub", sid, title=f"IMDb tt{imdb.zfill(7)} (title not resolved)", url=url)
+        if not o or re.fullmatch(r"Q\d+", o["title"]):      # not in Wikidata / no English label
+            s = imdb_suggest(imdb)
+            res[sid] = base("sub", sid, url=url, **s) if s else \
+                base("sub", sid, title=f"IMDb tt{imdb.zfill(7)} (title not resolved)", url=url)
             continue
         series = any("episode" in t or "series" in t for t in o["types"])
         title = f'{o["series"]}: {o["title"]}' if o["series"] else o["title"]
@@ -184,6 +186,26 @@ def subtitles(imdb_ids: list[str]) -> dict[str, dict]:
                         date=min(o["years"]) if o["years"] else None, country=", ".join(country) or None,
                         variety=variety or None)
     return res
+
+
+def imdb_suggest(imdb: str) -> dict | None:
+    """Fallback: IMDb's public search-box JSON (title, year, film / episode)."""
+    tt = f"tt{imdb.zfill(7)}"
+    try:
+        req = urllib.request.Request(f"https://v3.sg.media-imdb.com/suggestion/x/{tt}.json",
+                                     headers={"User-Agent": "Mozilla/5.0"})
+        with urllib.request.urlopen(req, timeout=30) as r:
+            d = [x for x in json.loads(r.read()).get("d", []) if x.get("id") == tt]
+    except Exception:
+        return None
+    finally:
+        time.sleep(0.5)
+    if not d:
+        return None
+    x = d[0]
+    series = "episode" in (x.get("qid", "") + x.get("q", "")).lower() or "series" in x.get("q", "").lower()
+    return {"title": x.get("l"), "date": str(x["y"]) if x.get("y") else None,
+            "type": "series" if series else "film"}
 
 
 def book(gid: int) -> dict:
