@@ -166,7 +166,12 @@ def main(batch: str) -> None:
             src[e["src"]] = sources.book(int(e["src"].split(":")[1]))
     for sid in wn_pages:
         if sid not in src:
-            page = json.loads((ROOT / "corpus_raw" / "wikinews" / f"{wn_pages[sid]}.json").read_text(encoding="utf-8"))
+            cached = ROOT / "corpus_raw" / "wikinews" / f"{wn_pages[sid]}.json"
+            if cached.exists():
+                page = json.loads(cached.read_text(encoding="utf-8"))
+            else:                                       # the Wikinews dump (corpus/wikinews_dump.py)
+                from corpus import bulk
+                page = bulk.wikinews_page(wn_pages[sid])
             src[sid] = sources.wikinews(page)
     for e in ex.values():                                # register / variety travel with the example
         s = src.get(e["src"], {})
