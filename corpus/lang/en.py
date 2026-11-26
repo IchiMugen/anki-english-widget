@@ -138,12 +138,21 @@ def pattern(u: dict) -> re.Pattern | None:
     head = "(?:" + "|".join(re.escape(h) for h in sorted(heads(u), key=len, reverse=True)) + ")"
     if len(words) == 1:
         return re.compile(r"(?<![\w'-])" + head + r"(?![\w-])", re.I)
-    rest = r"\s+".join(re.escape(w) for w in words[1:])
+    # "a/the deadline": any determiner; the rest of the expression word by word
+    rest = r"\s+".join("(?:" + DET + ")" if w in ("a", "an", "the") else re.escape(w) for w in words[1:])
     if u.get("pos") == "noun":
         rest += "s?"
+    obj_slot = bool(re.search(r"\b(sb|sth|smb|someone|somebody|something)\b", u["en"].lower()))
     gap = (r"(?:\s+(?:" + OBJ + r"|(?:" + DET + r")\s+[\w'-]+))?\s+"
-           if u.get("pos") in ("phrasal", "phrase", "idiom") and is_verbal(u) else r"\s+")
+           if is_verbal(u) and (u.get("pos") in ("phrasal", "phrase", "idiom") or obj_slot) else r"\s+")
+    if first_is_be(u):                                     # I'm / you're / he's fed up with
+        head = r"(?:" + head + r"|(?<=[a-z])['’](?:m|re|s))"
+        return re.compile(head + gap + rest + r"(?![\w-])", re.I)
     return re.compile(r"(?<![\w'-])" + head + gap + rest + r"(?![\w-])", re.I)
+
+
+def first_is_be(u: dict) -> bool:
+    return _clean(u["en"]).split()[:1] == ["be"]
 
 
 OBJ = r"it|them|him|her|me|us|you|this|that|these|those|everything|something|anything|nothing|things|one"
