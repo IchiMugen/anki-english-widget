@@ -55,6 +55,9 @@ def noun_forms(n: str) -> list[str]:
 def pattern(u: dict) -> re.Pattern:
     """A regex for every form; a phrasal verb / phrase may have up to 3 words between verb and rest."""
     en = re.sub(r"^to ", "", u["en"].strip().lower())
+    if "-" in en and " " not in en:                            # trade-off / tradeoff / trade off (+s)
+        p = re.escape(en).replace(r"\-", "[-‐‑ ]?") + "s?"
+        return re.compile(r"(?<![\w'-])" + p + r"(?![\w-])", re.I)
     words = en.split()
     pos = u.get("pos", "")
     first = words[0]
