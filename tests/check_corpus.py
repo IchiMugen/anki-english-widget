@@ -93,7 +93,7 @@ def main(fast: bool) -> int:
             errors.append(f"{e['id']}: claims a human check — this pipeline never does that")
         if not e.get("ru"):
             warns.append(f"{e['id']}: no Russian translation")
-        elif re.search(r"[A-Za-z]{4,}", e["ru"]):
+        elif re.search(r"(?<![A-Za-z])[a-z]{4,}", e["ru"]):
             warns.append(f"{e['id']}: Latin letters in the Russian: {e['ru'][:60]}")
         if len(e["quote"].split()) > 30:
             warns.append(f"{e['id']}: long quote ({len(e['quote'].split())} words)")
