@@ -1,0 +1,429 @@
+# Batch 01 — words already in study (part 1). Format: tools/units_import.py
+
+@ reluctant | pos=adj | def=not willing to do something | pron=/rɪˈlʌktənt/
+m1 | неохотный; нежелающий | unwilling and hesitant | be reluctant to do sth
+x m1 | She was reluctant to admit her mistake. | Ей не хотелось признавать свою ошибку. | reluctant | personal | be reluctant to
+x m1 | Many people are reluctant to change their habits. | Многие неохотно меняют свои привычки. | reluctant | general | present simple
+x m1 | He gave a reluctant nod and signed the paper. | Он неохотно кивнул и подписал бумагу. | reluctant | work | adjective + noun
+x m1 | I'm a bit reluctant to lend him my car. | Мне не очень хочется одалживать ему машину. | reluctant | personal | I'm reluctant to
+x m1 | The manager seemed reluctant to answer our questions. | Менеджер, казалось, не хотел отвечать на наши вопросы. | reluctant | work | seem + adj
+x m1 | Why are you so reluctant to talk about it? | Почему ты так не хочешь об этом говорить? | reluctant | conversation | question
+c unwilling | не желающий | unwilling — твёрдо не хочет; reluctant — колеблется, но может согласиться
+co reluctant to admit; a reluctant decision; reluctantly agree
+mi reluctant for doing → reluctant to do
+
+@ to come up with | pos=phrasal | def=to think of an idea, plan or answer
+m1 | придумать; придумывать | to think of an idea or a solution | come up with an idea / a plan
+x m1 | We need to come up with a better plan. | Нам нужно придумать план получше. | come up with | work | need to
+x m1 | She came up with a brilliant idea for the logo. | Она придумала отличную идею для логотипа. | came up with | work | past simple
+x m1 | Who came up with this name? | Кто придумал это название? | came up with | conversation | question
+x m1 | I can't come up with an answer right now. | Я не могу сейчас придумать ответ. | come up with | conversation | can't
+x m1 | They've come up with a new way to save energy. | Они придумали новый способ экономить энергию. | come up with | news | present perfect
+x m1 | Try coming up with three options before you decide. | Прежде чем решать, попробуй придумать три варианта. | coming up with | advice | try + -ing
+c come across | наткнуться | come across — найти случайно; come up with — придумать самому
+c think of | придумать; вспомнить | think of — короче и нейтральнее; come up with — подчёркивает результат усилий
+co come up with an idea; come up with a solution; come up with an excuse
+
+@ to take for granted | pos=phrase | def=to not appreciate something because you always have it
+m1 | принимать как должное | to expect something to always be there and not value it | take sth / sb for granted
+x m1 | Don't take it for granted — not everyone has a job like yours. | Не принимай это как должное — не у всех есть такая работа. | take it for granted | work | imperative
+x m1 | Good health is easily taken for granted. | Хорошее здоровье легко принять как должное. | taken for granted | general | passive
+x m1 | I took it for granted that you would come. | Я был уверен, что ты придёшь, — само собой разумеется. | took it for granted | conversation | past simple + that
+x m1 | She felt taken for granted by her team. | Она чувствовала, что команда её не ценит. | taken for granted | work | feel + past participle
+x m1 | You shouldn't take it for granted that the client will agree. | Не стоит считать само собой разумеющимся, что клиент согласится. | take it for granted | work | should
+x m1 | Parents' help is often taken for granted. | Помощь родителей часто принимают как должное. | taken for granted | family | passive
+co take sb for granted; take it for granted that...
+
+@ eventually | pos=adv | def=in the end, after a long time or a lot of problems
+m1 | в конце концов; в итоге | finally, after some time | eventually + past
+x m1 | Eventually, he found a job he loved. | В конце концов он нашёл работу, которая ему нравилась. | Eventually | work | past simple
+x m1 | The bus eventually arrived, an hour late. | Автобус в итоге пришёл, опоздав на час. | eventually | travel | adverb in the middle
+x m1 | You'll eventually get used to the noise. | В конце концов ты привыкнешь к шуму. | eventually | advice | future
+x m1 | We argued for hours but eventually agreed. | Мы спорили часами, но в итоге согласились. | eventually | conversation | but eventually
+x m1 | Eventually, all the bugs were fixed. | В итоге все ошибки были исправлены. | Eventually | work | passive
+x m1 | Will the price eventually go down? | Цена в итоге снизится? | eventually | money | question
+c finally | наконец | finally — «наконец-то» (после ожидания); eventually — «в итоге, со временем»
+mi eventually ≠ «эвентуально, возможно» — это «в конце концов»
+
+@ to get rid of | pos=phrase | def=to remove or throw away something you don't want
+m1 | избавиться от; избавиться | to remove something unwanted | get rid of sth / sb
+x m1 | I need to get rid of these old clothes. | Мне нужно избавиться от этой старой одежды. | get rid of | home | need to
+x m1 | We finally got rid of the old sofa. | Мы наконец избавились от старого дивана. | got rid of | home | past simple
+x m1 | How do I get rid of this error message? | Как мне избавиться от этого сообщения об ошибке? | get rid of | work | question
+x m1 | It's hard to get rid of bad habits. | От плохих привычек трудно избавиться. | get rid of | general | it's hard to
+x m1 | They're getting rid of paper documents at work. | На работе избавляются от бумажных документов. | getting rid of | work | present continuous
+x m1 | Have you got rid of that cough yet? | Ты уже избавился от этого кашля? | got rid of | health | present perfect
+c throw away | выбросить | throw away — о вещах; get rid of — о чём угодно: вещах, людях, проблемах
+mi get rid from → get rid of
+
+@ thorough | pos=adj | def=careful and complete, paying attention to every detail | pron=/ˈθʌrə/
+m1 | тщательный; основательный | done completely and carefully | a thorough check / investigation
+x m1 | The police carried out a thorough investigation. | Полиция провела тщательное расследование. | thorough | news | adjective + noun
+x m1 | She's very thorough in her work. | Она очень основательно подходит к работе. | thorough | work | be thorough in
+x m1 | We need a thorough check before the release. | Перед релизом нужна тщательная проверка. | thorough | work | need + noun
+x m1 | The doctor gave me a thorough examination. | Врач тщательно меня осмотрел. | thorough | health | give sb a + noun
+x m1 | His report was thorough but too long. | Его отчёт был подробным, но слишком длинным. | thorough | work | but
+x m1 | Clean the kitchen thoroughly before they arrive. | Тщательно убери кухню до их прихода. | thoroughly | home | adverb
+mi thorough /ˈθʌrə/ ≠ through /θruː/ (через)
+c careful | осторожный; аккуратный | careful — внимательный, чтобы не ошибиться; thorough — полный, ничего не пропускает
+
+@ to figure out | pos=phrasal | def=to understand or solve something after thinking
+m1 | разобраться; понять; выяснить | to understand or find the answer | figure out how / why / what
+x m1 | I can't figure out how this app works. | Не могу разобраться, как работает это приложение. | figure out | tech | can't + how
+x m1 | We finally figured out what was wrong. | Мы наконец поняли, что было не так. | figured out | work | past simple
+x m1 | She's trying to figure out the best route. | Она пытается выяснить лучший маршрут. | figure out | travel | try to
+x m1 | Have you figured out the answer yet? | Ты уже понял ответ? | figured out | conversation | present perfect
+x m1 | It took me an hour to figure out the problem. | Мне понадобился час, чтобы разобраться в проблеме. | figure out | work | it took me
+x m1 | Don't worry, we'll figure out a solution. | Не переживай, мы найдём решение. | figure out | conversation | will
+c find out | узнать | find out — узнать факт (спросив, прочитав); figure out — понять самому, подумав
+co figure out how to; figure out a way; figure it out
+
+@ affordable | pos=adj | def=cheap enough for people to be able to buy
+m1 | доступный по цене; недорогой | not too expensive | affordable housing / prices
+x m1 | They are looking for an affordable apartment. | Они ищут недорогую квартиру. | affordable | home | look for
+x m1 | The new phone is surprisingly affordable. | Новый телефон на удивление недорогой. | affordable | shopping | adverb + adj
+x m1 | Housing in the city is no longer affordable. | Жильё в городе больше не по карману. | affordable | news | no longer
+x m1 | We offer affordable plans for small teams. | Мы предлагаем доступные тарифы для небольших команд. | affordable | work | adjective + noun
+x m1 | Is there an affordable hotel near the station? | Есть ли недорогой отель рядом с вокзалом? | affordable | travel | question
+c cheap | дешёвый | cheap — иногда «дешёвый, низкого качества»; affordable — «по карману», без негатива
+co affordable price; affordable housing
+
+@ to make sense | pos=phrase | def=to be clear and easy to understand; to be a sensible thing to do
+m1 | иметь смысл; быть понятным | to be logical or easy to understand | sth makes sense
+x m1 | Your explanation doesn't make sense to me. | Мне непонятно твоё объяснение. | make sense | conversation | doesn't + to me
+x m1 | Now it all makes sense! | Теперь всё понятно! | makes sense | conversation | present simple
+x m1 | It makes sense to book the tickets early. | Есть смысл забронировать билеты заранее. | makes sense | travel | it makes sense to
+x m1 | Does this sentence make sense? | Это предложение имеет смысл? | make sense | study | question
+x m1 | His decision made sense at the time. | Тогда его решение казалось разумным. | made sense | work | past simple
+x m1 | That makes sense, thanks for explaining. | Понятно, спасибо, что объяснил. | makes sense | conversation | reply
+mi do sense → make sense; It has sense → It makes sense
+
+@ nevertheless | pos=linking | def=in spite of what has just been said
+m1 | тем не менее; однако | despite this | ...; nevertheless, ...
+x m1 | The task was difficult; nevertheless, we finished it on time. | Задача была трудной, тем не менее мы закончили вовремя. | nevertheless | work | ; nevertheless,
+x m1 | It was raining. Nevertheless, we went for a walk. | Шёл дождь. Тем не менее мы пошли гулять. | Nevertheless | weather | new sentence
+x m1 | The plan is risky but nevertheless worth trying. | План рискованный, но всё же стоит попробовать. | nevertheless | work | but nevertheless
+x m1 | He was tired; nevertheless, he kept working. | Он устал, но всё равно продолжал работать. | nevertheless | work | ; nevertheless,
+x m1 | I don't agree with you. Nevertheless, I respect your opinion. | Я с тобой не согласен. Тем не менее уважаю твоё мнение. | Nevertheless | conversation | new sentence
+c however | однако | however — нейтральное «однако»; nevertheless — сильнее: «несмотря на это»
+
+@ to be | pos=verb | def=to exist; used to describe someone or something
+m1 | быть; являться | to exist or to have a quality or role | be + noun / adj
+x m1 | I want to be a doctor. | Я хочу быть врачом. | be | personal | want to be
+x m1 | She is my best friend. | Она — моя лучшая подруга. | is | personal | present simple
+x m1 | We were at home all day. | Мы весь день были дома. | were | home | past simple
+x m1 | Don't be late tomorrow. | Не опаздывай завтра. | be | conversation | imperative
+x m1 | It has been a long week. | Это была длинная неделя. | been | work | present perfect
+x m1 | They will be here in ten minutes. | Они будут здесь через десять минут. | be | conversation | future
+mi I am agree → I agree; I am work → I work / I'm working
+
+@ to have | pos=verb | def=to own or possess; to eat or drink; to experience
+m1 | иметь; есть | to own or possess something | have sth
+m2 | есть; пить; принимать (о еде) | to eat or drink something | have breakfast / a coffee
+x m1 | I have two brothers. | У меня два брата. | have | family | present simple
+x m1 | Do you have a minute? | У тебя есть минутка? | have | conversation | question
+x m1 | She has a lot of experience in design. | У неё большой опыт в дизайне. | has | work | third person
+x m1 | We had no time to finish it. | У нас не было времени это закончить. | had | work | past simple
+x m2 | Let's have lunch together. | Давай пообедаем вместе. | have | food | let's
+x m2 | I usually have coffee in the morning. | Утром я обычно пью кофе. | have | food | usually
+x m2 | We're having dinner, can I call you back? | Мы ужинаем, могу я перезвонить? | having | food | present continuous
+c have got | иметь (брит., разг.) | I've got a car = I have a car
+
+@ to do | pos=verb | def=to perform an action or a task
+m1 | делать; заниматься | to perform an activity | do homework / sports / your best
+x m1 | What do you do on weekends? | Чем ты занимаешься по выходным? | do | personal | question
+x m1 | I'll do it tomorrow. | Я сделаю это завтра. | do | work | future
+x m1 | She did a great job. | Она отлично поработала. | did | work | past simple
+x m1 | Have you done your homework? | Ты сделал домашнее задание? | done | study | present perfect
+x m1 | He's doing his best. | Он делает всё, что может. | doing | general | present continuous
+x m1 | What are you doing tonight? | Что ты делаешь сегодня вечером? | doing | conversation | plans
+c make | делать; создавать | make — создавать что-то новое (make a cake); do — выполнять действие, работу (do the dishes)
+
+@ to make | pos=verb | def=to create or produce something; to cause
+m1 | делать; создавать; готовить | to create or produce something | make a cake / a decision
+m2 | заставлять | to force or cause someone to do something | make sb do sth
+x m1 | I make breakfast every morning. | Я готовлю завтрак каждое утро. | make | home | present simple
+x m1 | She made a cake for my birthday. | Она испекла торт на мой день рождения. | made | food | past simple
+x m1 | We need to make a decision today. | Нам нужно принять решение сегодня. | make | work | make a decision
+x m1 | Who made this mess? | Кто устроил этот беспорядок? | made | home | question
+x m2 | Don't make me laugh! | Не смеши меня! | make | conversation | make sb do
+x m2 | The film made her cry. | Фильм довёл её до слёз. | made | film | make sb do
+x m1 | They're making a new game. | Они делают новую игру. | making | work | present continuous
+c do | делать | do — работа, дела (do the dishes); make — результат, продукт (make dinner)
+mi make sb to do → make sb do
+
+@ to go | pos=verb | def=to move or travel somewhere
+m1 | идти; ехать | to move to another place | go to / go home
+x m1 | Let's go home. | Пошли домой. | go | conversation | let's
+x m1 | She goes to the gym three times a week. | Она ходит в спортзал три раза в неделю. | goes | personal | present simple
+x m1 | We went to Italy last summer. | Прошлым летом мы ездили в Италию. | went | travel | past simple
+x m1 | Where are you going? | Куда ты идёшь? | going | conversation | present continuous
+x m1 | Have you ever gone abroad alone? | Ты когда-нибудь ездил за границу один? | gone | travel | present perfect
+x m1 | I'm going to bed. | Я иду спать. | going | home | go to bed
+mi go to home → go home
+
+@ to come | pos=verb | def=to move towards the speaker or a place
+m1 | приходить; приезжать | to move towards here | come to / come here
+x m1 | Can you come to my party? | Ты можешь прийти на мою вечеринку? | come | conversation | can you
+x m1 | Come here, I'll show you. | Иди сюда, я покажу. | Come | conversation | imperative
+x m1 | She came home late last night. | Вчера она пришла домой поздно. | came | home | past simple
+x m1 | They're coming tomorrow. | Они приезжают завтра. | coming | travel | present continuous for plans
+x m1 | My parents have come to visit us. | Мои родители приехали к нам в гости. | come | family | present perfect
+x m1 | Winter comes early here. | Зима здесь наступает рано. | comes | weather | present simple
+c go | идти, ехать | come — сюда, к говорящему; go — туда, от говорящего
+
+@ to get | pos=verb | def=to receive or obtain; to arrive; to become
+m1 | получать; доставать | to receive or obtain | get sth
+m2 | добираться | to arrive somewhere | get to / get home
+m3 | становиться | to become | get + adj
+x m1 | I get a lot of emails. | Я получаю много писем. | get | work | present simple
+x m1 | Did you get my message? | Ты получил моё сообщение? | get | conversation | question
+x m2 | How do I get to the station? | Как мне добраться до вокзала? | get | travel | get to
+x m2 | We got home at midnight. | Мы добрались домой в полночь. | got | home | past simple
+x m3 | It's getting dark. | Темнеет. | getting | weather | present continuous
+x m3 | Don't get angry, please. | Пожалуйста, не злись. | get | conversation | get + adj
+x m1 | She's got a new job. | У неё новая работа. | got | work | have got
+mi get to home → get home
+
+@ to take | pos=verb | def=to carry or move something; to need time; to use transport
+m1 | брать; взять | to pick up or carry something | take sth
+m2 | занимать (о времени) | to need an amount of time | it takes + time
+m3 | ехать на (транспорте) | to use a means of transport | take a bus / a taxi
+x m1 | Take an umbrella, it's raining. | Возьми зонт, идёт дождь. | Take | weather | imperative
+x m1 | Who took my charger? | Кто взял мою зарядку? | took | home | past simple
+x m2 | It takes an hour to get there. | Дорога туда занимает час. | takes | travel | it takes
+x m2 | How long will it take? | Сколько времени это займёт? | take | work | question
+x m3 | Let's take a taxi. | Давай возьмём такси. | take | travel | let's
+x m3 | I take the bus to work every day. | Каждый день я езжу на работу на автобусе. | take | travel | present simple
+x m1 | Have you taken your medicine? | Ты принял лекарство? | taken | health | present perfect
+c bring | приносить | bring — сюда, с собой к говорящему; take — отсюда, туда
+
+@ to give | pos=verb | def=to hand something to someone
+m1 | давать; дарить | to hand something to someone | give sb sth
+x m1 | Can you give me your phone number? | Дай мне, пожалуйста, свой номер телефона. | give | conversation | can you
+x m1 | She gave me a book for my birthday. | Она подарила мне книгу на день рождения. | gave | family | past simple
+x m1 | Give it back! | Отдай! | Give | conversation | give back
+x m1 | They've given us a discount. | Они дали нам скидку. | given | shopping | present perfect
+x m1 | I'm giving a presentation tomorrow. | Завтра я делаю презентацию. | giving | work | give a presentation
+x m1 | He never gives advice unless you ask. | Он никогда не даёт советов, пока не попросишь. | gives | general | present simple
+mi give me it → give it to me
+
+@ to give up | pos=phrasal | def=to stop trying; to stop doing something
+m1 | сдаваться; перестать пытаться | to stop trying | give up
+m2 | бросить (привычку) | to stop doing a habit | give up smoking / sugar
+x m1 | Don't give up, you're almost there. | Не сдавайся, ты почти у цели. | give up | advice | imperative
+x m1 | He never gives up, even when it's hard. | Он никогда не сдаётся, даже когда трудно. | gives up | personal | present simple
+x m1 | I gave up trying to fix it myself. | Я перестал пытаться починить это сам. | gave up | home | give up + -ing
+x m2 | She gave up smoking two years ago. | Она бросила курить два года назад. | gave up | health | past simple
+x m2 | I'm thinking of giving up coffee. | Я подумываю бросить кофе. | giving up | health | think of + -ing
+x m1 | We've given up hope of finding it. | Мы потеряли надежду это найти. | given up | general | present perfect
+c give in | уступить | give in — уступить, сдаться под давлением; give up — бросить, перестать пытаться
+mi give up to smoke → give up smoking
+
+@ to put off | pos=phrasal | def=to delay doing something until later
+m1 | откладывать; отложить | to delay something | put off sth / put off doing sth
+x m1 | Don't put off the meeting again. | Не откладывай встречу снова. | put off | work | imperative
+x m1 | I keep putting off my dentist appointment. | Я всё откладываю визит к стоматологу. | putting off | health | keep + -ing
+x m1 | They've put off the launch until May. | Они отложили запуск до мая. | put off | work | present perfect
+x m1 | Stop putting off the hard tasks. | Перестань откладывать трудные задачи. | putting off | advice | stop + -ing
+x m1 | We had to put off our trip because of the weather. | Нам пришлось отложить поездку из-за погоды. | put off | travel | had to
+c call off | отменить | call off — отменить совсем; put off — перенести на потом
+c postpone | откладывать | postpone — официальное «перенести», put off — разговорное
+mi put off to do → put off doing
+
+@ to call off | pos=phrasal | def=to cancel an event
+m1 | отменять; отменить | to cancel something planned | call off a match / a meeting
+x m1 | They called off the match because of rain. | Матч отменили из-за дождя. | called off | sport | past simple
+x m1 | The strike has been called off. | Забастовку отменили. | called off | news | passive
+x m1 | Let's call off the meeting if nobody is ready. | Давай отменим встречу, если никто не готов. | call off | work | let's
+x m1 | Why did they call off the wedding? | Почему они отменили свадьбу? | call off | family | question
+x m1 | We might have to call off the trip. | Возможно, нам придётся отменить поездку. | call off | travel | might have to
+c put off | отложить | put off — перенести; call off — отменить совсем
+c cancel | отменить | cancel — нейтральный глагол; call off — разговорный фразовый
+
+@ to turn down | pos=phrasal | def=to refuse an offer; to make a sound quieter
+m1 | отклонять; отказываться | to refuse an offer or request | turn down an offer
+m2 | убавлять (звук) | to reduce the volume or heat | turn down the music
+x m1 | She turned down the job offer. | Она отказалась от предложения о работе. | turned down | work | past simple
+x m1 | Why did you turn down their invitation? | Почему ты отклонил их приглашение? | turn down | conversation | question
+x m1 | My application was turned down. | Мою заявку отклонили. | turned down | work | passive
+x m2 | Can you turn down the music, please? | Убавь, пожалуйста, музыку. | turn down | home | can you
+x m2 | Turn down the heat before the sauce burns. | Убавь огонь, пока соус не подгорел. | Turn down | food | imperative
+x m1 | It's hard to turn down a free trip. | От бесплатной поездки трудно отказаться. | turn down | travel | it's hard to
+c refuse | отказываться | refuse — прямо «отказать»; turn down — мягче, о предложениях и приглашениях
+c turn off | выключить | turn off — выключить совсем; turn down — сделать тише
+
+@ to look forward to | pos=phrasal | def=to feel happy about something that is going to happen
+m1 | ждать с нетерпением; с нетерпением ждать | to be excited about a future event | look forward to sth / doing sth
+x m1 | I'm looking forward to the weekend. | Я с нетерпением жду выходных. | looking forward to | personal | present continuous
+x m1 | We look forward to hearing from you. | Ждём вашего ответа. | look forward to | work | formal email
+x m1 | She's really looking forward to her holiday. | Она очень ждёт отпуска. | looking forward to | travel | present continuous
+x m1 | I always look forward to Friday evenings. | Я всегда жду вечера пятницы. | look forward to | personal | present simple
+x m1 | Are you looking forward to the trip? | Ты ждёшь поездку? | looking forward to | travel | question
+x m1 | The kids looked forward to the party all week. | Дети ждали праздника всю неделю. | looked forward to | family | past simple
+mi look forward to see you → look forward to seeing you
+
+@ to look after | pos=phrasal | def=to take care of someone or something
+m1 | заботиться; присматривать | to take care of | look after sb / sth
+x m1 | Can you look after my cat? | Можешь присмотреть за моей кошкой? | look after | home | can you
+x m1 | She looks after her younger brother after school. | После школы она присматривает за младшим братом. | looks after | family | present simple
+x m1 | Look after yourself! | Береги себя! | Look after | conversation | imperative
+x m1 | Who's looking after the project while you're away? | Кто ведёт проект, пока тебя нет? | looking after | work | present continuous
+x m1 | The hotel staff looked after us very well. | Персонал отеля очень хорошо о нас заботился. | looked after | travel | past simple
+x m1 | You need to look after your health. | Тебе нужно следить за здоровьем. | look after | health | need to
+c look for | искать | look for — искать; look after — заботиться
+c take care of | заботиться | take care of — то же самое, чуть нейтральнее
+
+@ to find out | pos=phrasal | def=to get information about something
+m1 | узнавать; выяснять; узнать | to learn a fact | find out what / about sth
+x m1 | I need to find out the price. | Мне нужно узнать цену. | find out | shopping | need to
+x m1 | How did you find out about the job? | Как ты узнал о вакансии? | find out | work | question
+x m1 | She found out the truth last week. | На прошлой неделе она узнала правду. | found out | personal | past simple
+x m1 | Let me find out who's responsible. | Дай я выясню, кто отвечает. | find out | work | let me
+x m1 | We're trying to find out what went wrong. | Мы пытаемся выяснить, что пошло не так. | find out | work | try to
+x m1 | Have you found out anything new? | Ты узнал что-нибудь новое? | found out | conversation | present perfect
+c figure out | разобраться | figure out — понять самому; find out — узнать (у кого-то, где-то)
+
+@ to run out of | pos=phrasal | def=to have no more of something left
+m1 | закончиться; заканчиваться | to use all of something | run out of sth
+x m1 | We've run out of milk. | У нас закончилось молоко. | run out of | home | present perfect
+x m1 | I'm running out of time. | У меня заканчивается время. | running out of | work | present continuous
+x m1 | The car ran out of petrol on the highway. | На трассе у машины кончился бензин. | ran out of | travel | past simple
+x m1 | Don't run out of ideas before the deadline. | Только бы идеи не закончились до дедлайна. | run out of | work | imperative
+x m1 | My phone always runs out of battery at night. | У моего телефона вечно садится батарея к ночи. | runs out of | tech | present simple
+x m1 | We might run out of money if we're not careful. | Если не будем осторожны, у нас могут кончиться деньги. | run out of | money | might
+mi The milk ran out of us → We ran out of milk (или The milk ran out)
+
+@ to get along with | pos=phrasal | def=to have a friendly relationship with someone
+m1 | ладить с; ладить | to be friendly with someone | get along with sb
+x m1 | I get along with my colleagues. | Я лажу с коллегами. | get along with | work | present simple
+x m1 | Do you get along with your neighbours? | Ты ладишь с соседями? | get along with | home | question
+x m1 | She didn't get along with her boss. | Она не ладила с начальником. | get along with | work | past simple
+x m1 | They're getting along with each other much better now. | Теперь они гораздо лучше ладят друг с другом. | getting along with | personal | present continuous
+x m1 | It's easy to get along with him. | С ним легко поладить. | get along with | personal | it's easy to
+x m1 | The new kids got along with everyone. | Новые ребята поладили со всеми. | got along with | family | past simple
+c get on with | ладить (брит.) | get on with — британский вариант того же
+mi get along to sb → get along with sb
+
+@ to get over | pos=phrasal | def=to recover from an illness or a bad experience
+m1 | оправиться; пережить; прийти в себя | to recover from something | get over an illness / a breakup
+x m1 | It took her months to get over the illness. | Ей понадобились месяцы, чтобы оправиться от болезни. | get over | health | it took
+x m1 | He still hasn't got over the breakup. | Он всё ещё не пережил расставание. | got over | personal | present perfect
+x m1 | You'll get over it, don't worry. | Ты это переживёшь, не волнуйся. | get over | conversation | future
+x m1 | I can't get over how beautiful this place is! | Не могу прийти в себя — как здесь красиво! | get over | travel | can't get over
+x m1 | She got over her fear of flying. | Она преодолела страх полётов. | got over | travel | past simple
+x m1 | We're slowly getting over the shock. | Мы постепенно приходим в себя после шока. | getting over | general | present continuous
+c overcome | преодолеть | overcome — книжнее, о трудностях; get over — разговорное «пережить, отойти»
+
+@ to improve | pos=verb | def=to make or become better
+m1 | улучшать; улучшаться; совершенствовать | to make or get better | improve sth / sth improves
+x m1 | I want to improve my English. | Я хочу улучшить свой английский. | improve | study | want to
+x m1 | Your writing has improved a lot. | Твоё письмо сильно улучшилось. | improved | study | present perfect
+x m1 | The weather should improve tomorrow. | Завтра погода должна наладиться. | improve | weather | should
+x m1 | We're improving the app every week. | Мы улучшаем приложение каждую неделю. | improving | work | present continuous
+x m1 | How can I improve my sleep? | Как мне улучшить сон? | improve | health | question
+x m1 | Sales improved after the redesign. | После редизайна продажи выросли. | improved | work | past simple
+c increase | увеличивать | increase — больше по количеству; improve — лучше по качеству
+
+@ to persuade | pos=verb | def=to make someone agree to do something by giving reasons
+m1 | убеждать; уговаривать; уговорить | to make someone do or believe something | persuade sb to do sth
+x m1 | I persuaded him to stay. | Я уговорил его остаться. | persuaded | personal | persuade sb to
+x m1 | Can you persuade her to come with us? | Сможешь уговорить её пойти с нами? | persuade | conversation | question
+x m1 | It's hard to persuade clients to pay more. | Клиентов трудно убедить платить больше. | persuade | work | it's hard to
+x m1 | She's trying to persuade the team to change the plan. | Она пытается убедить команду изменить план. | persuade | work | try to
+x m1 | Nothing will persuade me to fly again. | Ничто не заставит меня снова полететь. | persuade | travel | future
+x m1 | We were finally persuaded by his arguments. | В итоге его доводы нас убедили. | persuaded | work | passive
+c convince | убедить (в том, что правда) | convince — убедить, что что-то верно; persuade — уговорить что-то сделать
+
+@ to come across | pos=phrasal | def=to find or meet by chance; to seem a certain way
+m1 | наткнуться; случайно найти | to find or meet by chance | come across sth / sb
+m2 | производить впечатление | to seem to be a certain kind of person | come across as + adj / noun
+x m1 | I often come across this word in books. | Я часто встречаю это слово в книгах. | come across | study | present simple
+x m1 | I came across an old photo while cleaning the attic. | Разбирая чердак, я наткнулся на старое фото. | came across | home | past simple
+x m1 | Have you ever come across a problem like this? | Ты когда-нибудь сталкивался с такой проблемой? | come across | work | present perfect
+x m1 | She came across some useful information online. | Она нашла в интернете полезную информацию. | came across | tech | past simple
+x m2 | He comes across as very confident. | Он производит впечатление очень уверенного человека. | comes across | personal | come across as
+x m2 | I didn't want to come across as rude. | Я не хотел показаться грубым. | come across | conversation | want to
+x m1 | We came across a nice café near the station. | Мы случайно нашли симпатичное кафе у вокзала. | came across | travel | past simple
+c run into | случайно встретить | run into — чаще о людях; come across — о вещах, информации
+c find | найти | find — найти (часто специально); come across — наткнуться случайно
+
+@ to come down with | pos=phrasal | def=to start to have an illness
+m1 | заболеть; слечь с | to become ill with something | come down with a cold / flu
+x m1 | I think I'm coming down with a cold. | Кажется, я заболеваю простудой. | coming down with | health | present continuous
+x m1 | She came down with flu right before the trip. | Она слегла с гриппом прямо перед поездкой. | came down with | health | past simple
+x m1 | Half the team has come down with something. | Половина команды чем-то заболела. | come down with | work | present perfect
+x m1 | Don't come down with anything before your exam! | Только не заболей перед экзаменом! | come down with | study | imperative
+x m1 | My son often comes down with colds in winter. | Сын зимой часто простужается. | comes down with | family | present simple
+x m1 | I hope you're not coming down with the flu. | Надеюсь, ты не заболеваешь гриппом. | coming down with | conversation | present continuous
+c get sick | заболеть | get sick — общее; come down with — заболеть чем-то конкретным, обычно не серьёзным
+
+@ to bring about | pos=phrasal | def=to cause something to happen
+m1 | вызывать; приводить к | to make something happen | bring about change
+x m1 | Technology can bring about real change. | Технологии могут привести к настоящим переменам. | bring about | general | can
+x m1 | The new law brought about many problems. | Новый закон вызвал много проблем. | brought about | news | past simple
+x m1 | What brought about this decision? | Что привело к этому решению? | brought about | work | question
+x m1 | Small habits can bring about big results. | Маленькие привычки могут дать большие результаты. | bring about | advice | can
+x m1 | The crisis was brought about by bad planning. | Кризис был вызван плохим планированием. | brought about | news | passive
+x m1 | We hope the meeting will bring about some progress. | Надеемся, встреча принесёт хоть какой-то прогресс. | bring about | work | future
+c cause | вызывать | cause — чаще о плохом; bring about — о любых переменах, книжнее
+
+@ to cut down on | pos=phrasal | def=to eat, use or do less of something
+m1 | сокращать; уменьшать потребление | to reduce the amount of | cut down on sugar / costs
+x m1 | I'm trying to cut down on sugar. | Я стараюсь есть меньше сахара. | cut down on | health | try to
+x m1 | We need to cut down on costs this year. | В этом году нужно сократить расходы. | cut down on | work | need to
+x m1 | She cut down on coffee and feels better. | Она стала пить меньше кофе и чувствует себя лучше. | cut down on | health | past simple
+x m1 | Cut down on screen time before bed. | Меньше сиди в экранах перед сном. | Cut down on | advice | imperative
+x m1 | The company is cutting down on business trips. | Компания сокращает командировки. | cutting down on | work | present continuous
+x m1 | Have you cut down on smoking? | Ты стал меньше курить? | cut down on | health | present perfect
+c give up | бросить | give up — бросить совсем; cut down on — уменьшить
+
+@ to back up | pos=phrasal | def=to support someone; to make a copy of computer files
+m1 | поддерживать; подтверждать | to support someone or what they say | back sb up
+m2 | делать резервную копию | to make a copy of files | back up files
+x m2 | Always back up your files. | Всегда делай резервную копию файлов. | back up | tech | imperative
+x m2 | Did you back up the project before updating? | Ты сделал копию проекта перед обновлением? | back up | tech | question
+x m2 | The system backs up everything every night. | Система каждую ночь делает резервную копию всего. | backs up | tech | present simple
+x m1 | Will you back me up in the meeting? | Ты поддержишь меня на совещании? | back me up | work | back sb up
+x m1 | The data backs up his theory. | Данные подтверждают его теорию. | backs up | science | present simple
+x m1 | Thanks for backing me up yesterday. | Спасибо, что вчера меня поддержал. | backing me up | work | thanks for + -ing
+c support | поддерживать | support — нейтрально; back up — разговорное, «прикрыть, поддержать»
+
+@ to back out | pos=phrasal | def=to decide not to do something you agreed to do
+m1 | отказаться; пойти на попятную | to withdraw from an agreement | back out of sth
+x m1 | He backed out of the deal at the last minute. | Он отказался от сделки в последний момент. | backed out | work | past simple
+x m1 | You can't back out now, we've already paid! | Ты не можешь сейчас отказаться, мы уже заплатили! | back out | conversation | can't
+x m1 | Two investors have backed out. | Два инвестора вышли из сделки. | backed out | news | present perfect
+x m1 | If you're not sure, back out before you sign. | Если не уверен, откажись до того, как подпишешь. | back out | advice | imperative
+x m1 | She almost backed out of the trip. | Она чуть не отказалась от поездки. | backed out | travel | almost
+c pull out | выйти (из соглашения) | pull out — то же, чуть официальнее
+c give up | бросить | give up — бросить попытки; back out — отказаться от обещанного
+
+@ to stand out | pos=phrasal | def=to be easy to see or notice; to be better than others
+m1 | выделяться | to be very noticeable or better | stand out from sth
+x m1 | Bright colours stand out. | Яркие цвета бросаются в глаза. | stand out | design | present simple
+x m1 | Her CV really stood out from the others. | Её резюме сильно выделялось среди других. | stood out | work | past simple
+x m1 | How can I make my portfolio stand out? | Как сделать так, чтобы портфолио выделялось? | stand out | work | make sth do
+x m1 | One student stands out in the class. | Один студент выделяется в классе. | stands out | study | present simple
+x m1 | The red button doesn't stand out enough. | Красная кнопка недостаточно заметна. | stand out | design | doesn't
+x m1 | What stood out to you in the film? | Что тебе запомнилось в фильме? | stood out | film | question
+c stand up | вставать | stand up — встать; stand out — выделяться
+
+@ to stand up for | pos=phrasal | def=to defend or support someone or something
+m1 | заступаться; отстаивать | to defend sb / sth | stand up for sb / yourself
+x m1 | You should stand up for yourself. | Тебе стоит постоять за себя. | stand up for | advice | should
+x m1 | She always stands up for her friends. | Она всегда заступается за друзей. | stands up for | personal | present simple
+x m1 | Nobody stood up for him at the meeting. | Никто не заступился за него на совещании. | stood up for | work | past simple
+x m1 | It's important to stand up for what you believe in. | Важно отстаивать то, во что веришь. | stand up for | general | it's important to
+x m1 | Thanks for standing up for me. | Спасибо, что заступился за меня. | standing up for | conversation | thanks for + -ing
+c stand out | выделяться | stand out — выделяться; stand up for — защищать
+
+@ to look up to | pos=phrasal | def=to admire and respect someone
+m1 | уважать; восхищаться | to admire someone | look up to sb
+x m1 | I've always looked up to my father. | Я всегда равнялся на отца. | looked up to | family | present perfect
+x m1 | Kids look up to their older brothers and sisters. | Дети берут пример со старших братьев и сестёр. | look up to | family | present simple
+x m1 | Who do you look up to in your field? | На кого ты равняешься в своей сфере? | look up to | work | question
+x m1 | She's someone everyone looks up to. | Её все уважают. | looks up to | personal | relative clause
+x m1 | Young players looked up to him. | Молодые игроки им восхищались. | looked up to | sport | past simple
+c look down on | смотреть свысока | look down on — презирать; look up to — уважать
+c look up | искать (в словаре) | look up — найти информацию; look up to — уважать
