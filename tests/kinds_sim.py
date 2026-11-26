@@ -20,7 +20,8 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 import build  # noqa: E402
 
-WORD = "to come across"
+import os
+WORD = os.environ.get("ET_WORD", "to come across")   # ET_WORD=… : any word, e.g. one without examples
 KINDS = {"ru-en": ["choice", "type", "situation", "produce", "sentence", "recall"],
          "en-ru": ["choice", "type", "meaning", "recall"],
          "ctx": ["choice", "type", "contrast", "listen"]}
@@ -153,7 +154,7 @@ def main():
     import html as _h
     ids = [x["id"] for x in json.loads(_h.unescape(note["Data"]))["x"]]
     recent = json.dumps(ids[:2])
-    for i in range(5):
+    for i in range(5 if len(ids) > 2 else 0):
         n += 1
         p = tmp / f"p{n}.html"
         p.write_text(page("ctx", "type", "practice", "right", recent=recent), encoding="utf-8")
