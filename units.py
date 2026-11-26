@@ -18,7 +18,12 @@ status:  "migrated" — only what words.csv had (one legacy example, one meaning
          "rich"     — meanings, 5+ examples with Russian translations, forms (target: 6–8 for phrasal/polysemous).
 example st: "legacy" (from words.csv), "auto" (generated + passed automatic checks),
             "review" (doubtful — kept out of the cards until fixed). Nothing is marked as checked by a human.
-src is always "generated" or "legacy": examples are written for the deck, they are not quotes.
+src is "generated" or "legacy" here: these examples were written for the deck, they are not quotes.
+
+Authentic examples (real quotes with their source) live in data/corpus/examples.jsonl — see corpus/.
+When a word has any usable authentic example, the card shows ONLY authentic examples (each with a short
+source line); the generated ones stay in this file but are not shown. A word without authentic material
+keeps its generated examples and is listed as such in DATA_QUALITY_REPORT.md.
 """
 from __future__ import annotations
 
@@ -29,6 +34,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).parent
 UNITS = ROOT / "data" / "units.jsonl"
+CORPUS_EXAMPLES = ROOT / "data" / "corpus" / "examples.jsonl"
+CORPUS_SOURCES = ROOT / "data" / "corpus" / "sources.jsonl"
 MIN_EXAMPLES = 5            # rich unit
 MIN_EXAMPLES_COMPLEX = 6    # phrasal verbs, idioms, several meanings
 
@@ -91,12 +98,51 @@ def target_in(sentence: str, target: str) -> bool:
                                       sentence, re.I) is not None
 
 
-def card_data(u: dict | None) -> str:
-    """The compact JSON for the hidden Data field (HTML-escaped). Doubtful examples stay out."""
+def _jsonl(path: Path) -> list[dict]:
+    if not path.exists():
+        return []
+    return [json.loads(x) for x in path.read_text(encoding="utf-8").splitlines() if x.strip()]
+
+
+def source_label(s: dict | None) -> str:
+    """Short attribution shown under a quote on the card."""
+    if not s:
+        return ""
+    t, a, ti, d = s.get("type"), s.get("author") or "", s.get("title") or "", s.get("date") or ""
+    yr = f" ({d[:4]})" if d[:4].isdigit() else ""
+    if t == "talk":
+        return f"TED · {a}" if a else f"TED · {ti}"
+    if t in ("film", "series"):
+        return ("сериал · " if t == "series" else "фильм · ") + ti + yr
+    if t in ("book", "essay"):
+        return f"книга · {a}, «{ti}»{yr}"
+    if t == "news":
+        return "новости · Wikinews" + (f", {d[-4:]}" if d[-4:].isdigit() else "")
+    return ti
+
+
+def load_corpus(public: bool = False) -> dict[str, list[dict]]:
+    """guid -> authentic examples for the card. Rejected / explicitly doubtful ones stay out;
+    public=True keeps only sources that may be redistributed (public domain / CC BY / CC BY-SA)."""
+    src = {s["id"]: s for s in _jsonl(CORPUS_SOURCES)}
+    out: dict[str, list[dict]] = {}
+    for e in _jsonl(CORPUS_EXAMPLES):
+        s = src.get(e["src"])
+        if "rejected" in e.get("status", []) or e.get("doubt") or (public and not (s and s.get("public"))):
+            continue
+        out.setdefault(e["guid"], []).append({"id": "q-" + e["id"], "en": e["quote"], "ru": e.get("ru", ""),
+                                              "t": e["t"], "m": e.get("m", "m1"), "s": source_label(s)})
+    return out
+
+
+def card_data(u: dict | None, corpus: list[dict] | None = None) -> str:
+    """The compact JSON for the hidden Data field (HTML-escaped). Doubtful examples stay out.
+    corpus = the word's authentic examples (load_corpus); when present they replace generated ones."""
     if not u:
         return ""
-    xs = [{"id": e["id"], "en": e["en"], "ru": e.get("ru", ""), "t": e.get("t", ""), "m": e.get("m", "m1")}
-          for e in u.get("examples", []) if e.get("st") != "review"]
+    xs = list(corpus) if corpus else [
+        {"id": e["id"], "en": e["en"], "ru": e.get("ru", ""), "t": e.get("t", ""), "m": e.get("m", "m1")}
+        for e in u.get("examples", []) if e.get("st") != "review"]
     d = {"v": 1, "m": [{k: v for k, v in (("id", m["id"]), ("ru", m.get("ru", [])), ("def", m.get("def", "")),
                                           ("g", m.get("grammar", ""))) if v}
                        for m in u.get("meanings", [])],

@@ -98,8 +98,9 @@ def read_rows(path):
             r[k] = (r.get(k) or "").strip()
     rows = [r for r in rows if r["English"] and r["Russian"]]
     U = units.load()
+    Q = units.load_corpus()
     for r in rows:
-        r["Data"] = units.card_data(U.get(note_guid(r)))
+        r["Data"] = units.card_data(U.get(note_guid(r)), Q.get(note_guid(r)))
     return rows
 
 
