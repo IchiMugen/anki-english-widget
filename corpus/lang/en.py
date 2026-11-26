@@ -143,7 +143,7 @@ def pattern(u: dict) -> re.Pattern | None:
     if u.get("pos") == "noun":
         rest += "s?"
     obj_slot = bool(re.search(r"\b(sb|sth|smb|someone|somebody|something)\b", u["en"].lower()))
-    gap = (r"(?:\s+(?:" + OBJ + r"|(?:" + DET + r")\s+[\w'-]+))?\s+"
+    gap = (r"(?:\s+(?:" + OBJ + r"|" + ADV + r"|(?:" + DET + r")\s+[\w'-]+))?\s+"
            if is_verbal(u) and (u.get("pos") in ("phrasal", "phrase", "idiom") or obj_slot) else r"\s+")
     if first_is_be(u):                                     # I'm / you're / he's fed up with
         head = r"(?:" + head + r"|(?<=[a-z])['’](?:m|re|s))"
@@ -157,6 +157,7 @@ def first_is_be(u: dict) -> bool:
 
 OBJ = r"it|them|him|her|me|us|you|this|that|these|those|everything|something|anything|nothing|things|one"
 DET = r"the|a|an|my|your|his|her|its|our|their|this|that|some|any|no|every"
+ADV = r"not|n't|really|so|very|too|always|never|just|still|already|completely|totally|all"
 
 
 # ----------------------------------------------------------------------------- sentences
