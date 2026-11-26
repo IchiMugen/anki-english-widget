@@ -7,14 +7,14 @@ A quote is attributed only when exactly one talk contains it.
 """
 from __future__ import annotations
 
-import pickle
+import json
 import re
-import xml.etree.ElementTree as ET
+import xml.etree.ElementTree as ET   # OPUS files we downloaded; expat does not fetch external entities
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 XML = ROOT / "corpus_raw" / "ted2020" / "xml" / "TED2020" / "xml" / "en"
-CACHE = ROOT / "corpus_raw" / "ted2020" / "talks.pkl"
+CACHE = ROOT / "corpus_raw" / "ted2020" / "talks.json"
 _DATA = None
 
 
@@ -33,7 +33,9 @@ def _load() -> dict:
     if _DATA is not None:
         return _DATA
     if CACHE.exists():
-        _DATA = pickle.loads(CACHE.read_bytes())
+        raw = json.loads(CACHE.read_text(encoding="utf-8"))
+        _DATA = {"talks": {int(k): v for k, v in raw["talks"].items()},
+                 "index": {k: set(v) for k, v in raw["index"].items()}}
         return _DATA
     talks, index = {}, {}
     for p in sorted(XML.glob("ted2020-*.xml")):
@@ -43,17 +45,18 @@ def _load() -> dict:
         for s in sents:
             index.setdefault(norm(s)[:30], set()).add(tid)
     _DATA = {"talks": talks, "index": index}
-    CACHE.write_bytes(pickle.dumps(_DATA))
+    CACHE.write_text(json.dumps({"talks": talks, "index": {k: sorted(v) for k, v in index.items()}}),
+                     encoding="utf-8")
     return _DATA
 
 
-def talk_of(quote: str) -> int | None:
+def talk_of(quote: str, full: bool = True) -> int | None:
     d = _load()
     q = norm(quote)
     if not q:
         return None
     cands = {t for t in d["index"].get(q[:30], set()) if q in d["talks"][t]["flat"]}
-    if not cands:                                   # the line starts mid-sentence: full scan
+    if not cands and full:                          # the line starts mid-sentence: full scan
         cands = {t for t, v in d["talks"].items() if q in v["flat"]}
     return next(iter(cands)) if len(cands) == 1 else None
 

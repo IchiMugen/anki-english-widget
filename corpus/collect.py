@@ -31,7 +31,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 import units  # noqa: E402
-from corpus import sources  # noqa: E402
+from corpus import sources, ted  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 CORPUS = ROOT / "data" / "corpus"
@@ -114,6 +114,14 @@ def main(batch: str) -> None:
             assert p["m"] in mids, (w["en"], p)
             sid = c["sid"]
             kind = c["kind"]
+            if kind == "ted":                         # attribute by the talk's own text (corpus/ted.py)
+                talk = ted.talk_of(c["quote"])
+                if talk is None:
+                    print(f"  {w['en']} {p['cid']}: talk not identified, skipped")
+                    continue
+                sid = f"ted:{talk}"
+                c = dict(c, sid=sid)
+                c["before"], c["after"] = ted.context(talk, c["quote"])
             if kind in ("ted", "sub"):
                 eid = f"{kind}-{c['loc']['line']}"
                 (need_ted if kind == "ted" else need_sub).add(sid.split(":")[1])

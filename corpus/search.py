@@ -104,19 +104,6 @@ def score(s: str, ru: str | None = None) -> float:
 
 
 # ----------------------------------------------------------------------------- parallel corpora
-def ted_docs() -> list[int]:
-    """Line number -> TED talk id, from the alignment XML (one <link> per line, in order)."""
-    docs = []
-    cur = 0
-    with open(RAW / "ted2020" / "TED2020.en-ru.xml", encoding="utf-8") as f:
-        for line in f:
-            if "<linkGrp" in line:
-                cur = int(re.search(r"ted2020-(\d+)\.xml", line).group(1))
-            elif "<link " in line:
-                docs.append(cur)
-    return docs
-
-
 def scan_parallel(kind: str, pats: dict[str, re.Pattern], cap: int = 3000) -> dict[str, list[dict]]:
     d = RAW / ("ted2020" if kind == "ted" else "opensubtitles")
     stem = "TED2020.en-ru" if kind == "ted" else "OpenSubtitles.en-ru"
@@ -150,8 +137,14 @@ def scan_parallel(kind: str, pats: dict[str, re.Pattern], cap: int = 3000) -> di
                     ids_l[i] = line.split("\t")[0]           # en/<year>/<imdb>/<sub>.xml.gz
         doc = lambda i: ids_l.get(i, "").split("/")[2] if ids_l.get(i) else ""
     else:
-        tdocs = ted_docs()
-        doc = lambda i: str(tdocs[i]) if i < len(tdocs) else ""
+        from corpus import ted                      # line order != alignment XML: attribute by text
+        tcache = {}
+
+        def doc(i):
+            if i not in tcache:
+                k = ted.talk_of(en_l.get(i, ""), full=False)
+                tcache[i] = str(k) if k else ""
+            return tcache[i]
     print(f"{kind}: scanned in {time.time() - t:.0f}s")
     out = {}
     for g, v in hits.items():
