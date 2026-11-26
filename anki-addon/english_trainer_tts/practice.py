@@ -64,8 +64,6 @@ def plan(col) -> tuple[list[dict], dict, bool]:
             p.add({0: "retrieval", 1: "meaning", 2: "context"}.get(ord_, "retrieval"))
         elif ease == 2:
             p.add("form")
-        elif ms and ms > mastery.SLOW_DEFAULT_MS:
-            p.add("speed")
     # details from the exercise log (desktop): typos, kinds, example-level contradictions
     day_s = since // 1000
     for nid in list(answered):
@@ -77,6 +75,8 @@ def plan(col) -> tuple[list[dict], dict, bool]:
             near = rest[0] if rest else 0
             if near:
                 p.add("form")
+            if ok == 1 and src == "s" and mastery.is_slow(k, ms):
+                p.add("speed")           # right, but slowly (time measured by the card itself)
             if ok == 0 and k == "meaning":
                 p.add("meaning")
             if ok == 0 and k == "contrast":

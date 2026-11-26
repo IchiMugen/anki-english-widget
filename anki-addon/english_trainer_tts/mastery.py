@@ -5,6 +5,9 @@
     retrieval    — brings it up from memory        (RU → EN card: typing, gaps with a Russian situation)
     production   — uses it in a sentence of one's own (self-checked translation / own sentence)
 
+Speed: only the time the card itself measures (question shown -> answer given, desktop log);
+Anki's own answer time also counts reading the result and the audio, so it is not used for speed.
+
 Sources (newest first, last few events per skill):
   * Anki's review log — every scheduled answer on any device (ease + answer time);
   * the exercise log — desktop answers with details (exercise, example, typo, time), and
@@ -91,7 +94,8 @@ def note_state(col, nid: int, guid: str) -> dict:
         ts = rid // 1000
         if any(abs(ts - d) <= 5 for d in detailed):
             continue
-        per[SKILL_OF_ORD.get(ord_, "retrieval")].append((ts, 1 if ease > 1 else 0, ms, "", "s"))
+        # Anki's answer time includes reading the result and waiting for the audio: not a recall time
+        per[SKILL_OF_ORD.get(ord_, "retrieval")].append((ts, 1 if ease > 1 else 0, 0, "", "s"))
     for ts, d, k, x, ok, ms, src, *_ in log:
         per[skill_of(d, k)].append((ts, ok, ms, k, src))
     m = {}
