@@ -63,7 +63,11 @@ def _ing(v: str) -> str:
 
 
 def verb_forms(v: str) -> set[str]:
+    if v == "be":
+        return {"be"} | set(IRREG["be"].split())
     out = {v, _ing(v)}
+    if v in ("have", "do", "go"):                       # has / does / goes come from IRREG
+        return out | set(IRREG[v].split())
     out.add(v + "es" if re.search(r"(s|sh|ch|x|z|o)$", v) else v[:-1] + "ies" if re.search(r"[^aeiou]y$", v) else v + "s")
     if v in IRREG:
         out |= set(IRREG[v].split())
