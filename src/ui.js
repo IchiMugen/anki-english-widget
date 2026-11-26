@@ -774,7 +774,7 @@
     bindSay();
     each('.et-seg button', function (b) { b.disabled = true; });
     // the sentence of this exercise aloud, after the word (Anki plays the word itself)
-    if (K.x && status !== 'graded') say(K.x.en);
+    if (K.x && status !== 'graded' && CFG.exampleAudio !== false) say(K.x.en);
 
     each('[data-ease]', function (b) {
       b.addEventListener('click', function () { grade(st, +b.getAttribute('data-ease')); });
