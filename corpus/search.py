@@ -26,81 +26,11 @@ RAW = ROOT / "corpus_raw"
 CAND = RAW / "candidates"
 PER_SOURCE = {"ted": 10, "sub": 12, "gut": 7, "wn": 6}   # candidates shown per word and source
 
-IRREG = {"come": ["came", "come", "comes", "coming"], "bring": ["brought", "brings", "bringing"],
-         "take": ["took", "taken", "takes", "taking"], "cut": ["cuts", "cutting"],
-         "be": ["am", "is", "are", "was", "were", "been", "being"], "have": ["has", "had", "having"],
-         "get": ["got", "gotten", "gets", "getting"], "go": ["went", "gone", "goes", "going"],
-         "make": ["made", "makes", "making"], "give": ["gave", "given", "gives", "giving"]}
+from corpus import lang  # noqa: E402
 
-
-# ----------------------------------------------------------------------------- forms
-def verb_forms(v: str) -> list[str]:
-    if v in IRREG:
-        return [v] + IRREG[v]
-    if v.endswith("e"):
-        return [v, v + "s", v + "d", v[:-1] + "ing"]
-    if re.search(r"[^aeiou]y$", v):
-        return [v, v[:-1] + "ies", v[:-1] + "ied", v + "ing"]
-    return [v, v + "s", v + "ed", v + "ing"]
-
-
-def noun_forms(n: str) -> list[str]:
-    if re.search(r"(s|sh|ch|x|z)$", n):
-        return [n, n + "es"]
-    if re.search(r"[^aeiou]y$", n):
-        return [n, n[:-1] + "ies"]
-    return [n, n + "s"]
-
-
-def pattern(u: dict) -> re.Pattern:
-    """A regex for every form; a phrasal verb / phrase may have up to 3 words between verb and rest."""
-    en = re.sub(r"^to ", "", u["en"].strip().lower())
-    if "-" in en and " " not in en:                            # trade-off / tradeoff / trade off (+s)
-        p = re.escape(en).replace(r"\-", "[-‐‑ ]?") + "s?"
-        return re.compile(r"(?<![\w'-])" + p + r"(?![\w-])", re.I)
-    words = en.split()
-    pos = u.get("pos", "")
-    first = words[0]
-    if pos in ("verb", "phrasal", "phrase") or u["en"].lower().startswith("to "):
-        heads = verb_forms(first)
-    elif pos == "noun":
-        heads = noun_forms(first) if len(words) == 1 else [first]
-    else:
-        heads = [first]
-    heads = set(heads) | {f.split()[0].lower() for f in u.get("forms", []) if f}
-    head = "(?:" + "|".join(re.escape(h) for h in sorted(heads, key=len, reverse=True)) + ")"
-    if len(words) == 1:
-        return re.compile(r"(?<![\w'-])" + head + r"(?![\w-])", re.I)
-    rest = r"\s+".join(re.escape(w) for w in words[1:])
-    if len(words) > 1 and pos == "noun":                       # trade-off(s)
-        rest = rest + "s?"
-    if pos in ("phrasal", "phrase"):
-        gap = r"(?:\s+[\w']+){0,3}?\s+"
-    else:
-        gap = r"\s+"
-    if "-" in en:                                              # trade-off is one token
-        p = re.escape(en).replace(r"\-", "[-‐‑ ]") + "s?"
-        return re.compile(r"(?<![\w'-])" + p + r"(?![\w-])", re.I)
-    return re.compile(r"(?<![\w'-])" + head + gap + rest + r"(?![\w-])", re.I)
-
-
-# ----------------------------------------------------------------------------- scoring
-def score(s: str, ru: str | None = None) -> float:
-    n = len(s.split())
-    sc = 0.0
-    sc += 3 if 8 <= n <= 22 else 1 if 6 <= n <= 30 else -5
-    sc += 1 if re.match(r"^[\"'“‘(]?[A-Z]", s) else -1
-    sc += 1 if re.search(r"[.!?][\"'”’)]?$", s) else -2
-    if re.search(r"(^-|\s-\s)", s) or "♪" in s or "[" in s or s.isupper():
-        sc -= 6                                                # two speakers / song / caption tags
-    if re.search(r"\d{3,}", s):
-        sc -= 1
-    if ru is not None:
-        r = len(ru) / max(1, len(s))
-        sc += 1 if 0.7 <= r <= 1.8 else -4
-        if not ru.strip() or re.search(r"[A-Za-z]{4,}", ru):
-            sc -= 5
-    return sc
+L = lang.get("en")          # Language Registry: forms, patterns, sentences, quality come from the profile
+pattern = L.pattern
+score = L.quality
 
 
 # ----------------------------------------------------------------------------- parallel corpora
@@ -162,13 +92,7 @@ def scan_parallel(kind: str, pats: dict[str, re.Pattern], cap: int = 3000) -> di
 
 
 # ----------------------------------------------------------------------------- books / news
-SENT_END = re.compile(r"([.!?][\"'”’)]?)\s+(?=[\"'“‘(]?[A-Z])")
-ABBR = re.compile(r"\b(Mr|Mrs|Ms|Dr|St|Mt|Jr|Sr|vs|etc|e\.g|i\.e)\.\x00", re.I)
-
-
-def sentences(para: str) -> list[str]:
-    s = ABBR.sub(lambda m: m.group(0)[:-1] + " ", SENT_END.sub("\\1\x00", para))
-    return [x.strip() for x in s.split("\x00") if x.strip()]
+sentences = L.sentences
 
 
 def gutenberg_text(gid: int) -> str:
@@ -199,39 +123,10 @@ def scan_texts(kind: str, docs: list[tuple[str, str]], pats: dict[str, re.Patter
     return out
 
 
-def wikinews_docs(queries: list[str], per_query: int = 12) -> list[tuple[str, str]]:
-    d = RAW / "wikinews"
-    d.mkdir(parents=True, exist_ok=True)
-    api = "https://en.wikinews.org/w/api.php?format=json&formatversion=2&"
-    ids = []
-    for q in queries:
-        url = api + "action=query&list=search&srlimit=%d&srsearch=%s" % (
-            per_query, urllib.parse.quote(f'"{q}"'))
-        try:
-            ids += [r["pageid"] for r in json.loads(sources.get(url))["query"]["search"]]
-        except Exception as e:
-            print(f"wikinews search failed for {q}: {e}")
-        time.sleep(1.5)
-    docs = []
-    for pid in dict.fromkeys(ids):
-        p = d / f"{pid}.json"
-        if not p.exists():
-            url = api + f"action=query&prop=extracts|revisions&rvprop=ids|timestamp&explaintext=1&pageids={pid}"
-            try:
-                pg = json.loads(sources.get(url))["query"]["pages"][0]
-            except Exception as e:                       # one article is not worth the whole run
-                print(f"wikinews page {pid} skipped: {e}")
-                continue
-            text = pg.get("extract", "")
-            first = text.split("\n", 1)[0].strip()
-            rec = {"pageid": pid, "title": pg["title"], "revid": pg["revisions"][0]["revid"],
-                   "date": first if re.match(r"^\w+day, \w+ \d+, \d{4}$", first) else None, "text": text}
-            p.write_text(json.dumps(rec, ensure_ascii=False), encoding="utf-8")
-            time.sleep(1.5)
-        rec = json.loads(p.read_text(encoding="utf-8"))
-        body = re.split(r"\n(?:Sources|Related news|External links)\n", rec["text"])[0]
-        docs.append((f"wn:{pid}", body.replace("\n", "\n\n")))
-    return docs
+def wikinews_docs(queries: list[str] | None = None) -> list[tuple[str, str]]:
+    """Wikinews articles from the dump (corpus/wikinews_dump.py), no API calls."""
+    from corpus import bulk
+    return list(bulk.wikinews_docs())
 
 
 # ----------------------------------------------------------------------------- main
