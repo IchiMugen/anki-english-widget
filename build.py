@@ -62,6 +62,9 @@ def load_sources():
     return js, css, front, back
 
 
+NO_EXAMPLE = "\u2014"   # "—": not a sentence; the card shows an honest notice (src/ui.js NOEX)
+
+
 def build_templates(js, front, back):
     out = []
     for d, name in DIRECTIONS:
@@ -101,8 +104,9 @@ def read_rows(path):
     Q = units.load_corpus()
     for r in rows:
         r["Data"] = units.card_data(U.get(note_guid(r)), Q.get(note_guid(r)))
-        # the old Example column is synthetic (archived): the card's fallback field gets a real quote or nothing
-        r["Example"] = Q[note_guid(r)][0]["en"] if Q.get(note_guid(r)) else ""
+        # the old Example column is synthetic (archived). The field only keeps the context card alive in Anki
+        # ({{#Example}}): a real quote, or NO_EXAMPLE when the word has no real material yet.
+        r["Example"] = Q[note_guid(r)][0]["en"] if Q.get(note_guid(r)) else NO_EXAMPLE
     return rows
 
 

@@ -68,7 +68,7 @@ def main() -> int:
             if norm(x["en"]) in synthetic:
                 errors.append(f"«{r['English']}» {e['id']}: same text as an archived synthetic example")
             quotes.add(x["en"])
-        if r["Example"] and r["Example"] not in quotes:
+        if r["Example"] != build.NO_EXAMPLE and r["Example"] not in quotes:
             errors.append(f"«{r['English']}»: Example field is not a real quote: {r['Example'][:70]}")
     out = subprocess.run([sys.executable, str(ROOT / "tools" / "units_import.py"), "x"], capture_output=True,
                          text=True, encoding="utf-8")

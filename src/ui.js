@@ -52,8 +52,11 @@
   if (!RU.length) RU = ['—'];
   var DATA = C.parseData(htmlToText(fhtml('data')));
   var LEGACY_EX = ftext('ex');
+  var NO_EX = '\u2014';
   // examples: the unit's set, or the single old example
-  var XS = DATA && DATA.x.length ? DATA.x : (LEGACY_EX ? [{ id: 'e1', en: LEGACY_EX, ru: '', t: '', m: 'm1' }] : []);
+  // real quotes only (Data); the Example field is just the card's existence flag ('—' = no real example yet)
+  var XS = DATA ? DATA.x : (LEGACY_EX && LEGACY_EX !== NO_EX ? [{ id: 'e1', en: LEGACY_EX, ru: '', t: '', m: 'm1' }] : []);
+  var NOEX = CTX && !XS.length;      // context card of a word without real material: honest notice, no sentence
   var WEN = flist('wen'), WRU = flist('wru');
   var D = {
     lang: TO_EN ? 'en' : 'ru',
@@ -382,6 +385,11 @@
       return head + (back ? '<div class="et-word et-word-ctx" lang="en">' + sentenceMarked + '</div>'
         : '<div class="et-listen-note">Предложение звучит — текста нет, как в жизни.</div>') +
         sayBtn(x.en, 'et-audio-big') + '</section>';
+    }
+    if (NOEX) {
+      return head + '<div class="et-noex">Реального примера для этого слова пока нет — придуманные предложения '
+        + 'в колоду не берём. Вспомни слово по переводу.</div>' +
+        '<div class="et-word" lang="ru">' + altsHtml(RU) + '</div>' + revealsHtml(hint) + '</section>';
     }
     if (CTX || kind === 'contrast') {
       var tr = x && x.ru ? esc(x.ru) : altsHtml(RU);
