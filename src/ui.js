@@ -466,7 +466,6 @@
     mountAudio('et-audio-q');
     bindReveals();
     bindSay();
-    if (K.kind === 'listen') later(function () { say(K.x.en); }, 150);
     each('.et-seg button', function (b) {
       b.addEventListener('click', function () {
         if (answered || PRACTICE) return;
@@ -477,6 +476,7 @@
       });
     });
     renderExercise();
+    if (K.kind === 'listen') later(function () { say(K.x.en); }, 150);   // after renderExercise's bump()
   }
 
   function renderExercise() {
