@@ -20,6 +20,9 @@ import time
 from pathlib import Path
 
 from anki.collection import Collection, ImportAnkiPackageOptions, ImportAnkiPackageRequest
+from anki.import_export_pb2 import ImportAnkiPackageUpdateCondition
+
+UPDATE_ALWAYS = ImportAnkiPackageUpdateCondition.IMPORT_ANKI_PACKAGE_UPDATE_CONDITION_ALWAYS
 
 ROOT = Path(__file__).resolve().parent.parent
 DECK = "English Trainer"
@@ -136,7 +139,10 @@ def apply(path):
         schema_before = col.db.scalar("select scm from col")
         col.import_anki_package(ImportAnkiPackageRequest(
             package_path=str(ROOT / "dist" / "English_Trainer.apkg"),
-            options=ImportAnkiPackageOptions(with_scheduling=False, merge_notetypes=True)))
+            # words.csv is the single source: notes and templates are always updated from it
+            # (with "if newer" a note-type change bumps every note's mtime and the import skips them all)
+            options=ImportAnkiPackageOptions(with_scheduling=False, merge_notetypes=True,
+                                             update_notes=UPDATE_ALWAYS, update_notetypes=UPDATE_ALWAYS)))
         nt = col.models.by_name(NOTETYPE)
         did = col.decks.id_for_name(DECK)
 
