@@ -253,3 +253,13 @@ def ru_matches(ru_line: str, alternatives: list[str]) -> bool:
         if st and all(re.search(r"(?<![а-я])" + re.escape(x), line) for x in st):
             return True
     return False
+
+
+def card_target(u: dict, form: str) -> str:
+    """The part of the matched text the card hides. For "to be …" expressions: the words after be
+    ("we're swamped" -> "swamped", "I'm not keen on" -> "keen on"), not the contraction."""
+    if not first_is_be(u):
+        return form
+    rest = _clean(u["en"]).split()[1:]
+    m = re.search(r"\s+".join(re.escape(w) for w in rest), form, re.I) if rest else None
+    return m.group(0) if m else form

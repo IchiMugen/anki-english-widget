@@ -24,7 +24,7 @@
 | Примеров, требующих проверки (needs_review) | 9132 |
 | Синтетических примеров вне активной библиотеки (архив) | 2941 |
 | Проверено человеком | 0 |
-| Ошибок | 11 |
+| Ошибок | 0 |
 
 ## Проверки по видам (активные примеры)
 
@@ -36,20 +36,6 @@
 | translation_verified | нет — 9132, model — 207 |
 | grammar_verified | auto-pos — 7586, нет — 1431, model — 322 |
 | human_reviewed | нет — 9339 |
-
-## Ошибки
-
-- «to be swamped» q-sub-13753558: «'re swamped» нет в цитате
-- «to be swamped» q-sub-14009203: «'m swamped» нет в цитате
-- «to be on track» q-sub-11763688: «'re on track» нет в цитате
-- «to be on track» q-wn-169873-56dda5f4: «'re on track» нет в цитате
-- «to be fed up with» q-sub-11014507: «'re fed up with» нет в цитате
-- «to be fed up with» q-sub-18041657: «'m fed up with» нет в цитате
-- «to be fed up with» q-sub-9972154: «'m fed up with» нет в цитате
-- «to be fed up with» q-ted-137569: «'m fed up with» нет в цитате
-- «to be fed up with» q-wn-663481-0e50914e: «'m fed up with» нет в цитате
-- «to be keen on» q-sub-13759876: «'re not keen on» нет в цитате
-- «to be keen on» q-sub-16541451: «'re very keen on» нет в цитате
 
 ## По каждому слову
 

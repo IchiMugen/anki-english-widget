@@ -31,7 +31,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 import units  # noqa: E402
-from corpus import quality, sources, ted  # noqa: E402
+from corpus import lang, quality, sources, ted  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 CORPUS = ROOT / "data" / "corpus"
@@ -140,7 +140,7 @@ def main(batch: str) -> None:
             if p["doubt"] and "needs_review" not in status:
                 status.append("needs_review")
             e = {"id": eid, "guid": u["guid"], "word": u["en"], "m": p["m"], "quote": c["quote"],
-                 "t": c["form"], "before": c["before"], "after": c["after"], "ru": ru, "ru_by": ru_by,
+                 "t": lang.get("en").card_target(u, c["form"]), "before": c["before"], "after": c["after"], "ru": ru, "ru_by": ru_by,
                  "source_ru": source_ru if p["ru"] else "", "src": sid, "loc": c["loc"],
                  "status": status, "checks": checks, "lang": "en",
                  "doubt": p["doubt"] if p["doubt"] != "?" else "doubtful", "batch": batch}

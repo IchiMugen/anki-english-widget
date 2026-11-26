@@ -271,7 +271,7 @@ def record(u: dict, m: str, r: dict) -> dict:
     pos = L.pos_ok(u, r["quote"], r["form"])
     checks = {"source": "script", "context": None, "meaning": "auto-ru" if r["kind"] in ("ted", "sub") else None,
               "translation": None, "grammar": "auto-pos" if pos else None, "human": False}
-    e = {"id": eid, "lang": "en", "guid": u["guid"], "word": u["en"], "m": m, "quote": r["quote"], "t": r["form"],
+    e = {"id": eid, "lang": "en", "guid": u["guid"], "word": u["en"], "m": m, "quote": r["quote"], "t": L.card_target(u, r["form"]),
          "before": r.get("before", ""), "after": r.get("after", ""), "ru": r.get("ru", ""),
          "ru_by": "source" if r.get("ru") else "", "src": r["sid"],
          "loc": {"line": r["line"]} if "line" in r else {}, "checks": checks,
