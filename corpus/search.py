@@ -244,8 +244,18 @@ def wikinews_docs(queries: list[str], per_query: int = 12) -> list[tuple[str, st
 # ----------------------------------------------------------------------------- main
 def pick_top(rows: list[dict], n: int) -> list[dict]:
     """Best-scored first, at most one per document, deduplicated by text."""
+    import hashlib
+
+    def rank(r):
+        sc = r["score"]
+        if r["kind"] == "sub":                     # the corpus is ordered by year: prefer newer films
+            imdb = int(r["sid"].split(":")[1] or 0)
+            sc += 1.5 if imdb >= 1000000 else 0.8 if imdb >= 400000 else 0
+        tie = hashlib.md5(r["quote"].encode("utf-8")).hexdigest()   # spread ties over the corpus
+        return (-sc, tie)
+
     out, docs, texts = [], set(), set()
-    for r in sorted(rows, key=lambda r: -r["score"]):
+    for r in sorted(rows, key=rank):
         key = re.sub(r"\W+", " ", r["quote"].lower()).strip()
         if r["score"] < 2 or r["sid"] in docs or key in texts:
             continue
