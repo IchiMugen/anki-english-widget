@@ -173,7 +173,9 @@ def gutenberg_text(gid: int) -> str:
     raw = (RAW / "gutenberg" / f"pg{gid}.txt").read_text(encoding="utf-8-sig", errors="replace")
     a = re.search(r"\*\*\* ?START OF (THE|THIS) PROJECT GUTENBERG.*?\*\*\*", raw)
     b = re.search(r"\*\*\* ?END OF (THE|THIS) PROJECT GUTENBERG", raw)
-    return raw[a.end() if a else 0: b.start() if b else len(raw)]
+    body = raw[a.end() if a else 0: b.start() if b else len(raw)]
+    return re.sub(r"_([^_
+]+)_", r"", body)        # _italics_ is Gutenberg markup, not text
 
 
 def paragraphs(text: str) -> list[str]:
