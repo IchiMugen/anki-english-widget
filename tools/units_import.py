@@ -124,6 +124,10 @@ def main(path: str) -> None:
 
 
 if __name__ == "__main__":
+    # Contract 3.0: card sentences come only from real sources (corpus/). This tool wrote generated
+    # examples (v2.0) and stays only as history; it must not add sentences to the library any more.
+    sys.exit("units_import.py отключён (контракт 3.0): придуманные примеры запрещены. "
+             "Реальные примеры: corpus/search.py -> data/corpus/picks -> corpus/collect.py")
     if len(sys.argv) != 2:
         sys.exit(__doc__)
     main(sys.argv[1])
