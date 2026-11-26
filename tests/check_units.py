@@ -32,6 +32,7 @@ def check(rows, U):
         if g not in gset:
             errors.append(f"unit {g} «{U[g].get('en')}»: нет в words.csv")
     all_sent = collections.defaultdict(list)
+    Q = units.load_corpus()
     for r, g in zip(rows, guids):
         u = U.get(g)
         info = {"en": r["English"], "level": next((t[7:] for t in r["Tags"].split() if t.startswith("level::")), "—"),
@@ -84,7 +85,23 @@ def check(rows, U):
                 errors.append(f"{tag}: нет перевода примера")
             if len(e.get("en", "").split()) > 18:
                 warns.append(f"{tag}: длинное предложение ({len(e['en'].split())} слов)")
-        if u.get("status") == "rich":
+        q = Q.get(g)
+        if q:
+            # authentic examples replace the generated ones on the card: no minimum count (task rule:
+            # better 3 real examples than 8 doubtful ones), but every meaning needs a real example and
+            # the gap must still hide the whole expression (particles included)
+            for m in ms:
+                if not any(x["m"] == m["id"] for x in q):
+                    errors.append(f"«{r['English']}»: у значения {m['id']} нет реального примера")
+            for x in q:
+                tag = f"«{r['English']}» {x['id']}"
+                if not units.target_in(x["en"], x["t"]):
+                    errors.append(f"{tag}: «{x['t']}» нет в цитате")
+                tw = build.norm(x["t"]).split()
+                missing = [p for p in particles if p not in tw]
+                if missing:
+                    errors.append(f"{tag}: пропуск оставляет подсказку «{' '.join(missing)}»: {x['t']}")
+        elif u.get("status") == "rich":
             need = units.MIN_EXAMPLES_COMPLEX if units.is_complex(u) else units.MIN_EXAMPLES
             if info["examples"] < need:
                 errors.append(f"«{r['English']}»: {info['examples']} примеров, нужно не меньше {need}")
