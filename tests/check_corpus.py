@@ -77,7 +77,12 @@ def main(fast: bool) -> int:
                     texts[sid] = norm(search.gutenberg_text(int(sid.split(":")[1])))
                 else:
                     p = RAW / "wikinews" / f"{sid.split(':')[1]}.json"
-                    texts[sid] = norm(json.loads(p.read_text(encoding="utf-8"))["text"]) if p.exists() else None
+                    if p.exists():
+                        texts[sid] = norm(json.loads(p.read_text(encoding="utf-8"))["text"])
+                    else:                                   # from the Wikinews dump (corpus/wikinews_dump.py)
+                        from corpus import bulk
+                        a = bulk.wikinews_page(int(sid.split(":")[1]))
+                        texts[sid] = norm(a["text"]) if a else None
             if texts[sid] is None:
                 warns.append(f"{e['id']}: cached source text missing")
             elif norm(e["quote"]) not in texts[sid]:
@@ -94,7 +99,7 @@ def main(fast: bool) -> int:
             errors.append(f"{e['id']}: source {sid} not in sources.jsonl")
         elif not s.get("url") or not s.get("license") or "not resolved" in (s.get("title") or ""):
             warns.append(f"{sid}: incomplete source record ({s.get('title')})")
-        if e.get("checked_by", {}).get("human"):
+        if e.get("checks", {}).get("human"):
             errors.append(f"{e['id']}: claims a human check — this pipeline never does that")
         if not e.get("ru"):
             warns.append(f"{e['id']}: no Russian translation")

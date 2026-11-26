@@ -302,5 +302,47 @@ def cmd_select() -> None:
     print(f"selected: {sum(1 for e in ex.values() if e['batch'] == BATCH)} examples for {done} units")
 
 
+def wikinews_page(pid: int) -> dict | None:
+    global _WN
+    if "_WN" not in globals():
+        _WN = {}
+        for line in open(RAW / "wikinews_dump" / "articles.jsonl", encoding="utf-8"):
+            a = json.loads(line)
+            _WN[a["pageid"]] = a
+    return _WN.get(pid)
+
+
+def cmd_sources() -> None:
+    """Source Registry: resolve every source an example points to (TED page, Wikidata/IMDb, book, news)."""
+    from corpus import collect
+    src = sources.load()
+    ex = collect.load_examples()
+    need = {e["src"] for e in ex.values()} - set(src)
+    print(f"sources to resolve: {len(need)}", flush=True)
+    subs = sorted(s.split(":")[1] for s in need if s.startswith("sub:"))
+    src.update(sources.subtitles(subs))
+    sources.save(src)
+    for s in sorted(need):
+        kind, key = s.split(":")
+        if kind == "gut":
+            src[s] = sources.book(int(key))
+        elif kind == "wn":
+            p = wikinews_page(int(key)) or json.loads((RAW / "wikinews" / f"{key}.json").read_text(encoding="utf-8"))
+            src[s] = sources.wikinews(p)
+    sources.save(src)
+    teds = sorted((s for s in need if s.startswith("ted:")), key=lambda x: int(x.split(":")[1]))
+    for k, s in enumerate(teds, 1):
+        src[s] = sources.ted(int(s.split(":")[1]))
+        if k % 50 == 0:
+            sources.save(src)
+            print(f"  ted {k}/{len(teds)}", flush=True)
+    for e in ex.values():
+        e["register"] = src.get(e["src"], {}).get("register", "")
+    sources.save(src)
+    collect.save_examples(ex)
+    print(f"sources: {len(src)} registered, unresolved titles: "
+          f"{sum(1 for v in src.values() if 'not resolved' in (v.get('title') or ''))}")
+
+
 if __name__ == "__main__":
-    {"scan": cmd_scan, "select": cmd_select}[sys.argv[1]]()
+    {"scan": cmd_scan, "select": cmd_select, "sources": cmd_sources}[sys.argv[1]]()
