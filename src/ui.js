@@ -460,6 +460,7 @@
 
   function drawFront(kind, xId, info) {
     K = setupKind(kind, xId, info);
+    window.__etK = K;   // read by the browser tests (tests/kinds_sim.py)
     if (K.x) { rememberEx(K.x.id); prefetch(K.x.en); }
     root.innerHTML = segHtml(K.kind) + promptHtml() +
       '<section id="et-ex" class="et-ex"></section><section id="et-fb" class="et-fb" aria-live="polite"></section>';
