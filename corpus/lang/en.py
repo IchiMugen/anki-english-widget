@@ -141,8 +141,13 @@ def pattern(u: dict) -> re.Pattern | None:
     rest = r"\s+".join(re.escape(w) for w in words[1:])
     if u.get("pos") == "noun":
         rest += "s?"
-    gap = r"(?:\s+[\w']+){0,3}?\s+" if u.get("pos") in ("phrasal", "phrase", "idiom") and is_verbal(u) else r"\s+"
+    gap = (r"(?:\s+(?:" + OBJ + r"|(?:" + DET + r")\s+[\w'-]+))?\s+"
+           if u.get("pos") in ("phrasal", "phrase", "idiom") and is_verbal(u) else r"\s+")
     return re.compile(r"(?<![\w'-])" + head + gap + rest + r"(?![\w-])", re.I)
+
+
+OBJ = r"it|them|him|her|me|us|you|this|that|these|those|everything|something|anything|nothing|things|one"
+DET = r"the|a|an|my|your|his|her|its|our|their|this|that|some|any|no|every"
 
 
 # ----------------------------------------------------------------------------- sentences
@@ -169,10 +174,12 @@ def quality(s: str, ru: str | None = None) -> float:
         sc -= 1
     if "..." in s or "…" in s:
         sc -= 1
+    if s.count('"') % 2 or s.count("“") != s.count("”"):
+        sc -= 2                                   # cut out of a longer quotation
     if ru is not None:
         r = len(ru) / max(1, len(s))
         sc += 1 if 0.7 <= r <= 1.8 else -4
-        if not ru.strip() or re.search(r"(?<![A-Za-z])[a-z]{4,}", ru) or "€" in ru or "ѕ" in ru:
+        if not ru.strip() or re.search(r"(?<![A-Za-z])[a-z]{4,}", ru) or re.search(r"[€ѕћЋќљњџЏ‚„]", ru):
             sc -= 5                               # untranslated / mis-encoded (cp1251 mojibake) subtitle
     return sc
 
@@ -186,15 +193,17 @@ def clean_enough(s: str, ru: str = "") -> bool:
 
 
 # ----------------------------------------------------------------------------- part of speech
-POS_TAGS = {"noun": ("NN",), "verb": ("VB",), "phrasal": ("VB",), "adj": ("JJ", "VBN", "VBG"),
-            "adv": ("RB",)}
+POS_TAGS = {"noun": ("NN",), "verb": ("VB",), "phrasal": ("VB",)}
+NOT_ADJ = ("VB", "VBP", "VBZ", "VBD")           # an adjective unit used as a finite verb ("they clean it")
 _TAGGER = None
 
 
 def pos_ok(u: dict, sentence: str, form: str) -> bool | None:
     """True / False when the tagger can judge the head word's part of speech; None = not checked."""
     want = POS_TAGS.get(u.get("pos"))
-    if not want or " " in form and u.get("pos") not in ("phrasal",):
+    if u.get("pos") == "adj":
+        want = None
+    elif not want or " " in form and u.get("pos") not in ("phrasal",):
         return None
     global _TAGGER
     if _TAGGER is None:
@@ -205,6 +214,8 @@ def pos_ok(u: dict, sentence: str, form: str) -> bool | None:
     head = form.split()[0].lower()
     for w, t in tags:
         if w.lower() == head:
+            if want is None:                       # adjective: only a finite verb contradicts it
+                return t not in NOT_ADJ
             return t.startswith(want)
     return None
 
