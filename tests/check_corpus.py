@@ -66,6 +66,11 @@ def main(fast: bool) -> int:
                     f"{e['id']}: source line not re-read ({'--fast' if fast else 'raw corpus missing'})")
             elif norm(got) != norm(e["quote"]):
                 errors.append(f"{e['id']}: quote differs from {sid} line {e['loc']['line']}")
+            if kind == "ted" and (RAW / "ted2020" / "xml").exists():
+                from corpus import ted               # attribution: the quote is in THIS talk's text
+                talk = int(sid.split(":")[1])
+                if ted.norm(e["quote"]) not in ted._load()["talks"].get(talk, {}).get("flat", ""):
+                    errors.append(f"{e['id']}: quote not found in the text of TED talk {talk}")
         else:
             if sid not in texts:
                 if kind == "gut":
