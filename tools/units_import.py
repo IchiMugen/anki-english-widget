@@ -46,6 +46,9 @@ def parse(text: str) -> list[dict]:
         if cur is None:
             raise SystemExit(f"line {n}: data before the first @unit")
         tag, _, rest = line.partition(" ")
+        rest = rest.strip()
+        if rest.startswith("|"):
+            rest = rest[1:].strip()
         f = [p.strip() for p in rest.split("|")]
         if re.fullmatch(r"m\d+", tag):
             cur["meanings"].append({"id": tag, "ru": units.split_alts(f[0]),

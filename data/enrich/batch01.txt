@@ -227,6 +227,7 @@ x m1 | I keep putting off my dentist appointment. | Я всё откладыва
 x m1 | They've put off the launch until May. | Они отложили запуск до мая. | put off | work | present perfect
 x m1 | Stop putting off the hard tasks. | Перестань откладывать трудные задачи. | putting off | advice | stop + -ing
 x m1 | We had to put off our trip because of the weather. | Нам пришлось отложить поездку из-за погоды. | put off | travel | had to
+x m1 | Why do we always put off the important things? | Почему мы всегда откладываем важное? | put off | general | question
 c call off | отменить | call off — отменить совсем; put off — перенести на потом
 c postpone | откладывать | postpone — официальное «перенести», put off — разговорное
 mi put off to do → put off doing
@@ -238,6 +239,7 @@ x m1 | The strike has been called off. | Забастовку отменили. 
 x m1 | Let's call off the meeting if nobody is ready. | Давай отменим встречу, если никто не готов. | call off | work | let's
 x m1 | Why did they call off the wedding? | Почему они отменили свадьбу? | call off | family | question
 x m1 | We might have to call off the trip. | Возможно, нам придётся отменить поездку. | call off | travel | might have to
+x m1 | The search was called off at night. | Поиски прекратили с наступлением ночи. | called off | news | passive
 c put off | отложить | put off — перенести; call off — отменить совсем
 c cancel | отменить | cancel — нейтральный глагол; call off — разговорный фразовый
 
@@ -396,6 +398,7 @@ x m1 | You can't back out now, we've already paid! | Ты не можешь се
 x m1 | Two investors have backed out. | Два инвестора вышли из сделки. | backed out | news | present perfect
 x m1 | If you're not sure, back out before you sign. | Если не уверен, откажись до того, как подпишешь. | back out | advice | imperative
 x m1 | She almost backed out of the trip. | Она чуть не отказалась от поездки. | backed out | travel | almost
+x m1 | Is it too late to back out of the contract? | Не поздно ли отказаться от контракта? | back out | work | question
 c pull out | выйти (из соглашения) | pull out — то же, чуть официальнее
 c give up | бросить | give up — бросить попытки; back out — отказаться от обещанного
 
@@ -416,6 +419,7 @@ x m1 | She always stands up for her friends. | Она всегда заступ�
 x m1 | Nobody stood up for him at the meeting. | Никто не заступился за него на совещании. | stood up for | work | past simple
 x m1 | It's important to stand up for what you believe in. | Важно отстаивать то, во что веришь. | stand up for | general | it's important to
 x m1 | Thanks for standing up for me. | Спасибо, что заступился за меня. | standing up for | conversation | thanks for + -ing
+x m1 | Workers are standing up for their rights. | Работники отстаивают свои права. | standing up for | news | present continuous
 c stand out | выделяться | stand out — выделяться; stand up for — защищать
 
 @ to look up to | pos=phrasal | def=to admire and respect someone
@@ -425,5 +429,6 @@ x m1 | Kids look up to their older brothers and sisters. | Дети берут �
 x m1 | Who do you look up to in your field? | На кого ты равняешься в своей сфере? | look up to | work | question
 x m1 | She's someone everyone looks up to. | Её все уважают. | looks up to | personal | relative clause
 x m1 | Young players looked up to him. | Молодые игроки им восхищались. | looked up to | sport | past simple
+x m1 | It's nice to have someone to look up to. | Хорошо, когда есть на кого равняться. | look up to | personal | someone to + verb
 c look down on | смотреть свысока | look down on — презирать; look up to — уважать
 c look up | искать (в словаре) | look up — найти информацию; look up to — уважать
