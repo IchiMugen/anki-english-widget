@@ -356,11 +356,16 @@
       return '<div class="et-hidden" data-for="' + it[0] + '"' + (it[3] ? ' lang="' + it[3] + '"' : '') + '>' + it[2] + '</div>';
     }).join('');
   }
+  var MARKED = '';
   function promptHtml() {
     var kind = K.kind, x = K.x, back = SIDE === 'back';
     var hint = D.hint && (HARD || CTX) && !back ? [['hint', 'Подсказка', esc(D.hint)]] : [];
-    var sentenceMasked = x ? C.maskTarget(x.en, x.t, EN) : '';
-    var sentenceMarked = x ? C.markTarget(x.en, x.t, EN) : '';
+    // ONE rule for every card: before the answer the word is a gap, after it the word is highlighted.
+    // A sentence where the word cannot be found is never shown before the answer (it would give it away).
+    var found = x && C.findTarget(x.en, x.t, EN);
+    var sentenceMarked = x ? '<span class="et-sent">' + C.markTarget(x.en, x.t, EN) + '</span>' : '';
+    var sentenceMasked = found ? '<span class="et-sent">' + C.maskTarget(x.en, x.t, EN) + '</span>' : '';
+    MARKED = sentenceMarked;
     var head = '<section class="et-glass et-prompt et-in"><div class="et-label">' + chip() + (LABEL[kind] ||
       (CTX ? 'Вставь пропущенное' : TO_EN ? 'Переведи на английский' : 'Переведи на русский')) + '</div>';
 
@@ -394,12 +399,13 @@
     if (CTX || kind === 'contrast') {
       var tr = x && x.ru ? esc(x.ru) : altsHtml(RU);
       var rv = back ? [] : [['ru', 'Перевод', tr, 'ru']].concat(hint);
-      return head + '<div class="et-word et-word-ctx" lang="en">' + (x ? (back ? sentenceMarked : sentenceMasked) : '—') + '</div>' +
+      return head + '<div class="et-word et-word-ctx" lang="en">' + (x ? (back ? sentenceMarked : sentenceMasked || '—') : '—') + '</div>' +
         (back && x ? sayBtn(x.en) : '') + revealsHtml(rv) + '</section>';
     }
     // RU → EN / EN → RU word cards: the word, and a sentence for context under it
     var under = '';
-    if (x) under = '<div class="et-hint" lang="en">' + (TO_EN ? sentenceMasked : sentenceMarked) + '</div>';
+    var shown = TO_EN && !back ? sentenceMasked : sentenceMarked;
+    if (x && shown) under = '<div class="et-hint" lang="en">' + shown + '</div>';
     var rvw = D.hint && HARD && !back ? [['hint', 'Подсказка', esc(D.hint)]] : [];
     return head + '<div class="et-word" lang="' + (TO_EN ? 'ru' : 'en') + '">' + altsHtml(TO_EN ? RU : EN) + '</div>' +
       (TO_EN ? '' : '<div class="et-audio-slot" id="et-audio-q"></div>') + under + revealsHtml(rvw) + '</section>';
@@ -511,6 +517,7 @@
   // Result is decided: remember it and move to the answer side, which shows the same picture.
   function finish(st, delay) {
     answered = true;
+    revealSentence();
     st.t = Date.now();
     st.kind = K.kind;
     st.x = K.x && K.x.id;
@@ -522,6 +529,11 @@
     } else {
       inlineFallback(st);
     }
+  }
+
+  // the answer is known: the gap in the prompt becomes the highlighted word at once (same as the back side)
+  function revealSentence() {
+    if (MARKED) each('.et-prompt .et-sent', function (el) { el.outerHTML = MARKED; });
   }
 
   function inlineFallback(st) {
