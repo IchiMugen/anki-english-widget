@@ -15,6 +15,7 @@ from __future__ import annotations
 
 import html
 import json
+import os
 import subprocess
 import sys
 from pathlib import Path
@@ -71,8 +72,9 @@ def main() -> int:
         if r["Example"] != build.NO_EXAMPLE and r["Example"] not in quotes:
             errors.append(f"«{r['English']}»: Example field is not a real quote: {r['Example'][:70]}")
     out = subprocess.run([sys.executable, str(ROOT / "tools" / "units_import.py"), "x"], capture_output=True,
-                         text=True, encoding="utf-8")
-    if out.returncode == 0 or "отключён" not in (out.stderr + out.stdout):
+                         text=True, encoding="utf-8", errors="replace",
+                         env={**os.environ, "PYTHONIOENCODING": "utf-8"})
+    if out.returncode == 0 or "отключён" not in (out.stderr or "") + (out.stdout or ""):
         errors.append("tools/units_import.py (synthetic enrichment) is not disabled")
     for e in errors[:60]:
         print("ERROR", e)
