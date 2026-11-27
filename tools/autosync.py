@@ -6,6 +6,8 @@
   Startup-folder watchdog that setup.bat installs. Runs windowless (pythonw).
 * keeps the study reminder (tools/reminder.py) running
 * exits when its own code changes after a pull; the watchdog restarts it with the new code
+* history rewrite guard: if GitHub's history was rewritten (docs/git-history-cleanup.md) and this copy
+  still holds the removed commits, it never merges them back - it switches to the new history instead
 
 Log: tools/autosync.log (not synced).
 """
@@ -47,7 +49,42 @@ def dirty():
     return code == 0 and bool(out)
 
 
+# commits removed from GitHub by the history rewrite of 2026-11-27 (TED corpus, docs/git-history-cleanup.md)
+REMOVED = ("4437369bc22aff81ea77583640c8d49e4ed7bc2a", "0a3098964edb6830d4f8a2d691450c92a258677c")
+
+
+def has(commit, ref):
+    return git("merge-base", "--is-ancestor", commit, ref)[0] == 0
+
+
+def history_rewritten():
+    """GitHub no longer has the removed commits but this copy does -> switch to GitHub's history.
+    A merge here would push the removed files back. Local work that GitHub lacks is kept on a branch."""
+    before = git("rev-parse", "origin/main")[1]
+    if git("fetch", "origin", "main")[0] != 0:
+        return False
+    if not any(has(c, "HEAD") and not has(c, "origin/main") for c in REMOVED):
+        return False
+    if dirty():
+        git("add", "-A")
+        git("commit", "-m", f"autosync: {socket.gethostname()} before history switch")
+    # commits this copy never pushed = not in what it last saw on GitHub (old history)
+    _, unpushed = git("log", "--oneline", f"{before}..HEAD")
+    if unpushed:
+        name = f"before-history-rewrite-{datetime.now():%Y%m%d-%H%M}"
+        git("branch", "-f", name, "HEAD")
+        log(f"history rewritten on GitHub; unpushed local commits kept on branch {name}: {unpushed[-300:]}")
+    git("reset", "--hard", "origin/main")
+    if not unpushed:
+        git("reflog", "expire", "--expire=now", "--all")
+        git("gc", "--prune=now", "--quiet")
+    log("history rewritten on GitHub - switched to it (old commits not merged back)")
+    return True
+
+
 def pull():
+    if history_rewritten():
+        return
     code, out = git("pull", "--no-rebase", "--no-edit", "origin", "main")
     if code != 0:
         if "CONFLICT" in out:
@@ -66,6 +103,9 @@ def commit_and_push():
         log("commit failed: " + out[-300:])
         return
     pull()
+    if any(has(c, "HEAD") for c in REMOVED):
+        log("push skipped: local history still has commits removed from GitHub")
+        return
     code, out = git("push", "origin", "HEAD:main")
     log("pushed" if code == 0 else "push failed: " + out[-300:])
 
