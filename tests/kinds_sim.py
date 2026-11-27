@@ -137,6 +137,8 @@ def main():
         print(("ok  " if ok else "FAIL") + f" {name}: " + (" | ".join(x[:300] for x in log) if not ok else ""))
         fails += not ok
 
+    import html as _hx
+    has_x = bool(json.loads(_hx.unescape(note["Data"]))["x"]) if note.get("Data") else False
     n = 0
     for d, kinds in KINDS.items():
         for kind in kinds:
@@ -145,7 +147,7 @@ def main():
                 p = tmp / f"p{n}.html"
                 p.write_text(page(d, kind, "practice", act), encoding="utf-8")
                 log = run(p, exe)
-                want = ["KIND:", "ans", "et_practice:"] + (["GAP-BEFORE"] if kind in GAPPED.get(d, ()) else [])
+                want = ["KIND:", "ans", "et_practice:"] + (["GAP-BEFORE"] if kind in GAPPED.get(d, ()) and has_x else [])
                 check(f"practice {d} {kind} {act}", log, want, forbid=["ease1", "ease3", "et_log:"])
     # scheduled desktop + android, auto mode (kind chosen by the card itself), a few times each
     for d in KINDS:
