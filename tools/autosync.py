@@ -68,6 +68,9 @@ def history_rewritten():
     if dirty():
         git("add", "-A")
         git("commit", "-m", f"autosync: {socket.gethostname()} before history switch")
+        if dirty():   # could not save local edits -> change nothing, merge nothing (push is blocked too)
+            log("history rewritten on GitHub, but local edits could not be committed - waiting; fix git and retry")
+            return True
     # commits this copy never pushed = not in what it last saw on GitHub (old history)
     _, unpushed = git("log", "--oneline", f"{before}..HEAD")
     if unpushed:
