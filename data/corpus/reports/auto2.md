@@ -1,0 +1,3358 @@
+# Корпус: партия auto2
+
+Примеры — реальные цитаты: текст берётся скриптом из скачанного источника, не набирается руками.
+Значение в контексте и переводы проверены моделью (Claude), **человеком не проверено ничего**.
+
+| Показатель | Значение |
+|---|---|
+| Слов обработано | 213 |
+| Реальных примеров принято | 1607 |
+| Уникальных источников | 1505 |
+| Значений подтверждено (есть хотя бы 1 пример) | 213 из 213 |
+| Кандидатов просмотрено | 0 |
+| Отклонено (не взято из кандидатов) | 0, из них с записанной причиной: 0 |
+| Требуют ручной проверки (needs_review) | 1607 |
+| Перевод из источника (переводчики TED / субтитров) | 1398 |
+| Перевод сделан моделью | 0 |
+
+**Типы источников:** сериалы — 649, выступления TED — 614, новости — 209, фильмы — 135
+
+**Регистр:** spoken-scripted — 784, spoken-prepared — 614, written-news — 209
+
+## Слова
+
+| Слово | Примеров | Источники | Значения без примеров | Заметки |
+|---|---|---|---|---|
+| part | 8 | сериалы 4, выступления TED 3, новости 1 | — |  |
+| point | 6 | сериалы 2, выступления TED 3, новости 1 | — |  |
+| to keep | 8 | сериалы 3, фильмы 1, выступления TED 3, новости 1 | — |  |
+| case | 8 | сериалы 4, выступления TED 3, новости 1 | — |  |
+| to set | 5 | фильмы 1, сериалы 1, выступления TED 2, новости 1 | — |  |
+| to follow | 8 | сериалы 4, выступления TED 3, новости 1 | — |  |
+| to turn | 7 | сериалы 2, фильмы 1, выступления TED 3, новости 1 | — |  |
+| to hold | 5 | сериалы 1, выступления TED 3, новости 1 | — |  |
+| side | 8 | сериалы 4, выступления TED 3, новости 1 | — |  |
+| line | 8 | сериалы 4, выступления TED 3, новости 1 | — |  |
+| to fall | 8 | сериалы 3, фильмы 1, выступления TED 3, новости 1 | — |  |
+| deal | 8 | сериалы 2, фильмы 2, выступления TED 3, новости 1 | — |  |
+| base | 8 | сериалы 3, фильмы 1, выступления TED 3, новости 1 | — |  |
+| to grow | 8 | фильмы 3, сериалы 1, выступления TED 3, новости 1 | — |  |
+| mind | 8 | сериалы 3, фильмы 1, выступления TED 3, новости 1 | — |  |
+| figure | 5 | сериалы 1, фильмы 1, выступления TED 2, новости 1 | — |  |
+| to break | 6 | сериалы 2, выступления TED 3, новости 1 | — |  |
+| to reach | 6 | сериалы 1, фильмы 1, выступления TED 3, новости 1 | — |  |
+| across | 8 | сериалы 3, фильмы 1, выступления TED 3, новости 1 | — |  |
+| along | 8 | сериалы 3, фильмы 1, выступления TED 3, новости 1 | — |  |
+| toward | 8 | сериалы 3, фильмы 1, выступления TED 3, новости 1 | — |  |
+| sense | 8 | сериалы 4, выступления TED 3, новости 1 | — |  |
+| rule | 8 | сериалы 3, фильмы 1, выступления TED 3, новости 1 | — |  |
+| to carry | 8 | сериалы 2, фильмы 2, выступления TED 3, новости 1 | — |  |
+| forward | 8 | сериалы 4, выступления TED 3, новости 1 | — |  |
+| to cut | 5 | сериалы 1, фильмы 1, выступления TED 2, новости 1 | — |  |
+| to raise | 8 | сериалы 4, выступления TED 3, новости 1 | — |  |
+| behind | 8 | сериалы 4, выступления TED 3, новости 1 | — |  |
+| sign | 8 | фильмы 1, сериалы 3, выступления TED 3, новости 1 | — |  |
+| either | 1 | новости 1 | — |  |
+| once | 8 | сериалы 4, выступления TED 3, новости 1 | — |  |
+| enough | 8 | сериалы 3, фильмы 1, выступления TED 3, новости 1 | — |  |
+| to wear | 5 | сериалы 1, фильмы 1, выступления TED 2, новости 1 | — |  |
+| industry | 8 | сериалы 4, выступления TED 3, новости 1 | — |  |
+| total | 8 | сериалы 3, фильмы 1, выступления TED 3, новости 1 | — |  |
+| limit | 8 | сериалы 4, выступления TED 3, новости 1 | — |  |
+| attention | 8 | сериалы 4, выступления TED 3, новости 1 | — |  |
+| to check | 8 | сериалы 4, выступления TED 3, новости 1 | — |  |
+| to pick | 6 | сериалы 2, выступления TED 3, новости 1 | — |  |
+| personal | 8 | сериалы 4, выступления TED 3, новости 1 | — |  |
+| piece | 8 | сериалы 4, выступления TED 3, новости 1 | — |  |
+| article | 8 | фильмы 2, сериалы 2, выступления TED 3, новости 1 | — |  |
+| to drop | 6 | сериалы 2, выступления TED 3, новости 1 | — |  |
+| to wonder | 2 | сериалы 1, новости 1 | — |  |
+| to catch | 8 | сериалы 4, выступления TED 3, новости 1 | — |  |
+| thus | 8 | сериалы 4, выступления TED 3, новости 1 | — |  |
+| stock | 8 | фильмы 2, сериалы 2, выступления TED 3, новости 1 | — |  |
+| character | 8 | фильмы 2, сериалы 2, выступления TED 3, новости 1 | — |  |
+| population | 8 | сериалы 2, фильмы 2, выступления TED 3, новости 1 | — |  |
+| drug | 8 | сериалы 4, выступления TED 3, новости 1 | — |  |
+| department | 8 | сериалы 3, фильмы 1, выступления TED 3, новости 1 | — |  |
+| election | 8 | сериалы 4, выступления TED 3, новости 1 | — |  |
+| military | 8 | сериалы 3, фильмы 1, выступления TED 3, новости 1 | — |  |
+| tax | 8 | сериалы 3, фильмы 1, выступления TED 3, новости 1 | — |  |
+| capital | 8 | сериалы 3, фильмы 1, выступления TED 3, новости 1 | — |  |
+| to identify | 5 | сериалы 1, выступления TED 3, новости 1 | — |  |
+| to be worth | 7 | сериалы 4, выступления TED 3 | — |  |
+| relation | 8 | фильмы 1, сериалы 3, выступления TED 3, новости 1 | — |  |
+| to touch | 8 | сериалы 4, выступления TED 3, новости 1 | — |  |
+| to tend | 8 | сериалы 4, выступления TED 3, новости 1 | — |  |
+| to advance | 3 | сериалы 2, новости 1 | — |  |
+| to fill | 8 | сериалы 4, выступления TED 3, новости 1 | — |  |
+| to match | 7 | сериалы 4, выступления TED 3 | — |  |
+| to associate | 4 | выступления TED 3, новости 1 | — |  |
+| to push | 8 | фильмы 1, сериалы 3, выступления TED 3, новости 1 | — |  |
+| competition | 8 | сериалы 2, фильмы 2, выступления TED 3, новости 1 | — |  |
+| reference | 8 | сериалы 4, выступления TED 3, новости 1 | — |  |
+| pattern | 8 | сериалы 3, фильмы 1, выступления TED 3, новости 1 | — |  |
+| application | 8 | сериалы 4, выступления TED 3, новости 1 | — |  |
+| oil | 8 | сериалы 2, фильмы 2, выступления TED 3, новости 1 | — |  |
+| science | 8 | сериалы 4, выступления TED 3, новости 1 | — |  |
+| to operate | 8 | сериалы 3, фильмы 1, выступления TED 3, новости 1 | — |  |
+| facility | 8 | сериалы 2, фильмы 2, выступления TED 3, новости 1 | — |  |
+| track | 8 | сериалы 4, выступления TED 3, новости 1 | — |  |
+| female | 8 | сериалы 3, фильмы 1, выступления TED 3, новости 1 | — |  |
+| male | 8 | сериалы 3, фильмы 1, выступления TED 3, новости 1 | — |  |
+| legal | 8 | сериалы 4, выступления TED 3, новости 1 | — |  |
+| magazine | 8 | фильмы 2, сериалы 2, выступления TED 3, новости 1 | — |  |
+| to welcome | 8 | сериалы 2, фильмы 2, выступления TED 3, новости 1 | — |  |
+| generation | 8 | фильмы 1, сериалы 3, выступления TED 3, новости 1 | — |  |
+| favorite | 8 | сериалы 4, выступления TED 3, новости 1 | — |  |
+| majority | 8 | сериалы 4, выступления TED 3, новости 1 | — |  |
+| content | 8 | сериалы 3, фильмы 1, выступления TED 3, новости 1 | — |  |
+| safe | 8 | сериалы 4, выступления TED 3, новости 1 | — |  |
+| effective | 4 | сериалы 2, выступления TED 1, новости 1 | — |  |
+| medical | 8 | сериалы 4, выступления TED 3, новости 1 | — |  |
+| complex | 8 | сериалы 4, выступления TED 3, новости 1 | — |  |
+| executive | 8 | сериалы 3, фильмы 1, выступления TED 3, новости 1 | — |  |
+| primary | 8 | сериалы 3, фильмы 1, выступления TED 3, новости 1 | — |  |
+| fair | 8 | сериалы 3, фильмы 1, выступления TED 3, новости 1 | — |  |
+| to hang | 8 | фильмы 1, сериалы 3, выступления TED 3, новости 1 | — |  |
+| to print | 8 | сериалы 3, фильмы 1, выступления TED 3, новости 1 | — |  |
+| speed | 8 | сериалы 4, выступления TED 3, новости 1 | — |  |
+| to transfer | 2 | сериалы 1, новости 1 | — |  |
+| crime | 8 | сериалы 4, выступления TED 3, новости 1 | — |  |
+| favor | 8 | фильмы 2, сериалы 2, выступления TED 3, новости 1 | — |  |
+| institution | 8 | сериалы 4, выступления TED 3, новости 1 | — |  |
+| pain | 8 | фильмы 1, сериалы 3, выступления TED 3, новости 1 | — |  |
+| labor | 8 | фильмы 1, сериалы 3, выступления TED 3, новости 1 | — |  |
+| edge | 7 | сериалы 4, выступления TED 2, новости 1 | — |  |
+| audience | 8 | сериалы 4, выступления TED 3, новости 1 | — |  |
+| to roll | 5 | фильмы 1, выступления TED 3, новости 1 | — |  |
+| reality | 8 | сериалы 3, фильмы 1, выступления TED 3, новости 1 | — |  |
+| artist | 8 | сериалы 3, фильмы 1, выступления TED 3, новости 1 | — |  |
+| presence | 8 | сериалы 3, фильмы 1, выступления TED 3, новости 1 | — |  |
+| defense | 8 | сериалы 3, фильмы 1, выступления TED 3, новости 1 | — |  |
+| nuclear | 8 | фильмы 1, сериалы 3, выступления TED 3, новости 1 | — |  |
+| scale | 8 | сериалы 4, выступления TED 3, новости 1 | — |  |
+| neither | 8 | сериалы 4, выступления TED 3, новости 1 | — |  |
+| neighbor | 8 | фильмы 2, сериалы 2, выступления TED 3, новости 1 | — |  |
+| technique | 8 | сериалы 4, выступления TED 3, новости 1 | — |  |
+| bottom | 8 | сериалы 1, фильмы 3, выступления TED 3, новости 1 | — |  |
+| commercial | 8 | сериалы 4, выступления TED 3, новости 1 | — |  |
+| union | 8 | сериалы 4, выступления TED 3, новости 1 | — |  |
+| initial | 8 | сериалы 4, выступления TED 3, новости 1 | — |  |
+| critical | 8 | сериалы 4, выступления TED 3, новости 1 | — |  |
+| boat | 8 | сериалы 3, фильмы 1, выступления TED 3, новости 1 | — |  |
+| fan | 8 | сериалы 4, выступления TED 3, новости 1 | — |  |
+| district | 8 | сериалы 4, выступления TED 3, новости 1 | — |  |
+| consideration | 8 | сериалы 3, фильмы 1, выступления TED 3, новости 1 | — |  |
+| to conclude | 4 | выступления TED 3, новости 1 | — |  |
+| impossible | 8 | фильмы 2, сериалы 2, выступления TED 3, новости 1 | — |  |
+| revenue | 8 | фильмы 2, сериалы 2, выступления TED 3, новости 1 | — |  |
+| to be afraid | 7 | фильмы 1, сериалы 3, выступления TED 3 | — |  |
+| to vary | 3 | сериалы 1, выступления TED 1, новости 1 | — |  |
+| cancer | 8 | сериалы 3, фильмы 1, выступления TED 3, новости 1 | — |  |
+| healthy | 8 | сериалы 3, фильмы 1, выступления TED 3, новости 1 | — |  |
+| to blow | 8 | сериалы 4, выступления TED 3, новости 1 | — |  |
+| volume | 8 | фильмы 2, сериалы 2, выступления TED 3, новости 1 | — |  |
+| location | 8 | сериалы 3, фильмы 1, выступления TED 3, новости 1 | — |  |
+| to invest | 8 | фильмы 3, сериалы 1, выступления TED 3, новости 1 | — |  |
+| glad | 8 | сериалы 4, выступления TED 3, новости 1 | — |  |
+| opposite | 8 | сериалы 4, выступления TED 3, новости 1 | — |  |
+| stone | 8 | сериалы 4, выступления TED 3, новости 1 | — |  |
+| murder | 8 | сериалы 4, выступления TED 3, новости 1 | — |  |
+| to hate | 8 | сериалы 4, выступления TED 3, новости 1 | — |  |
+| usual | 8 | сериалы 2, фильмы 2, выступления TED 3, новости 1 | — |  |
+| carefully | 8 | сериалы 3, фильмы 1, выступления TED 3, новости 1 | — |  |
+| to pack | 6 | фильмы 2, сериалы 1, выступления TED 2, новости 1 | — |  |
+| to recall | 6 | фильмы 2, выступления TED 3, новости 1 | — |  |
+| to manufacture | 8 | сериалы 4, выступления TED 3, новости 1 | — |  |
+| totally | 8 | сериалы 3, фильмы 1, выступления TED 3, новости 1 | — |  |
+| visitor | 8 | сериалы 4, выступления TED 3, новости 1 | — |  |
+| freedom | 8 | сериалы 3, фильмы 1, выступления TED 3, новости 1 | — |  |
+| construction | 8 | сериалы 4, выступления TED 3, новости 1 | — |  |
+| dear | 8 | фильмы 2, сериалы 2, выступления TED 3, новости 1 | — |  |
+| objective | 8 | фильмы 1, сериалы 3, выступления TED 3, новости 1 | — |  |
+| to oppose | 8 | сериалы 4, выступления TED 3, новости 1 | — |  |
+| branch | 8 | фильмы 1, сериалы 3, выступления TED 3, новости 1 | — |  |
+| vehicle | 8 | сериалы 4, выступления TED 3, новости 1 | — |  |
+| scientist | 8 | сериалы 4, выступления TED 3, новости 1 | — |  |
+| to bind | 8 | сериалы 3, фильмы 1, выступления TED 3, новости 1 | — |  |
+| to belong | 8 | сериалы 4, выступления TED 3, новости 1 | — |  |
+| taste | 8 | сериалы 4, выступления TED 3, новости 1 | — |  |
+| tonight | 8 | сериалы 4, выступления TED 3, новости 1 | — |  |
+| fashion | 6 | фильмы 2, выступления TED 3, новости 1 | — |  |
+| danger | 8 | сериалы 4, выступления TED 3, новости 1 | — |  |
+| dangerous | 8 | фильмы 1, сериалы 3, выступления TED 3, новости 1 | — |  |
+| to decrease | 8 | фильмы 2, сериалы 2, выступления TED 3, новости 1 | — |  |
+| to hurt | 7 | сериалы 3, выступления TED 3, новости 1 | — |  |
+| council | 8 | сериалы 3, фильмы 1, выступления TED 3, новости 1 | — |  |
+| sight | 8 | сериалы 4, выступления TED 3, новости 1 | — |  |
+| to generate | 5 | сериалы 2, выступления TED 2, новости 1 | — |  |
+| gift | 8 | сериалы 3, фильмы 1, выступления TED 3, новости 1 | — |  |
+| delivery | 8 | сериалы 4, выступления TED 3, новости 1 | — |  |
+| to deny | 8 | сериалы 2, фильмы 2, выступления TED 3, новости 1 | — |  |
+| guest | 8 | сериалы 4, выступления TED 3, новости 1 | — |  |
+| quote | 8 | сериалы 4, выступления TED 3, новости 1 | — |  |
+| to climb | 6 | сериалы 1, фильмы 1, выступления TED 3, новости 1 | — |  |
+| basically | 8 | фильмы 1, сериалы 3, выступления TED 3, новости 1 | — |  |
+| violence | 8 | сериалы 4, выступления TED 3, новости 1 | — |  |
+| mainly | 8 | сериалы 2, фильмы 2, выступления TED 3, новости 1 | — |  |
+| noise | 8 | сериалы 4, выступления TED 3, новости 1 | — |  |
+| manner | 8 | сериалы 4, выступления TED 3, новости 1 | — |  |
+| gun | 8 | сериалы 2, фильмы 2, выступления TED 3, новости 1 | — |  |
+| square | 8 | сериалы 4, выступления TED 3, новости 1 | — |  |
+| occasion | 8 | сериалы 4, выступления TED 3, новости 1 | — |  |
+| familiar | 8 | сериалы 4, выступления TED 3, новости 1 | — |  |
+| to ignore | 8 | сериалы 3, фильмы 1, выступления TED 3, новости 1 | — |  |
+| to destroy | 8 | сериалы 4, выступления TED 3, новости 1 | — |  |
+| affair | 8 | сериалы 4, выступления TED 3, новости 1 | — |  |
+| civil | 8 | сериалы 3, фильмы 1, выступления TED 3, новости 1 | — |  |
+| to locate | 8 | сериалы 4, выступления TED 3, новости 1 | — |  |
+| citizen | 8 | сериалы 3, фильмы 1, выступления TED 3, новости 1 | — |  |
+| domestic | 8 | сериалы 4, выступления TED 3, новости 1 | — |  |
+| load | 8 | сериалы 3, фильмы 1, выступления TED 3, новости 1 | — |  |
+| belief | 8 | сериалы 4, выступления TED 3, новости 1 | — |  |
+| arrangement | 8 | сериалы 4, выступления TED 3, новости 1 | — |  |
+| skin | 8 | сериалы 4, выступления TED 3, новости 1 | — |  |
+| prison | 8 | сериалы 4, выступления TED 3, новости 1 | — |  |
+| to switch | 6 | сериалы 2, выступления TED 3, новости 1 | — |  |
+| to acquire | 7 | сериалы 3, выступления TED 3, новости 1 | — |  |
+| fairly | 8 | сериалы 2, фильмы 2, выступления TED 3, новости 1 | — |  |
+| to participate | 8 | сериалы 4, выступления TED 3, новости 1 | — |  |
+| wood | 8 | фильмы 2, сериалы 2, выступления TED 3, новости 1 | — |  |
+| tear | 8 | сериалы 4, выступления TED 3, новости 1 | — |  |
+| representative | 8 | сериалы 4, выступления TED 3, новости 1 | — |  |
+| capacity | 8 | сериалы 4, выступления TED 3, новости 1 | — |  |
+| to shake | 8 | сериалы 4, выступления TED 3, новости 1 | — |  |
+| ought to | 7 | сериалы 3, фильмы 1, выступления TED 3 | — |  |
+| fee | 8 | сериалы 3, фильмы 1, выступления TED 3, новости 1 | — |  |
+| hall | 8 | сериалы 4, выступления TED 3, новости 1 | — |  |
+| regulation | 8 | сериалы 3, фильмы 1, выступления TED 3, новости 1 | — |  |
+| to escape | 8 | фильмы 1, сериалы 3, выступления TED 3, новости 1 | — |  |
+| to relax | 4 | фильмы 2, выступления TED 1, новости 1 | — |  |
+| lawyer | 8 | сериалы 4, выступления TED 3, новости 1 | — |  |
+| description | 8 | сериалы 4, выступления TED 3, новости 1 | — |  |
+| confidence | 8 | сериалы 4, выступления TED 3, новости 1 | — |  |
+| perspective | 8 | фильмы 2, сериалы 2, выступления TED 3, новости 1 | — |  |
+| industrial | 8 | сериалы 3, фильмы 1, выступления TED 3, новости 1 | — |  |
+| to suspect | 8 | сериалы 4, выступления TED 3, новости 1 | — |  |
+| to assess | 8 | сериалы 4, выступления TED 3, новости 1 | — |  |
+| assessment | 8 | сериалы 4, выступления TED 3, новости 1 | — |  |
+
+**Недостаточно материала** (меньше 3 примеров или значение без примера): either, to wonder, to transfer
+
+## Требуют проверки
+
+- **across** — The official charges: statutory rape and transporting a minor across state lines. — нет перевода
+- **across** — If you pay him enough, he'll sail you across the straits. — нет перевода
+- **across** — About a quarter mile across the campus, Max. — нет перевода
+- **across** — Plus, you know how everyone's rude to those day laborers across the street? — нет перевода
+- **across** — As I came out, I noticed that he was sitting right across from me, and he's in total, complete embarrassment. — нет перевода
+- **across** — We think about the Internet; we think about information that goes across the Internet. — нет перевода
+- **across** — The box jelly again -- all across the neck, all across here. — нет перевода
+- **across** — The college is one of 25 to be established across the country. — нет перевода
+- **affair** — To stop the truth about their affair getting out. — нет перевода
+- **affair** — You were having an affair with Michael Reynolds? — нет перевода
+- **affair** — Do you think he's having an affair or something? — нет перевода
+- **affair** — I had a mad affair with the C.E.O. of a major Japanese corporation. — нет перевода
+- **affair** — For example, once I had an affair with calculus that lasted longer than some celebrity marriages. — нет перевода
+- **affair** — Well, that manager was having an affair with the receptionist. — нет перевода
+- **affair** — I have been in an affair since I was 17 years old. — нет перевода
+- **affair** — He served as director of external legal affairs for the organization. — нет перевода
+- **along** — Simon and Angela went for a ride along Badger's Ridge. — нет перевода
+- **along** — A series of enormous guns are right along the border, capable of delivering an explosive device up to 400 miles. — нет перевода
+- **along** — Another ten here, here, and here, along Redridge Mountains. — нет перевода
+- **along** — They can outflank us along the dyke as soon as they figure it out. — нет перевода
+- **along** — And then there's a coastal plain along the Mediterranean, where Tel Aviv is now. — нет перевода
+- **along** — And because I'm blind, I used to run my hand along the wall to find my way. — нет перевода
+- **along** — And like a pearl necklace, all the stations and stops are nicely and neatly aligned along the line. — нет перевода
+- **along** — Dainius Zubrus, along with Chris Drury, would be given credit for assisting the play. — нет перевода
+- **application** — That's not so much a conversation, more like a job application. — нет перевода
+- **application** — There's only one application you need to fill out. — нет перевода
+- **application** — You know, this isn't about looking good on college applications anymore. — нет перевода
+- **application** — So then why would they think she lied on her application? — нет перевода
+- **application** — That is quite sufficient for most of our conservation applications. — нет перевода
+- **application** — So it can do a million different things and run a million different applications. — нет перевода
+- **application** — This new awareness opens up vast possibilities for applications that help improve our lives and ourselves. — нет перевода
+- **application** — In the showcase area, 76 companies exhibited WiMAX systems, components, applications, testings, and certifications. — нет перевода
+- **arrangement** — She works at the new hotel, and she wouldn't appreciate our little arrangement. — нет перевода
+- **arrangement** — What kind of arrangement do you suppose they have? — нет перевода
+- **arrangement** — I know he was unhappy with the arrangement you guys had with the big guy. — нет перевода
+- **arrangement** — You will forgive me for observing that the arrangement seems to have a flaw. — нет перевода
+- **arrangement** — But now that marriage is a romantic arrangement, infidelity threatens our emotional security. — нет перевода
+- **arrangement** — This was an arrangement which was totally understandable from the corporation's point of view. — нет перевода
+- **arrangement** — And what's shown there is one possible arrangement. — нет перевода
+- **arrangement** — No details about the cause of death or the funeral arrangements were immediately clear. — нет перевода
+- **article** — When this is all over, I'm gonna write an article about it. — нет перевода
+- **article** — But I made some notes when Letitia first talked about doing an article. — нет перевода
+- **article** — I've written some articles on plants, but I do fine on the loader. — нет перевода
+- **article** — Man, someone was just telling me about this crazy article. — нет перевода
+- **article** — Tell us about your article and why there. — нет перевода
+- **article** — In the article they reminded me, his nickname was Dirty Waters. — нет перевода
+- **article** — A couple of researchers asked a few hundred people to read a scientific article. — нет перевода
+- **article** — When she refused, they tied her up and snatched the articles through the glass planes themselves. — нет перевода
+- **artist** — Meantime, Scarlet's working with a sketch artist on Beau's attacker. — нет перевода
+- **artist** — Frustrated artist relegated to teaching 'cause nobody buys his stuff. — нет перевода
+- **artist** — Why'd you give up on becoming an artist? — нет перевода
+- **artist** — Yeah, and thank you for being our artist in residence. — нет перевода
+- **artist** — I was eager and motivated and surrounded by artists, always going to openings and events. — нет перевода
+- **artist** — As an artist, connection is very important to me. — нет перевода
+- **artist** — And I'm happy to sign it for you with any name of any artist. — нет перевода
+- **artist** — A caricature artist was also present, selling custom drawn caricatures of attendees. — нет перевода
+- **assessment** — Well, I've hardly completed my assessment, but I do have some concerns. — нет перевода
+- **assessment** — Well, first, I don't think that's a fair assessment. — нет перевода
+- **assessment** — But she's going to need a psych assessment. — нет перевода
+- **assessment** — Do you agree with Chairman Bernanke's rosy assessment about financial future? — нет перевода
+- **assessment** — Be reasonable in your assessment; I'm not talking about your Facebook friends. — нет перевода
+- **assessment** — As the meeting transpired, Jen's assessments of people added up like this. — нет перевода
+- **assessment** — The prediction is astonishingly accurate, especially considering the fact that these games weren't built for assessment. — нет перевода
+- **assessment** — "Everyone's very well behaved" in his assessment and the atmosphere is "very positive". — нет перевода
+- **attention** — And take all of the attention away from the Ms. Cassie July? — нет перевода
+- **attention** — You gave her a lot of personal attention, make her feel special. — нет перевода
+- **attention** — I did get caught up in all of the attention. — нет перевода
+- **attention** — That keeps the attention of your dog while you're taking its picture. — нет перевода
+- **attention** — But once my attention turns over to a hairy leg, that lighting setup will change completely. — нет перевода
+- **attention** — On some trials, we'll ask them to pay attention to the face. — нет перевода
+- **attention** — Pay careful attention the next time you read the financial news. — нет перевода
+- **attention** — Ronan first came to Syco/Sony's attention when he entered this year's competition. — нет перевода
+- **audience** — And then I'd dare the audience to look at anything but me. — нет перевода
+- **audience** — I am the audience, and I want to love them. — нет перевода
+- **audience** — Well, the audience is going to think I'm a child molester. — нет перевода
+- **audience** — Still a one-Woman show in search of an audience. — нет перевода
+- **audience** — This kept audiences guessing, increasing their fascination with his surreal worlds and enigmatic characters. — нет перевода
+- **audience** — Suddenly the artistic director can move between different stage and audience configurations. — нет перевода
+- **audience** — Okay, one, two, three.Audience: Can you read this? — нет перевода
+- **audience** — Later, Kofi Annan, the Secretary-General of the UN addressed the audience, thanking them for their support. — нет перевода
+- **base** — Keenan had an inverted "V" at the base of his skull... from the rope. — нет перевода
+- **base** — Unfortunately, the base of the candlestick is too thick to have caused the comminuted fracturing to the frontal bone. — нет перевода
+- **base** — The real base of power lies with us. — нет перевода
+- **base** — It had manufacturer's petroleum sealant on the base. — нет перевода
+- **base** — At the base of it is a very simple module, a ring module. — нет перевода
+- **base** — It's the base that I want you to concentrate, OK. — нет перевода
+- **base** — Its early version had an "X" base. That's what the collectors like. — нет перевода
+- **base** — At least two aircraft attacked the base on Monday at 00:45 hours local time. — нет перевода
+- **basically** — But I'm basically a ghostwriter. — нет перевода
+- **basically** — She was just expressing an opinion in much the same way your father was when he basically called my mom flighty and stupid. — нет перевода
+- **basically** — A tent without flaps is basically a parachute. — нет перевода
+- **basically** — I think you basically are back together. — нет перевода
+- **basically** — I mean, intelligence basically is the ability to solve problems. — нет перевода
+- **basically** — Basically you take a goose or a duck and you force feed a ton of grain down its throat. — нет перевода
+- **basically** — Predictions are basically the way your brain works. — нет перевода
+- **basically** — So, requesting telescope-time like a year ago; last year, basically. — нет перевода
+- **behind** — The paintings aren't worth stealing, and hotel doesn't put safes behind them. — нет перевода
+- **behind** — Other than the giant portrait of him hanging on the wall behind me now. — нет перевода
+- **behind** — I see a car in my rearview mirror, and I hear footsteps behind me. — нет перевода
+- **behind** — Behind you, and it's locked on to your aft weapons array. — нет перевода
+- **behind** — There is ample opportunity for oil and dirty water to get in behind them. — нет перевода
+- **behind** — And I do think there's more innovation ahead of us than there is behind us. — нет перевода
+- **behind** — Waited until it was just the right time, followed him very closely behind. — нет перевода
+- **behind** — Poland came from behind with two set-piece goals to beat Costa Rica in Group A, Tuesday. — нет перевода
+- **belief** — I thought your belief in God gave you the sense that the universe had some kind of loving plan. — нет перевода
+- **belief** — And it's that belief that makes you a good mark. — нет перевода
+- **belief** — I tell you, at the end, he got into these crazy fantastic Hindu theosophical beliefs, I mean... — нет перевода
+- **belief** — PC Griffin's beliefs are central to his motive for misconducting himself. — нет перевода
+- **belief** — But all that belief had fueled me so long. — нет перевода
+- **belief** — Images often push us to question our core beliefs and our responsibilities to each other. — нет перевода
+- **belief** — You want to generate beliefs about the world. — нет перевода
+- **belief** — This threat came just three days after Rendell expressed his belief that a new arena deal was close. — нет перевода
+- **boat** — These officers are just asking a few questions about a boat. — нет перевода
+- **boat** — And he went around in the fishing boat. — нет перевода
+- **boat** — And the house and the boat are owned outright. — нет перевода
+- **boat** — No, but there were no lights on the boat. — нет перевода
+- **boat** — This leads many fishermen to fill their boats with fins leaving millions of dead sharks behind. — нет перевода
+- **boat** — He was a really keen sailor. And he had this beautiful boat. — нет перевода
+- **boat** — Like most adults on the boat, my mother carried a small bottle of poison. — нет перевода
+- **boat** — Fishermen took their boats away from the beach. — нет перевода
+- **bottom** — And when you load the dishwasher, you can't put a big, flat bowl on the bottom. — нет перевода
+- **bottom** — So would you feel comfortable playing a top or bottom? — нет перевода
+- **bottom** — I will start at the bottom, of course. — нет перевода
+- **bottom** — It was like drinking from a glass with a false bottom. — нет перевода
+- **bottom** — But there are days when the horizon disappears; there's no longer a top or a bottom. — нет перевода
+- **bottom** — And when it dies, it falls to the bottom and then it rots, which means that bacteria break it down. — нет перевода
+- **bottom** — Did you land on the rim, down at the bottom? — нет перевода
+- **bottom** — Tomáš Necid assisted for the second goal, Josef Šural scoring in the bottom left corner. — нет перевода
+- **branch** — And we feel the wet branches, against our faces. — нет перевода
+- **branch** — It took brute force to puncture the victim's body with that branch. — нет перевода
+- **branch** — The branch was blocking the road at head height. — нет перевода
+- **branch** — Michael, what do you think shutting down a branch is? — нет перевода
+- **branch** — I would bring the branches home, riding buses and subways, barely holding them in my hands. — нет перевода
+- **branch** — The boy on the branch, he loves the tree so he is eating the tree. — нет перевода
+- **branch** — And I explained, "It's a dark night and a crow is perching on a branch." — нет перевода
+- **branch** — A North African branch of al-Qaeda claimed responsibility. — нет перевода
+- **cancer** — Everybody's afraid to say no to the lady with cancer. — нет перевода
+- **cancer** — The cancer had already spread when they discovered it. — нет перевода
+- **cancer** — It was really lumpy, everybody thought I had breast cancer. — нет перевода
+- **cancer** — He was a victim, you know. Like, he had cancer. — нет перевода
+- **cancer** — Erik, my father-in-law, he suffers from prostate cancer, and he probably needs surgery. — нет перевода
+- **cancer** — End-stage lung cancer: one group with palliative care, a similar group without. — нет перевода
+- **cancer** — It's a very specific, domain-specific function, and the same is true for our cancer app. — нет перевода
+- **cancer** — His family announced the death as result of complications with kidney and bladder cancer. — нет перевода
+- **capacity** — Rather reminiscent of Murawari death wailing in its capacity to annoy. — нет перевода
+- **capacity** — If outside parties are removing them from his life, then he's not developing that capacity. — нет перевода
+- **capacity** — I'm now focussing on the difference to your mental capacity a specified consequence can make. — нет перевода
+- **capacity** — Only a horse's ass would ignore his diminished mental capacity. — нет перевода
+- **capacity** — This lifelong capacity for plasticity, for brain change, is powerfully expressed. — нет перевода
+- **capacity** — Once you have that capacity, the ability to produce language comes rather naturally and rather freely. — нет перевода
+- **capacity** — But we all actually have the same capacity that they do. — нет перевода
+- **capacity** — The signators, writing in a personal capacity, are connected with businesses of small to medium size. — нет перевода
+- **capital** — Can you tell me the capital of Scotland? — нет перевода
+- **capital** — King Tommen insists on his sister's return to the capital? — нет перевода
+- **capital** — On the way American infantrymen once again hit the road toward Korea's capital city of Seoul. — нет перевода
+- **capital** — Not yet. The key position is the capital of Lessu. — нет перевода
+- **capital** — I remember my grandfather revising the capitals of the world with me. — нет перевода
+- **capital** — Take the Gauteng province of South Africa, which contains Johannesburg and the capital Pretoria. — нет перевода
+- **capital** — At the time, New York was already well-established as a food capital of the world. — нет перевода
+- **capital** — US Secretary of State Condoleezza Rice visited the Indian capital of New Delhi on Wednesday. — нет перевода
+- **carefully** — She just watches what she eats very carefully. — нет перевода
+- **carefully** — So you said, but I studied Panzer very carefully. — нет перевода
+- **carefully** — I want you to listen to me carefully. — нет перевода
+- **carefully** — 'Listen carefully, because there's some things that you need to know. — нет перевода
+- **carefully** — Actually, Linus didn't look at them that carefully. — нет перевода
+- **carefully** — Now please listen carefully to what I am about to say. — нет перевода
+- **carefully** — And if you look carefully, you can see that there's a black blush right there. — нет перевода
+- **carefully** — The Hursti experiments have demonstrated that such access need not leave any trace if done carefully. — нет перевода
+- **case** — Well, that's the case with the left hand. — нет перевода
+- **case** — In that case, the court ruled the flight attendant overstepped her authority. — нет перевода
+- **case** — Surely, in any case, Roger will tell his father? — нет перевода
+- **case** — In that case, you pour the fizz and I'll go upstairs and get my box. — нет перевода
+- **case** — In our case, it was Washington, D.C., Houston, Tucson. — нет перевода
+- **case** — In that case, I would answer with my social identity, and check the box for "black." — нет перевода
+- **case** — In this case, we've grown a corner block. — нет перевода
+- **case** — Similar cases were reported in media reports from Hong Kong. — нет перевода
+- **character** — Of all the characters on that show, that's the one I come to admire most. — нет перевода
+- **character** — There's always a new incarnation of my character. — нет перевода
+- **character** — How can you expect your characters to let go, if you can't? — нет перевода
+- **character** — And when things get boring, that's when you start killing characters. — нет перевода
+- **character** — There's more written about dogs in art history than there are about this other character here. — нет перевода
+- **character** — And I'll write and then I'll write it about two complex female characters. — нет перевода
+- **character** — Another important idea is this notion of persistence of character across realities. — нет перевода
+- **character** — It is not known how far Colbert will go with his character during his electoral run. — нет перевода
+- **citizen** — Growing up, I thought I was just a regular citizen, you know, an American. — нет перевода
+- **citizen** — But right now, just a private citizen out taking a walk. — нет перевода
+- **citizen** — Becoming a citizen will help him bring over the rest of his family. — нет перевода
+- **citizen** — Citizens of the republic, living in the buffer zone. — нет перевода
+- **citizen** — Connect with people. Become very active as citizens. — нет перевода
+- **citizen** — The reality is businesses, as citizens, must take a side. — нет перевода
+- **citizen** — And still a third group got a message about being good citizens, preventing blackouts. — нет перевода
+- **citizen** — John Bass explained the ban was not to prevent Turkish citizens from entering the US. — нет перевода
+- **civil** — By your client's own words from a civil suit in which your firm represented her? — нет перевода
+- **civil** — L.M. Pavlichenko, are you the daughter of the Mikhail Pavlichenko who fought in the civil war? — нет перевода
+- **civil** — You're really gonna compare this to the battle that ended the Civil War? — нет перевода
+- **civil** — Good, because Mr. Kindler's continued incarceration amounts to nothing less than a civil rights violation. — нет перевода
+- **civil** — Governments and civil societies are experimenting with new approaches. — нет перевода
+- **civil** — And then after we speak, we engage in civil disobedience and risk getting arrested. — нет перевода
+- **civil** — Civil aviation is something that we know very well. — нет перевода
+- **civil** — Both are subject to analysis by the Civil Aviation Administration of China (CAAC) in Beijing. — нет перевода
+- **commercial** — Most commercial facilities link smoke and security systems. — нет перевода
+- **commercial** — Welcome to the table read for kidnapped by danger: The Avery Jessup story. Brought to you with limited commercial interruptions by pride pad. — нет перевода
+- **commercial** — "Glaser is the work name of the commercial counsellor at the Soviet embassy in Berne. — нет перевода
+- **commercial** — You have a 10-31, commercial burglary, 714 30th at Commerce. — нет перевода
+- **commercial** — We can do that in commercial spaces like this. — нет перевода
+- **commercial** — Music is very powerful, and unfortunately, it's veneering commercial spaces, often inappropriately. — нет перевода
+- **commercial** — We stop for a quick commercial break, and then we come back to the traditional systems. — нет перевода
+- **commercial** — Congo saw more fatal commercial air crashes than any other country. — нет перевода
+- **competition** — And Rina is smart enough to know a good competition when she sees it. — нет перевода
+- **competition** — Each animal must find its own way of surviving the competition of the jungle. — нет перевода
+- **competition** — There was always a competition between Niels and myself. — нет перевода
+- **competition** — Listen up everyone, from Monday we will start the dance competition. — нет перевода
+- **competition** — And of course, we had beautiful SpaceShipOne, which made those two flights and won the competition. — нет перевода
+- **competition** — So the temptation to avoid competition is powerful. — нет перевода
+- **competition** — And the reason is, we have an army of students who participate in competitions. — нет перевода
+- **competition** — See above, but we don't really feel like we are in competition with other projects. — нет перевода
+- **complex** — Extremely complex, modeled down to the last detail, and always with an unfortunate result. — нет перевода
+- **complex** — We are stating, plainly, that this is a highly complex, logistical programme. — нет перевода
+- **complex** — Greenfield's not the only one who can get into complex systems. — нет перевода
+- **complex** — Someone tried to hurt you and they went to amazingly complex lengths to do that. — нет перевода
+- **complex** — Emergence is a basic property of many complex systems of interacting elements. — нет перевода
+- **complex** — They are not nearly as complex as hollow organs. — нет перевода
+- **complex** — It is more complex than this, but this will do. — нет перевода
+- **complex** — But I know the Pech-de-l’Azé complex of sites was excavated over a hundred years ago. — нет перевода
+- **confidence** — We get this vote of confidence and we move from there. — нет перевода
+- **confidence** — I have the utmost confidence in my team. — нет перевода
+- **confidence** — Sometimes you need something to help you get over the hump. Get your confidence back. — нет перевода
+- **confidence** — If I've tought you one thing, it's lead out with confidence. — нет перевода
+- **confidence** — All this leads to the development of self-esteem and confidence. — нет перевода
+- **confidence** — It will lay waste to appetite. It will lay waste to social confidence. — нет перевода
+- **confidence** — Obviously, over time I have a lot more confidence that it's going to be OK. — нет перевода
+- **confidence** — And in all honesty I had the same confidence about this long stage. — нет перевода
+- **consideration** — There's a huge number of child protection and health and safety considerations with this idea. — нет перевода
+- **consideration** — I can assure you, we don't do that without a lot of consideration. — нет перевода
+- **consideration** — Burnsend Pit is under consideration for possible closure, Mr Gently. — нет перевода
+- **consideration** — Only by calm consideration of our existence can we achieve our purpose to live together. — нет перевода
+- **consideration** — So clearly it's a topic that needs careful consideration and discussion. — нет перевода
+- **consideration** — And one more physical consideration for immortality: Scars. — нет перевода
+- **consideration** — Safety considerations obviously come to the fore, here. — нет перевода
+- **consideration** — The Bolton nomination was passed on to the full Senate for consideration on March 17. — нет перевода
+- **construction** — Your dad is gonna be overseeing the construction of a super-cool, huge building in west Berkeley. — нет перевода
+- **construction** — I looked more carefully at Roxxon's construction investment. — нет перевода
+- **construction** — That friend from Harbor Construction, he's your son-in-law, am I right? — нет перевода
+- **construction** — It says here that you were hurt on a construction job earlier this year. — нет перевода
+- **construction** — In our world of construction, the changes seem positively glacial. — нет перевода
+- **construction** — But, you know, construction, of course, is one of the reasons why architecture is amazing. — нет перевода
+- **construction** — The construction sector has a vital role, obviously, in reconstruction. — нет перевода
+- **construction** — Melo, the winner, was a construction worker in Hamilton. — нет перевода
+- **content** — Mary Olivant had a spicy mixture of pala, cengkeh and laos in her stomach contents. — нет перевода
+- **content** — Ah, he has to probe the fish to check the fat content. — нет перевода
+- **content** — My argument isn't with George Mottershead's class, it's with the content of his character. — нет перевода
+- **content** — With his students watching he ate the contents of a baby calf's intestines with a spoon. — нет перевода
+- **content** — We're misinterpreting the content of our perceptual experiences. — нет перевода
+- **content** — I already had the lyrics, I had the form -- the Décima -- and the content. — нет перевода
+- **content** — It's one part of the form and content. — нет перевода
+- **content** — How much input did Roger Stone have in the content of The America We Deserve? — нет перевода
+- **council** — This specially called session of the Seattle city council will come to order. — нет перевода
+- **council** — Surprising given that you yourself have always been the voice of caution in these councils. — нет перевода
+- **council** — The rest of the King's Council will arrive shortly. — нет перевода
+- **council** — My father was part of the council that wrote them. — нет перевода
+- **council** — And we should bring it to our workplaces, our conferences, our city council meetings. — нет перевода
+- **council** — Me and my colleagues at Independent Diplomat went around the U.N. Security Council. — нет перевода
+- **council** — Please teach your family, teach your community, your city council, your state legislature. — нет перевода
+- **council** — The City Council could still meet and vote to issue the order. — нет перевода
+- **crime** — I wasn't aware that it was a crime. — нет перевода
+- **crime** — A pan of custard is hardly a nutritional crime. — нет перевода
+- **crime** — If you committed a crime, you should be punished for it. — нет перевода
+- **crime** — But that's the difference between a fake crime scene and a real one. — нет перевода
+- **crime** — Police around the world are starting to use remote sensing and big data to anticipate crime. — нет перевода
+- **crime** — And these are skeletons by now, most of these crimes happened 32 years ago. — нет перевода
+- **crime** — Because crime is a product of a distorted mind. — нет перевода
+- **crime** — Both he and the county's Police and Crime Commissioner Stephen Mold, urged the immunity be waived. — нет перевода
+- **critical** — I know how desperate things look, but there's a guerilla team in Pour-De-Lys, right now, with a critical mission. — нет перевода
+- **critical** — There's a guerilla team in Pour-De-Lys right now with a critical mission. — нет перевода
+- **critical** — The critical skill when alternating rounds of chess and boxing is not a mastery of either. — нет перевода
+- **critical** — Our mission on the pakistani border is critical to our safety here at home and I have a responsibility to my platoon. — нет перевода
+- **critical** — In the process, tardigrades could even help us answer a critical question: could life survive on planets much less hospitable than our own? — нет перевода
+- **critical** — Finding cancer early, closer its genesis, is one of the critical factors to improving treatment options, reducing its emotional impact and minimizing financial burdens. — нет перевода
+- **critical** — And connection is a critical part of being human. — нет перевода
+- **critical** — The Greek Orthodox Church, a Christian denomination, is extremely critical of worshippers of the ancient deities. — нет перевода
+- **danger** — The centre understands the danger he presents, but knows you're well-equipped to handle these risks. — нет перевода
+- **danger** — Where, after tomorrow, we'll be in even more danger. — нет перевода
+- **danger** — No-one understood more than Stephen about the power and danger of volcanoes. — нет перевода
+- **danger** — And stupidly ignoring the dangers of inhaling methanol fumes. — нет перевода
+- **danger** — Fear and surprise could signal to others an immediate danger. — нет перевода
+- **danger** — This illustrates to me the deadly danger of fake news. — нет перевода
+- **danger** — This might be what Beck would be experiencing when he realizes he's in danger. — нет перевода
+- **danger** — Able Danger also used publicly available information from government immigration agencies. — нет перевода
+- **dangerous** — The streets are dangerous, we don't control them all. — нет перевода
+- **dangerous** — She's a thrill seeker of the most dangerous kind. — нет перевода
+- **dangerous** — She's a dangerous predator, and we must stop her tonight. — нет перевода
+- **dangerous** — Giving her more I.V. fluids would be dangerous. — нет перевода
+- **dangerous** — But we are entering an increasingly dangerous period of our history. — нет перевода
+- **dangerous** — We will never have a perfect world, and it would be dangerous to seek one. — нет перевода
+- **dangerous** — But if you have a logic wobble, this can be super dangerous. — нет перевода
+- **dangerous** — A 14-kilometre section between Bathurst and Blayney is particularly dangerous according to the NRMA. — нет перевода
+- **deal** — So much for our deal with the Ursini. — нет перевода
+- **deal** — Do you remember when you told us about one of your first gun deals, the Yakuza? — нет перевода
+- **deal** — The way we remember it is, we had a deal, Eric. — нет перевода
+- **deal** — The deal you make is to sell the shares you buy on the same day. — нет перевода
+- **deal** — A company flies in, does a deal with a minister. — нет перевода
+- **deal** — And I thought that was the best deal in town, so I accepted it immediately. — нет перевода
+- **deal** — If you're wired to make deals, you make deals. — нет перевода
+- **deal** — They keep making a big deal about playing against Israel. — нет перевода
+- **dear** — Rosalie, my dear, we're so happy to have you here with us. — нет перевода
+- **dear** — I swore an oath to the care and nurturing of a dear friend. — нет перевода
+- **dear** — You clearly no longer possess the power to arouse, dear Piers. — нет перевода
+- **dear** — What it's like to lose someone dear to you. — нет перевода
+- **dear** — Sleep, actually, is something very dear to my heart, because my sleep is a disaster. — нет перевода
+- **dear** — She sings this song. It's called "Dear Heart." — нет перевода
+- **dear** — A good example of that light and color is a show I designed called "Dear Evan Hansen." — нет перевода
+- **dear** — A 23-year-old Tokoroa man has been arrested for the murder of a school teacher, Lois Dear. — нет перевода
+- **defense** — Well, we only ended up there because of your defense. — нет перевода
+- **defense** — I've all but destroyed his king's pawn defense. — нет перевода
+- **defense** — After your father died, Wayne Enterprises set up 14 different defense subsidiaries. — нет перевода
+- **defense** — Okay, certainly, defense has provided new developments here. — нет перевода
+- **defense** — And the point is that the Internet was funded by DARPA, U.S. Department of Defense. — нет перевода
+- **defense** — Other bacteria, to protect themselves, evolve defenses against that chemical attack. — нет перевода
+- **defense** — And this turns out to be one of our most important defense mechanisms against cancer. — нет перевода
+- **defense** — Defense is a word that is understood very differently in different European countries. — нет перевода
+- **delivery** — We have the delivery details, the batch number. — нет перевода
+- **delivery** — I just wanted to check in about the delivery today. — нет перевода
+- **delivery** — Making a delivery one night, I got arrested. — нет перевода
+- **delivery** — I don't know what I shall do about today's delivery. — нет перевода
+- **delivery** — And in fact, you can just look at pizza delivery drivers. — нет перевода
+- **delivery** — I chose Sub-Saharan Africa because this is a huge delivery territory. — нет перевода
+- **delivery** — They run the world's only automated delivery system operating at national scale. — нет перевода
+- **delivery** — Bush went on to describe the methods used in the delivery of the aid. — нет перевода
+- **department** — With the department of justice, we'll be lucky if that's all that happens. — нет перевода
+- **department** — My work with the Department has compromised me. — нет перевода
+- **department** — She's working for an ME department down south. — нет перевода
+- **department** — To this you can add residency at the Department of Infectious Diseases. — нет перевода
+- **department** — Now we come to a powerful political institution, little-known to Westerners: the Party's Organization Department. — нет перевода
+- **department** — We can't have a department that runs after people and looks after people. — нет перевода
+- **department** — He should have fired his geology department, but he didn't. — нет перевода
+- **department** — In addition one Roberts' children was video-taped vandalizing and removing athletic department equipment from ORU property. — нет перевода
+- **description** — And in your experience, is a young, black male an unusual description for a rape suspect? — нет перевода
+- **description** — I saw someone who matched the description of an Interpol notice you have up. — нет перевода
+- **description** — If the maintenance man wakes up, make sure you get a description of his attacker. — нет перевода
+- **description** — That's a rather perfect description of most people's lives. — нет перевода
+- **description** — This is called the EyeWriter, and you can see the description. — нет перевода
+- **description** — Now, would any of those descriptions scream comic-book editor? — нет перевода
+- **description** — Our members defy the binary description of how we so often describe our young. — нет перевода
+- **description** — Police are looking for the suspects based on some vague descriptions. — нет перевода
+- **district** — Unless you're thinking about retiring, you need someone to protect your district. — нет перевода
+- **district** — We both know the second congressional district is up for grabs next year. — нет перевода
+- **district** — Your Honor, I would like to conference with the district attorney. — нет перевода
+- **district** — You need an appointment to meet with the District Attorney. — нет перевода
+- **district** — So in the district court the government submitted a brief on Myriad's side. — нет перевода
+- **district** — The next time there's a local district attorney's election in your jurisdiction, ask candidates these questions. — нет перевода
+- **district** — It's no longer the poorest district, and there is a huge development of biodiversity. — нет перевода
+- **district** — Ian Wylie, who is police superintendent for the Bristol district commented on the incident. — нет перевода
+- **domestic** — That's pretty big talk for somebody who's got a half a dozen domestic violence call-outs. — нет перевода
+- **domestic** — You and your friend Eli responded to domestic disturbance regarding a Hans Schroeder. — нет перевода
+- **domestic** — This is a domestic garden, and there are adjacent residences. — нет перевода
+- **domestic** — She flips out, calls the cops, cries domestic abuse. — нет перевода
+- **domestic** — That one incident would be the end of the domestic robot industry. — нет перевода
+- **domestic** — Domestic violence incidents were down, as were mental health complaints. — нет перевода
+- **domestic** — In the face of extreme immorality, domestic workers can be our moral compass. — нет перевода
+- **domestic** — There is an ongoing domestic debate whether soldiers should continue to keep their firearms at home. — нет перевода
+- **drug** — There's the park where we busted that carriage driver for selling drugs. — нет перевода
+- **drug** — What does birding have to do with staying off drugs? — нет перевода
+- **drug** — The guy's a drug dealer, and so was I. — нет перевода
+- **drug** — Perhaps the drugs opened certain doors in my mind. — нет перевода
+- **drug** — Some people, especially in Latin America, think it's not really about drugs. — нет перевода
+- **drug** — It is a drug for people, but the reason is it suppresses the immune system. — нет перевода
+- **drug** — Critics say that harm reduction doesn't stop people from using illegal drugs. — нет перевода
+- **drug** — During the radio broadcast, Patrick asked Williams when the last time he had been drug tested. — нет перевода
+- **edge** — A lot of elite gymnasts hire choreographers to give them an edge. You could... — нет перевода
+- **edge** — Either you get that edge and turn big profits, or Lord Vader cuts your balls off. — нет перевода
+- **edge** — Sharp edge of a rock? — нет перевода
+- **edge** — They just had an edge that we didn't know anything about... until yesterday. — нет перевода
+- **edge** — This is innovation over the edge. — нет перевода
+- **edge** — Rather, it may be the myelination of neural pathways that gives these athletes and performers their edge with faster and more efficient neural pathways. — нет перевода
+- **edge** — The front edge of the cloud has already begun to hit the galaxy. — нет перевода
+- **effective** — It's quicker, more effective in close quarter combat. — нет перевода
+- **effective** — It's a very effective programme. — нет перевода
+- **effective** — The only way to have regulations, effective regulations, on things like genetic engineering, is to have global regulations. — нет перевода
+- **effective** — I’ll have to obtain advice on making more effective use of the internet. — нет перевода
+- **either** — No crew members from either of the ships involved were reported to be injured. — нет перевода
+- **election** — I'm afraid you'll have to concede to Director Min at the upcoming elections. — нет перевода
+- **election** — If we're going to win the election, we've all got to get involved. — нет перевода
+- **election** — An election you're gonna lose if you're not careful. — нет перевода
+- **election** — They are here because they were chosen through election. — нет перевода
+- **election** — And in your average local election, turnout hovers somewhere around 20 percent. — нет перевода
+- **election** — In contrast to elections, protests are not confined by rigid electoral cycles. — нет перевода
+- **election** — So the government decided to have the elections once again. — нет перевода
+- **election** — This is the first confrontation of the two groups since elections ended yesterday. — нет перевода
+- **enough** — What, am I not good enough to hang out with the rest of you now? — нет перевода
+- **enough** — Long enough to know that I'm extremely impatient to read your book. — нет перевода
+- **enough** — It seems to me that Mr Norrell has done enough. — нет перевода
+- **enough** — It is enough that his people conspire to overthrow me. — нет перевода
+- **enough** — Maybe all of us, if you live long enough. — нет перевода
+- **enough** — But during all of this, he realizes he doesn't really know enough about taxonomy. — нет перевода
+- **enough** — I don't think the solutions that I proposed are good enough or smart enough. — нет перевода
+- **enough** — "If Billy can not earn enough to live, then taxpayers are effectively subsidising business," she said. — нет перевода
+- **executive** — Is it really a requirement of excellence in an executive that one love food? — нет перевода
+- **executive** — My father-in-law... God rest his soul... was of counsel to some knollwood executives. — нет перевода
+- **executive** — Telemasivo executives plan to replace them before that, and I can't let that happen. — нет перевода
+- **executive** — Edgy, scary music that would make a parent or studio executive nervous. — нет перевода
+- **executive** — Executives at Norway's National Broadcasting Service are now considering broadcasting a night of knitting nationwide. — нет перевода
+- **executive** — Turns out, both male and female executives, when they think director, they think male. — нет перевода
+- **executive** — If you put you put an executive admin. on the team, they get significantly better. — нет перевода
+- **executive** — Philip Murphy of New Jersey signed a similar executive order on February 5. — нет перевода
+- **facility** — Hey, J.J., do we have a state-of-the-art broadcasting facility? — нет перевода
+- **facility** — The medical facility in that mountain is state-of-the-art. — нет перевода
+- **facility** — Your blood is pure, and this facility contains all of the equipment you will require to synthesize a cure. — нет перевода
+- **facility** — Am I supposed to be in a different facility? — нет перевода
+- **facility** — And fish are hauled up onto giant boats, complete with onboard flash freezing and processing facilities. — нет перевода
+- **facility** — And she knows how animals move and how they should react in facilities. — нет перевода
+- **facility** — Now, visual thinking was a tremendous asset in my work designing cattle-handling facilities. — нет перевода
+- **facility** — The Gardaí also gave the occupiers private toilet facilities. — нет перевода
+- **fair** — I get the "everyone needs fair representation" idea. — нет перевода
+- **fair** — Well, to be fair, we had a warrant. — нет перевода
+- **fair** — I wanted to discuss your marks and make sure they're fair. — нет перевода
+- **fair** — Thank you for giving me a fair transfer order. — нет перевода
+- **fair** — And to be fair, it's not entirely their fault. — нет перевода
+- **fair** — Algorithms don't make things fair if you just blithely, blindly apply algorithms. — нет перевода
+- **fair** — And if they did figure it out, you'd honestly think, "Well, that's fair enough, actually." — нет перевода
+- **fair** — "These rules will ensure us fair and transparent trials," co-prosecutor Robert Petit told reporters. — нет перевода
+- **fairly** — Tubular drills amongst the ancient Egyptians were actually fairly common. — нет перевода
+- **fairly** — It's hard to grade fairly with this system. — нет перевода
+- **fairly** — You know, on the other hand, This de Villiers fairly cool. — нет перевода
+- **fairly** — I think Mr. Conrad should be fairly compensated. — нет перевода
+- **fairly** — (Recording) Stephen Hawking: "I would have thought it was fairly obvious what I meant." — нет перевода
+- **fairly** — The research is still fairly new, but neuroscientists have a pretty good idea. — нет перевода
+- **fairly** — But at one time, it was fairly commonplace to think of yourself as a maker. — нет перевода
+- **fairly** — The deal will see Sudan's rich oil reserves being split fairly north&ndash;south. — нет перевода
+- **familiar** — That's not a term of law I'm familiar with. — нет перевода
+- **familiar** — I don't think that rational behavior is something he's familiar with. — нет перевода
+- **familiar** — He refuses to stand on ceremony, insists on the familiar. — нет перевода
+- **familiar** — There was nothing between us but a familiar old pattern. — нет перевода
+- **familiar** — And in a lot of familiar cases, they of course are. — нет перевода
+- **familiar** — But the hills and the roads and the smells are all familiar. — нет перевода
+- **familiar** — Those of you from northern India will be familiar with this. — нет перевода
+- **familiar** — Are you familiar with the situation in eastern Ukraine and near the front lines? — нет перевода
+- **fan** — You're not a fan of, uh, university galas? — нет перевода
+- **fan** — He doesn't want to get any of his fans sick. — нет перевода
+- **fan** — Cos if you have anything to do with it, she'll be a fan of light opera. — нет перевода
+- **fan** — Yeah, wow, it's always nice to meet a fan. — нет перевода
+- **fan** — Oh, great. So I'm a big fan of this. — нет перевода
+- **fan** — Now I'm a big fan of commitment devices actually. — нет перевода
+- **fan** — Now, like I said, I'm a big fan of technology. — нет перевода
+- **fan** — A British ITV filmcrew spoke to some fans. — нет перевода
+- **fashion** — I'm going to sleep because fashion is women's business. — нет перевода
+- **fashion** — All the latest fashion. All the latest gossip. — нет перевода
+- **fashion** — Fashion can communicate our differences to the world for us. — нет перевода
+- **fashion** — But then fashion moved closer to the body as we discovered uses for the button. — нет перевода
+- **fashion** — Fashion, whether you like it or not, helps you project who you are to the world. — нет перевода
+- **fashion** — The target of the protest was British fashion house, Burberry, and their fur practices. — нет перевода
+- **favor** — If you ever find that Polaroid of us and the stripper, do me a favor. — нет перевода
+- **favor** — He was doing me a favor; this is on me. — нет перевода
+- **favor** — I hire you, and the first thing you do is come to me for a favor? — нет перевода
+- **favor** — Bull, will you do me a huge favor? — нет перевода
+- **favor** — And his secret weapon is the five-minute favor. — нет перевода
+- **favor** — And would you do me a favor? — нет перевода
+- **favor** — I want you to look in your email in-box, and I want you to look at the last time you asked somebody for a favor. — нет перевода
+- **favor** — The Cobras returned the favor by dancing on stage during the last third of X's set. — нет перевода
+- **favorite** — I'm gonna take her to her favorite restaurant. — нет перевода
+- **favorite** — And maybe something for my little favorite, too. — нет перевода
+- **favorite** — May I lend you my favorite utility program. you can continue to eat your heart's fill. — нет перевода
+- **favorite** — It was built by the Shah Jahan for his favorite wife. — нет перевода
+- **favorite** — The sandworms were fine, but your favorite character? — нет перевода
+- **favorite** — So another one of Bob McKim’s favorite exercises is called the "30 Circles Test." — нет перевода
+- **favorite** — And she died quietly in her favorite place. — нет перевода
+- **favorite** — What has been your favorite moment as a wheelchair curling competitor? — нет перевода
+- **fee** — If you wanted to rent it under the table, you wouldn't have to pay broker's fees. — нет перевода
+- **fee** — Did you read about the membership fee structure annually? — нет перевода
+- **fee** — She could open a slaughterhouse and we'd all probably pay the entrance fee. — нет перевода
+- **fee** — But I'm not paying for the registration fee. — нет перевода
+- **fee** — They charge a flat annual maintenance fee of just 20 Euros. — нет перевода
+- **fee** — We support South African students who are marching against ridiculously high tertiary fees. — нет перевода
+- **fee** — It's like, you know, racking up our credit cards on entry fees and gas. — нет перевода
+- **fee** — Also she offered the undercover investigator herself for a fee, according to the Detroit Free Press. — нет перевода
+- **female** — You can sustain your plateau state during multiple episodes of female orgasm, can't you? — нет перевода
+- **female** — I call dibs on arguably the most important female role in the history of the world. — нет перевода
+- **female** — And I thought Juniper Tower was a female block. — нет перевода
+- **female** — She is literally calling for female group solidarity. — нет перевода
+- **female** — But medical ignorance of the female body continues. — нет перевода
+- **female** — And it's about female friendship and female power. — нет перевода
+- **female** — It is," he said, "only a female molecule. — нет перевода
+- **female** — Nice is one of the two female monitors kept at the zoo. — нет перевода
+- **figure** — "Here follow the facts and figures proving fraud, embezzlement and murder." — нет перевода
+- **figure** — I want the figures checked. — нет перевода
+- **figure** — So this figure prompted a lot of hand-wringing in Whitehall. — нет перевода
+- **figure** — Now, 20 percent, well, that's a fairly huge figure, you might think, but you've still got 80 percent left of the problem, right? — нет перевода
+- **figure** — A number of public figures including Wolfgang Schuessel, the Austrian Chancellor, have publicly denounced the posters. — нет перевода
+- **forward** — In the end, you just can't be afraid to move forward. — нет перевода
+- **forward** — Have you seen how many big guns are moving forward? — нет перевода
+- **forward** — All I knew is I had to find a way forward, one step at a time. — нет перевода
+- **forward** — And through peace, we must find a different way forward. — нет перевода
+- **forward** — Here's the forward version of the very famous song. — нет перевода
+- **forward** — Ultimately, moving forward, I think we have to embrace fear. — нет перевода
+- **forward** — But we can't abandon it now; we have to push forward, get fusion to happen. — нет перевода
+- **forward** — While Australia made good forward moves Brazil attacked into the space they left behind. — нет перевода
+- **freedom** — Men like Fisher Bloom, they love their freedom above all else. — нет перевода
+- **freedom** — The woman wanderer goes forth to seek the land of freedom. — нет перевода
+- **freedom** — To fight against anything or anyone that robs us of our freedoms. — нет перевода
+- **freedom** — Should you feel ill, do not hesitate to visit your local Freedom Medical Center. — нет перевода
+- **freedom** — So privacy, in a way, is both the means and the price to pay for freedom. — нет перевода
+- **freedom** — That's what technology is bringing us: choices, possibilities, freedoms. — нет перевода
+- **freedom** — We have curtailed their opportunities and their freedoms. — нет перевода
+- **freedom** — This was followed by chants of "Libertad", the Spanish word for freedom. — нет перевода
+- **generation** — She speaks for her generation, and she writes these lyrics. — нет перевода
+- **generation** — Past generations of children were used to rejection. — нет перевода
+- **generation** — That we would be the last generation of Daxamites. — нет перевода
+- **generation** — Worn by ten generations of the royal family. — нет перевода
+- **generation** — We always used then the latest generation of technology to create the next generation. — нет перевода
+- **generation** — And we save some of those for the next generation. — нет перевода
+- **generation** — It all started with a simple experiment with machines, called "Drawing Operations Unit: Generation 1." — нет перевода
+- **generation** — As with NSW, Victoria also has laws prohibiting nuclear power generation. — нет перевода
+- **gift** — I'm bringing a gift to put under the tree for the homeless kids. — нет перевода
+- **gift** — Why? 'Cause this turning into a gift or a threat. — нет перевода
+- **gift** — Owes you almost thirty years of birthday gifts. — нет перевода
+- **gift** — Only the gifts you bought for me are mine. — нет перевода
+- **gift** — She wanted us to experience receiving gifts but also learning the virtue of complimenting each other. — нет перевода
+- **gift** — And like any dutiful father, he returned home to Guatemala, bearing gifts. — нет перевода
+- **gift** — I was shower with gifts and flowers and visitors. — нет перевода
+- **gift** — Once tiles are completed and returned for the event, participants receive a gift certificate for $5. — нет перевода
+- **glad** — I'm not sure I wanna know, but I'm glad you did. — нет перевода
+- **glad** — Chris, I'm glad I'm here, because I really don't want Ernie getting one of those tattoos. — нет перевода
+- **glad** — No, no, no, no. I'm glad that we spoke, Katherine. — нет перевода
+- **glad** — I'm really glad it wasn't a baby girl. — нет перевода
+- **glad** — I said, "Thank you, Scott. I'm so glad that you found me." — нет перевода
+- **glad** — I'm glad I'm past that. We're not going to go into that. — нет перевода
+- **glad** — And I'm so glad to be here, and I'm very grateful to be here, Chris. — нет перевода
+- **glad** — I am glad he is not suffering any longer but I wanted him with me forever. — нет перевода
+- **guest** — Not since he went in the guest room, but we do have plans. — нет перевода
+- **guest** — Anne has a right to have guests, too. — нет перевода
+- **guest** — Each guest claims to have been in the main room. — нет перевода
+- **guest** — Well, honey, he can sleep in the guest room. — нет перевода
+- **guest** — A guest bedroom, which has this dome with marble on it. — нет перевода
+- **guest** — Square root rooms, like room radical 2, and room pi, where the guests expect free dessert. — нет перевода
+- **guest** — Hosts have left guests stranded in the rain. — нет перевода
+- **guest** — James Cason, chief of the U.S. Interests Section, was one such guest. — нет перевода
+- **gun** — I'm saying that Goldstein clearly had an interest in antique guns. — нет перевода
+- **gun** — Now this gun is an invention of Dr. Bell's. — нет перевода
+- **gun** — By holding a gun to everyone on Earth and calling it protection. — нет перевода
+- **gun** — The fired evidence from the crime scene came from this gun. — нет перевода
+- **gun** — And Tom would know just how hard to push the gun. — нет перевода
+- **gun** — And it's not just Brazil that is affected by the twin problems of guns and drugs. — нет перевода
+- **gun** — Today I want to tell you why I chose the gun to create a better world. — нет перевода
+- **gun** — He was beaten up and a gun was placed on his head. — нет перевода
+- **hall** — The climate and energy minister is waiting for you in the Hall of Mirrors. — нет перевода
+- **hall** — They have left their bright halls to see us. — нет перевода
+- **hall** — Well, there were people running in the hall. — нет перевода
+- **hall** — Tales of your deeds will honor these halls for longer than you can imagine. — нет перевода
+- **hall** — She came out in the hall to chat with me for a few minutes. — нет перевода
+- **hall** — The clients have asked us to produce a great chamber music hall. — нет перевода
+- **hall** — It's very fashionable to talk about human trafficking, in this fantastic A-C hall. — нет перевода
+- **hall** — Hall notably presented UK game show It's a Knockout. — нет перевода
+- **healthy** — Rafe, Quentin, this is no place for healthy Humans. — нет перевода
+- **healthy** — Yeah, it's delicious, but you kind of sold out on the healthy stuff. — нет перевода
+- **healthy** — But it's a dangerous procedure on a healthy subject. — нет перевода
+- **healthy** — In a few days I hope to see a nice and healthy baby. — нет перевода
+- **healthy** — Beyond the obvious pain and struggle, there was a healthy dose of laughter and accomplishments. — нет перевода
+- **healthy** — All of this works to promote a healthy connection between ourselves and our bodies. — нет перевода
+- **healthy** — You get wealthier faster if you are healthy first. — нет перевода
+- **healthy** — A family without work is not happy, not healthy, not free. — нет перевода
+- **impossible** — It had never been done before because it was physically impossible! — нет перевода
+- **impossible** — Even if they have him under duress, he's still gonna be impossible to find. — нет перевода
+- **impossible** — Can you think of anything that would help someone do something that was otherwise impossible? — нет перевода
+- **impossible** — I assure you, Hannay, tomorrow it will be impossible either to steal or copy those plans. — нет перевода
+- **impossible** — If we call something impossible, we act in such a way that we make it so. — нет перевода
+- **impossible** — The things is, everything was impossible until somebody did it. — нет перевода
+- **impossible** — But what you've just done is in many respects mathematically impossible. — нет перевода
+- **impossible** — Mr Debnam said the coalition was in an almost impossible position to win the election. — нет перевода
+- **industrial** — This could withstand a 9.0 quake or an industrial thermal lance. — нет перевода
+- **industrial** — This is Agent Knox, we got an old industrial building here. — нет перевода
+- **industrial** — We made a proposal to the Minister of Industrial Development. — нет перевода
+- **industrial** — The world's worst industrial accident is being remembered in India today. — нет перевода
+- **industrial** — Now we are experiencing another metamorphic change: the industrial Internet. — нет перевода
+- **industrial** — Palm oil is used to manufacture a wide range of consumer and industrial goods. — нет перевода
+- **industrial** — Industrial trawlers and draggers are scraping the sea floor like bulldozers, taking everything in their path. — нет перевода
+- **industrial** — One of the oldest mines in Poland, it is centrally located in the industrial Silesia region. — нет перевода
+- **industry** — And this laid the foundations for chemistry, physics and modern industry. — нет перевода
+- **industry** — Our proprietary designs keep us at the forefront of the industry. — нет перевода
+- **industry** — You're the one that invited half the record industry. — нет перевода
+- **industry** — What those in the tech industry might call an "incubator." — нет перевода
+- **industry** — And beyond medicine, biofabrication can be a humane, sustainable and scalable new industry. — нет перевода
+- **industry** — Now, this scarcity fueled widespread corruption in the industry. — нет перевода
+- **industry** — It could also be novel ways of organizing firms and industries. — нет перевода
+- **industry** — The industry publication stated the aircraft overran the runway and broke through a perimeter barrier. — нет перевода
+- **initial** — Except my initial theory of collective heart failure is probably incorrect. — нет перевода
+- **initial** — The key to successfully bribing someone who resists in initial approach is research and observation. — нет перевода
+- **initial** — Okay, how do you explain the pilot's initial exchange with air traffic control? — нет перевода
+- **initial** — Because my initial time of death was correct. — нет перевода
+- **initial** — Instead it has four different letter forms: initial, medial, isolated and final. — нет перевода
+- **initial** — For that, we use an initial measurement unit. — нет перевода
+- **initial** — Shaffi Mather: I just have to get through the initial days where I don't get eliminated. — нет перевода
+- **initial** — (Initial reports had put it at 33, rising in later reports to 37.) — нет перевода
+- **institution** — Over time, it became deeply embedded in state institutions. — нет перевода
+- **institution** — We're talking about selling yet another American institution to a foreign company. — нет перевода
+- **institution** — As far as I know, the only other place would be an institution. — нет перевода
+- **institution** — A war against reason, against clarity, against this very institution. — нет перевода
+- **institution** — The Beveridge models are all about institutions with finite resources, anonymously managing access. — нет перевода
+- **institution** — This institution is government-backed and it has been the case for the past three decades. — нет перевода
+- **institution** — This is a turkey in Wisconsin on the premises of the Ethan Allen juvenile correctional institution. — нет перевода
+- **institution** — And then there are some other institutions that some of the other researchers are affiliated with. — нет перевода
+- **labor** — Sebastião was completely submerged in the field of manual labor. — нет перевода
+- **labor** — This one was killed by another inmate in Tallahassee in a labor camp. — нет перевода
+- **labor** — Do the unions fear legal aliens are gonna flood the labor market, lower wages? — нет перевода
+- **labor** — There's virtually no traffic since they shut down the labor camps. — нет перевода
+- **labor** — The US Department of Labor currently lists 16 countries that use children to produce tobacco leaf. — нет перевода
+- **labor** — That the essence of what you're doing is you need ever-cheaper labor, and ever-faster machines. — нет перевода
+- **labor** — So often, seven days a week. Family business equals child labor. — нет перевода
+- **labor** — The announcement was criticised by Labor environment spokesman Peter Garrett. — нет перевода
+- **lawyer** — How can you run a business and not know how lawyers work? — нет перевода
+- **lawyer** — I knew that Skip's lawyer would spread it, and it'd land in the news. — нет перевода
+- **lawyer** — Because lawyers don't talk to lawyers, but secretaries talk to secretaries. — нет перевода
+- **lawyer** — Shall I call my lawyer now or what? — нет перевода
+- **lawyer** — I knew something about genetics, but I wasn't even a lawyer, let alone a patent lawyer. — нет перевода
+- **lawyer** — And he was like, "Why? You know, we don't need another lawyer in the United States." — нет перевода
+- **lawyer** — Lawyers are crucial in that fight, no doubt, but we can't leave it to lawyers alone. — нет перевода
+- **lawyer** — Hicks said he was "shocked" to lose another lawyer. — нет перевода
+- **legal** — Which are legal, and which a lot of kids do, all the time. — нет перевода
+- **legal** — They have no legal obligation to tell you the target of investigation until indictments are issued. — нет перевода
+- **legal** — Once firewater became legal, they lost their bloodthirstiness-ness. — нет перевода
+- **legal** — When you say "ban," you mean in the legal sense of ban? — нет перевода
+- **legal** — The great apes that you'll see behind me, they too are legal things. — нет перевода
+- **legal** — They're terrified of the social, legal, emotional, economic consequences of divorce. — нет перевода
+- **legal** — Because civil society is key to raising awareness among vulnerable groups of their legal rights. — нет перевода
+- **legal** — Legal and religious groups have also called for the bill to be dropped. — нет перевода
+- **limit** — Which is exactly the point of the test, Michael, To push the recruits to their limits. — нет перевода
+- **limit** — Though I warn you, that is close to the limit of my French. — нет перевода
+- **limit** — That's a good distance. Let me widen it out to the limit of the scan. — нет перевода
+- **limit** — You are way above the Greek noise limit! — нет перевода
+- **limit** — But just as we can put limits on others, we can take them off. — нет перевода
+- **limit** — And the scientific mission would be to test the limits of visual plasticity. — нет перевода
+- **limit** — There are limits to what we can achieve. — нет перевода
+- **limit** — MAC company's cosmetics are known for pushing the limits of the global beauty industry. — нет перевода
+- **line** — You haven't been, so you cut the line. — нет перевода
+- **line** — I hear there's already a pretty big line. — нет перевода
+- **line** — Whoever rolls over first gets the money, then the rest get to line up for orange jump suits. That's enough. — нет перевода
+- **line** — Remain in line at all times and proceed through the gate when instructed. — нет перевода
+- **line** — The first guy goes, and you're just in line, and you just kind of lumber to the door. — нет перевода
+- **line** — In line 1, we initialize n to zero. — нет перевода
+- **line** — And I also think that science will never go away and -- I’m finishing on this line. — нет перевода
+- **line** — One line of enquiry concerns whether adequate safety precautions were taken. — нет перевода
+- **load** — I told you to leave the load, pick it up in two hours. — нет перевода
+- **load** — Load up the bodies as quickly as you can, and let's get out of here. — нет перевода
+- **load** — We blow the other 4, this won't take a load. — нет перевода
+- **load** — Well, I have a load coming in tomorrow. — нет перевода
+- **load** — So then we thought well, let's try and spread the load a bit. — нет перевода
+- **load** — They take the load off, and it becomes, again, compliant. — нет перевода
+- **load** — Matching the reliability, base load is actually irrelevant. — нет перевода
+- **load** — "He will carry loads on a building site for fourteen hours a day," reports Le Figaro. — нет перевода
+- **location** — His team made it to Magnus' last known location. — нет перевода
+- **location** — I can use my old computer to pinpoint the FLDSMDFR's location. — нет перевода
+- **location** — I should be able to triangulate their location. — нет перевода
+- **location** — And only long enough to see if maybe we can track his location. — нет перевода
+- **location** — One of the key technologies driving mass location tracking is the innocuous-sounding Automatic License Plate Reader. — нет перевода
+- **location** — It really depends on the exact timing, the distances, the locations, and that's what makes it hard. — нет перевода
+- **location** — In nearby Africa, poachers intentionally poison carcasses to prevent the birds’ presence from alerting authorities to their location. — нет перевода
+- **location** — The location of his death is a hospital in Istanbul. — нет перевода
+- **magazine** — I can't discuss clients or friends. With anyone from a magazine. — нет перевода
+- **magazine** — Now I know why your mom hates those magazines. — нет перевода
+- **magazine** — I saw your, uh, your publisher's profile in your magazine. — нет перевода
+- **magazine** — So, Sean was reading a magazine in Jimmy's presence? — нет перевода
+- **magazine** — The average cartoonist who stays with the magazine does 10 or 15 ideas every week. — нет перевода
+- **magazine** — I'm Michael Shermer, director of the Skeptics Society, publisher of "Skeptic" magazine. — нет перевода
+- **magazine** — This is the least glamorous magazine on the newsstand -- it's all about sex tips. — нет перевода
+- **magazine** — American think tank Fund for Peace collaborates annually with Foreign Policy magazine to produce the report. — нет перевода
+- **mainly** — Well, mainly because I'm a huge fan of your work. — нет перевода
+- **mainly** — Well, rounding up cattle in the country, mainly. — нет перевода
+- **mainly** — Cats and dogs mainly, but I do stuff the occasional reptile. — нет перевода
+- **mainly** — Mainly about particle physics, but incidentally about particle physicists. — нет перевода
+- **mainly** — I still do a lot of that, mainly for estimating. — нет перевода
+- **mainly** — And so, in the end, the question of markets is not mainly an economic question. — нет перевода
+- **mainly** — Let's talk about the journey, mainly about the future. — нет перевода
+- **mainly** — By approximately 9:15 p.m., the flame was entirely extinguished, thanks mainly to the water-equipped helicopters. — нет перевода
+- **majority** — Now, the majority of smartphones and digital cameras nowadays use some version of instant upload software. — нет перевода
+- **majority** — There's only one way to replace a name partner-- a majority vot of the equity partners. — нет перевода
+- **majority** — We know AMI is far more intelligent than the majority of suspects you've interrogated. — нет перевода
+- **majority** — The vast majority of all complaints are second-guessing over minor matters. — нет перевода
+- **majority** — The fact is, the majority of couples who have experienced affairs stay together. — нет перевода
+- **majority** — The silent majority does not need to be silent. — нет перевода
+- **majority** — So for people from the vast majority of cultures, globalization remains profoundly alienating. — нет перевода
+- **majority** — The proposal will be binding if the council passes it by majority vote in May. — нет перевода
+- **male** — Most of the bodies I've worked on have been male. — нет перевода
+- **male** — So they thought they were weights to tension the male body. — нет перевода
+- **male** — The male embraces the female and turns her face towards his own. — нет перевода
+- **male** — I'm sorry, but can I be asked that question by a male committee member? — нет перевода
+- **male** — Not only has she been erased, but she has been replaced with a male figure. — нет перевода
+- **male** — Like I said, pollen carries the male sex cells. — нет перевода
+- **male** — I look. Both are of the male sex. — нет перевода
+- **male** — All the suspects are male Finns residing in southern Finland. — нет перевода
+- **manner** — Why am I the only person capable of behaving in a professional manner? — нет перевода
+- **manner** — It is within my power to choose the manner of your death. — нет перевода
+- **manner** — You're apparently new to manners and society... — нет перевода
+- **manner** — So you're leaving the manner undetermined. — нет перевода
+- **manner** — Now, there are other rules that are more about manners than they are about nature. — нет перевода
+- **manner** — Since this is how you commonly handle your disputes, we can handle it in that manner. — нет перевода
+- **manner** — Now how did he come to be looking for help in this very unique manner? — нет перевода
+- **manner** — Reports indicate that the pilots acted in a "calm and professional manner." — нет перевода
+- **medical** — They can only rule out medical illnesses like a tumor, which can have similar symptoms. — нет перевода
+- **medical** — Killian, Dr. Matthews, MD, PhD, medical research superstar. — нет перевода
+- **medical** — He arrived safely and meets all the medical requirements. — нет перевода
+- **medical** — I was starting to think he was some kind of medical miracle. — нет перевода
+- **medical** — He helped them obtain medical services and IDs. — нет перевода
+- **medical** — In hospitals, for new medical instruments; in streets for traffic control. — нет перевода
+- **medical** — What they need is a redefined medical culture. — нет перевода
+- **medical** — The IDF medical teams are preparing to spend two weeks in Haiti. — нет перевода
+- **military** — Cade was consulting on 15 classified projects for the military and NASA. — нет перевода
+- **military** — The trauma that he suffered in his military service has made him more resistant than most. — нет перевода
+- **military** — That military skull tattoo I told you about. — нет перевода
+- **military** — This will be the vote to commence military intervention. — нет перевода
+- **military** — These procedures are declared to be secret military operations. — нет перевода
+- **military** — So its military budget is bound to be enormous. — нет перевода
+- **military** — For these kids, it was a military tool to defend unarmed people from murderers. — нет перевода
+- **military** — An Israeli military spokeswoman said that the army had nothing to do with the shooting. — нет перевода
+- **mind** — My mind is freed up to think about more important things. — нет перевода
+- **mind** — Get him to go into his own mind, cast out Croatoan, and destroy him. — нет перевода
+- **mind** — Wow. What are you, the guy from "A Beautiful Mind"? — нет перевода
+- **mind** — Iancu, the night has already claimed your mind and soul. — нет перевода
+- **mind** — It's more to say that mind training matters. — нет перевода
+- **mind** — No, this taste difference was a product of my husband's own mind. — нет перевода
+- **mind** — So in order to have a conscious mind, you have a self within the conscious mind. — нет перевода
+- **mind** — His parents said that it "affects his state of mind". — нет перевода
+- **murder** — As for her defensive wounds, they were not sustained at the time of murder. — нет перевода
+- **murder** — One out of five murders are committed by men on bail. — нет перевода
+- **murder** — You're under arrest for possession of stolen goods and suspicion of murder. — нет перевода
+- **murder** — Superior Court will be officially dropping felony murder charges against Oscar Keaton. — нет перевода
+- **murder** — And the murder rate in Baltimore had been doing that. — нет перевода
+- **murder** — I'm trying to understand how his suicidal thinking led to murder. — нет перевода
+- **murder** — For various reasons, she was later charged with murder. — нет перевода
+- **murder** — Fritzl has pled guilty to all of the charges except murder. — нет перевода
+- **neighbor** — Neighbors knew everything that happens in the area. — нет перевода
+- **neighbor** — Neighbor had to come to help with birth. — нет перевода
+- **neighbor** — One of our neighbors, Alejandro Rubio, is dead. — нет перевода
+- **neighbor** — Neighbor across the street said she kept to herself. — нет перевода
+- **neighbor** — And she was next door to a very wealthy, oil-rich neighbor. — нет перевода
+- **neighbor** — Refugees are joining our communities, they're becoming our neighbors, their children are attending our children's schools. — нет перевода
+- **neighbor** — He saw his neighbor, he saw his common humanity. — нет перевода
+- **neighbor** — A 13-year-old female neighbor accused him of molesting her and punching her repeatedly in the head. — нет перевода
+- **neither** — Neither of which applies to your case. — нет перевода
+- **neither** — The cops either need the support of the community or their fellow officers, which this guy has neither. — нет перевода
+- **neither** — Neither, they're just words I like. — нет перевода
+- **neither** — or unquestionable beauty and you clearly have neither. — нет перевода
+- **neither** — But neither gives us what we really want: both at the same time. — нет перевода
+- **neither** — "To do two things at once is to do neither." — нет перевода
+- **neither** — And the problem is that neither side is listening to the other. — нет перевода
+- **neither** — Tactically, things were little changed as neither team changed their defensive game. — нет перевода
+- **noise** — This noise is not an animal, at least not that I know of animals. — нет перевода
+- **noise** — If you can't buy silence, you have to eliminate the source of the noise. — нет перевода
+- **noise** — I was responding to a noise complaint on Lafayette. — нет перевода
+- **noise** — I heard a noise over there, so I ran over here! — нет перевода
+- **noise** — You've heard the impact of resource extraction, human noise and habitat destruction. — нет перевода
+- **noise** — You don't have to start with a blank canvas or with white noise. — нет перевода
+- **noise** — It keeps detainees quiet, and he was making a lot of noise. — нет перевода
+- **noise** — Guests in rooms near the incident did not hear any noise. — нет перевода
+- **nuclear** — He wanted to hook up the nation's nuclear arsenal to the Clapper. — нет перевода
+- **nuclear** — That computer virus set the Iranian nuclear program back by decades. — нет перевода
+- **nuclear** — Brekkestø said something about some nuclear stuff where you were born. — нет перевода
+- **nuclear** — I'm more concerned about our nuclear power stations, Mr Masen. — нет перевода
+- **nuclear** — And they said, "Would you be willing to have a nuclear waste dump in your community?" — нет перевода
+- **nuclear** — So the other thing is, we don't need nuclear energy. — нет перевода
+- **nuclear** — But coal plants, nuclear plants can't respond fast enough. — нет перевода
+- **nuclear** — India has never been known to have sold or traded nuclear technology. — нет перевода
+- **objective** — Our objective is to protect Japan's culture with our ﬂesh. — нет перевода
+- **objective** — Their only objective is the stability of the republic. — нет перевода
+- **objective** — Well, Python's objective is to get Grace to release her grip, right? — нет перевода
+- **objective** — Health and bloody safety, and objectives and targets and outcomes, key stages. — нет перевода
+- **objective** — I needed something to take me out of my pain, an objective to look forward to. — нет перевода
+- **objective** — Level one, our objective is simple: reverse the roles. — нет перевода
+- **objective** — Enhancing the public good becomes a primary objective. — нет перевода
+- **objective** — A company spokesperson said the objective of the time-limited campaign was to raise people's awareness. — нет перевода
+- **occasion** — And to think that this joyous occasion began in horror. — нет перевода
+- **occasion** — Not a lot of occasions for formal wear in juvie. — нет перевода
+- **occasion** — Yule is the perfect occasion to confront one's fears. — нет перевода
+- **occasion** — It looks like you're having a special occasion. — нет перевода
+- **occasion** — Yet despite this joyous occasion, Xu Xian was uneasy. — нет перевода
+- **occasion** — It gave us an occasion for intimacy, to see beyond our points of view. — нет перевода
+- **occasion** — It was quite a momentous occasion for all of us. — нет перевода
+- **occasion** — On that occasion, eight countries participated in the event. — нет перевода
+- **oil** — It's a compound containing neat's-foot, Stockholm tar, saligari, silicone and eucalyptus oil. — нет перевода
+- **oil** — We found his body under an oil drum. — нет перевода
+- **oil** — It's too much of a coincidence, what, to be an oil lamp she's left on? — нет перевода
+- **oil** — Not to mention the oil, squirted between each layer. — нет перевода
+- **oil** — Imagine Van Gogh being born before the technologies of cheap oil paints. — нет перевода
+- **oil** — The world's most common fluids like water, oils and alcohols respond to force linearly. — нет перевода
+- **oil** — So it actually hastens oil getting into the body easily and readily. — нет перевода
+- **oil** — I have never traded or benefited from any oil deals with Iraq. — нет перевода
+- **once** — Once we get Barrett, we can go to the CIA, the FBI. — нет перевода
+- **once** — And once he did that, how long do you think we'd keep breathing? — нет перевода
+- **once** — I'll have you know, I once tossed a rabid bull off a cliff. — нет перевода
+- **once** — I told myself, once, once I had exposed Sixtus, relief would come. — нет перевода
+- **once** — Well, the standard explanation was once summed up by the British Prime Minister, Margaret Thatcher. — нет перевода
+- **once** — Colfax Avenue, here in Denver, Colorado, was once called the longest, wickedest street in America. — нет перевода
+- **once** — But it has happened before once in history, right back at the dawn of science. — нет перевода
+- **once** — Once the acrobatic trick has been repeated a few times, the computer analyzes the data. — нет перевода
+- **opposite** — There is another camera on the building opposite you. — нет перевода
+- **opposite** — He went in the opposite direction through the empty lot. — нет перевода
+- **opposite** — Is this or isn't this the exact opposite of who I asked you to book? — нет перевода
+- **opposite** — What if it was the opposite of a desk? — нет перевода
+- **opposite** — And it's funny, it's sort of the opposite feeling, because it doesn't come from getting attention. — нет перевода
+- **opposite** — Now, the program says that the opposite of play is not work, it's depression. — нет перевода
+- **opposite** — I've described to you the opposite of a success story. — нет перевода
+- **opposite** — But the new discovery could mean the exact opposite, that dinosaurs got larger before becoming smaller. — нет перевода
+- **ought to** — If you know something I ought to know, tell me. — нет перевода
+- **ought to** — I ought to have had my dip long ago! — нет перевода
+- **ought to** — That you and me ought to get back together. — нет перевода
+- **ought to** — He ought to know how his father died. — нет перевода
+- **ought to** — But we have another more important reality that we ought to think about. — нет перевода
+- **ought to** — We ought to take them out back and shoot them, and put bounty hunters after them. — нет перевода
+- **ought to** — This is one of the things they ought to be thinking more about. — нет перевода
+- **pain** — How much of that pain would you say actually fuels what you're writing and playing? — нет перевода
+- **pain** — I imagine she's in a lot of pain. — нет перевода
+- **pain** — Scoring touchdowns, making people laugh, punishing my body, enduring the pain. — нет перевода
+- **pain** — One day Bumba, in pain from a stomach ache, vomited up the sun. — нет перевода
+- **pain** — In so many ways, I felt his pain. — нет перевода
+- **pain** — What these pictures demonstrate is that we do feel the pain of others, however distantly. — нет перевода
+- **pain** — I started to use food to numb my pain. — нет перевода
+- **pain** — Sarker boarded the Manhattan-bound PATH train at Journal Square already experiencing labor pains. — нет перевода
+- **part** — Surely you're not unacquainted with that part of a woman's body. — нет перевода
+- **part** — It may be part of your act, but I don't have an act. — нет перевода
+- **part** — A time before vampires were a part of my life. — нет перевода
+- **part** — I don't have to prove the "absurd" part. — нет перевода
+- **part** — The answer lies in part with Lord Rees, astronomer royal of Great Britain. — нет перевода
+- **part** — Putting in the wrong objective is not the only part of the problem. — нет перевода
+- **part** — And every single part of this mechanism is actually plausible in biology. — нет перевода
+- **part** — Do you disagree with any parts of the current U.S. Constitution? — нет перевода
+- **pattern** — I wanted the toile ones, with the blue-and-green pattern. — нет перевода
+- **pattern** — And it's important to remember this, that... this is a pattern... that repeats itself throughout history. — нет перевода
+- **pattern** — Well, he's not adhering to any pattern now. — нет перевода
+- **pattern** — If Grams ever does get home, she won't be pleased to find out you've rubbed the pattern off her bowl. — нет перевода
+- **pattern** — Behavioral researchers have identified consistent patterns that seem to guide this process of impression updating. — нет перевода
+- **pattern** — So what do these patterns look like again? — нет перевода
+- **pattern** — It adds together the interference pattern from two raindrops that land near each other. — нет перевода
+- **pattern** — The scientists suggested cross-pollination and changing farming patterns in Assam were likely the causes. — нет перевода
+- **personal** — I took personal charge of his care, but I could not save him. — нет перевода
+- **personal** — I've spoken to Zeuthen's personal assistant, you've been granted an audience later today. — нет перевода
+- **personal** — He likes to deal with this sort of thing up close and personal. — нет перевода
+- **personal** — The transition team will help you move any personal belongings. — нет перевода
+- **personal** — I think my personal story is explained very simply on the slide, and it's access. — нет перевода
+- **personal** — Now it's time to demand that intimate justice in their personal lives as well. — нет перевода
+- **personal** — And we're always making decisions that are exceedingly personal and extraordinarily subjective. — нет перевода
+- **personal** — Auvinen also had a personal website which featured images, music and documents, including a manifesto. — нет перевода
+- **perspective** — Yeah. I'm not sure Will would agree with that, but certainly from my perspective. — нет перевода
+- **perspective** — I suppose, from your perspective, it's a shame that neither man will serve any real time. — нет перевода
+- **perspective** — West, I want you to do a piece on it from your perspective. — нет перевода
+- **perspective** — Sarah, you've been given the opportunity to see things from a divine perspective. — нет перевода
+- **perspective** — This is what English text looks like from a visual abstraction perspective. — нет перевода
+- **perspective** — Now, this is the perspective I apply to my work every single day. — нет перевода
+- **perspective** — And so, from a geological perspective, Darwin's warm little pond is a reasonable origin-of-life candidate. — нет перевода
+- **perspective** — "From our perspective, we don't see much as far as gains," Marine Cpl. — нет перевода
+- **piece** — Yeah, Cary, just roll back that one piece. — нет перевода
+- **piece** — This piece of cake we planned has turned into a disaster for me. — нет перевода
+- **piece** — It is 75 pages, which are divided into 23 pieces. — нет перевода
+- **piece** — I'm gonna cut you up into little pieces! — нет перевода
+- **piece** — The last piece of the puzzle is understanding how that code controls your battery. — нет перевода
+- **piece** — It's a piece of plastic with a Radio Shack antenna attached to it. — нет перевода
+- **piece** — So then you have asphalt with very small pieces of steel wool in it. — нет перевода
+- **piece** — LSB 3.1 standardizes core pieces of Linux to make development easier. — нет перевода
+- **point** — That's the whole point, Stefan. — нет перевода
+- **point** — It doesn't matter. The point is... you three... need to stick together. — нет перевода
+- **point** — Political parties could and should be one of the basic entry points for people to get engaged in politics. — нет перевода
+- **point** — And I just want to leave you with the personal points that I think you might be interested in. — нет перевода
+- **point** — The whole point of education is to get people to learn. — нет перевода
+- **point** — Leicester City played 36 matches and collected 77 points. — нет перевода
+- **population** — You know that close to 1% of the population identifies as asexual? — нет перевода
+- **population** — I know the population, elevation, average rainfall, climate, local industries. — нет перевода
+- **population** — The world's population is unsustainable at current levels. — нет перевода
+- **population** — This biological weapon can turn one half of the population against the other. — нет перевода
+- **population** — We couldn't solve this problem with 50 percent of the population on the sidelines. — нет перевода
+- **population** — The population of the Detroit metro area itself has largely remained steady since the '70s. — нет перевода
+- **population** — Their populations are more diverse than typical suburbia, but they're less diverse than cities. — нет перевода
+- **population** — The settlements are surrounded by an Arab Palestinian population of approximately 1.5 million. — нет перевода
+- **presence** — I fear the people will fall to despair, absent her divine presence. — нет перевода
+- **presence** — But I will protect Joseph from his harmful presence and that of his sick family. — нет перевода
+- **presence** — So you must kneel in the presence of your betters. — нет перевода
+- **presence** — There is a presence, and I feel it. — нет перевода
+- **presence** — What was most significant for me was, once again, the presence of the women. — нет перевода
+- **presence** — In my coma, one of the presences I sensed was someone I felt was a protector. — нет перевода
+- **presence** — And he said, "It's any measurable phenomenon that allows us to indicate the presence of life." — нет перевода
+- **presence** — Locals have turned up to voice their support, despite police presence. — нет перевода
+- **primary** — Primary squamous carcinoma could cause lung tissue to basically disintegrate. — нет перевода
+- **primary** — Did a primary repair of the subclavian artery. — нет перевода
+- **primary** — In spite of the man that we have in custody, Cyrus Lynch remains our primary suspect. — нет перевода
+- **primary** — No, you're both speaking about the same thing, but you're not talking about the primary course. — нет перевода
+- **primary** — The only acceptable outcome would be if tobacco companies ceased their primary business. — нет перевода
+- **primary** — And that's the primary thing that I work on with my team in my lab. — нет перевода
+- **primary** — And today, most smartphones are also capable of recording primary seismic waves. — нет перевода
+- **primary** — Nevada held its caucuses on February 22, and South Carolina held its primary on Saturday. — нет перевода
+- **prison** — Brian Green will die in prison. That's enough. Oh, really? — нет перевода
+- **prison** — God knows I was beating myself up every day in prison while I was there. — нет перевода
+- **prison** — He wanted to know if he could go to prison for lying on the stand. — нет перевода
+- **prison** — Survival is about being patient. I learnt that in a Spanish prison. — нет перевода
+- **prison** — If we rely on just prisons to reduce crime, I'm afraid we'll never get there. — нет перевода
+- **prison** — He assumed the regency himself and threw the boys in prison. — нет перевода
+- **prison** — Now, unless you're a prison guard, the sentence "Some jobs are jails" is literally false. — нет перевода
+- **prison** — Mangione was present for the decision, in his prison uniform and shackles, according to The Guardian. — нет перевода
+- **quote** — "All of your quotes are getting on my nerves." — нет перевода
+- **quote** — And, hey, a lot of the saucy texts are direct quotes from the book. — нет перевода
+- **quote** — And I want attributable quotes, no press releases. — нет перевода
+- **quote** — Okay, so maybe a movie quote wasn't the best idea at the time. — нет перевода
+- **quote** — I'd like to close with a quote from Mark Twain. — нет перевода
+- **quote** — And I'd like to end with a quote by Michael Margolis. — нет перевода
+- **quote** — I stumbled across this beautiful quote from the Bahá'í writings, and it speaks to prayer. — нет перевода
+- **quote** — Lowe is also remembered by viewers for his quote after colour televisions started to appear. — нет перевода
+- **reality** — Back to reality, I guess. — нет перевода
+- **reality** — A substitute reality... because you don't want to deal with anything. — нет перевода
+- **reality** — In reality we´d be far closer to the truth if we said that none of it actually existed. — нет перевода
+- **reality** — There comes a time when one must face reality, my dear. — нет перевода
+- **reality** — We wanted to redesign the modem for the developing world, for our context, and for our reality. — нет перевода
+- **reality** — That's the reality of the United States. — нет перевода
+- **reality** — In reality, trying to go from fundamental knowledge to its application is more like this. — нет перевода
+- **reality** — "The reality is, Kingsway was an eminently winnable seat," said the Conservative Minister. — нет перевода
+- **reference** — That's a Beatles reference, by the way. — нет перевода
+- **reference** — He gets to allow the reference or delete it. — нет перевода
+- **reference** — I'm granting the discovery motion and limiting it to items related to racist references and Chummy Maps. — нет перевода
+- **reference** — There has to be a reference to the key somewhere. — нет перевода
+- **reference** — And some illustrations even included pop culture references. — нет перевода
+- **reference** — John asked Solomon if he could tell him the right reference to where these patterns were. — нет перевода
+- **reference** — Not just the earliest cryptic reference to four in the morning I can find. — нет перевода
+- **reference** — It's not a scholarly reference book, and I don't know anyone who treats it like one. — нет перевода
+- **regulation** — Now, this leads to processing biases and emotion regulation deficits. — нет перевода
+- **regulation** — And it's in contravention of all G.A. regulations regarding the manufacture of artificial persons. — нет перевода
+- **regulation** — Changes in banking regulations mean that our hands are now tied. — нет перевода
+- **regulation** — But that meant regulation, and regulation meant government. — нет перевода
+- **regulation** — We really need regulation, we need subsidies, taxes on carbon. — нет перевода
+- **regulation** — They enlisted her in this effort to put a tax on solar panels and regulations. — нет перевода
+- **regulation** — So rainfall cycle and water regulation by rainforests at an ecosystem level. — нет перевода
+- **regulation** — Ilja Bryzgalov made 35 saves, allowing just two goals in regulation. — нет перевода
+- **relation** — That's revealed when we see ourselves in relation to other intellectuals. — нет перевода
+- **relation** — A challenging exercise in public relations, I gather. — нет перевода
+- **relation** — Listen, we'll get you a spot on defense, foreign relations. — нет перевода
+- **relation** — Well, you feel trapped here by your responsible nature, your job, your interpersonal relations. — нет перевода
+- **relation** — It's all the constituent social relations that make us up as a people. — нет перевода
+- **relation** — We must think about human relations and reaching out to people in more humane ways. — нет перевода
+- **relation** — How might we think differently about our relations with people? — нет перевода
+- **relation** — Jaishankar said that the border needs to be completely demilitarised for normal relations with China. — нет перевода
+- **representative** — Is he the one true representative of this miracle age? — нет перевода
+- **representative** — Let my intention be clear to the Pyongyang representative. — нет перевода
+- **representative** — You are now officially a representative of her majesty's police force. — нет перевода
+- **representative** — Oh, a 10% commission on future profits as their union representative. — нет перевода
+- **representative** — They brand themselves as representative of and protecting of the citizens of Michoacán against organized crime. — нет перевода
+- **representative** — Folks who answer the phones, assistants who manage calendars, representatives from agencies who weren't always trusted. — нет перевода
+- **representative** — It may not look like it, but Susan is a representative of a $27 billion market. — нет перевода
+- **representative** — Eiland-Hall retained Randazza as his attorney after receiving threatening letters from legal representatives of Beck. — нет перевода
+- **revenue** — Was there an agreement about how the ad revenue was to be divided? — нет перевода
+- **revenue** — We can't steal their clients, but we can still increase our revenue. — нет перевода
+- **revenue** — Like formulate a business plan that generates actual revenue. — нет перевода
+- **revenue** — Since the steroid scandals broke sports revenue has gone through the roof. — нет перевода
+- **revenue** — And software companies make 35 percent of their revenue from just these software upgrades. — нет перевода
+- **revenue** — So I love that recurring revenue model I started to learn at a young age. — нет перевода
+- **revenue** — And TV, satellite and cable revenues are way up. — нет перевода
+- **revenue** — The Queensland government subsidises fuel in the state with GST revenue. — нет перевода
+- **rule** — Here, maybe you should just show me a rule book so I know how to act. — нет перевода
+- **rule** — They're just playing the game by the rules. — нет перевода
+- **rule** — Yes, but the rules on contingency for probate are very strict. — нет перевода
+- **rule** — A good leader lives by a set of rules. — нет перевода
+- **rule** — The behavior of the system as a whole cannot be predicted from the individual rules only. — нет перевода
+- **rule** — Sometimes breaking the rules a little bit is where the action is. — нет перевода
+- **rule** — The rules of engagement: how to talk, when to talk, and how to deal with them. — нет перевода
+- **rule** — They'll keep the vote open for several hours, in violation of the rules. — нет перевода
+- **safe** — I told his father I would keep him safe. — нет перевода
+- **safe** — Till then, let's get somewhere safe so we can all see our families again. — нет перевода
+- **safe** — It's the only way my family stays safe, and your friends will never see me coming. — нет перевода
+- **safe** — And when might the lab be safe enough to enter again? — нет перевода
+- **safe** — This was where I felt safe. This is certainty and clarity about life. — нет перевода
+- **safe** — Newly energized, our queen searches for a safe nesting area. — нет перевода
+- **safe** — The problem BMW faces is this car looks safe. — нет перевода
+- **safe** — Not all the bombs exploded fully; Bomb Squad officers are working on making them safe. — нет перевода
+- **scale** — The same process happened for the first time On a much, much bigger scale. — нет перевода
+- **scale** — Blood loss on that scale, she almost certainly would have been dead. — нет перевода
+- **scale** — They were weaponising anthrax, Ebola, smallpox, on a massive scale. — нет перевода
+- **scale** — Scale model of the world viewed from the inside. — нет перевода
+- **scale** — To build something of this scale, only for that to sink on its maiden voyage? — нет перевода
+- **scale** — We shrunk the dimensions of this technology from the micron scale to the true nanoscale. — нет перевода
+- **scale** — So what do we need if we want to do this at the human scale? — нет перевода
+- **scale** — Commissioner Lal says the scale of this ring is unprecedented. — нет перевода
+- **science** — Forgery is as much science as it is art. — нет перевода
+- **science** — I want the contract to build Queen Consolidated's new Applied Sciences Division. — нет перевода
+- **science** — All of our subjects know they're advancing the cause of science. — нет перевода
+- **science** — Graduated with a degree in computer science from Delaware Tech. — нет перевода
+- **science** — The whole science of memetics is much maligned, much misunderstood, much feared. — нет перевода
+- **science** — Well, I'll do just about anything for science. — нет перевода
+- **science** — I'm not here to argue against science and math. — нет перевода
+- **science** — Most of the $19.2 million funding for the telescope came from the National Science Foundation. — нет перевода
+- **scientist** — Um, I'm a scientist and I'm investigating the possible medicinal healing qualities of vines. — нет перевода
+- **scientist** — One of the first scientists to postulate the existence of black holes. — нет перевода
+- **scientist** — I'm not disappointed. I'm a scientist, and mankind's greatest creation is sitting on my couch. — нет перевода
+- **scientist** — I will be there when they crown you super scientist. — нет перевода
+- **scientist** — In the 20th century, scientists did experiments that appear to show light acting like a particle. — нет перевода
+- **scientist** — These days scientists know how you inherit characteristics from your parents. — нет перевода
+- **scientist** — Scientists have been monitoring ocean acidification for over two decades. — нет перевода
+- **scientist** — Dr. Jim Peacock, Australia’s Chief Scientist, will assist the review process. — нет перевода
+- **sense** — I'm gonna say I can make sense of this. — нет перевода
+- **sense** — I have a sixth sense for these things. — нет перевода
+- **sense** — It was ideal, in the truest sense of that word. — нет перевода
+- **sense** — This fine, upstanding young plod with the uncanny sense of timing. — нет перевода
+- **sense** — The interesting thing is Baxter has some basic common sense. — нет перевода
+- **sense** — They are inaccessible to our senses but can be seen through mathematical lenses. — нет перевода
+- **sense** — But it'll anticipate what we're doing, in a good sense. — нет перевода
+- **sense** — Ms Combo felt the visit would boost a sense of belonging amongst Leicester-South's largely Asian population. — нет перевода
+- **side** — I don't want to be on the other side with unfinished business. — нет перевода
+- **side** — You simply need to determine which side of history you want to end up on. — нет перевода
+- **side** — He's got mainstream political ambitions and is keen to show a softer side. — нет перевода
+- **side** — I just want to get his side of it. — нет перевода
+- **side** — You know, one minute Holmes is on the other side from Lestrade. — нет перевода
+- **side** — On one side you have institutions and people with money. — нет перевода
+- **side** — It pulls much stronger on one side than the other and the cloud is stripped apart. — нет перевода
+- **side** — Fierce fighting has broken out and dozens of casualties are reported on both sides. — нет перевода
+- **sight** — They've been hiding among us in plain sight. — нет перевода
+- **sight** — Well, look, we can stay out of sight and still be ready to back you up. — нет перевода
+- **sight** — If we let him out of our sight, you will never see him again. — нет перевода
+- **sight** — Why, if you had your target in your sights, would you fire so wildly, hmm? — нет перевода
+- **sight** — You see, my clock only focuses on sight, and a little bit of touch. — нет перевода
+- **sight** — This truly is a scandal of epic proportions hidden in plain sight. — нет перевода
+- **sight** — All of these things and far more are linked in your brain to your sight. — нет перевода
+- **sight** — He said ferry services have improved "out of sight" over the past year. — нет перевода
+- **sign** — Well, it's a good sign that she made it through the night. — нет перевода
+- **sign** — But the sign say y'all close at 10:00. — нет перевода
+- **sign** — Someone is out to get me, and all signs point to you. — нет перевода
+- **sign** — All Christian worship is drama, full of sign and symbol. — нет перевода
+- **sign** — As you can see, he's holding a sign, and his sign says he wants a job. — нет перевода
+- **sign** — There are Cornish language signs, ice-cream commercials, Wikipedia, and even memes. — нет перевода
+- **sign** — So, it's hard to create a new meaning for the existing sign. — нет перевода
+- **sign** — Is this a sign of things to come for the Vikeslandic Department of Aeronautics and Space? — нет перевода
+- **skin** — Distant and as brown as their skin may be, they still are a part of you. — нет перевода
+- **skin** — The DNA shows that the skin under the victim's fingernails is female. — нет перевода
+- **skin** — My skin was flawless on my wedding day. — нет перевода
+- **skin** — He does think the dry skin formed some sort of pattern. — нет перевода
+- **skin** — Our facial skins are thin with large pores. — нет перевода
+- **skin** — One in a toasted-peanut skin and the other, also adopted, more on the beige side, like a pancake. — нет перевода
+- **skin** — Young calves have much thinner skins, and it's potential that they could be stung through their thinner skins. — нет перевода
+- **skin** — How did you confirm the lissoir was used for working animal skin to leather? — нет перевода
+- **speed** — I've always been taught to favor accuracy over speed. — нет перевода
+- **speed** — Instead, let's say it gets close, just shy of that ultimate speed. — нет перевода
+- **speed** — He's gotta keep the train at top speed so they can't get off. — нет перевода
+- **speed** — Donald Campbell's heroic attempt at the speed record on Coniston Water ended in tragedy. — нет перевода
+- **speed** — It can run the same speed without even that segment. — нет перевода
+- **speed** — That's the speed of the destruction that we are having. — нет перевода
+- **speed** — Because this only affects the surface, the waves are limited in size and speed. — нет перевода
+- **speed** — At speed Ribéry rounded Iker Casillas to slot home. — нет перевода
+- **square** — "Face the circle in the square, you'll see me, I'll show you where." — нет перевода
+- **square** — I think I'm the only black man in Red Square right now! — нет перевода
+- **square** — St. Peter's Square is empty, dreary, and abandoned. — нет перевода
+- **square** — He helped us carry him out of the Square. — нет перевода
+- **square** — For 18 days, our cameras were broadcasting, live, the voices of the people in Tahrir Square. — нет перевода
+- **square** — This is the Italian portal, the Ukrainian park, the Polish park, the Japanese square, the German park. — нет перевода
+- **square** — I met a guy in Youngstown, Ohio, who just held up a sign in the town square, "Defend Youngstown." — нет перевода
+- **square** — One of the rejected projects was to introduce a parking lot beneath the statue's square. — нет перевода
+- **stock** — I am gifting you these stocks as part of some estate planning. — нет перевода
+- **stock** — I was thinking that we'd organize the stock room and do some inventory. — нет перевода
+- **stock** — When Magneri died and the stock crashed, you'd make a small fortune. — нет перевода
+- **stock** — Tell your banks not to sell the stock. — нет перевода
+- **stock** — They spend an awful lot on buying back their stock, which is quite problematic. — нет перевода
+- **stock** — Momentum investors can find stocks on an upward trajectory via dots to the right. — нет перевода
+- **stock** — And this old man said, "Hey youngster, you pick stocks?" — нет перевода
+- **stock** — Livedoor is reported to have issued 12.6 million new shares for the two stock swaps. — нет перевода
+- **stone** — It's not just me or the stone, is it? — нет перевода
+- **stone** — After 65 meters, a stone door blocked its path. — нет перевода
+- **stone** — I felt trapped, as if I were back in the stone walls of Castle Leoch. — нет перевода
+- **stone** — The Phoenix Stone brings people back from the dead. — нет перевода
+- **stone** — Technology is why today is better than the Stone Age. — нет перевода
+- **stone** — Without communication, we'd still be stuck in the Stone Ages. — нет перевода
+- **stone** — Imagine throwing a small stone in a still pond. — нет перевода
+- **stone** — How much input did Roger Stone have in the content of The America We Deserve? — нет перевода
+- **taste** — I must confess to having something of a taste for adventure. — нет перевода
+- **taste** — To be honest, she's a bit prudish for my tastes. — нет перевода
+- **taste** — It was actually a little showy for my taste. — нет перевода
+- **taste** — I did, and I forgot what terrible taste your great-grandmother had. — нет перевода
+- **taste** — After two days, the nerve endings responsible for smell and taste start to recover. — нет перевода
+- **taste** — Jail tastes like cold, hard bacon while Derek tastes like earwax. — нет перевода
+- **taste** — Because well-designed spaces are not just a matter of taste or a questions of aesthetics. — нет перевода
+- **taste** — But because of the smell, which can be overpowering, durian is an acquired taste. — нет перевода
+- **tax** — Look, if this is about that parking ticket, what a waste of my tax dollars. — нет перевода
+- **tax** — Harry Sorry David and the Tax Office await the pleasure of your company. — нет перевода
+- **tax** — There must be taxes paid, rental records, or something. — нет перевода
+- **tax** — King Francois is richer than I am. He taxes his subjects as he pleases. — нет перевода
+- **tax** — Or we want to give the training to accountants during tax season. — нет перевода
+- **tax** — Europe has solved it. They just put a tax on gasoline. — нет перевода
+- **tax** — All of System D really doesn't pay taxes, right? — нет перевода
+- **tax** — He urged Congress to make temporary tax relief permanent. — нет перевода
+- **tear** — Richard may be close to finding the Stone of Tears. — нет перевода
+- **tear** — We came to find out what we're supposed to do with the Stone of Tears. — нет перевода
+- **tear** — I'd feel his tears falling on me face, like salty rain. — нет перевода
+- **tear** — Well, you'd think with all those tears I would, but sorry. — нет перевода
+- **tear** — These reflex tears are different from the basal tears that Iris is used to. — нет перевода
+- **tear** — The word "kufungisisa" opens up a floodgate of tears. — нет перевода
+- **tear** — And I also made a game about the Trail of Tears. — нет перевода
+- **tear** — In tears, he apologized for "coming too late" and asked them to abandon their protest. — нет перевода
+- **technique** — I can show you some techniques, how to diffuse your anger on the road. — нет перевода
+- **technique** — I mean, didn't you use my candy technique? — нет перевода
+- **technique** — Did anyone try to employ the techniques we discussed? — нет перевода
+- **technique** — Many of Erhard's techniques came from the human potential movement. — нет перевода
+- **technique** — Now, to create these varieties, breeders have used many different genetic techniques over the years. — нет перевода
+- **technique** — In the Pantanal, besides the GPS collars, we are using another technique: camera traps. — нет перевода
+- **technique** — This technique works with all sorts of proteins. — нет перевода
+- **technique** — The technique, vector autoregression, is used to predict the stock market based on its historical behavior. — нет перевода
+- **thus** — Rather reckless of you now, to present yourself thus. — нет перевода
+- **thus** — In a perfect world, you'd allow us to seal you away forever, thus eliminating the threat. — нет перевода
+- **thus** — Thus, using Palmer's memories, I have located the other nuclear device. — нет перевода
+- **thus** — Thus, by definition, she's unable to provide services. — нет перевода
+- **thus** — Thus, Hercules completed his task without breaking his promise. — нет перевода
+- **thus** — Thus, we've shown with big data that looting is fundamentally an economic issue. — нет перевода
+- **thus** — He'll recognize more objects and thus understand more words. — нет перевода
+- **thus** — "They asked questions about what we were doing, thus advertising Perplex City well.". — нет перевода
+- **to acquire** — But you did acquire ownership of state utilities in rigged auctions, right? — нет перевода
+- **to acquire** — Silver and Brent liquidate and acquire new properties all the time. — нет перевода
+- **to acquire** — Acquiring it must have taken a very special set of skills. — нет перевода
+- **to acquire** — And you can see that, in a developing society that was beginning to acquire language, not having language would be a like a bird without wings. — нет перевода
+- **to acquire** — Values are acquired; doctrine and dogma are imposed -- the two opposing mechanisms. — нет перевода
+- **to acquire** — You acquire the relationship with the company. — нет перевода
+- **to acquire** — After acquiring Siebel; Oracle, which specializes in database applications, will become the second largest software company. — нет перевода
+- **to advance** — How does it feel to put innocent people in harm's way to advance your own career? — нет перевода
+- **to advance** — Well, with technology advancing as quickly as it is, it's only a matter of time before artificially intelligent... — нет перевода
+- **to advance** — Bayern Munich survived two huge scares against 10-man Getafe to advance to the UEFA Cup semi-finals. — нет перевода
+- **to assess** — Okay, well, the Fringe team goes in and, uh, assesses the scope of the damage. — нет перевода
+- **to assess** — I'm always assessing my feelings instead of acting on them. — нет перевода
+- **to assess** — People know Alfonso's assessing the city for a possible invasion. — нет перевода
+- **to assess** — Whilst the doctors were assessing you, I did some homework. — нет перевода
+- **to assess** — Before going on stage, I assess an audience. — нет перевода
+- **to assess** — So, how do we assess our adaptability? — нет перевода
+- **to assess** — And this ranking would assess the performance of every district on each major disease and each major procedure. — нет перевода
+- **to assess** — He was reportedly taken to be assessed for compulsory military service after being released. — нет перевода
+- **to associate** — Our brains seem to reflexively associate beauty and good. — нет перевода
+- **to associate** — And in the life of an individual, we often associate that with some object. — нет перевода
+- **to associate** — And here are some common drugs that have been associated with reducing the risk of cancer in people. — нет перевода
+- **to associate** — Autism commonly affects the ability to interact socially and is associated with repetitive behavior. — нет перевода
+- **to be afraid** — Dear Almitra, we don't need to be afraid of death. — нет перевода
+- **to be afraid** — It's not me and my mom you have to be afraid of. — нет перевода
+- **to be afraid** — Don't be afraid of a little debt. — нет перевода
+- **to be afraid** — Well, then you shouldn't be afraid to meet me. — нет перевода
+- **to be afraid** — But ladies and gentlemen, let's not be afraid. — нет перевода
+- **to be afraid** — We have reason to be afraid of melting ice caps. — нет перевода
+- **to be afraid** — It was as if they knew they should be afraid, and yet they weren't. — нет перевода
+- **to be worth** — I thought it was worth one more shot. — нет перевода
+- **to be worth** — And now I'm wondering. Is it worth it me trying to better myself? — нет перевода
+- **to be worth** — So, what, now you think that your silence is worth something? — нет перевода
+- **to be worth** — Based on color, cut and clarity, I'm guessing that this is worth at least 30 grand. — нет перевода
+- **to be worth** — This boat is worth one million Euros when it's new. — нет перевода
+- **to be worth** — And decided that it was worth taking the time to write this down as a law. — нет перевода
+- **to be worth** — And that, I think, is an idea worth spreading. — нет перевода
+- **to belong** — What would it take to make Al-Jahwar realize that Orisia and Sarifan belong to South Kharun? — нет перевода
+- **to belong** — Yeah, well, guy it belonged to was beat up and old, too. — нет перевода
+- **to belong** — And we think it could belong to the killer. — нет перевода
+- **to belong** — Or it could belong to a 5-day-old infant. — нет перевода
+- **to belong** — They say leadership is about creating a world to which people want to belong. — нет перевода
+- **to belong** — One day, this ring that belonged to my grandfather will pass to my son, Charlie. — нет перевода
+- **to belong** — So instead, someone went to where that gold was being stored and they just labeled it as belonging to France now. — нет перевода
+- **to belong** — Ms Combo felt the visit would boost a sense of belonging amongst Leicester-South's largely Asian population. — нет перевода
+- **to bind** — He takes them to a location where he binds their hands and feet with wire, then cuts their throat before dumping the bodies. — нет перевода
+- **to bind** — We have nothing that binds us, nothing. — нет перевода
+- **to bind** — It's like the psychic glue that binds your whole notion of existence is gone, and you become unglued. — нет перевода
+- **to bind** — And there's this other man, this man who's bound up with us now. — нет перевода
+- **to bind** — And we bind ourselves in other ways as well. — нет перевода
+- **to bind** — Second, this layer contains molecules which bind specifically to our tumor cell. — нет перевода
+- **to bind** — It binds us into teams that circle around sacred values but thereby makes us go blind to objective reality. — нет перевода
+- **to bind** — The proposal will be binding if the council passes it by majority vote in May. — нет перевода
+- **to blow** — She found those letters and figured out what they meant and then she blackmailed my father to keep from blowing up both families. — нет перевода
+- **to blow** — Yeah, if you like blowing stuff up. — нет перевода
+- **to blow** — No, as a matter of fact, I'd rather have you flying jets and blowing things up. — нет перевода
+- **to blow** — It got blown to hell, a bloody mess-- — нет перевода
+- **to blow** — But the problem was that people kept blowing everything up. — нет перевода
+- **to blow** — I mean, here we're blowing wings off but the wing motor keeps all the way down. — нет перевода
+- **to blow** — Now, when these things blow up, they're not going to do global ecological damage. — нет перевода
+- **to blow** — An abandoned building was also blown up in a controlled explosion. — нет перевода
+- **to break** — And you'll go on just like before, breaking hearts. — нет перевода
+- **to break** — You're breaking your mother's heart. — нет перевода
+- **to break** — And the way they represent information is they break up that data into little pieces that are represented by pulses and different neurons. — нет перевода
+- **to break** — So how do we do that? Well, we break it down into a few smaller steps. — нет перевода
+- **to break** — They demystify law, break it down into simple terms, and then they help people look for a solution. — нет перевода
+- **to break** — During the trip, a group of youths started breaking everything for no apparent reason. — нет перевода
+- **to carry** — In my case, the obstacle is you-- my lackluster teammates who refuse to carry their own weight. — нет перевода
+- **to carry** — "Life's heaviest burden is to have nothing to carry." — нет перевода
+- **to carry** — I was caught somewhere I shouldn't have been caught carrying something I shouldn't have been carrying. — нет перевода
+- **to carry** — You don't need to carry all that weight. — нет перевода
+- **to carry** — It's carried in the bites of infected mosquitos, and it's probably our oldest scourge. — нет перевода
+- **to carry** — When someone walks in precariously balancing something that shouldn't be carried alone, trips, falls, and makes a mess, it is funny, but it's not ironic. — нет перевода
+- **to carry** — Like other flowers, most orchids need to attract insects to gather their pollen and carry it between plants. — нет перевода
+- **to carry** — The tape was posted on an internet forum that has carried Al Qaeda communiqués before. — нет перевода
+- **to catch** — So what happens after we catch Waylon and Clint? — нет перевода
+- **to catch** — It appears we have caught the intruder's accomplice. — нет перевода
+- **to catch** — Yes, did you catch lots of flies, Mr. Toad? — нет перевода
+- **to catch** — If I'm ever caught by them, I may be sold off to some lonely islands. — нет перевода
+- **to catch** — You fall outside the door, you're caught in the slipstream. — нет перевода
+- **to catch** — And what we know is that it's as if the bees have caught a flu. — нет перевода
+- **to catch** — It doesn't catch every little thing that's going on. — нет перевода
+- **to catch** — According to reports, both carriages of the derailed unit had also caught fire. — нет перевода
+- **to check** — Bob, did you check their data packs for vital signs? — нет перевода
+- **to check** — When was the last time you had your eyes checked? — нет перевода
+- **to check** — Checking in all those people, and then they were just gone. — нет перевода
+- **to check** — Well, I'm having a lawyer look over the offer now, but if this checks out, this could be huge, Angie. — нет перевода
+- **to check** — And make sure that people are constantly checking to say, "Are we good people doing good work?" — нет перевода
+- **to check** — They inspect it, they check it for cracks, for drill damage, for spalls, for chips. — нет перевода
+- **to check** — How many of you are checking it right now? — нет перевода
+- **to check** — How would you like to check what exactly happens? — нет перевода
+- **to climb** — But when he takes us to gym, we're supposed to climb the rope. — нет перевода
+- **to climb** — It's still a great pleasure to climb with such a beautiful woman! — нет перевода
+- **to climb** — Take a second to imagine how ridiculous it feels to climb 1,500 feet up a wall just to fill a backpack full of rocks. — нет перевода
+- **to climb** — Now, the first time we climb the trust stack, it feels weird, even risky, but we get to a point where these ideas seem totally normal. — нет перевода
+- **to climb** — When I was a kid, I learned to swim in this lake and I climbed mountains every day after school. — нет перевода
+- **to climb** — Rescuers said the hikers were climbing very late in the day. — нет перевода
+- **to conclude** — We therefore conclude the universe is not a fluctuation." — нет перевода
+- **to conclude** — Thus, Terra concludes that when they meet back on Earth, she’ll be older than Stella. — нет перевода
+- **to conclude** — And it concludes in something that you see here, that you actually wouldn't expect as being the result of rationality. — нет перевода
+- **to conclude** — Next week, the Walloon poll will conclude, so Belgium will have two "Greatest Belgians". — нет перевода
+- **to cut** — He didn't like me cutting into his profits. — нет перевода
+- **to cut** — I'm not gonna cut you. — нет перевода
+- **to cut** — Our very first tool only cut where we struck it. — нет перевода
+- **to cut** — Two years before he died, he wrote on a piece of paper in a notebook that he was cutting himself. — нет перевода
+- **to cut** — Then, 25-year old gendarme Deiss, from Schaffouse, moved in and cut the rope with his knife. — нет перевода
+- **to decrease** — They'll decrease my sharpness of vision. — нет перевода
+- **to decrease** — You'll feel a little dizzy as in vertigo because helium drastically decreases the oxygen level. — нет перевода
+- **to decrease** — GMOs haven't improved yields or significantly decreased pesticide use. — нет перевода
+- **to decrease** — The latest data suggest that the infection rate is decreasing. — нет перевода
+- **to decrease** — A day after ceasing, heart attack risk begins to decrease as blood pressure and heart rates normalize. — нет перевода
+- **to decrease** — Now, what we found was really interesting, because witnesses' performance decreased, too -- and not just marginally, quite significantly. — нет перевода
+- **to decrease** — This decreases emotional reactivity, which can be a superpower. — нет перевода
+- **to decrease** — This decreases to 67, 64 and 64 per cent, respectively, after 20 years. — нет перевода
+- **to deny** — Why deny that just because it's what your mother does? — нет перевода
+- **to deny** — Do you deny that these are your glasses? — нет перевода
+- **to deny** — You would beg mercy for me yet deny it to my people and Mordecai? — нет перевода
+- **to deny** — I know you could have denied it all, like so many others. — нет перевода
+- **to deny** — I mean, almost always, the people who deny climate change are nationalists. — нет перевода
+- **to deny** — No one can deny that family is one of the biggest foundations in anyone's life. — нет перевода
+- **to deny** — To deny that that's the case is not a very good start on that. — нет перевода
+- **to deny** — On Thursday, Samantha Womack denied that this storyline was the reason for her leaving the programme. — нет перевода
+- **to destroy** — She could be destroying evidence as we speak. — нет перевода
+- **to destroy** — The world out there likes nothing more than to destroy devils who pretend to be righteous angels. — нет перевода
+- **to destroy** — They were destroying evidence, covering up fraud, even threatened witnesses. — нет перевода
+- **to destroy** — And until we do, that is too important to destroy right now. — нет перевода
+- **to destroy** — And it's on us to find a way to rebuild trust, because fake news destroys it. — нет перевода
+- **to destroy** — How do we feed a growing world without destroying the planet? — нет перевода
+- **to destroy** — To build our development, we come to a huge contradiction that we destroy around us everything. — нет перевода
+- **to destroy** — Reports estimate that billions of dollars worth of infrastructure has been destroyed. — нет перевода
+- **to drop** — When have I ever dropped you? — нет перевода
+- **to drop** — Well, I should certainly be mindful not to drop it. — нет перевода
+- **to drop** — I was a young man, and I had been dropping in and out of college. — нет перевода
+- **to drop** — Small openings along the wall let archers fire on invaders, while larger ones were used to drop stones and more. — нет перевода
+- **to drop** — Every student who drops out of school has a reason for it which is rooted in their own biography. — нет перевода
+- **to drop** — Webster remained jailed until Benefield dropped the charge on March 5. — нет перевода
+- **to escape** — I guess they're scared that we'd escape like you. — нет перевода
+- **to escape** — She escaped prison, and my soldiers can't track her. — нет перевода
+- **to escape** — Ten years later, she escaped and came home-- it was a huge story. — нет перевода
+- **to escape** — I wish I could escape from this police car right now. — нет перевода
+- **to escape** — At 19, I helped a friend whose parents had forcefully married her to an older man escape an abusive marriage. — нет перевода
+- **to escape** — She was one of 57 girls who would escape by jumping off trucks that day. — нет перевода
+- **to escape** — In 2007, my sister and I decided to escape. — нет перевода
+- **to escape** — New father Jose Eduardo told reporters his wife ran barefoot with their baby to escape. — нет перевода
+- **to fall** — The only thing I can tell you-- Icarus doe here was falling at terminal velocity. — нет перевода
+- **to fall** — They almost look like diamonds falling from the sky. — нет перевода
+- **to fall** — When it rains, around here it feels like the very sky is falling down. — нет перевода
+- **to fall** — Or it'll just fall off the stand for no reason. "Why have you done that?" — нет перевода
+- **to fall** — If you have a waterfall in there, right out there at the horizon; you look at the waterfall and you go, "Oh, the water is falling really slowly." — нет перевода
+- **to fall** — (Laughter) But, either way, you fall for the rest of your life. — нет перевода
+- **to fall** — You know, you're sitting there, thinking a deep thought, the apple falls from the tree, and you have the theory of gravity. — нет перевода
+- **to fall** — A downpour of rain fell during the day causing the ground to be waterlogged. — нет перевода
+- **to fill** — Get in the kitchen and start filling sippy cups. — нет перевода
+- **to fill** — All right, so now let's start filling up some other places. — нет перевода
+- **to fill** — The puke that's in my hair is running down my body and filling my shoes. — нет перевода
+- **to fill** — I find Rayna Cruz, they fill in the blanks. — нет перевода
+- **to fill** — We don't have to fill it with ums and ahs. — нет перевода
+- **to fill** — We have filled the void with something wonderful, but it is not enough. — нет перевода
+- **to fill** — And then even better is we take a video, a video of someone filling it up. — нет перевода
+- **to fill** — It took 10 seconds to fill the oven. — нет перевода
+- **to follow** — We'll be following you all the way, Rescue One. — нет перевода
+- **to follow** — I've never met Jimmy Metcalfe, so either someone tipped him off or he followed you. — нет перевода
+- **to follow** — So, we usually follow an eat, sleep, play, change routine. — нет перевода
+- **to follow** — You can't lead if no one thinks they have to follow. — нет перевода
+- **to follow** — His friend, a guy named Marwood Harris, was following behind. — нет перевода
+- **to follow** — Sometimes, the best way to move forward is to follow a circle. — нет перевода
+- **to follow** — That was a tradition I wanted to follow. — нет перевода
+- **to follow** — On Wednesday, Turkey began a military offensive with airstrikes followed by a ground invasion. — нет перевода
+- **to generate** — Our scans indicate That bertha is generating magnetic energy as we speak. — нет перевода
+- **to generate** — Warm blood enables an animal to generate the abundant energy that's needed for aerobatics. — нет перевода
+- **to generate** — We can't overestimate the amount of despair that we are generating with places like this. — нет перевода
+- **to generate** — It can generate action and reaction. — нет перевода
+- **to generate** — White phosphorus is a spontaneously flammable chemical used in battlefield illumination or to generate smoke screens. — нет перевода
+- **to grow** — You know, that grow out of the ground? — нет перевода
+- **to grow** — With the Earth Republic at our side, this town will only prosper and grow. — нет перевода
+- **to grow** — You grow with him. I feel I've grown. — нет перевода
+- **to grow** — Despite a low BPS, the growing trading volume caught my eye. — нет перевода
+- **to grow** — Every single one of these plants grew from a seed that planted itself there. — нет перевода
+- **to grow** — We'll also need to grow more food with less water. — нет перевода
+- **to grow** — India has the youngest growing population in the world. — нет перевода
+- **to grow** — So we grew up during the same period of time. — нет перевода
+- **to hang** — Now, walk away from the phone. Don't hang it up. — нет перевода
+- **to hang** — I'm gonna hang up now, but we're gonna talk soon. — нет перевода
+- **to hang** — Oh, don't hang it near your window, Mrs. Mueller. — нет перевода
+- **to hang** — So that might be weird if that thing was hanging over them. — нет перевода
+- **to hang** — It looked like a wreath woven from silvery thread, and it just hung out there in space, shimmering. — нет перевода
+- **to hang** — I had this giant poster of an alligator hanging on my bedroom wall. — нет перевода
+- **to hang** — A lot of people hung up on us. — нет перевода
+- **to hang** — Hertha managed to hang on despite being beaten 4–0 by seventeenth-placed Karlsruher SC. — нет перевода
+- **to hate** — And I know how much you hate him. — нет перевода
+- **to hate** — You can't hate Drew and Jenna because they're happy! — нет перевода
+- **to hate** — Everyone in the band hated Sebastian, just like all of you hate me. — нет перевода
+- **to hate** — I'm sure she hated herself in the morning. — нет перевода
+- **to hate** — And feminists hated us, and the whole thing was wretched from beginning to end. — нет перевода
+- **to hate** — I was awkward, insecure, and I hated it. — нет перевода
+- **to hate** — Well my stomach -- it was my stomach I hated. — нет перевода
+- **to hate** — Richardson replied, "I hate to call him a liar, but he's a liar." — нет перевода
+- **to hold** — He will hold you in his arms and tell you that he loves you. — нет перевода
+- **to hold** — He was laughing so hard, he could not stop and he was holding my assignment in his hand. — нет перевода
+- **to hold** — They also assumed that she was meant to be held or placed lying down because her tiny feet don't allow her to be freestanding. — нет перевода
+- **to hold** — She's never held a camera in her life before this. — нет перевода
+- **to hold** — Scottish singer-songwriter Gerry Rafferty's funeral was held in Paisley on Friday. — нет перевода
+- **to hurt** — I cannot bear the thought of hurting you. — нет перевода
+- **to hurt** — I just don't want to hurt you. — нет перевода
+- **to hurt** — I want to stop hurting people! — нет перевода
+- **to hurt** — "They told us our legs would hurt, and they do. So what?" — нет перевода
+- **to hurt** — A few days later, his shoulder started to hurt. — нет перевода
+- **to hurt** — It hurts more if you believe somebody is doing it to you on purpose. — нет перевода
+- **to hurt** — Is it all right to hurt humans in order to protect whales? — нет перевода
+- **to identify** — They'll soon identify what make, model, year of manufacture. — нет перевода
+- **to identify** — So what we're doing here is identifying and acknowledging that a bias exists. — нет перевода
+- **to identify** — We're now learning to identify the cancer stem cells and identify those as targets and go for the long-term cure. — нет перевода
+- **to identify** — They identify the thing that we can all agree on and go from there: the right to an education, equality between all people, the importance of safer communities. — нет перевода
+- **to identify** — The RCMP had identified Daganais as a police hater. — нет перевода
+- **to ignore** — Well, here's something I can't ignore. — нет перевода
+- **to ignore** — It's easy for you to ignore Because you have the old-man hearing. — нет перевода
+- **to ignore** — To those who ignore the warnings of history, prepare to pay the ultimate price. — нет перевода
+- **to ignore** — What am I supposed to do, ignore it? — нет перевода
+- **to ignore** — I mean, were they unaware of the risks or crazy enough to ignore them, or both? — нет перевода
+- **to ignore** — You can ignore those words; they're used by people trying to say they're smart while pretending they're humble. — нет перевода
+- **to ignore** — Reaching success, I always focused on clients and projects, and ignored the money. Then all this money started pouring in. — нет перевода
+- **to ignore** — Cuba, Iran and Venezuela said the U.S. was ignoring too many recommendations. — нет перевода
+- **to invest** — He was too tight to spend any of it but he liked to invest his money in everything he could. — нет перевода
+- **to invest** — I'm not investing in the bar, Joey. — нет перевода
+- **to invest** — On further consideration, I have decided not to invest in your little city. — нет перевода
+- **to invest** — It's the day of the audit, so no one is withdrawing. They're waiting to invest again. — нет перевода
+- **to invest** — It's withering and it's dying because we've invested so much in our protective arm. — нет перевода
+- **to invest** — One: if you want to solve the world's biggest problems, invest in women and girls. — нет перевода
+- **to invest** — They invest in professional development and collaboration and many other things. — нет перевода
+- **to invest** — Baugur Group, as well as FL Group, have been investing in the UK market. — нет перевода
+- **to keep** — You just keep on doing what you're doing. — нет перевода
+- **to keep** — Anthony is keeping his distance to appear detached but he petitions for you. — нет перевода
+- **to keep** — I have to keep practicing if I want to get into Juilliard. — нет перевода
+- **to keep** — But it'll just keep happening until we find the cause and stop it. Right? — нет перевода
+- **to keep** — But Gayla didn't stop. She kept doing research. — нет перевода
+- **to keep** — It keeps playing out in all of our minds. — нет перевода
+- **to keep** — They kept flying around the room, they kept veering left and right to catch mosquitoes. — нет перевода
+- **to keep** — "Its ability to change colour has kept it hidden from science until now." — нет перевода
+- **to locate** — No, I locate and retrieve children Who are abducted by non-custodial parents. — нет перевода
+- **to locate** — This club and the steel factory in which its located are all assets of Queen Consolidated. — нет перевода
+- **to locate** — This cell is located in the Ryloth system. — нет перевода
+- **to locate** — Can you tell me where you're located? — нет перевода
+- **to locate** — The ground stations are located on safe locations on the ground. — нет перевода
+- **to locate** — This was taken under the Montparnasse Cemetery where most of the ossuaries are located. — нет перевода
+- **to locate** — B is located on the edge of the network. — нет перевода
+- **to locate** — Q: Why should businesses be attracted to locating in Mississauga? — нет перевода
+- **to manufacture** — And this is the antidepressant drug manufactured by the defendant? — нет перевода
+- **to manufacture** — We need to find out who is manufacturing this drug and seize it. — нет перевода
+- **to manufacture** — This is too elaborate just to manufacture meth. — нет перевода
+- **to manufacture** — Mr. Openshaw ran the company which manufactured them. — нет перевода
+- **to manufacture** — We even put satellites in space just to test the satellites, and we've learned to manufacture our satellites at scale. — нет перевода
+- **to manufacture** — Indeed, today we can manufacture gold on Earth thanks to modern inventions that those medieval alchemists missed by a few centuries. — нет перевода
+- **to manufacture** — He cofounded a company called Deaftronics, which now manufactures the Solar Ear, which is a hearing aid powered by his invention. — нет перевода
+- **to manufacture** — How frequently did the Neanderthals used bones to manufacture tools? — нет перевода
+- **to match** — It matches the outline on the wall in Zalman's workshop. — нет перевода
+- **to match** — The pattern on the carpet matches the blood on his shirt. — нет перевода
+- **to match** — The bullet found in Agent Booth's body matches one fired from your gun. — нет перевода
+- **to match** — If someone else was here, that matches the M.O. of the Son of Sam murders. — нет перевода
+- **to match** — Random genetic mutations in orchids may result in a trait– like a scent or a shape– that, by chance, matches the needs of a single insect species. — нет перевода
+- **to match** — Remember that "cisgendered" means that your gender identity does match the gender you were assigned at birth. — нет перевода
+- **to match** — Then after we harvest a coral, we measure this ratio, and now you can see, those curves match perfectly. — нет перевода
+- **to operate** — I didn't know that little puppies could operate an iPod with their little puppy paws. — нет перевода
+- **to operate** — Yes. I will operate the onboard systems of Discovery. — нет перевода
+- **to operate** — I can't have you giving your life energy... and operating this machine at the same time. — нет перевода
+- **to operate** — You've proven your Ancient gene allows you to operate Ancient technology. — нет перевода
+- **to operate** — So that would give us extra cortex to do more interesting things than just operating the body. — нет перевода
+- **to operate** — It says, "Is this toy operated with your genitals?" — нет перевода
+- **to operate** — So we can also generate instructions on how to operate the controls of the vehicle. — нет перевода
+- **to operate** — Ulysses operated for over three times its design life. — нет перевода
+- **to oppose** — Look, I will oppose both the Government and Tikki Wendon on this, and I won't back down. — нет перевода
+- **to oppose** — Do you plan on hanging this over my head every time I try to oppose you? — нет перевода
+- **to oppose** — In 1787, there were delegates who were opposed to the Bill of Rights. — нет перевода
+- **to oppose** — You shouldn't be appearing in front of groups that oppose gay marriage. — нет перевода
+- **to oppose** — Not voting is voting, for everything that you may detest and oppose. — нет перевода
+- **to oppose** — And that's the ability to exploit opposing ideas and opposing constraints to create new solutions. — нет перевода
+- **to oppose** — The opposing council always fight it and oppose it. — нет перевода
+- **to oppose** — The Western Isles Council is also opposed to the new service. — нет перевода
+- **to pack** — Did you pack your bags yourself? — нет перевода
+- **to pack** — That's why he's packing up. — нет перевода
+- **to pack** — I've been at our old apartment all afternoon, packing things up to put in storage. — нет перевода
+- **to pack** — And this pace exists because of our ability to pack more and more devices onto a computer chip. — нет перевода
+- **to pack** — We're just packing in columns, so that we'd have more neocortical columns to perform more complex functions. — нет перевода
+- **to pack** — Cheap packing foam had been used as soundproofing material to surround the stage, and this ignited. — нет перевода
+- **to participate** — I don't recommend you participate in any rehabilitation effort. — нет перевода
+- **to participate** — Because you never let me participate in the planning. — нет перевода
+- **to participate** — Turns out 40 gals participated in the sex study at least three times with different partners. — нет перевода
+- **to participate** — Oh, I'm not here to participate in whatever this is. — нет перевода
+- **to participate** — I actually participated in a play -- I hope there’s no video of that around still. — нет перевода
+- **to participate** — Mary didn't do anything wrong. She didn't participate in the fraud. — нет перевода
+- **to participate** — You offer 50 funds -- 10 percent fewer employees participate than if you only offer five. — нет перевода
+- **to participate** — All ambassadors accredited in Bucharest, as well as political personalities, have been invited to participate. — нет перевода
+- **to pick** — So... How you gonna pick? — нет перевода
+- **to pick** — And don't pick a signature when you know that my John Hancocks are clearly better than yours. — нет перевода
+- **to pick** — It's a text adventure, which is the old-school adventure game format, where you're exploring, going north, east, south and west, picking up items and using them. — нет перевода
+- **to pick** — If you're going to put a kid in the ad, pick one that looks alive. — нет перевода
+- **to pick** — Even the top dog himself takes time every day to read 10 letters that are picked out by staff. — нет перевода
+- **to pick** — Australia picked up a bonus point from the match from losing within 7 points. — нет перевода
+- **to print** — That's the same skull that Shane Casey printed on those T-shirts, remember? — нет перевода
+- **to print** — By literally printing out our money. — нет перевода
+- **to print** — We've been printing all night... — нет перевода
+- **to print** — Why don't you print some money, fix a wage rate for different jobs, then people could buy with what they earn from Arthur Russell's store. — нет перевода
+- **to print** — Millions of in-the-ear hearing aids are already 3D printed today. — нет перевода
+- **to print** — So, let's go back to that original question: Can we print money for climate finance? — нет перевода
+- **to print** — We know with them that you can print in many materials ranging from plastic to chocolate to metal and even concrete. — нет перевода
+- **to print** — The accusation was printed by the Brazilian magazine Veja in its issue circulating this week. — нет перевода
+- **to push** — Well, I can't push the memory like I used to. — нет перевода
+- **to push** — And after that, you just push the drawer in like that. — нет перевода
+- **to push** — Come on, help me push right now before I realize what I'm losing, and change my mind. — нет перевода
+- **to push** — Can I go back to pushing my buttons and things? — нет перевода
+- **to push** — And although I couldn't even feel my finger to push the trigger, I knew I wasn't getting out. — нет перевода
+- **to push** — Albert instructs, "Push it way up there." — нет перевода
+- **to push** — And there's a helpful, friendly square that pushes the ball up the hill, and then a mean triangle pushes the ball back down. — нет перевода
+- **to push** — The win pushes Northern Ireland into first over Sweden. — нет перевода
+- **to raise** — I raised my son as a single father. — нет перевода
+- **to raise** — I just always had this dream of where I'd raise my family. — нет перевода
+- **to raise** — Um, I knew how to raise my kids. — нет перевода
+- **to raise** — Okay,my voice,maybe,but I never raise a hand to my girls. — нет перевода
+- **to raise** — Seriously, if you have a calculator with you, raise your hand. — нет перевода
+- **to raise** — If a woman chooses to stay home to raise her children, I embrace that choice, too. — нет перевода
+- **to raise** — I had help raising my little daughter. — нет перевода
+- **to raise** — L'Équipe reported that the EPO detection method used was experimental, which raises a scientific question. — нет перевода
+- **to reach** — And when it reaches the brain, it spreads like wildfire. — нет перевода
+- **to reach** — The temperature is reaching 34 degrees in Istanbul. — нет перевода
+- **to reach** — In the first three months, roots reach a depth of one meter. — нет перевода
+- **to reach** — Some economists believe that business activity from a market’s expansion can occasionally reach an unsustainable level. — нет перевода
+- **to reach** — And all that gets into surface waters, eventually reaching the ocean, the final sink. — нет перевода
+- **to reach** — The target of five million downloads was reached long before the 24 hour period was over. — нет перевода
+- **to recall** — If I begin recalling my life, it's very unlikely I'll get any kinder. — нет перевода
+- **to recall** — I can recall everything of those days... like a strange and unreal nightmare. — нет перевода
+- **to recall** — People below deck were crying, praying, recalling their loved ones. — нет перевода
+- **to recall** — Mom was losing her short-term memory, but was better recalling her younger years. — нет перевода
+- **to recall** — I recall how they were seriously boiling the concoction. — нет перевода
+- **to recall** — The passengers recall that they heard up to six shots. — нет перевода
+- **to relax** — We know how to relax. — нет перевода
+- **to relax** — I had to work so hard, I didn't have a moment to relax. — нет перевода
+- **to relax** — A woman told me, "When I see a Nollywood film, I can relax, I really -- I can breathe better." — нет перевода
+- **to relax** — Correspondents say they appeared relaxed as they faced reporters after their talks. — нет перевода
+- **to roll** — Why, for you, child-bearin' would come as easy as rolling off a log. — нет перевода
+- **to roll** — But just as he approached the top, the rock would roll all the way back down, forcing him to start over …and over, and over, for all eternity. — нет перевода
+- **to roll** — And if it meets sudden rough terrain, it starts rolling. — нет перевода
+- **to roll** — And this guy has a little flag that says, "I'm trying to get to this intersection in Manhattan," and it's cute and rolls forward, that's it. — нет перевода
+- **to roll** — It is believed that a tractor rolled down an embankment while filming near Whitby, North Yorkshire. — нет перевода
+- **to set** — Setting snares at woods' edge. — нет перевода
+- **to set** — Okay, I'm setting the coordinates for the P.P.N. — нет перевода
+- **to set** — So how do you set these goals the right way? — нет перевода
+- **to set** — I mean, he sets these crazy goals that have their impact, but, in other circumstances, might blow up a team or set impossible expectations. — нет перевода
+- **to set** — So, I have criticisms of the way the state government seems to have things set up. — нет перевода
+- **to shake** — You know, where fellas shake it for money and whatnot. — нет перевода
+- **to shake** — You're sweating, you're glassy-eyed, and your hands are shaking. — нет перевода
+- **to shake** — When I found Libby, she was just standing there... shivering, shaking. — нет перевода
+- **to shake** — Anyway, I woke up with this really high fever, like so, so high I was shaking. — нет перевода
+- **to shake** — I am very shaken up, and I told myself, this is it. — нет перевода
+- **to shake** — Right, of course. We shake it to erase, like this. — нет перевода
+- **to shake** — The cartoon shows a prisoner shaking the bars, desperately trying to get out. — нет перевода
+- **to shake** — In the hours following the initial earthquake, Kütahya was shaken by several aftershocks. — нет перевода
+- **to suspect** — I hope I'm wrong, but I can't help but to suspect her. — нет перевода
+- **to suspect** — They were never supposed to suspect you, Lee. — нет перевода
+- **to suspect** — And I suspect it may be just the tip of the iceberg. — нет перевода
+- **to suspect** — I suspect that they might be occupied right now. — нет перевода
+- **to suspect** — In particular, this witch hunt mentality targeted artists and writers who were suspected of Communist sympathies. — нет перевода
+- **to suspect** — He suspected an outbreak that concentrated would probably involve a single point source. — нет перевода
+- **to suspect** — There was photographic recall inside the children, I suspect because they're discussing with each other. — нет перевода
+- **to suspect** — The rebels suspect that he had been killed, and want an investigation into the incident. — нет перевода
+- **to switch** — No, no, don't switch it. — нет перевода
+- **to switch** — Switching to auxiliary power but I do not know how long it will hold. — нет перевода
+- **to switch** — In each instance, the narrative gets switched. — нет перевода
+- **to switch** — Every time you blink, it will switch. — нет перевода
+- **to switch** — You've gone through hundreds of TV channels, just switching channel after channel, and then suddenly you actually stop on one. — нет перевода
+- **to switch** — And when you increase the reward, they are less willing to switch to the other lever. — нет перевода
+- **to tend** — Guys who buy cheap suits tend to trust guys who wear cheap hair. — нет перевода
+- **to tend** — Raiders tend to move at a pretty fast clip after a hit. — нет перевода
+- **to tend** — You tend to vanish, then materialize within the walls of a rival agency. — нет перевода
+- **to tend** — People tend to get uncomfortable when they cannot put you in a box. — нет перевода
+- **to tend** — They tend to bite each other, often quite ferociously and usually on the face. — нет перевода
+- **to tend** — We also tend to overestimate the value of small probabilities. — нет перевода
+- **to tend** — We tend to see commonalities more than differences. — нет перевода
+- **to tend** — I find games like that to take far too long, and tend to become tedious. — нет перевода
+- **to touch** — It'd be better if you didn't touch anything. — нет перевода
+- **to touch** — So I told him not to touch anything until we're finished. — нет перевода
+- **to touch** — They're playing with their hair and touching your arm. — нет перевода
+- **to touch** — Okay, then we won't touch the hard drive. — нет перевода
+- **to touch** — We touch, feel and even taste it to identify what properties it lacks. — нет перевода
+- **to touch** — Once on, the transporter worked best when I didn't touch it. — нет перевода
+- **to touch** — I want to touch its precious screen. — нет перевода
+- **to touch** — A tornado touched down yesterday in Joplin, Missouri, causing widespread damage. — нет перевода
+- **to transfer** — I'm trapped at N.Y.U., and- and it's too late to transfer. — нет перевода
+- **to transfer** — The Supreme Court instructed Pathankot's district judge not to transfer the case to any other court. — нет перевода
+- **to turn** — Since then, werewolves can only turn on a full moon, and vampires are weakened by the sun. — нет перевода
+- **to turn** — first you say your vows to each other, then I turn to you Tim, your full name... — нет перевода
+- **to turn** — You shouldn't turn your back on that, especially when your amazing girlfriend asks you to do it. — нет перевода
+- **to turn** — And second, even though the rapper is really focused on his iPhone, as soon as the robot turns to him, he turns back. — нет перевода
+- **to turn** — Place your foot just so, mind how you turn: too swift a swivel can bring you down. — нет перевода
+- **to turn** — I had this black-and-white character printed on it, so that way, when the disc is turned, it completes the couple in all of these different guises. — нет перевода
+- **to turn** — Psiphon is supposed to be able to effectively turn anyone's personal computer into a proxy server. — нет перевода
+- **to vary** — Consistency between seasons may vary. — нет перевода
+- **to vary** — Utility can apply to anything from the basic need for food to the pleasure of hearing a favorite song, and will naturally vary for different people and circumstances. — нет перевода
+- **to vary** — Wheelchairs vary somewhat in design, depending on the sport. — нет перевода
+- **to wear** — Go out to early bird dinners wearing matching jumpsuits... Okay. — нет перевода
+- **to wear** — Anytime you see a movie or a TV-show where there's people from the future or another planet they're all wearing the same outfit. — нет перевода
+- **to wear** — She passed away this year, and until the day she died, she continued to wear only white. — нет перевода
+- **to wear** — This wasn't what I was wearing the day of the detention, to be fair, but I have a picture of that as well. — нет перевода
+- **to wear** — Lampard wore a blue coloured jersey for most of his career. — нет перевода
+- **to welcome** — Frederick! ..to welcome you all to Blandings. — нет перевода
+- **to welcome** — And welcome back to the Point Richmond Bowling Championship. — нет перевода
+- **to welcome** — As a matter of fact, I'd welcome it. — нет перевода
+- **to welcome** — I'd like to welcome you to the fellowship program. — нет перевода
+- **to welcome** — DARPA, that funded the Internet and Siri, actually thought really hard about this, how to welcome failure, because you will fail. — нет перевода
+- **to welcome** — Man: Very pleased to welcome you back. — нет перевода
+- **to welcome** — As humanists, we must welcome, surely, this transformation, and we will have to learn about these civilizations. — нет перевода
+- **to welcome** — "Iceland Express welcomes the competition without a doubt." — нет перевода
+- **to wonder** — You... you got to wonder about all the ones who don't jump off the ledge... What's going through their heads, how this job is affecting them. — нет перевода
+- **to wonder** — You wonder why they even brought this case. — нет перевода
+- **tonight** — Nate is coming to the kickoff party tonight. — нет перевода
+- **tonight** — Listen, I gotta go back into the city tonight. — нет перевода
+- **tonight** — He's actually throwing a party at the ranch tonight. — нет перевода
+- **tonight** — The nation holds its breath tonight as we wait for word on the governor's decision. — нет перевода
+- **tonight** — And my hope is that I've made a few here tonight. — нет перевода
+- **tonight** — So Siri says, "Your wife called to remind you about dinner tonight." — нет перевода
+- **tonight** — Tonight, they represent my hopes and my fears. — нет перевода
+- **tonight** — Tonight the first Eurovision Dance Contest was held in London. — нет перевода
+- **total** — According to the press, about to get married, which was total bullshit. — нет перевода
+- **total** — In addition, there is a possibility of my total participation. — нет перевода
+- **total** — But the house was a total loss, so thank you for your condolences. — нет перевода
+- **total** — It's a quest that, despite near total paralysis, he's not about to give up on. — нет перевода
+- **total** — One is total chaos. The other is absolute order. — нет перевода
+- **total** — In fact, they even warn that information asymmetry can lead to a total market failure. — нет перевода
+- **total** — You know, for 50 years, we've talked about changing the world, about total transformation. — нет перевода
+- **total** — In reply, Canada achieved the highest total in their World Cup history. — нет перевода
+- **totally** — Hey, sorry. I totally spaced on this dinner thing. — нет перевода
+- **totally** — Each step so far has been totally compartmentalized. — нет перевода
+- **totally** — Uh, well, due to circumstances totally beyond our control, the owl went kaboom. — нет перевода
+- **totally** — Yeah, I actually totally thought that Mike was gonna ask you. — нет перевода
+- **totally** — So here, this is sort of an x-ray -- the towers are totally developer-driven. — нет перевода
+- **totally** — The very idea of political community totally has changed. — нет перевода
+- **totally** — Cities were totally wiped out because of the lack of water. — нет перевода
+- **totally** — Graham said this policy would deliver "money beyond the pale to totally restore our environment". — нет перевода
+- **toward** — One foot is toward her husband, one foot is away from her husband. — нет перевода
+- **toward** — Toward the end, Arthur knew that his disease could steer him wrong sometimes. — нет перевода
+- **toward** — Ambassador Underwood and the State Department are working with all interested parties toward that end. — нет перевода
+- **toward** — Charles, I'm gonna start heading toward the big rock. — нет перевода
+- **toward** — Saudi Arabia today is taking small steps toward enhancing women's rights. — нет перевода
+- **toward** — Notice, too, that the knife blades are both pointed toward the plate. — нет перевода
+- **toward** — And this is actually what it looks like, hundreds of blood vessels, all growing toward the center of the wound. — нет перевода
+- **toward** — On the back cover spidery hands are outstretched toward Harry. — нет перевода
+- **track** — Oh, it's so sweet that you're keeping track of my uterus for me. — нет перевода
+- **track** — Well, every federal prison has a running track. — нет перевода
+- **track** — Mm. All four sets of tracks in the woods are from the same vehicle. — нет перевода
+- **track** — Maybe it was one of you covering your tracks. — нет перевода
+- **track** — Eventually their conclusions get absorbed into the common sense of decency, erasing the tracks of the original argument that had gotten us there. — нет перевода
+- **track** — And from a couple of bars of existing music, it actually tries to infer what notes should come next in those tracks. — нет перевода
+- **track** — So the Yap just keep track of who owns part of what stone. — нет перевода
+- **track** — September this year is on track to be the lowest month by complaint volume. — нет перевода
+- **union** — The Union said our dad's accident was his fault because he'd been drinking on the job. — нет перевода
+- **union** — We go after the union on a cost of living increase. — нет перевода
+- **union** — His Majesty has sent out invitations to a celebration of your union with the Princess. — нет перевода
+- **union** — But I see the union is still trash in your eyes! — нет перевода
+- **union** — Artists, politicians, pop stars, priests, CEOs, NGOs, mothers' unions, student unions. — нет перевода
+- **union** — The end of the Cold War and the disintegration of the Soviet Union. — нет перевода
+- **union** — This is from their rule book, the International Astronomical Union. — нет перевода
+- **union** — NUT Cymru, a Welsh teachers' union, is worried about the closure. — нет перевода
+- **usual** — Well, in any case, it's superb, as usual. — нет перевода
+- **usual** — Well, this task force wasn't ended in the usual way. — нет перевода
+- **usual** — At the usual spot in half an hour. — нет перевода
+- **usual** — Is it usual for you to put the coffee on? — нет перевода
+- **usual** — No reference checks. None of the usual background stuff, no. — нет перевода
+- **usual** — This day, with hindsight, which is a wonderful gift, Pete seemed happier than usual. — нет перевода
+- **usual** — So I thought, forget the rock opera, forget the bombast, my usual tricks. — нет перевода
+- **usual** — Many commuters rode the trains to work, though their numbers were smaller than usual. — нет перевода
+- **vehicle** — You have ten seconds to enter the pass-code or this vehicle will self-destruct. — нет перевода
+- **vehicle** — Yeah? The VIN number and license plate from the victim's vehicle came back stolen. — нет перевода
+- **vehicle** — There was a vehicle parked here less than ten minutes ago, tops. — нет перевода
+- **vehicle** — She gave us a good description of the vehicle. — нет перевода
+- **vehicle** — We have to question other fundamental choices that we made, like the vehicles we use. — нет перевода
+- **vehicle** — Because technically I've got motors; I've got wheels -- I'm a motor vehicle. — нет перевода
+- **vehicle** — However, the vehicles you see here are big. — нет перевода
+- **vehicle** — The driver of the other vehicle was unhurt. — нет перевода
+- **violence** — He'll jump at the chance of some ritualised violence. — нет перевода
+- **violence** — Whatever's happened here, more violence is not the answer. — нет перевода
+- **violence** — And you do have a history of violence. — нет перевода
+- **violence** — Any history of violence between you and Trevor? — нет перевода
+- **violence** — Family violence, domestic violence, and divorce have torn apart families. — нет перевода
+- **violence** — Was pornography to blame for any percentage of dating violence? — нет перевода
+- **violence** — After, students asked us, the adults the hardest question: How can we stop the senseless violence? — нет перевода
+- **violence** — Violence in Chhattisgarh has increased recently, blamed on an Indian Maoist movement. — нет перевода
+- **visitor** — Last week, we had a visitor at the bar. — нет перевода
+- **visitor** — I'm sure you'll be more cooperative than our last visitors. — нет перевода
+- **visitor** — I like to play a little game with some of my visitors. — нет перевода
+- **visitor** — Guv, these are Elliott's telephone records, correspondence records and visitor lists for the last 7 years. — нет перевода
+- **visitor** — He insisted that the War God no longer served Zunis but museum visitors. — нет перевода
+- **visitor** — On this network, the sites get downloaded directly from other visitors. — нет перевода
+- **visitor** — I was shower with gifts and flowers and visitors. — нет перевода
+- **visitor** — Revenue sharing has become a popular means for businesses to gain visitors to their sites. — нет перевода
+- **volume** — Slowly, on purpose, with their stinking music on full volume. — нет перевода
+- **volume** — I'm open to trumpets, but easy on the volume. — нет перевода
+- **volume** — What formula would you use to find the volume,hmm? — нет перевода
+- **volume** — The guitar is at the max volume, no matter who plays it. — нет перевода
+- **volume** — My lungs reach residual volume, below which they're not supposed to be compressed, in theory. — нет перевода
+- **volume** — And we've been able to achieve 10 cents a page if we run things in volume. — нет перевода
+- **volume** — It's basically one big volume of air that just oozes out in every direction. — нет перевода
+- **volume** — Rounding out the bottom five states by volume of complaints, Mississippi had 11. — нет перевода
+- **wood** — Your loving mother abandoned you to die in these woods. — нет перевода
+- **wood** — Until Great Birnam Wood to high Dunsinane Hill shall come against him. — нет перевода
+- **wood** — We'll roll it into the woods, and then we'll call the police from a burner phone. — нет перевода
+- **wood** — You killed him, doused him with acid, and buried him in the woods. — нет перевода
+- **wood** — Like, think about going for a walk in the woods. — нет перевода
+- **wood** — The wood is so solid it's like stone, and it lasts for a long time. — нет перевода
+- **wood** — The father walked into the woods to ponder their problem. — нет перевода
+- **wood** — Wood said there were multiple breaches of health and safety law that could be prosecuted. — нет перевода
+
+## Источники
+
+- `sub:1000774` — Sex and the City, 2008 — https://www.imdb.com/title/tt1000774/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1015246` — War Made Easy: How Presidents & Pundits Keep Spinning Us to Death, 2007 — https://www.imdb.com/title/tt1015246/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1023500` — Doghouse, 2009 — https://www.imdb.com/title/tt1023500/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1027718` — Wall Street: Money Never Sleeps, 2010 — https://www.imdb.com/title/tt1027718/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1031526` — Scrubs: My Bad Too, 2008 — https://www.imdb.com/title/tt1031526/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1054847` — Heroes: The Kindness of Strangers, 2007 — https://www.imdb.com/title/tt1054847/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:105698` — Universal Soldier: Universal Soldier, 1992 — https://www.imdb.com/title/tt0105698/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1072971` — Monk: Mr. Monk and the Naked Man, 2007 — https://www.imdb.com/title/tt1072971/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1074424` — Alexandra Tatjana, 1982 — https://www.imdb.com/title/tt1074424/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1097293` — How I Met Your Mother: Third Wheel, 2007 — https://www.imdb.com/title/tt1097293/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1099212` — The Twilight Saga: Twilight, 2008 — https://www.imdb.com/title/tt1099212/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1105122` — Agatha Christie's Poirot: Cat Among the Pigeons, 2008 — https://www.imdb.com/title/tt1105122/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1115159` — Afsnit 12, 2007 — https://www.imdb.com/title/tt1115159/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1131748` — Prison Break: Prison Break: The Final Break, 2009 — https://www.imdb.com/title/tt1131748/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1135493` — Fire and Ice: The Dragon Chronicles, 2008 — https://www.imdb.com/title/tt1135493/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1139170` — There Is a Policeman Inside All Our Heads: He Must Be Destroyed, 2002 — https://www.imdb.com/title/tt1139170/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:114709` — Toy Story, 1995 — https://www.imdb.com/title/tt0114709/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:114746` — 12 Monkeys, 1995 — https://www.imdb.com/title/tt0114746/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1151309` — Bigger, Stronger, Faster*, 2008 — https://www.imdb.com/title/tt1151309/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1172811` — Episode #1.2, 2008 — https://www.imdb.com/title/tt1172811/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1179025` — The Extraordinary Adventures of Adèle Blanc-Sec, 2010 — https://www.imdb.com/title/tt1179025/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1179691` — Sanctuary: Revelations, Part 1, 2008 — https://www.imdb.com/title/tt1179691/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1181936` — Varg Veum: Varg Veum – Sleeping Beauty, 2008 — https://www.imdb.com/title/tt1181936/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1182937` — Rab Ne Bana Di Jodi, 2008 — https://www.imdb.com/title/tt1182937/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1185867` — Chuck: Chuck Versus the First Date, 2008 — https://www.imdb.com/title/tt1185867/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1185956` — Life: Jackpot, 2008 — https://www.imdb.com/title/tt1185956/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1186830` — Agora, 2009 — https://www.imdb.com/title/tt1186830/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1193138` — Up in the Air, 2009 — https://www.imdb.com/title/tt1193138/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1194620` — Silent Wedding, 2008 — https://www.imdb.com/title/tt1194620/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1196339` — Princess Protection Program, 2009 — https://www.imdb.com/title/tt1196339/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1226774` — In the Loop, 2009 — https://www.imdb.com/title/tt1226774/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1228816` — Greek: No Campus for Old Rules, 2008 — https://www.imdb.com/title/tt1228816/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1232099` — Last Present, 2008 — https://www.imdb.com/title/tt1232099/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1233482` — Crazy Waiting, 2008 — https://www.imdb.com/title/tt1233482/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1245918` — Episode #1.1, 2000 — https://www.imdb.com/title/tt1245918/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1247464` — Band of Brothers: Crossroads, 2001 — https://www.imdb.com/title/tt1247464/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1248627` — Law & Order: Special Victims Unit: Lead, 2009 — https://www.imdb.com/title/tt1248627/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1248740` — The Office: Golden Ticket, 2009 — https://www.imdb.com/title/tt1248740/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1249024` — In Treatment: April – Week 5, 2009 — https://www.imdb.com/title/tt1249024/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1249036` — In Treatment: Oliver – Week 7, 2009 — https://www.imdb.com/title/tt1249036/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1252759` — Change — https://www.imdb.com/title/tt1252759/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1256027` — The Big Bang Theory: The Terminator Decoupling, 2009 — https://www.imdb.com/title/tt1256027/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1263641` — Episode #1.3, 1999 — https://www.imdb.com/title/tt1263641/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1263800` — Hole in One, 2010 — https://www.imdb.com/title/tt1263800/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1266853` — Gossip Girl: The Age of Dissonance — https://www.imdb.com/title/tt1266853/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1276201` — Boardwalk Empire: Boardwalk Empire, 2010 — https://www.imdb.com/title/tt1276201/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1277953` — Madagascar 3: Europe's Most Wanted, 2012 — https://www.imdb.com/title/tt1277953/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1281153` — Californication: The Great Ashby — https://www.imdb.com/title/tt1281153/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1282016` — The 39 Steps, 2008 — https://www.imdb.com/title/tt1282016/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1284673` — Episode #1.2, 2008 — https://www.imdb.com/title/tt1284673/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1287642` — Episode #1.1, 2008 — https://www.imdb.com/title/tt1287642/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1305837` — 3 Seasons in Hell, 2009 — https://www.imdb.com/title/tt1305837/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1313104` — The Cove, 2009 — https://www.imdb.com/title/tt1313104/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1315772` — Merlin: The Beginning of the End — https://www.imdb.com/title/tt1315772/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1319916` — It's Always Sunny in Philadelphia: The Nightman Cometh, 2008 — https://www.imdb.com/title/tt1319916/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1328997` — Lie to Me: Life Is Priceless, 2009 — https://www.imdb.com/title/tt1328997/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1335975` — 47 Ronin, 2013 — https://www.imdb.com/title/tt1335975/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1341101` — Did The Communists Make A Good Car? - Ford Fiesta With The Royal Marines, 2008 — https://www.imdb.com/title/tt1341101/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1345746` — Castle: Home Is Where The Heart Stops, 2009 — https://www.imdb.com/title/tt1345746/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1345836` — The Dark Knight Rises, 2012 — https://www.imdb.com/title/tt1345836/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1346595` — Gargantua, 1997 — https://www.imdb.com/title/tt1346595/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1349174` — Prison Break: VS., 2009 — https://www.imdb.com/title/tt1349174/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1349491` — 90210: Life's a Drag — https://www.imdb.com/title/tt1349491/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1350709` — Episode #1.4, 2009 — https://www.imdb.com/title/tt1350709/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1352852` — The Yes Men Fix the World, 2009 — https://www.imdb.com/title/tt1352852/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1353573` — Lie to Me: Moral Waiver, 2009 — https://www.imdb.com/title/tt1353573/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1359122` — Bones: The Princess and the Pear, 2009 — https://www.imdb.com/title/tt1359122/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1365050` — Beasts of No Nation, 2015 — https://www.imdb.com/title/tt1365050/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1365291` — Medium: Things to Do in Phoenix When You're Dead, 2009 — https://www.imdb.com/title/tt1365291/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1365474` — Stricken, 2009 — https://www.imdb.com/title/tt1365474/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1376794` — Episode #2.3, 2009 — https://www.imdb.com/title/tt1376794/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1376798` — Episode #2.7, 2009 — https://www.imdb.com/title/tt1376798/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1377084` — Samaritan, 2009 — https://www.imdb.com/title/tt1377084/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1380404` — Fringe: Bad Dreams, 2009 — https://www.imdb.com/title/tt1380404/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1380662` — Star Wars: The Clone Wars: Liberty on Ryloth, 2009 — https://www.imdb.com/title/tt1380662/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1392996` — Sarah's Choice, 2009 — https://www.imdb.com/title/tt1392996/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1401656` — I Give My First Love to You, 2009 — https://www.imdb.com/title/tt1401656/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1401708` — Beyond the Summits, 2009 — https://www.imdb.com/title/tt1401708/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1404446` — Bones: The Critic in the Cabernet, 2009 — https://www.imdb.com/title/tt1404446/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1406773` — Sono ashi de, 2008 — https://www.imdb.com/title/tt1406773/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1411236` — Stalker, 2010 — https://www.imdb.com/title/tt1411236/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1416053` — Saturday Night Live: Justin Timberlake/Ciara, 2009 — https://www.imdb.com/title/tt1416053/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1420451` — Thomas P. — https://www.imdb.com/title/tt1420451/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1420790` — Burn Notice: Friends and Family — https://www.imdb.com/title/tt1420790/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1435078` — Grey's Anatomy: Here's to Future Days, 2009 — https://www.imdb.com/title/tt1435078/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1439572` — Perfect Sense, 2011 — https://www.imdb.com/title/tt1439572/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1461527` — Bad Family — https://www.imdb.com/title/tt1461527/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1467634` — Lost: What They Died For, 2010 — https://www.imdb.com/title/tt1467634/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1482459` — list of Illumination films: The Lorax, 2012 — https://www.imdb.com/title/tt1482459/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1483756` — The Trouble with Bliss, 2012 — https://www.imdb.com/title/tt1483756/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1494007` — Drop Dead Diva: Grayson's Anatomy, 2009 — https://www.imdb.com/title/tt1494007/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1498249` — CSI: Miami: Bone Voyage, 2009 — https://www.imdb.com/title/tt1498249/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1501850` — CSI: Crime Scene Investigation: Coup de Grace, 2009 — https://www.imdb.com/title/tt1501850/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1503402` — House M.D.: Open and Shut, 2010 — https://www.imdb.com/title/tt1503402/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1504315` — Fringe: August, 2009 — https://www.imdb.com/title/tt1504315/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1505558` — Gossip Girl: How to Succeed in Bassness — https://www.imdb.com/title/tt1505558/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1508374` — We Don't Care About Music Anyway, 2009 — https://www.imdb.com/title/tt1508374/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1510399` — FlashForward: Playing Cards With Coyote — https://www.imdb.com/title/tt1510399/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1514915` — Glee: Laryngitis, 2010 — https://www.imdb.com/title/tt1514915/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1527835` — Archipelago, 2010 — https://www.imdb.com/title/tt1527835/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1533182` — Educating Creature, 2010 — https://www.imdb.com/title/tt1533182/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1535490` — The Scam, 2009 — https://www.imdb.com/title/tt1535490/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1537139` — Fringe: White Tulip, 2010 — https://www.imdb.com/title/tt1537139/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1540204` — The Wrong Goodbye, 2009 — https://www.imdb.com/title/tt1540204/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1545985` — The Coming Days, 2010 — https://www.imdb.com/title/tt1545985/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1553446` — Big Love: Strange Bedfellows, 2010 — https://www.imdb.com/title/tt1553446/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1553771` — The Good Wife: Infamy, 2010 — https://www.imdb.com/title/tt1553771/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1559986` — Part 1, 2009 — https://www.imdb.com/title/tt1559986/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1571100` — Scrubs: Our Couples, 2010 — https://www.imdb.com/title/tt1571100/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1573109` — Kajínek, 2010 — https://www.imdb.com/title/tt1573109/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1577259` — Doctor Who (2005): The Time of Angels, 2010 — https://www.imdb.com/title/tt1577259/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1578081` — Geography, 2009 — https://www.imdb.com/title/tt1578081/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1583421` — G.I. Joe: G.I. Joe: Retaliation, 2013 — https://www.imdb.com/title/tt1583421/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1583921` — The New Adventures of Old Christine: Sweet Charity — https://www.imdb.com/title/tt1583921/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1586780` — CSI: Miami: Miami, We Have a Problem, 2010 — https://www.imdb.com/title/tt1586780/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1596363` — The Big Short, 2015 — https://www.imdb.com/title/tt1596363/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1596887` — Episode #3.5, 2010 — https://www.imdb.com/title/tt1596887/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1598281` — Vengeance, 2010 — https://www.imdb.com/title/tt1598281/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1598282` — Walter, 2010 — https://www.imdb.com/title/tt1598282/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1605237` — Gossip Girl: It's a Dad, Dad, Dad, Dad World — https://www.imdb.com/title/tt1605237/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1608468` — The Good Wife: Fleas, 2010 — https://www.imdb.com/title/tt1608468/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1609038` — Smallville: Sacrifice — https://www.imdb.com/title/tt1609038/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1612968` — Smallville: Hostage — https://www.imdb.com/title/tt1612968/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1613224` — Bones: The Rocker in the Rinse Cycle, 2010 — https://www.imdb.com/title/tt1613224/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1615659` — Mad Men: Blowing Smoke, 2010 — https://www.imdb.com/title/tt1615659/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1617483` — Modern Family: Game Changer, 2010 — https://www.imdb.com/title/tt1617483/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1619153` — Episode #3.11, 2010 — https://www.imdb.com/title/tt1619153/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1622145` — Day Thirty Three, 2007 — https://www.imdb.com/title/tt1622145/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1625346` — Young Adult, 2011 — https://www.imdb.com/title/tt1625346/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1627461` — Modern Family: Unplugged, 2010 — https://www.imdb.com/title/tt1627461/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1628109` — Bones: The Bikini in the Soup, 2011 — https://www.imdb.com/title/tt1628109/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1628161` — Castle: Poof! You're Dead, 2011 — https://www.imdb.com/title/tt1628161/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1628175` — Castle: Punked, 2010 — https://www.imdb.com/title/tt1628175/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1628280` — Glee: A Very Glee Christmas, 2010 — https://www.imdb.com/title/tt1628280/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1628298` — Glee: Furt, 2010 — https://www.imdb.com/title/tt1628298/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1632018` — Pariah, 2010 — https://www.imdb.com/title/tt1632018/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1632085` — NCIS: Los Angeles: Personal, 2011 — https://www.imdb.com/title/tt1632085/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1632287` — The Good Wife: Taking Control, 2010 — https://www.imdb.com/title/tt1632287/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1632291` — The Good Wife: Real Deal, 2011 — https://www.imdb.com/title/tt1632291/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1632301` — The Good Wife: Poisoned Pill, 2010 — https://www.imdb.com/title/tt1632301/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1633491` — Liget i skoven, del 1, 2011 — https://www.imdb.com/title/tt1633491/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1634262` — V: We Can't Win, 2010 — https://www.imdb.com/title/tt1634262/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1635569` — CSI: NY: Vacation Getaway — https://www.imdb.com/title/tt1635569/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1635946` — Fringe: 6B, 2011 — https://www.imdb.com/title/tt1635946/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1635987` — Gossip Girl: The Townie, 2010 — https://www.imdb.com/title/tt1635987/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1635988` — Gossip Girl: The Kids Are Not All Right — https://www.imdb.com/title/tt1635988/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1635990` — Gossip Girl: Panic Roommate — https://www.imdb.com/title/tt1635990/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1636347` — The Vampire Diaries: Know Thy Enemy, 2011 — https://www.imdb.com/title/tt1636347/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1636360` — The Vampire Diaries: Katerina, 2010 — https://www.imdb.com/title/tt1636360/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1640718` — The Prophet, 2014 — https://www.imdb.com/title/tt1640718/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1640789` — Burn Notice: Guilty As Charged — https://www.imdb.com/title/tt1640789/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1640799` — Burn Notice: Where There's Smoke — https://www.imdb.com/title/tt1640799/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1640801` — Burn Notice: Company Man — https://www.imdb.com/title/tt1640801/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1646062` — White Collar: Withdrawal, 2010 — https://www.imdb.com/title/tt1646062/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1646277` — Ancient Aliens: The Evidence, 2010 — https://www.imdb.com/title/tt1646277/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1648685` — Stargate Universe: Trial and Error, 2010 — https://www.imdb.com/title/tt1648685/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1648911` — White Collar: Need to Know, 2010 — https://www.imdb.com/title/tt1648911/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1653550` — To Keep Us Safe, 2010 — https://www.imdb.com/title/tt1653550/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1654294` — Law & Order: Special Victims Unit: Shattered, 2010 — https://www.imdb.com/title/tt1654294/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1654411` — Psych: Shawn 2.0, 2010 — https://www.imdb.com/title/tt1654411/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1657710` — Episode #1.2, 2009 — https://www.imdb.com/title/tt1657710/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1658580` — The Story of Everything, 2010 — https://www.imdb.com/title/tt1658580/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1658581` — Time Travel, 2010 — https://www.imdb.com/title/tt1658581/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1665071` — Sherlock: A Study in Pink, 2010 — https://www.imdb.com/title/tt1665071/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1666209` — Dong Yi — https://www.imdb.com/title/tt1666209/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1679719` — Free Falling, 2010 — https://www.imdb.com/title/tt1679719/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1682621` — Pretty Little Liars: Someone to Watch Over Me, 2011 — https://www.imdb.com/title/tt1682621/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1683091` — Breaking Bad: Bullet Points, 2011 — https://www.imdb.com/title/tt1683091/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1683848` — True Blood: I'm Alive and on Fire, 2011 — https://www.imdb.com/title/tt1683848/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1683851` — True Blood: Cold Grey Light of Dawn, 2011 — https://www.imdb.com/title/tt1683851/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1695594` — Make It or Break It: I Won't Dance, Don't Ask Me, 2010 — https://www.imdb.com/title/tt1695594/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1699651` — Lost: Part 1, 2011 — https://www.imdb.com/title/tt1699651/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1699653` — A Guilty Mind: Part 2, 2011 — https://www.imdb.com/title/tt1699653/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1704573` — Bernie, 2011 — https://www.imdb.com/title/tt1704573/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1710110` — Rizzoli & Isles: When the Gun Goes Bang, Bang, Bang, 2010 — https://www.imdb.com/title/tt1710110/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1716647` — The Prodigal: Part 2, 2011 — https://www.imdb.com/title/tt1716647/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1717496` — The Mentalist: Red Carpet Treatment, 2010 — https://www.imdb.com/title/tt1717496/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1720534` — Stargate Universe: Alliances, 2011 — https://www.imdb.com/title/tt1720534/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1720537` — Stargate Universe: Deliverance (Part 2), 2011 — https://www.imdb.com/title/tt1720537/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1720544` — Sanctuary: Kali: Part III, 2010 — https://www.imdb.com/title/tt1720544/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1722686` — Eastbound & Down: Chapter 11, 2010 — https://www.imdb.com/title/tt1722686/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1723840` — Blue Bloods: Smack Attack, 2010 — https://www.imdb.com/title/tt1723840/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1726374` — House M.D.: Two Stories, 2011 — https://www.imdb.com/title/tt1726374/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1728686` — 11:25 The Day He Chose His Own Fate, 2012 — https://www.imdb.com/title/tt1728686/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1742905` — Nikita: Resistance — https://www.imdb.com/title/tt1742905/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1777610` — Flying Monsters 3D, 2010 — https://www.imdb.com/title/tt1777610/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1813993` — Coming Home, 2011 — https://www.imdb.com/title/tt1813993/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1819345` — Torchwood: Escape to L.A., 2011 — https://www.imdb.com/title/tt1819345/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1823059` — A Perfect Ending, 2012 — https://www.imdb.com/title/tt1823059/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1829963` — Game of Thrones: Cripples, Bastards, and Broken Things, 2011 — https://www.imdb.com/title/tt1829963/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1843866` — Captain America: The Winter Soldier, 2014 — https://www.imdb.com/title/tt1843866/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1853728` — Django Unchained, 2012 — https://www.imdb.com/title/tt1853728/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:185584` — Peculiarities of the National Fishing, 1998 — https://www.imdb.com/title/tt0185584/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1859522` — With Every Heartbeat, 2011 — https://www.imdb.com/title/tt1859522/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1861183` — The Killing: Vengeance, 2011 — https://www.imdb.com/title/tt1861183/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1866249` — The Sessions, 2012 — https://www.imdb.com/title/tt1866249/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1896630570` — IMDb tt1896630570 (title not resolved) — https://www.imdb.com/title/tt1896630570/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1918586` — White Collar: The Dentist of Detroit, 2011 — https://www.imdb.com/title/tt1918586/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1919597` — Covert Affairs: All the Right Friends, 2011 — https://www.imdb.com/title/tt1919597/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1921064` — Pompeii, 2014 — https://www.imdb.com/title/tt1921064/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1928200` — Kamikaze, 2014 — https://www.imdb.com/title/tt1928200/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1934205` — What the Day Owes the Night, 2012 — https://www.imdb.com/title/tt1934205/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1936963` — Web Therapy: Click to Start, 2011 — https://www.imdb.com/title/tt1936963/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1945062` — About Cherry, 2012 — https://www.imdb.com/title/tt1945062/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1946615` — Borgen: Plant a Tree, 2011 — https://www.imdb.com/title/tt1946615/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1946618` — Borgen: What is Lost Inwardly Must Be Gained Outwardly, Part II, 2011 — https://www.imdb.com/title/tt1946618/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1951265` — The Hunger Games: Mockingjay - Part 1, 2014 — https://www.imdb.com/title/tt1951265/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:195714` — Final Destination: Final Destination, 2000 — https://www.imdb.com/title/tt0195714/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1957712` — The Big C: The Little c, 2011 — https://www.imdb.com/title/tt1957712/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1957790` — The Secret Life of the American Teenager: ... Or Not To Be, 2011 — https://www.imdb.com/title/tt1957790/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1961675` — Inside, 2012 — https://www.imdb.com/title/tt1961675/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1962774` — Haven: Love Machine — https://www.imdb.com/title/tt1962774/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1972694` — Laurentia, 2011 — https://www.imdb.com/title/tt1972694/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1979906` — Rizzoli & Isles: Gone Daddy Gone, 2011 — https://www.imdb.com/title/tt1979906/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1982564` — High Performance Hatchbacks In Lucca And Around The Monaco Grand Prix Track, 2011 — https://www.imdb.com/title/tt1982564/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1985966` — list of Sony Pictures Animation productions: Cloudy with a Chance of Meatballs 2, 2013 — https://www.imdb.com/title/tt1985966/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1987911` — Into the Dark, 2012 — https://www.imdb.com/title/tt1987911/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1991567` — Generation of Vipers, 2012 — https://www.imdb.com/title/tt1991567/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1995098` — Stephen Hawking: Master of the Universe — https://www.imdb.com/title/tt1995098/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:1995106` — Supernatural: The Slice Girls, 2012 — https://www.imdb.com/title/tt1995106/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2003074` — Remembered, 2011 — https://www.imdb.com/title/tt2003074/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2004908` — Shameless: Summer Loving, 2012 — https://www.imdb.com/title/tt2004908/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2005617` — Futurama: Decision 3012, 2012 — https://www.imdb.com/title/tt2005617/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2011737` — Great Guy, Yet: Dead, 2011 — https://www.imdb.com/title/tt2011737/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2015058` — Parks and Recreation: Ron and Tammys, 2011 — https://www.imdb.com/title/tt2015058/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2024670` — Desperate Housewives: School of Hard Knocks, 2011 — https://www.imdb.com/title/tt2024670/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2034900` — CSI: Miami: Look Who's Taunting, 2011 — https://www.imdb.com/title/tt2034900/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2039333` — Pilot, 2012 — https://www.imdb.com/title/tt2039333/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2040794` — Family Guy: You Can't Do That on Television, Peter, 2012 — https://www.imdb.com/title/tt2040794/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2046374` — Boardwalk Empire: Battle of the Century, 2011 — https://www.imdb.com/title/tt2046374/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2056420` — The Middle: Hecking Order, 2011 — https://www.imdb.com/title/tt2056420/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2056888` — Dry Your Tears, 2011 — https://www.imdb.com/title/tt2056888/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2058495` — The Big Bang Theory: The Wiggly Finger Catalyst, 2011 — https://www.imdb.com/title/tt2058495/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2058763` — Episode #1.12, 2011 — https://www.imdb.com/title/tt2058763/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2061550` — A Faraway Country About Which We Know Nothing, 2012 — https://www.imdb.com/title/tt2061550/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2065453` — Last Man Standing: Co-Ed Softball — https://www.imdb.com/title/tt2065453/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2066619` — Indecision, 2011 — https://www.imdb.com/title/tt2066619/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2069566` — The Mentalist: Blinking Red Light, 2011 — https://www.imdb.com/title/tt2069566/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2083695` — Shock and Awe: The Story of Electricity — https://www.imdb.com/title/tt2083695/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2083700` — Smash: Chemistry — https://www.imdb.com/title/tt2083700/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2087452` — Sanctuary: Uprising, 2011 — https://www.imdb.com/title/tt2087452/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2087820` — Jack Irish: Bad Debts, 2012 — https://www.imdb.com/title/tt2087820/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2092629` — House M.D.: Better Half, 2012 — https://www.imdb.com/title/tt2092629/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2094462` — The Dark Rider, 2012 — https://www.imdb.com/title/tt2094462/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2095455` — The Mentalist: Always Bet on Red, 2012 — https://www.imdb.com/title/tt2095455/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2099356` — Episode #2.1, 2011 — https://www.imdb.com/title/tt2099356/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2099359` — Episode #2.4, 2011 — https://www.imdb.com/title/tt2099359/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2110991` — Pretty Little Liars: Father Knows Best, 2012 — https://www.imdb.com/title/tt2110991/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2111863` — Pretty Little Liars: CTRL:A, 2012 — https://www.imdb.com/title/tt2111863/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2127836` — Hart of Dixie: The Big Day, 2012 — https://www.imdb.com/title/tt2127836/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2132028` — Sacramentum, 2012 — https://www.imdb.com/title/tt2132028/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2148599` — The Lying Game: No Country for Young Love, 2012 — https://www.imdb.com/title/tt2148599/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2154612` — Lord Emsworth and the Girlfriend, 2013 — https://www.imdb.com/title/tt2154612/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2163522` — Captain, 2012 — https://www.imdb.com/title/tt2163522/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2164756` — God's Neighbors, 2012 — https://www.imdb.com/title/tt2164756/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2166488` — A Caribbean Mystery, 2013 — https://www.imdb.com/title/tt2166488/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2169253` — Away with the Fairies, 2012 — https://www.imdb.com/title/tt2169253/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2171415` — And Then I Fell in Love: Part 1, 2012 — https://www.imdb.com/title/tt2171415/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2171419` — Death Has No Dominion: Part 1, 2012 — https://www.imdb.com/title/tt2171419/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2179339` — Silent Scream: Part 2, 2012 — https://www.imdb.com/title/tt2179339/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2186622` — Wilfred: Resentment — https://www.imdb.com/title/tt2186622/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2189405` — Justified: Guy Walks Into a Bar, 2012 — https://www.imdb.com/title/tt2189405/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2193619` — Girls: Pilot, 2012 — https://www.imdb.com/title/tt2193619/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2206692` — Longmire: Dogs, Horses, and Indians, 2012 — https://www.imdb.com/title/tt2206692/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2206802` — White Collar: Diminishing Returns, 2012 — https://www.imdb.com/title/tt2206802/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2206820` — White Collar: Compromising Positions, 2012 — https://www.imdb.com/title/tt2206820/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2207833` — Archer: The Limited, 2012 — https://www.imdb.com/title/tt2207833/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2208531` — Fringe: Brave New World: Part II, 2012 — https://www.imdb.com/title/tt2208531/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2210720` — Burn Notice: Official Business — https://www.imdb.com/title/tt2210720/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2215719` — Katy Perry: Part of Me, 2012 — https://www.imdb.com/title/tt2215719/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2223388` — Messner, 2012 — https://www.imdb.com/title/tt2223388/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2245930` — Vikings: Sacrifice, 2013 — https://www.imdb.com/title/tt2245930/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2252318` — Ride Hard or Go Home, 2012 — https://www.imdb.com/title/tt2252318/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2252480` — The Secret Life of the American Teenager: Girlfriends, 2012 — https://www.imdb.com/title/tt2252480/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2270976` — Alphas: If Memory Serves — https://www.imdb.com/title/tt2270976/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2273867` — CSI: Miami: Rest in Pieces, 2012 — https://www.imdb.com/title/tt2273867/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2286387` — Ripple of Hope, 2012 — https://www.imdb.com/title/tt2286387/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2293352` — Sticks and Rope, 2013 — https://www.imdb.com/title/tt2293352/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2293455` — Blue Bloods: Some Kind of Hero, 2012 — https://www.imdb.com/title/tt2293455/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2293748` — The Lying Game: The Revengers, 2013 — https://www.imdb.com/title/tt2293748/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2297692` — Psych: Someone's Got a Woody, 2014 — https://www.imdb.com/title/tt2297692/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2299121` — The Newsroom: News Night 2.0, 2012 — https://www.imdb.com/title/tt2299121/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2301311` — 30 Rock: Kidnapped by Danger, 2012 — https://www.imdb.com/title/tt2301311/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2303914` — Anger Management: Charlie's Dad Visits — https://www.imdb.com/title/tt2303914/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2315522` — The Mentalist: If It Bleeds, It Leads, 2012 — https://www.imdb.com/title/tt2315522/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2316411` — Enemy, 2013 — https://www.imdb.com/title/tt2316411/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2331300` — Pretty Little Liars: Mona-Mania, 2013 — https://www.imdb.com/title/tt2331300/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2340501` — Doctor Who (2005): A Town Called Mercy, 2012 — https://www.imdb.com/title/tt2340501/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2356787` — Unforgettable: You Are Here — https://www.imdb.com/title/tt2356787/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2357461` — Miele, 2013 — https://www.imdb.com/title/tt2357461/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2359024` — Blue Ruin, 2013 — https://www.imdb.com/title/tt2359024/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2373019` — Hannibal: Buffet Froid, 2013 — https://www.imdb.com/title/tt2373019/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2373025` — Hannibal: Savoureux, 2013 — https://www.imdb.com/title/tt2373025/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2373049` — Harry's Law: Class War, 2012 — https://www.imdb.com/title/tt2373049/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2375605` — BBC's 100 Greatest Films of the 21st Century: The Act of Killing, 2012 — https://www.imdb.com/title/tt2375605/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2377298` — It's Always Sunny in Philadelphia: The Maureen Ponderosa Wedding Massacre, 2012 — https://www.imdb.com/title/tt2377298/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2379006` — Covert Affairs: Man in the Middle, 2012 — https://www.imdb.com/title/tt2379006/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2383907` — Grimm: Woman in Black, 2012 — https://www.imdb.com/title/tt2383907/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2392410` — The Big C: Quality of Death, 2013 — https://www.imdb.com/title/tt2392410/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2393293` — The King Came Calling, 2013 — https://www.imdb.com/title/tt2393293/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2393295` — Rizzoli & Isles: Throwing Down the Gauntlet, 2012 — https://www.imdb.com/title/tt2393295/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2395358` — Arrow: Muse of Fire, 2012 — https://www.imdb.com/title/tt2395358/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2396721` — The Scribbler, 2014 — https://www.imdb.com/title/tt2396721/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2403587` — Glee: Naked, 2013 — https://www.imdb.com/title/tt2403587/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2403603` — Glee: Britney 2.0, 2012 — https://www.imdb.com/title/tt2403603/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2403655` — Misfits: Episode #4.1, 2012 — https://www.imdb.com/title/tt2403655/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2404461` — The Past, 2013 — https://www.imdb.com/title/tt2404461/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2418558` — Rubinrot, 2013 — https://www.imdb.com/title/tt2418558/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2427016` — Grimm: La Llorona, 2012 — https://www.imdb.com/title/tt2427016/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2435064` — IMDb tt2435064 (title not resolved) — https://www.imdb.com/title/tt2435064/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2437444` — Castle: After Hours, 2012 — https://www.imdb.com/title/tt2437444/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2442416` — Pilot: Part 1, 2013 — https://www.imdb.com/title/tt2442416/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2442428` — Pilot: Part 2, 2013 — https://www.imdb.com/title/tt2442428/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2444468` — 90210: The Sea Change — https://www.imdb.com/title/tt2444468/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2444916` — Afsnit 4, 2012 — https://www.imdb.com/title/tt2444916/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2454240` — Body of Proof: Abducted – Part 1, 2013 — https://www.imdb.com/title/tt2454240/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2464672` — Episode #1.6, 2012 — https://www.imdb.com/title/tt2464672/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2473822` — Elementary: Flight Risk, 2012 — https://www.imdb.com/title/tt2473822/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2476218` — Parenthood: You Can't Always Get What You Want, 2012 — https://www.imdb.com/title/tt2476218/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2479148` — Body of Proof: Skin and Bones, 2013 — https://www.imdb.com/title/tt2479148/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2481792` — The Following: Let Me Go — https://www.imdb.com/title/tt2481792/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2501010` — Defiance: Everything Is Broken, 2013 — https://www.imdb.com/title/tt2501010/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2506236` — Episode #2.6, 2013 — https://www.imdb.com/title/tt2506236/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2507890` — Age of Empire, 2012 — https://www.imdb.com/title/tt2507890/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2511030` — Orange Is the New Black: The Chickening, 2013 — https://www.imdb.com/title/tt2511030/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2515360` — First Birthday, 2012 — https://www.imdb.com/title/tt2515360/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2521404` — The Book of Esther, 2013 — https://www.imdb.com/title/tt2521404/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2523936` — Castle: Death Gone Crazy, 2013 — https://www.imdb.com/title/tt2523936/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2552422` — Defiance: If I Ever Leave This World Alive, 2013 — https://www.imdb.com/title/tt2552422/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2557708` — 90210: Life's a Beach — https://www.imdb.com/title/tt2557708/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2580378` — Episode 5, 2012 — https://www.imdb.com/title/tt2580378/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2583682` — Suits: Zane vs. Zane, 2013 — https://www.imdb.com/title/tt2583682/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2584542` — Castle: Reality Star Struck, 2013 — https://www.imdb.com/title/tt2584542/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2598996` — The Americans: Gregory, 2013 — https://www.imdb.com/title/tt2598996/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2608732` — TPB AFK, 2013 — https://www.imdb.com/title/tt2608732/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2618232` — Utopia: Episode #1.2, 2013 — https://www.imdb.com/title/tt2618232/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2626874` — Family Guy: Call Girl, 2013 — https://www.imdb.com/title/tt2626874/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2628414` — Blue Bloods: Framed, 2013 — https://www.imdb.com/title/tt2628414/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2640768` — The King Is Dead, 2013 — https://www.imdb.com/title/tt2640768/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2647568` — NCIS: Detour, 2013 — https://www.imdb.com/title/tt2647568/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2651994` — New Girl: TinFinity, 2013 — https://www.imdb.com/title/tt2651994/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2663790` — Scandal: Boom Goes the Dynamite, 2013 — https://www.imdb.com/title/tt2663790/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2667178` — Revolution: The Song Remains the Same, 2013 — https://www.imdb.com/title/tt2667178/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2669786` — El gato y el ratón, 2013 — https://www.imdb.com/title/tt2669786/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2679042` — Hitman: Agent 47, 2015 — https://www.imdb.com/title/tt2679042/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2697934` — Elementary: Possibility Two, 2013 — https://www.imdb.com/title/tt2697934/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2700198` — Bones: The Blood from the Stones, 2013 — https://www.imdb.com/title/tt2700198/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2734238` — Person of Interest: In Extremis, 2013 — https://www.imdb.com/title/tt2734238/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2740968` — Episode #3.3, 2013 — https://www.imdb.com/title/tt2740968/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2753206` — Masters of Sex: Pilot, 2013 — https://www.imdb.com/title/tt2753206/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2757448` — Person of Interest: Trojan Horse, 2013 — https://www.imdb.com/title/tt2757448/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2771954` — Gently Going Under, 2014 — https://www.imdb.com/title/tt2771954/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2772856` — Masters of Sex: Catherine, 2013 — https://www.imdb.com/title/tt2772856/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2777828` — The Glades: Glade-iators!, 2013 — https://www.imdb.com/title/tt2777828/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2778866` — CSI: Crime Scene Investigation: Fearless, 2013 — https://www.imdb.com/title/tt2778866/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2782534` — Threads of Silk and Gold, 2013 — https://www.imdb.com/title/tt2782534/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2788808` — CSI: Crime Scene Investigation: Sheltered, 2013 — https://www.imdb.com/title/tt2788808/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2798340` — The Vampire Diaries: Graduation, 2013 — https://www.imdb.com/title/tt2798340/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2799398` — Castle: The Fast and the Furriest, 2013 — https://www.imdb.com/title/tt2799398/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2799960` — Pilot, 2013 — https://www.imdb.com/title/tt2799960/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2802820` — The First Christianity, 2009 — https://www.imdb.com/title/tt2802820/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2816342` — Part 2, 2011 — https://www.imdb.com/title/tt2816342/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2821088` — Bastards, 2013 — https://www.imdb.com/title/tt2821088/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2821462` — Under the Dome: Imperfect Circles, 2013 — https://www.imdb.com/title/tt2821462/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2831606` — The Good Wife: What's in the Box?, 2013 — https://www.imdb.com/title/tt2831606/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2859348` — Penwyllt, 2013 — https://www.imdb.com/title/tt2859348/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2884018` — Macbeth, 2015 — https://www.imdb.com/title/tt2884018/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2891404` — Masters of Sex: Fallout — https://www.imdb.com/title/tt2891404/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2892004` — Nobody's Darling, 2013 — https://www.imdb.com/title/tt2892004/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2896036` — Living Is Easy with Eyes Closed, 2013 — https://www.imdb.com/title/tt2896036/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2912472` — Serial Killer, 2014 — https://www.imdb.com/title/tt2912472/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2913958` — Family Guy: Finders Keepers, 2013 — https://www.imdb.com/title/tt2913958/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2926814` — Necessary Roughness: V3 For Vendetta, 2013 — https://www.imdb.com/title/tt2926814/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2928312` — Banshee: Armies of One — https://www.imdb.com/title/tt2928312/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2941672` — Wilfred: Stagnation — https://www.imdb.com/title/tt2941672/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2951888` — The Thirteenth Tale, 2013 — https://www.imdb.com/title/tt2951888/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2952534` — Misfits: Episode #5.8, 2013 — https://www.imdb.com/title/tt2952534/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2953148` — IMDb tt2953148 (title not resolved) — https://www.imdb.com/title/tt2953148/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2961288` — Pretty Little Liars: Grave New World, 2013 — https://www.imdb.com/title/tt2961288/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2962654` — Psych: Cog Blocked, 2014 — https://www.imdb.com/title/tt2962654/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:2980648` — The Hundred-Foot Journey, 2014 — https://www.imdb.com/title/tt2980648/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3007512` — The Water Diviner, 2014 — https://www.imdb.com/title/tt3007512/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3020148` — The Fest and the Furious, 2013 — https://www.imdb.com/title/tt3020148/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3039826` — Continuum: Second Guessed — https://www.imdb.com/title/tt3039826/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3045732` — Drop Dead Diva: Trust Me, 2013 — https://www.imdb.com/title/tt3045732/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3054588` — Rizzoli & Isles: Tears of a Clown, 2014 — https://www.imdb.com/title/tt3054588/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3077214` — Suffragette, 2015 — https://www.imdb.com/title/tt3077214/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3088312` — Le système de Ponzi, 2014 — https://www.imdb.com/title/tt3088312/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3117626` — Witches of East End: Potentia Noctis, 2013 — https://www.imdb.com/title/tt3117626/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3120752` — Scandal: Guess Who's Coming to Dinner, 2013 — https://www.imdb.com/title/tt3120752/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3125780` — Elementary: Solve for X, 2013 — https://www.imdb.com/title/tt3125780/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3126166` — Arrow: Broken Dolls, 2013 — https://www.imdb.com/title/tt3126166/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3128706` — Albatross, 2015 — https://www.imdb.com/title/tt3128706/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3132574` — Suits: Bad Faith, 2013 — https://www.imdb.com/title/tt3132574/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3135180` — The Carrie Diaries: Strings Attached, 2013 — https://www.imdb.com/title/tt3135180/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3166394` — Looking: Looking Glass, 2014 — https://www.imdb.com/title/tt3166394/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3181538` — The Simpsons: Sky Police, 2015 — https://www.imdb.com/title/tt3181538/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3182738` — Nobody Likes Me, 2013 — https://www.imdb.com/title/tt3182738/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3186484` — Law & Order: Special Victims Unit: American Tragedy, 2013 — https://www.imdb.com/title/tt3186484/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:31885` — The Rules of the Game, 1939 — https://www.imdb.com/title/tt0031885/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3196216` — The Mentalist: Red John, 2013 — https://www.imdb.com/title/tt3196216/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3198298` — Episode #3.3, 2014 — https://www.imdb.com/title/tt3198298/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3198300` — Episode #3.4, 2014 — https://www.imdb.com/title/tt3198300/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3198746` — Two and a Half Men: I Think I Banged Lucille Ball, 2013 — https://www.imdb.com/title/tt3198746/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3199018` — Devious Maids: Dangerous Liaisons, 2014 — https://www.imdb.com/title/tt3199018/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3205978` — Bones: The Nazi on the Honeymoon, 2013 — https://www.imdb.com/title/tt3205978/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3215458` — Who Are You?, 2014 — https://www.imdb.com/title/tt3215458/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3218426` — Episode #1.5, 2014 — https://www.imdb.com/title/tt3218426/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3219678` — A Brony Tale, 2014 — https://www.imdb.com/title/tt3219678/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3230896` — Hannibal: Futamono, 2014 — https://www.imdb.com/title/tt3230896/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3236382` — NCIS: Los Angeles: Allegiance, 2014 — https://www.imdb.com/title/tt3236382/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3239686` — Teammates, 2013 — https://www.imdb.com/title/tt3239686/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3244036` — The Vampire Diaries: The Cell, 2013 — https://www.imdb.com/title/tt3244036/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3250422` — Mike & Molly: They Shoot Asses, Don't They?, 2013 — https://www.imdb.com/title/tt3250422/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3253930` — Marshland, 2014 — https://www.imdb.com/title/tt3253930/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3261942` — Revenge: Dissolution — https://www.imdb.com/title/tt3261942/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3268060` — Episode #2.3, 2013 — https://www.imdb.com/title/tt3268060/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3274758` — Episode #2.5, 2013 — https://www.imdb.com/title/tt3274758/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3276282` — Scandal: Everything's Coming Up Mellie, 2013 — https://www.imdb.com/title/tt3276282/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3277754` — Episode #2.6, 2013 — https://www.imdb.com/title/tt3277754/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3288628` — Scandal: Flesh and Blood, 2014 — https://www.imdb.com/title/tt3288628/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3305208` — Major Crimes: Risk Assessment, 2013 — https://www.imdb.com/title/tt3305208/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3305378` — Bones: The Dude in the Dam, 2013 — https://www.imdb.com/title/tt3305378/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3312868` — Deep Web, 2015 — https://www.imdb.com/title/tt3312868/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3313172` — Bones: The Mystery in the Meat, 2013 — https://www.imdb.com/title/tt3313172/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3314390` — Glee: Previously Unaired Christmas, 2013 — https://www.imdb.com/title/tt3314390/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3319982` — The Tomorrow People: Death's Door — https://www.imdb.com/title/tt3319982/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3324090` — Burden of Truth, 2013 — https://www.imdb.com/title/tt3324090/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3325548` — Groundhog Fae, 2013 — https://www.imdb.com/title/tt3325548/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3337670` — Arrow: City of Blood, 2014 — https://www.imdb.com/title/tt3337670/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3346824` — 1001 Grams, 2014 — https://www.imdb.com/title/tt3346824/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3358810` — Revenge: Homecoming — https://www.imdb.com/title/tt3358810/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3358888` — Jury Tamperer, 2014 — https://www.imdb.com/title/tt3358888/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3364208` — Person of Interest: Provenance, 2014 — https://www.imdb.com/title/tt3364208/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3375442` — Chasing Life: Pilot, 2014 — https://www.imdb.com/title/tt3375442/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3375482` — Chasing Life: Life, Actually, 2015 — https://www.imdb.com/title/tt3375482/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3389486` — Civil Wars Part 2, 2014 — https://www.imdb.com/title/tt3389486/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3394976` — Bones: Big in the Philippines, 2014 — https://www.imdb.com/title/tt3394976/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3409598` — Touched by the Gods: Part One, 2013 — https://www.imdb.com/title/tt3409598/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3409880` — Law & Order: Special Victims Unit: Jersey Breakdown, 2014 — https://www.imdb.com/title/tt3409880/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3449580` — The Simpsons: Specs and the City, 2014 — https://www.imdb.com/title/tt3449580/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3450960` — Switched at Birth: Memory Is Your Image of Perfection, 2014 — https://www.imdb.com/title/tt3450960/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3454746` — The Mindy Project: The Desert, 2014 — https://www.imdb.com/title/tt3454746/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3458810` — The Killing: Truth Asunder — https://www.imdb.com/title/tt3458810/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3459420` — Elementary: Dead Clade Walking, 2014 — https://www.imdb.com/title/tt3459420/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3459866` — The Americans: Behind the Red Door, 2014 — https://www.imdb.com/title/tt3459866/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3461002` — Teen Wolf: The Divine Move, 2014 — https://www.imdb.com/title/tt3461002/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3476578` — Outlander: The Reckoning, 2015 — https://www.imdb.com/title/tt3476578/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3478922` — Da Vinci's Demons: The Voyage of the Damned, 2014 — https://www.imdb.com/title/tt3478922/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3498052` — The Return, 2014 — https://www.imdb.com/title/tt3498052/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3500668` — March Madness, 2014 — https://www.imdb.com/title/tt3500668/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3511468` — Murder in the First: The City of Sisterly Love, 2014 — https://www.imdb.com/title/tt3511468/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3515452` — Grimm: The Law of Sacrifice, 2014 — https://www.imdb.com/title/tt3515452/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3523426` — Dancing with the Enemy, 2014 — https://www.imdb.com/title/tt3523426/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3537172` — Warehouse 13: Endless Terror — https://www.imdb.com/title/tt3537172/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3542088` — Cain and Gabriel, 2014 — https://www.imdb.com/title/tt3542088/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3543440` — Pilot, 2014 — https://www.imdb.com/title/tt3543440/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3552842` — Game Over, 2014 — https://www.imdb.com/title/tt3552842/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3557156` — Chicago Fire: One More Shot, 2014 — https://www.imdb.com/title/tt3557156/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3559602` — Parks and Recreation: Prom, 2014 — https://www.imdb.com/title/tt3559602/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3569484` — Continuum: Waning Minute — https://www.imdb.com/title/tt3569484/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3571458` — Parks and Recreation: Galentine’s Day 2014, 2014 — https://www.imdb.com/title/tt3571458/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3574720` — Defiance: Beasts of Burden, 2014 — https://www.imdb.com/title/tt3574720/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3586530` — Criminal Minds: Blood Relations, 2014 — https://www.imdb.com/title/tt3586530/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3592398` — 2 Broke Girls: And the Not Broke Parents, 2014 — https://www.imdb.com/title/tt3592398/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3600856` — Black Sails: X., 2015 — https://www.imdb.com/title/tt3600856/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3602688` — Elementary: The Man With the Twisted Lip, 2014 — https://www.imdb.com/title/tt3602688/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3615628` — Person of Interest: A House Divided, 2014 — https://www.imdb.com/title/tt3615628/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3667400` — Episode #1.6, 2014 — https://www.imdb.com/title/tt3667400/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3668094` — Elementary: Art in the Blood, 2014 — https://www.imdb.com/title/tt3668094/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3669100` — Da Vinci's Demons: The Sins of Daedalus, 2014 — https://www.imdb.com/title/tt3669100/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3674140` — The Salt of the Earth, 2014 — https://www.imdb.com/title/tt3674140/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3676784` — Rizzoli & Isles: Knockout, 2014 — https://www.imdb.com/title/tt3676784/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3682536` — Veep: Testimony, 2015 — https://www.imdb.com/title/tt3682536/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3687320` — Ride, 2016 — https://www.imdb.com/title/tt3687320/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3687728` — American Horror Story: Edward Mordrake (Part 1), 2014 — https://www.imdb.com/title/tt3687728/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3687740` — American Horror Story: Tupperware Party Massacre, 2014 — https://www.imdb.com/title/tt3687740/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3710674` — Louie: So Did the Fat Lady, 2014 — https://www.imdb.com/title/tt3710674/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3718780` — Episode #1.4, 2014 — https://www.imdb.com/title/tt3718780/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3726704` — Experimenter, 2015 — https://www.imdb.com/title/tt3726704/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3731562` — MonsterVerse: Kong: Skull Island, 2017 — https://www.imdb.com/title/tt3731562/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3737226` — Doctor Who (2005): Into the Dalek, 2014 — https://www.imdb.com/title/tt3737226/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3737482` — Black-ish: Crazy Mom, 2014 — https://www.imdb.com/title/tt3737482/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3769238` — Episode #1.6, 2014 — https://www.imdb.com/title/tt3769238/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3771840` — Viagra, 2014 — https://www.imdb.com/title/tt3771840/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3776026` — Masquerade, 2014 — https://www.imdb.com/title/tt3776026/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3778136` — Episode #1.10, 2015 — https://www.imdb.com/title/tt3778136/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3781992` — White Collar: All Is Fair, 2014 — https://www.imdb.com/title/tt3781992/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3784782` — Parks and Recreation: The Johnny Karate Super Awesome Musical Explosion Show, 2015 — https://www.imdb.com/title/tt3784782/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3810556` — Episode #5.7, 2014 — https://www.imdb.com/title/tt3810556/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3815714` — Bloodline: Part 4, 2015 — https://www.imdb.com/title/tt3815714/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3827662` — Outlander: Rent, 2014 — https://www.imdb.com/title/tt3827662/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3835888` — School Trouble, 2014 — https://www.imdb.com/title/tt3835888/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3839596` — Suits: Pound of Flesh, 2014 — https://www.imdb.com/title/tt3839596/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3845888` — Sherlock: The Lying Detective, 2017 — https://www.imdb.com/title/tt3845888/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3845892` — Sherlock: The Final Problem, 2017 — https://www.imdb.com/title/tt3845892/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3859434` — Major Crimes: Sweet Revenge, 2014 — https://www.imdb.com/title/tt3859434/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3866686` — Tyrant: Gaslight, 2014 — https://www.imdb.com/title/tt3866686/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3866826` — Game of Thrones: The Dance of Dragons, 2015 — https://www.imdb.com/title/tt3866826/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3874554` — American Crime: Episode Two, 2015 — https://www.imdb.com/title/tt3874554/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3898634` — Sons of Anarchy: Poor Little Lambs, 2014 — https://www.imdb.com/title/tt3898634/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3898640` — Community: Emotional Consequences of Broadcast Television, 2015 — https://www.imdb.com/title/tt3898640/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3902974` — Nashville: I'm Not That Good at Goodbye, 2015 — https://www.imdb.com/title/tt3902974/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3908194` — Scorpion: Plutonium Is Forever — https://www.imdb.com/title/tt3908194/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3916144` — Major Crimes: Down the Drain, 2014 — https://www.imdb.com/title/tt3916144/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3919388` — The Musketeers: The Return, 2015 — https://www.imdb.com/title/tt3919388/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3920362` — Girlfriends' Guide to Ever After: Rule No. 67: Don't Kill the Princess, 2015 — https://www.imdb.com/title/tt3920362/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3923576` — The Knick: Whiplash, 2015 — https://www.imdb.com/title/tt3923576/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3923996` — The Suspicions of Mr. Whicher: The Suspicions of Mr. Whicher: The Ties That Bind, 1985 — https://www.imdb.com/title/tt3923996/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3945142` — In the Mix, on the Books, and in the Freezer, 2014 — https://www.imdb.com/title/tt3945142/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3952180` — The Musketeers: Through a Glass Darkly, 2015 — https://www.imdb.com/title/tt3952180/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3953326` — Blue Bloods: Forgive and Forget, 2014 — https://www.imdb.com/title/tt3953326/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3955118` — Bloodline: Part 7, 2015 — https://www.imdb.com/title/tt3955118/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3955894` — Girl Asleep, 2015 — https://www.imdb.com/title/tt3955894/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3965688` — Episode #1.2, 2014 — https://www.imdb.com/title/tt3965688/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3969922` — Scorpion: True Colors — https://www.imdb.com/title/tt3969922/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3976288` — Glee: The Hurt Locker, Part One, 2015 — https://www.imdb.com/title/tt3976288/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:3986344` — The 100: Blood Must Have Blood, Part 1, 2015 — https://www.imdb.com/title/tt3986344/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4004718` — CSI: Crime Scene Investigation: Road to Recovery, 2014 — https://www.imdb.com/title/tt4004718/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4006574` — Arrow: Uprising, 2015 — https://www.imdb.com/title/tt4006574/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4034228` — Manchester by the Sea, 2016 — https://www.imdb.com/title/tt4034228/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4036090` — Killer En Route, 2015 — https://www.imdb.com/title/tt4036090/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4038658` — Elementary: The Five Orange Pipz, 2014 — https://www.imdb.com/title/tt4038658/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4040540` — Hawaii Five-0: Legacy, 2014 — https://www.imdb.com/title/tt4040540/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4045862` — The Blacklist: Monarch Douglas Bank, 2014 — https://www.imdb.com/title/tt4045862/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4049256` — Bones: The Money Maker on the Merry-Go-Round, 2014 — https://www.imdb.com/title/tt4049256/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4065622` — Inescapable Truth, 2015 — https://www.imdb.com/title/tt4065622/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4067874` — Devious Maids: Suspicion, 2015 — https://www.imdb.com/title/tt4067874/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4074772` — Supernatural: A Very Special Supernatural Special — https://www.imdb.com/title/tt4074772/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4084744` — Battle for Sevastopol, 2015 — https://www.imdb.com/title/tt4084744/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4089740` — Hannibal: ...And the Woman Clothed with the Sun, 2015 — https://www.imdb.com/title/tt4089740/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4102826` — Squaring the Circle: Part 1, 2015 — https://www.imdb.com/title/tt4102826/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4116284` — The Lego Batman Movie, 2017 — https://www.imdb.com/title/tt4116284/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4123836` — Pretty Little Liars: Out Damned Spot, 2015 — https://www.imdb.com/title/tt4123836/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4125428` — Daredevil: Daredevil, 2015 — https://www.imdb.com/title/tt4125428/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4128566` — House of Cards: Chapter 36, 2015 — https://www.imdb.com/title/tt4128566/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4129342` — NCIS: Los Angeles: Reign Fall, 2014 — https://www.imdb.com/title/tt4129342/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4171422` — Wolf Hall: The Mirror and the Light: Entirely Beloved, 2015 — https://www.imdb.com/title/tt4171422/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4177728` — Scorpion: Revenge — https://www.imdb.com/title/tt4177728/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4190440` — A New Dawn, 2014 — https://www.imdb.com/title/tt4190440/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4190686` — Chapter Four: All the Mirrors of the World, 2015 — https://www.imdb.com/title/tt4190686/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4193934` — Dark Matter: Episode 2 — https://www.imdb.com/title/tt4193934/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4194588` — Murder & the Maiden, 2015 — https://www.imdb.com/title/tt4194588/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4196154` — A Simple Plan, 2015 — https://www.imdb.com/title/tt4196154/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4224678` — CSI: Crime Scene Investigation: Hero to Zero, 2015 — https://www.imdb.com/title/tt4224678/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4229236` — Kurt Cobain: Montage of Heck, 2015 — https://www.imdb.com/title/tt4229236/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4257122` — Breakfast of Champions, 2015 — https://www.imdb.com/title/tt4257122/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4257138` — Poker, 2015 — https://www.imdb.com/title/tt4257138/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4259236` — Elementary: End of Watch, 2014 — https://www.imdb.com/title/tt4259236/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4259698` — Humans: Episode 5, 2015 — https://www.imdb.com/title/tt4259698/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4266732` — Rizzoli & Isles: Imitation Game, 2015 — https://www.imdb.com/title/tt4266732/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4266754` — Rizzoli & Isles: Sister Sister, 2015 — https://www.imdb.com/title/tt4266754/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4274948` — Reign: Getaway, 2015 — https://www.imdb.com/title/tt4274948/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4278500` — Masters of Sex: Surrogates — https://www.imdb.com/title/tt4278500/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4283430` — Mike & Molly: Molly's Neverending Story, 2015 — https://www.imdb.com/title/tt4283430/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:432021` — Resident Evil: Resident Evil: Extinction, 2007 — https://www.imdb.com/title/tt0432021/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4346402` — The Following: Evermore — https://www.imdb.com/title/tt4346402/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:435479` — Gabrielle, 2005 — https://www.imdb.com/title/tt0435479/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4354898` — Turn: Washington's Spies: Valley Forge, 2015 — https://www.imdb.com/title/tt4354898/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4364266` — Criminal Minds: Breath Play, 2015 — https://www.imdb.com/title/tt4364266/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4365750` — Helen, 2015 — https://www.imdb.com/title/tt4365750/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4370224` — Revenge: Retaliation — https://www.imdb.com/title/tt4370224/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4371256` — Gotham: Wrath of the Villains: Into the Woods, 2016 — https://www.imdb.com/title/tt4371256/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4371268` — Switched at Birth: There Is My Heart, 2015 — https://www.imdb.com/title/tt4371268/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4381266` — Dark Matter: Episode 11 — https://www.imdb.com/title/tt4381266/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4389306` — Bit by Bit, 2015 — https://www.imdb.com/title/tt4389306/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4389654` — Elementary: Hemlock, 2015 — https://www.imdb.com/title/tt4389654/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4397316` — Campers Arrive, 2015 — https://www.imdb.com/title/tt4397316/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4411142` — Two Chainz, 2016 — https://www.imdb.com/title/tt4411142/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4415442` — Turn: Washington's Spies: The Prodigal, 2015 — https://www.imdb.com/title/tt4415442/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4423176` — New Girl: Swuit, 2015 — https://www.imdb.com/title/tt4423176/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4425314` — Bones: The Big Beef at the Royal Diner, 2015 — https://www.imdb.com/title/tt4425314/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4427980` — Ash vs Evil Dead: El Jefe, 2015 — https://www.imdb.com/title/tt4427980/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4430748` — Unforgettable: Blast from the Past — https://www.imdb.com/title/tt4430748/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4454686` — Madam Secretary: The Time Is at Hand, 2015 — https://www.imdb.com/title/tt4454686/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4467300` — Family Is Family, 2015 — https://www.imdb.com/title/tt4467300/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4483286` — NCIS: The Artful Dodger, 2015 — https://www.imdb.com/title/tt4483286/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4498402` — New Girl: Walk of Shame, 2015 — https://www.imdb.com/title/tt4498402/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4503862` — Suits: Denial, 2015 — https://www.imdb.com/title/tt4503862/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4520752` — Under the Dome: Caged, 2015 — https://www.imdb.com/title/tt4520752/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4525034` — NCIS: Los Angeles: Field of Fire, 2015 — https://www.imdb.com/title/tt4525034/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4527132` — The Blacklist: Vanessa Cruz, 2015 — https://www.imdb.com/title/tt4527132/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4527734` — Love Kills, 2015 — https://www.imdb.com/title/tt4527734/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4549942` — The X-Files: Mulder and Scully Meet the Were-Monster, 2016 — https://www.imdb.com/title/tt4549942/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4550098` — Nocturnal Animals, 2016 — https://www.imdb.com/title/tt4550098/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4552460` — The Narrow Gate, 2015 — https://www.imdb.com/title/tt4552460/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4559950` — Supergirl: For the Girl Who Has Everything, 2016 — https://www.imdb.com/title/tt4559950/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4586134` — Episode #1.4, 2015 — https://www.imdb.com/title/tt4586134/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4586238` — Castle: Sleeper, 2015 — https://www.imdb.com/title/tt4586238/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4586936` — Blue Bloods: Payback, 2015 — https://www.imdb.com/title/tt4586936/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4588134` — The Mysteries of Laura: The Mystery of the Corner Store Crossfire, 2015 — https://www.imdb.com/title/tt4588134/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4600900` — Vinyl: Yesterday Once More, 2016 — https://www.imdb.com/title/tt4600900/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4601794` — Shadowhunters: The Mortal Cup, 2016 — https://www.imdb.com/title/tt4601794/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4608174` — Haven: A Matter of Time — https://www.imdb.com/title/tt4608174/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4608554` — Billions: Pilot, 2016 — https://www.imdb.com/title/tt4608554/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4630396` — The Following: The Reckoning — https://www.imdb.com/title/tt4630396/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4642202` — Far Right and Proud, 2015 — https://www.imdb.com/title/tt4642202/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4643070` — Tyrant: The Other Brother, 2015 — https://www.imdb.com/title/tt4643070/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4667540` — Agents of S.H.I.E.L.D.: Laws of Nature, 2015 — https://www.imdb.com/title/tt4667540/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4697804` — Quantico: Run, 2015 — https://www.imdb.com/title/tt4697804/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4706420` — Agent Carter: A View in the Dark, 2016 — https://www.imdb.com/title/tt4706420/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4706456` — Blind Spot, 2016 — https://www.imdb.com/title/tt4706456/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4724412` — Nashville: Forever and for Always, 2016 — https://www.imdb.com/title/tt4724412/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4731490` — The 100: Wanheda: Part Two, 2016 — https://www.imdb.com/title/tt4731490/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4741404` — The Bernadette Maneuver/Cynllwyn Bernadette, 2015 — https://www.imdb.com/title/tt4741404/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4758646` — War Machine, 2017 — https://www.imdb.com/title/tt4758646/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4779132` — Of Puppies and Monsters, 2016 — https://www.imdb.com/title/tt4779132/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4789156` — Scandal: You Got Served, 2015 — https://www.imdb.com/title/tt4789156/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:479162` — Special, 2006 — https://www.imdb.com/title/tt0479162/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4794580` — Agents of S.H.I.E.L.D.: Bouncing Back, 2016 — https://www.imdb.com/title/tt4794580/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4815634` — Suits: Hitting Home, 2015 — https://www.imdb.com/title/tt4815634/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:48361` — Bad Liaisons, 1955 — https://www.imdb.com/title/tt0048361/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4840674` — Homeland: Why Is This Night Different?, 2015 — https://www.imdb.com/title/tt4840674/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4841276` — Rectify: A House Divided, 2016 — https://www.imdb.com/title/tt4841276/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4844486` — The Originals: Out of the Easy, 2015 — https://www.imdb.com/title/tt4844486/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4854126` — In the Blood, 2016 — https://www.imdb.com/title/tt4854126/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4859614` — The Vampire Diaries: Best Served Cold, 2015 — https://www.imdb.com/title/tt4859614/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4859642` — Pretty Little Liars: Where Somebody Waits for Me, 2016 — https://www.imdb.com/title/tt4859642/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4897566` — Episode #1.6, 2016 — https://www.imdb.com/title/tt4897566/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4897572` — Episode #1.7, 2016 — https://www.imdb.com/title/tt4897572/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4925104` — Blindspot: Split the Law, 2015 — https://www.imdb.com/title/tt4925104/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4926014` — The Strain: The Fall, 2016 — https://www.imdb.com/title/tt4926014/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4932662` — Legends of Tomorrow: Progeny, 2016 — https://www.imdb.com/title/tt4932662/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4934372` — Episode #1.8, 2015 — https://www.imdb.com/title/tt4934372/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4949028` — House of Cards: Chapter 45, 2016 — https://www.imdb.com/title/tt4949028/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4950310` — Daredevil: Semper Fidelis, 2016 — https://www.imdb.com/title/tt4950310/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4957484` — Vinyl: Alibi, 2016 — https://www.imdb.com/title/tt4957484/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4966312` — Castle: PhDead, 2015 — https://www.imdb.com/title/tt4966312/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:49777` — The Solid Gold Cadillac, 1956 — https://www.imdb.com/title/tt0049777/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:4981390` — The Good Wife: Payback, 2015 — https://www.imdb.com/title/tt4981390/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:500140` — I'm Telling You for the Last Time, 1999 — https://www.imdb.com/title/tt0500140/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:5005740` — Butcher and Bolt, 2016 — https://www.imdb.com/title/tt5005740/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:5015128` — Murdoch Mysteries: Raised on Robbery, 2016 — https://www.imdb.com/title/tt5015128/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:5031240` — With Silence and Tears, 2016 — https://www.imdb.com/title/tt5031240/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:5051372` — The Flash: Trajectory, 2016 — https://www.imdb.com/title/tt5051372/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:5056166` — August 19th, 2016 — https://www.imdb.com/title/tt5056166/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:5057292` — What Choice Would You Make?, 2015 — https://www.imdb.com/title/tt5057292/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:5058558` — Mistresses: Lean In, 2016 — https://www.imdb.com/title/tt5058558/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:5058570` — Mistresses: Back to the Start, 2016 — https://www.imdb.com/title/tt5058570/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:5058580` — Devious Maids: Once More Unto the Bleach, 2016 — https://www.imdb.com/title/tt5058580/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:5060714` — Grey's Anatomy: The Me Nobody Knows, 2015 — https://www.imdb.com/title/tt5060714/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:5062338` — Bones: The Carpals in the Coy-Wolves, 2015 — https://www.imdb.com/title/tt5062338/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:5073938` — Murdoch Mysteries: 24 Hours Til Doomsday, 2015 — https://www.imdb.com/title/tt5073938/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:5119166` — Episode #2.4, 2016 — https://www.imdb.com/title/tt5119166/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:5123360` — Criminal Minds: Entropy, 2016 — https://www.imdb.com/title/tt5123360/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:5124820` — Episode #1.5, 2008 — https://www.imdb.com/title/tt5124820/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:5130960` — Limitless: Headquarters!, 2015 — https://www.imdb.com/title/tt5130960/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:5136116` — Jane the Virgin: Chapter Twenty-Nine, 2015 — https://www.imdb.com/title/tt5136116/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:5145994` — Limitless: The Assassination of Eddie Morra, 2016 — https://www.imdb.com/title/tt5145994/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:517682` — Babylon 5: Revelations, 1994 — https://www.imdb.com/title/tt0517682/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:5194896` — Stitchers: 2.0, 2016 — https://www.imdb.com/title/tt5194896/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:5197332` — Tyrant: Two Graves, 2016 — https://www.imdb.com/title/tt5197332/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:5199826` — That's the Way to Do It, 2015 — https://www.imdb.com/title/tt5199826/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:5201688` — The Good Wife: Discovery, 2015 — https://www.imdb.com/title/tt5201688/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:5215276` — Wynonna Earp: The Blade, 2016 — https://www.imdb.com/title/tt5215276/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:5243806` — NCIS: New Orleans: Blue Christmas, 2015 — https://www.imdb.com/title/tt5243806/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:5260324` — Pilot, 2016 — https://www.imdb.com/title/tt5260324/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:5263252` — Episode #1.15, 2016 — https://www.imdb.com/title/tt5263252/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:5266828` — Elementary: Miss Taken, 2016 — https://www.imdb.com/title/tt5266828/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:5282412` — The Vampire Diaries: Moonlight on the Bayou — https://www.imdb.com/title/tt5282412/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:52911` — I'm All Right Jack, 1959 — https://www.imdb.com/title/tt0052911/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:5301312` — Elementary: A View With a Room, 2016 — https://www.imdb.com/title/tt5301312/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:5303452` — The Resurrectionists, 2016 — https://www.imdb.com/title/tt5303452/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:5312444` — The Expanse: Safe, 2017 — https://www.imdb.com/title/tt5312444/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:5317580` — Law & Order: Special Victims Unit: Nationwide Manhunt, 2016 — https://www.imdb.com/title/tt5317580/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:5327446` — Episode #1.2, 2010 — https://www.imdb.com/title/tt5327446/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:5340570` — Star Wars Rebels: Homecoming, 2016 — https://www.imdb.com/title/tt5340570/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:5344730` — Python's Revenge, 2016 — https://www.imdb.com/title/tt5344730/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:53756` — I Delfini, 1960 — https://www.imdb.com/title/tt0053756/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:5390436` — Criminal Minds: A Beautiful Disaster, 2016 — https://www.imdb.com/title/tt5390436/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:5435256` — Criminal Minds: Tribute, 2016 — https://www.imdb.com/title/tt5435256/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:5450202` — Episode #1.13, 2010 — https://www.imdb.com/title/tt5450202/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:5451048` — Knight of Crowns, 2017 — https://www.imdb.com/title/tt5451048/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:5458566` — Small Town Killers, 2017 — https://www.imdb.com/title/tt5458566/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:5465540` — Masters of Sex: Coats or Keys — https://www.imdb.com/title/tt5465540/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:5465542` — Masters of Sex: Outliers — https://www.imdb.com/title/tt5465542/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:5475952` — Law & Order: Special Victims Unit: Manhattan Transfer, 2016 — https://www.imdb.com/title/tt5475952/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:5481192` — Bones: The Secret in the Service, 2016 — https://www.imdb.com/title/tt5481192/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:5498940` — Suits: To Trouble, 2016 — https://www.imdb.com/title/tt5498940/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:5499022` — Dark Matter: We Were Family — https://www.imdb.com/title/tt5499022/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:5510020` — Rizzoli & Isles: Yesterday, Today, Tomorrow, 2016 — https://www.imdb.com/title/tt5510020/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:5511092` — Death in Paradise: Erupting in Murder, 2017 — https://www.imdb.com/title/tt5511092/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:5517540` — Another Party, 2016 — https://www.imdb.com/title/tt5517540/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:5521846` — Bones: The Final Chapter: The Brain in the Bot, 2017 — https://www.imdb.com/title/tt5521846/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:5523396` — Castle: Dead Again, 2016 — https://www.imdb.com/title/tt5523396/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:5526448` — Bones: The Jewel in the Crown, 2016 — https://www.imdb.com/title/tt5526448/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:5538526` — Supernatural: The Chitters, 2016 — https://www.imdb.com/title/tt5538526/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:5542414` — Natural Selection, 2017 — https://www.imdb.com/title/tt5542414/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:5542624` — Castle: Backstabber, 2016 — https://www.imdb.com/title/tt5542624/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:5543402` — The Vampire Diaries: Requiem for a Dream — https://www.imdb.com/title/tt5543402/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:555087` — Dawson's Creek: Appetite for Destruction, 2001 — https://www.imdb.com/title/tt0555087/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:5553648` — Chicago P.D.: Justice, 2016 — https://www.imdb.com/title/tt5553648/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:5563372` — How to Get Away with Murder: Wes, 2017 — https://www.imdb.com/title/tt5563372/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:5584474` — Longmire: One Good Memory, 2016 — https://www.imdb.com/title/tt5584474/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:5586434` — Hawaii Five-0: For the World to Know, 2016 — https://www.imdb.com/title/tt5586434/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:5593768` — Breaking and Entering, 2016 — https://www.imdb.com/title/tt5593768/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:56085` — How the West Was Won, 1962 — https://www.imdb.com/title/tt0056085/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:5610914` — Rectify: Happy Unburdening, 2016 — https://www.imdb.com/title/tt5610914/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:5648166` — Jane the Virgin: Chapter Forty-Three, 2016 — https://www.imdb.com/title/tt5648166/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:5663388` — 2 Broke Girls: And the 80's Movie — https://www.imdb.com/title/tt5663388/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:5668370` — Gotham: Mad City: Time Bomb, 2016 — https://www.imdb.com/title/tt5668370/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:5668400` — Gotham: Heroes Rise: All Will Be Judged, 2017 — https://www.imdb.com/title/tt5668400/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:5668422` — The Flash: The Wrath of Savitar, 2017 — https://www.imdb.com/title/tt5668422/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:5668506` — The Vampire Diaries: You Decided That I Was Worth Saving — https://www.imdb.com/title/tt5668506/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:5720160` — Chapter One: And Let My Cry Come Unto Thee, 2016 — https://www.imdb.com/title/tt5720160/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:5753042` — Episode #6.7, 2017 — https://www.imdb.com/title/tt5753042/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:5753572` — Crazy Ex-Girlfriend: Who Needs Josh When You Have a Girl Group?, 2016 — https://www.imdb.com/title/tt5753572/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:57553` — Alone Across the Pacific, 1963 — https://www.imdb.com/title/tt0057553/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:5755868` — The Garden of Beasts, 2017 — https://www.imdb.com/title/tt5755868/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:57646` — The Virgin of Nuremberg, 1963 — https://www.imdb.com/title/tt0057646/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:5767252` — Episode #6.5, 2017 — https://www.imdb.com/title/tt5767252/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:5776208` — Resident Evil: Vendetta, 2017 — https://www.imdb.com/title/tt5776208/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:5826040` — Supergirl: Welcome to Earth, 2016 — https://www.imdb.com/title/tt5826040/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:5846742` — Dark Matter: Sometimes In Life You Don't Get To Choose — https://www.imdb.com/title/tt5846742/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:5895106` — Suits: Trust, 2016 — https://www.imdb.com/title/tt5895106/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:5904148` — Who Will Watch the Watchmen?, 2017 — https://www.imdb.com/title/tt5904148/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:5915448` — Chicago Med: Monday Mourning, 2017 — https://www.imdb.com/title/tt5915448/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:5937932` — Suits: The Statue, 2017 — https://www.imdb.com/title/tt5937932/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:5957760` — Legends of Tomorrow: Camelot/3000, 2017 — https://www.imdb.com/title/tt5957760/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:5957844` — Supergirl: We Can Be Heroes — https://www.imdb.com/title/tt5957844/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:5957866` — Supergirl: Distant Sun, 2017 — https://www.imdb.com/title/tt5957866/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:5985794` — Genius: Chapter One, 2017 — https://www.imdb.com/title/tt5985794/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:6047396` — The Blacklist: Miles McGrath, 2016 — https://www.imdb.com/title/tt6047396/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:6059518` — Billions: The Oath, 2017 — https://www.imdb.com/title/tt6059518/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:6072928` — Dark Matter: Welcome to the Revolution, 2017 — https://www.imdb.com/title/tt6072928/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:6074556` — NCIS: Privileged Information, 2016 — https://www.imdb.com/title/tt6074556/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:6096392` — Why We Source, 2017 — https://www.imdb.com/title/tt6096392/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:6104466` — Wayne or Lose, 2017 — https://www.imdb.com/title/tt6104466/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:6126696` — Elementary: Bang Bang Shoot Chute, 2016 — https://www.imdb.com/title/tt6126696/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:6141522` — The Strain: One Shot, 2017 — https://www.imdb.com/title/tt6141522/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:6142810` — Pilot, 2017 — https://www.imdb.com/title/tt6142810/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:6146702` — The Last Man on Earth: The Power of Power, 2016 — https://www.imdb.com/title/tt6146702/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:6165848` — Chase, 2016 — https://www.imdb.com/title/tt6165848/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:6209130` — Jungles, 2016 — https://www.imdb.com/title/tt6209130/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:6229038` — NCIS: Enemy Combatant, 2016 — https://www.imdb.com/title/tt6229038/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:6313150` — The Sands of Time, 2017 — https://www.imdb.com/title/tt6313150/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:6323506` — IMDb tt6323506 (title not resolved) — https://www.imdb.com/title/tt6323506/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:6326286` — Night at the Crossroads, 2017 — https://www.imdb.com/title/tt6326286/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:6327754` — Family Guy: Gronkowsbees, 2017 — https://www.imdb.com/title/tt6327754/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:6411858` — House of Cards: Chapter 64, 2017 — https://www.imdb.com/title/tt6411858/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:650613` — Monk: Mr. Monk Goes to the Office, 2005 — https://www.imdb.com/title/tt0650613/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:6506790` — Blue Bloods: Hard Bargain, 2017 — https://www.imdb.com/title/tt6506790/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:6535944` — Elementary: The Ballad of Lady Frances, 2017 — https://www.imdb.com/title/tt6535944/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:6616536` — Blue Bloods: Shadow of a Doubt, 2017 — https://www.imdb.com/title/tt6616536/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:708505` — Star Trek: Deep Space Nine: Behind the Lines, 1997 — https://www.imdb.com/title/tt0708505/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:708512` — Star Trek: Deep Space Nine: Call to Arms, 1997 — https://www.imdb.com/title/tt0708512/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:708554` — Star Trek: Deep Space Nine: In Purgatory's Shadow, 1997 — https://www.imdb.com/title/tt0708554/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:708568` — Star Trek: Deep Space Nine: Meridian, 1994 — https://www.imdb.com/title/tt0708568/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:709110` — Stargate SG-1: It's Good to Be King, 2005 — https://www.imdb.com/title/tt0709110/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:7120144` — Ass Cubes, 2017 — https://www.imdb.com/title/tt7120144/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:713841` — Survivors: By Bread Alone — https://www.imdb.com/title/tt0713841/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:72443` — The Mirror, 1975 — https://www.imdb.com/title/tt0072443/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:73802` — Three Days of the Condor, 1975 — https://www.imdb.com/title/tt0073802/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:745704` — The West Wing: The Short List, 1999 — https://www.imdb.com/title/tt0745704/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:79944` — Stalker, 1979 — https://www.imdb.com/title/tt0079944/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:803096` — Warcraft, 2016 — https://www.imdb.com/title/tt0803096/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:811831` — Doctor Who: Pyramids of Mars IV, 1975 — https://www.imdb.com/title/tt0811831/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:863901` — The New Adventures of Old Christine: The Passion of the Christine — https://www.imdb.com/title/tt0863901/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:86837` — 2010: The Year We Make Contact, 1984 — https://www.imdb.com/title/tt0086837/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:875595` — Destiny, 2006 — https://www.imdb.com/title/tt0875595/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:884675` — Nevada Day: Part 2, 2006 — https://www.imdb.com/title/tt0884675/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:903669` — South of Nowhere: Too Many Girls, Not Enough Aiden, 2006 — https://www.imdb.com/title/tt0903669/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `sub:970468` — Miss Pettigrew Lives for a Day, 2008 — https://www.imdb.com/title/tt0970468/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
+- `ted:1007` — Teaching kids real math with computers, Conrad Wolfram, 2010 — https://www.ted.com/talks/conrad_wolfram_teaching_kids_real_math_with_computers — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:10266` — Can I have your brain? The quest for truth on concussions and CTE, Chris Nowinski, 2017 — https://www.ted.com/talks/chris_nowinski_can_i_have_your_brain_the_quest_for_truth_on_concussions_and_cte — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:10274` — The Great Migration and the power of a single decision, Isabel Wilkerson, 2017 — https://www.ted.com/talks/isabel_wilkerson_the_great_migration_and_the_power_of_a_single_decision — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1032` — A police chief with a difference, Kiran Bedi, 2010 — https://www.ted.com/talks/kiran_bedi_a_police_chief_with_a_difference — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:10358` — The secret to great opportunities? The person you haven't met yet, Tanya Menon, 2017 — https://www.ted.com/talks/tanya_menon_the_secret_to_great_opportunities_the_person_you_haven_t_met_yet — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1036` — Let's talk parenting taboos, Rufus Griscom + Alisa Volkman, 2010 — https://www.ted.com/talks/rufus_griscom_alisa_volkman_let_s_talk_parenting_taboos — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:10376` — Why I train grandmothers to treat depression, Dixon Chibanda, 2017 — https://www.ted.com/talks/dixon_chibanda_why_i_train_grandmothers_to_treat_depression — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:105` — The electricity metaphor for the web's future, Jeff Bezos, 2003 — https://www.ted.com/talks/jeff_bezos_the_electricity_metaphor_for_the_web_s_future — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1052` — Take &quot;the Other&quot; to lunch, Elizabeth Lesser, 2010 — https://www.ted.com/talks/elizabeth_lesser_take_the_other_to_lunch — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1059` — Understanding the rise of China, Martin Jacques, 2010 — https://www.ted.com/talks/martin_jacques_understanding_the_rise_of_china — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1065` — We are makers, Dale Dougherty, 2011 — https://www.ted.com/talks/dale_dougherty_we_are_makers — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1069` — How to make work-life balance work, Nigel Marsh, 2010 — https://www.ted.com/talks/nigel_marsh_how_to_make_work_life_balance_work — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1070` — The rise of personal robots, Cynthia Breazeal, 2010 — https://www.ted.com/talks/cynthia_breazeal_the_rise_of_personal_robots — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:10750` — How fashion helps us express who we are -- and what we stand for, Kaustav Dey, 2017 — https://www.ted.com/talks/kaustav_dey_how_fashion_helps_us_express_who_we_are_and_what_we_stand_for — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1077` — The future of business is the &quot;mesh&quot;, Lisa Gansky, 2011 — https://www.ted.com/talks/lisa_gansky_the_future_of_business_is_the_mesh — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1084` — A historic moment in the Arab world, Wadah Khanfar, 2011 — https://www.ted.com/talks/wadah_khanfar_a_historic_moment_in_the_arab_world — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1098` — Why light needs darkness, Rogier van der Heide, 2010 — https://www.ted.com/talks/rogier_van_der_heide_why_light_needs_darkness — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1110` — A virtual choir 2,000 voices strong, Eric Whitacre, 2011 — https://www.ted.com/talks/eric_whitacre_a_virtual_choir_2_000_voices_strong — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1112` — Listen, learn ... then lead, Stanley McChrystal, 2011 — https://www.ted.com/talks/stanley_mcchrystal_listen_learn_then_lead — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1114` — The greatest TED Talk ever sold, Morgan Spurlock, 2011 — https://www.ted.com/talks/morgan_spurlock_the_greatest_ted_talk_ever_sold — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1115` — The invention that unlocked a locked-in artist, Mick Ebeling, 2011 — https://www.ted.com/talks/mick_ebeling_the_invention_that_unlocked_a_locked_in_artist — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1116` — Looking past limits, Caroline Casey, 2010 — https://www.ted.com/talks/caroline_casey_looking_past_limits — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1119` — The antidote to apathy, Dave Meslin, 2010 — https://www.ted.com/talks/dave_meslin_the_antidote_to_apathy — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1120` — My father the forger, Sarah Kaminsky, 2010 — https://www.ted.com/talks/sarah_kaminsky_my_father_the_forger — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:11226` — How we look kilometers below the Antarctic ice sheet, Dustin Schroeder, 2017 — https://www.ted.com/talks/dustin_schroeder_how_we_look_kilometers_below_the_antarctic_ice_sheet — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1127` — Teaching with the World Peace Game, John Hunter, 2011 — https://www.ted.com/talks/john_hunter_teaching_with_the_world_peace_game — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:11363` — How Baltimore called a ceasefire, Erricka Bridgeford, 2017 — https://www.ted.com/talks/erricka_bridgeford_how_baltimore_called_a_ceasefire — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1139` — Distant time and the hint of a multiverse, Sean Carroll, 2011 — https://www.ted.com/talks/sean_carroll_distant_time_and_the_hint_of_a_multiverse — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1144` — Building a museum of museums on the web, Amit Sood, 2011 — https://www.ted.com/talks/amit_sood_building_a_museum_of_museums_on_the_web — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1154` — Art in exile, Shirin Neshat, 2010 — https://www.ted.com/talks/shirin_neshat_art_in_exile — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1158` — Making a car for blind drivers, Dennis Hong, 2011 — https://www.ted.com/talks/dennis_hong_making_a_car_for_blind_drivers — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1168` — Medicine's future? There's an app for that, Daniel Kraft, 2011 — https://www.ted.com/talks/daniel_kraft_medicine_s_future_there_s_an_app_for_that — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:11685` — To solve the world's biggest problems, invest in women and girls, Musimbi Kanyoro, 2017 — https://www.ted.com/talks/musimbi_kanyoro_to_solve_the_world_s_biggest_problems_invest_in_women_and_girls — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1171` — Haunting photos of polar ice, Camille Seaman, 2011 — https://www.ted.com/talks/camille_seaman_haunting_photos_of_polar_ice — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1186` — Don't take consciousness for granted, Simon Lewis, 2010 — https://www.ted.com/talks/simon_lewis_don_t_take_consciousness_for_granted — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:11869` — How to inspire every child to be a lifelong reader, Alvin Irby, 2017 — https://www.ted.com/talks/alvin_irby_how_to_inspire_every_child_to_be_a_lifelong_reader — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:11976` — What I've learned about parenting as a stay-at-home dad, Glen Henry, 2017 — https://www.ted.com/talks/glen_henry_what_i_ve_learned_about_parenting_as_a_stay_at_home_dad — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1198` — The origins of pleasure, Paul Bloom, 2011 — https://www.ted.com/talks/paul_bloom_the_origins_of_pleasure — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1202` — Wireless data from every light bulb, Harald Haas, 2011 — https://www.ted.com/talks/harald_haas_wireless_data_from_every_light_bulb — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1203` — How language transformed humanity, Mark Pagel, 2011 — https://www.ted.com/talks/mark_pagel_how_language_transformed_humanity — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1205` — Suddenly, my body, Eve Ensler, 2010 — https://www.ted.com/talks/eve_ensler_suddenly_my_body — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:12066` — How to tame your wandering mind, Amishi Jha, 2017 — https://www.ted.com/talks/amishi_jha_how_to_tame_your_wandering_mind — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:121` — The ghastly tragedy of the suburbs, James Howard Kunstler, 2004 — https://www.ted.com/talks/james_howard_kunstler_the_ghastly_tragedy_of_the_suburbs — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1229` — Fighting a contagious cancer, Elizabeth Murchison, 2011 — https://www.ted.com/talks/elizabeth_murchison_fighting_a_contagious_cancer — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:12351` — How the button changed fashion, Isaac Mizrahi, 2018 — https://www.ted.com/talks/isaac_mizrahi_how_the_button_changed_fashion — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1237` — Finding life we can't imagine, Christoph Adami, 2011 — https://www.ted.com/talks/christoph_adami_finding_life_we_can_t_imagine — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1242` — How mobile phones helped solve two murders, Paul Lewis, 2011 — https://www.ted.com/talks/paul_lewis_how_mobile_phones_helped_solve_two_murders — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1243` — How beauty feels, Richard Seymour, 2011 — https://www.ted.com/talks/richard_seymour_how_beauty_feels — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1245` — Open science now!, Michael Nielsen, 2011 — https://www.ted.com/talks/michael_nielsen_open_science_now — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1255` — The strange tale of the Norden bombsight, Malcolm Gladwell, 2011 — https://www.ted.com/talks/malcolm_gladwell_the_strange_tale_of_the_norden_bombsight — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:12571` — My $500 house in Detroit -- and the neighbors who helped me rebuild it, Drew Philp, 2017 — https://www.ted.com/talks/drew_philp_my_500_house_in_detroit_and_the_neighbors_who_helped_me_rebuild_it — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1259` — Trust, morality -- and oxytocin?, Paul Zak, 2011 — https://www.ted.com/talks/paul_zak_trust_morality_and_oxytocin — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1261` — The real reason for brains, Daniel Wolpert, 2011 — https://www.ted.com/talks/daniel_wolpert_the_real_reason_for_brains — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1271` — Fly with the Jetman, Yves Rossy, 2011 — https://www.ted.com/talks/yves_rossy_fly_with_the_jetman — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1274` — Experiments that hint of longer lives, Cynthia Kenyon, 2011 — https://www.ted.com/talks/cynthia_kenyon_experiments_that_hint_of_longer_lives — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1280` — How to defend Earth from asteroids, Phil Plait, 2011 — https://www.ted.com/talks/phil_plait_how_to_defend_earth_from_asteroids — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:13` — A master architect asks, Now what?, Frank Gehry, 2002 — https://www.ted.com/talks/frank_gehry_a_master_architect_asks_now_what — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1303` — Put a value on nature!, Pavan Sukhdev, 2011 — https://www.ted.com/talks/pavan_sukhdev_put_a_value_on_nature — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1306` — My subversive (garden) plot, Roger Doiron, 2011 — https://www.ted.com/talks/roger_doiron_my_subversive_garden_plot — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1308` — The quest to understand consciousness, Antonio Damasio, 2011 — https://www.ted.com/talks/antonio_damasio_the_quest_to_understand_consciousness — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1310` — The battle between your present and future self, Daniel Goldstein, 2011 — https://www.ted.com/talks/daniel_goldstein_the_battle_between_your_present_and_future_self — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1313` — Life's third act, Jane Fonda, 2011 — https://www.ted.com/talks/jane_fonda_life_s_third_act — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:13195` — To design better tech, understand context, Tania Douglas, 2017 — https://www.ted.com/talks/tania_douglas_to_design_better_tech_understand_context — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1321` — In defense of dialogue, Jonas Gahr Støre, 2011 — https://www.ted.com/talks/jonas_gahr_store_in_defense_of_dialogue — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:13247` — The harm reduction model of drug addiction treatment, Mark Tyndall, 2017 — https://www.ted.com/talks/mark_tyndall_the_harm_reduction_model_of_drug_addiction_treatment — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1331` — The beautiful math behind the world's ugliest music, Scott Rickard, 2011 — https://www.ted.com/talks/scott_rickard_the_beautiful_math_behind_the_world_s_ugliest_music — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1334` — Is there a real you?, Julian Baggini, 2011 — https://www.ted.com/talks/julian_baggini_is_there_a_real_you — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1336` — Extreme swimming with the world's most dangerous jellyfish, Diana Nyad, 2011 — https://www.ted.com/talks/diana_nyad_extreme_swimming_with_the_world_s_most_dangerous_jellyfish — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1337` — Doctors make mistakes. Can we talk about that?, Brian Goldman, 2011 — https://www.ted.com/talks/brian_goldman_doctors_make_mistakes_can_we_talk_about_that — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1338` — Know thyself, with a brain scanner, Ariel Garten, 2011 — https://www.ted.com/talks/ariel_garten_know_thyself_with_a_brain_scanner — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1342` — Why I chose a gun, Peter van Uhm, 2011 — https://www.ted.com/talks/peter_van_uhm_why_i_chose_a_gun — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1351` — Globalizing the local, localizing the global, Sheikha Al Mayassa, 2010 — https://www.ted.com/talks/sheikha_al_mayassa_globalizing_the_local_localizing_the_global — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1363` — TED talk #1363 (page not resolved: HTTPError) — https://www.ted.com/talks/view/id/1363 — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1368` — My immigration story, Tan Le, 2011 — https://www.ted.com/talks/tan_le_my_immigration_story — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1376` — Robots that fly ... and cooperate, Vijay Kumar, 2012 — https://www.ted.com/talks/vijay_kumar_robots_that_fly_and_cooperate — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1379` — The clues to a great story, Andrew Stanton, 2012 — https://www.ted.com/talks/andrew_stanton_the_clues_to_a_great_story — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1381` — Coding a better government, Jennifer Pahlka, 2012 — https://www.ted.com/talks/jennifer_pahlka_coding_a_better_government — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1383` — Design to challenge reality, Kelli Anderson, 2011 — https://www.ted.com/talks/kelli_anderson_design_to_challenge_reality — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1390` — The $8 billion iPod, Rob Reid, 2012 — https://www.ted.com/talks/rob_reid_the_8_billion_ipod — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:13923` — 3 ways to create a space that moves you, from a Broadway set designer, David Korins, 2018 — https://www.ted.com/talks/david_korins_3_ways_to_create_a_space_that_moves_you_from_a_broadway_set_designer — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1396` — The single biggest health threat women face, Noel Bairey Merz, 2011 — https://www.ted.com/talks/noel_bairey_merz_the_single_biggest_health_threat_women_face — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1401` — The missing link to renewable energy, Donald Sadoway, 2012 — https://www.ted.com/talks/donald_sadoway_the_missing_link_to_renewable_energy — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1410` — Designing books is no laughing matter. OK, it is., Chip Kidd, 2012 — https://www.ted.com/talks/chip_kidd_designing_books_is_no_laughing_matter_ok_it_is — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1412` — The other inconvenient truth, Jonathan Foley, 2010 — https://www.ted.com/talks/jonathan_foley_the_other_inconvenient_truth — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1432` — Gaming for understanding, Brenda Romero, 2011 — https://www.ted.com/talks/brenda_romero_gaming_for_understanding — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1433` — A new museum wing ... in a giant bubble, Liz Diller, 2012 — https://www.ted.com/talks/liz_diller_a_new_museum_wing_in_a_giant_bubble — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1435` — Sculpting waves in wood and time, Reuben Margolin, 2012 — https://www.ted.com/talks/reuben_margolin_sculpting_waves_in_wood_and_time — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1457` — HIV -- how to fight an epidemic of bad laws, Shereen El Feki, 2012 — https://www.ted.com/talks/shereen_el_feki_hiv_how_to_fight_an_epidemic_of_bad_laws — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:14608` — A Parkland teacher's homework for us all, Diane Wolk-Rogers, 2018 — https://www.ted.com/talks/diane_wolk_rogers_a_parkland_teacher_s_homework_for_us_all — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:14615` — SpaceX's plan to fly you across the globe in 30 minutes, Gwynne Shotwell, 2018 — https://www.ted.com/talks/gwynne_shotwell_spacex_s_plan_to_fly_you_across_the_globe_in_30_minutes — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1476` — The shared wonder of film, Beeban Kidron, 2012 — https://www.ted.com/talks/beeban_kidron_the_shared_wonder_of_film — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:148` — The  4 a.m. mystery, Rives, 2007 — https://www.ted.com/talks/rives_the_4_a_m_mystery — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1489` — India's invisible innovation, Nirmalya Kumar, 2012 — https://www.ted.com/talks/nirmalya_kumar_india_s_invisible_innovation — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:149` — How to get (a new) hip, Allison Hunt, 2007 — https://www.ted.com/talks/allison_hunt_how_to_get_a_new_hip — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1492` — Four principles for the open world, Don Tapscott, 2012 — https://www.ted.com/talks/don_tapscott_four_principles_for_the_open_world — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1496` — A vision of crimes in the future, Marc Goodman, 2012 — https://www.ted.com/talks/marc_goodman_a_vision_of_crimes_in_the_future — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1526` — The mad scientist of music, Mark Applebaum, 2012 — https://www.ted.com/talks/mark_applebaum_the_mad_scientist_of_music — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:15274` — Is the world getting better or worse? A look at the numbers, Steven Pinker, 2018 — https://www.ted.com/talks/steven_pinker_is_the_world_getting_better_or_worse_a_look_at_the_numbers — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1547` — Can democracy exist without trust?, Ivan Krastev, 2012 — https://www.ted.com/talks/ivan_krastev_can_democracy_exist_without_trust — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:15471` — How to build (and rebuild) trust, Frances Frei, 2018 — https://www.ted.com/talks/frances_frei_how_to_build_and_rebuild_trust — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:15536` — A teen scientist's invention to help wounds heal, Anushka Naiknaware, 2017 — https://www.ted.com/talks/anushka_naiknaware_a_teen_scientist_s_invention_to_help_wounds_heal — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1555` — The power of the informal economy, Robert Neuwirth, 2012 — https://www.ted.com/talks/robert_neuwirth_the_power_of_the_informal_economy — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1560` — Why eyewitnesses get it wrong, Scott Fraser, 2012 — https://www.ted.com/talks/scott_fraser_why_eyewitnesses_get_it_wrong — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1582` — Making sense of maps, Aris Venetikidis, 2012 — https://www.ted.com/talks/aris_venetikidis_making_sense_of_maps — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:15862` — How to start a conversation about suicide, Jeremy Forbes, 2017 — https://www.ted.com/talks/jeremy_forbes_how_to_start_a_conversation_about_suicide — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1587` — Science is for everyone, kids included, Beau Lotto + Amy O'Toole, 2012 — https://www.ted.com/talks/beau_lotto_amy_o_toole_science_is_for_everyone_kids_included — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1620` — How to solve traffic jams, Jonas Eliasson, 2012 — https://www.ted.com/talks/jonas_eliasson_how_to_solve_traffic_jams — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1625` — Please don't take my Air Jordans, Lemon Andersen, 2011 — https://www.ted.com/talks/lemon_andersen_please_don_t_take_my_air_jordans — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1633` — Beware neuro-bunk, Molly Crockett, 2012 — https://www.ted.com/talks/molly_crockett_beware_neuro_bunk — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1642` — How common threats can make common (political) ground, Jonathan Haidt, 2012 — https://www.ted.com/talks/jonathan_haidt_how_common_threats_can_make_common_political_ground — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1653` — Be an artist, right now!, Young-ha Kim, 2010 — https://www.ted.com/talks/young_ha_kim_be_an_artist_right_now — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1660` — A country with no water, Fahad Al-Attiya, 2012 — https://www.ted.com/talks/fahad_al_attiya_a_country_with_no_water — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1665` — A &quot;self-healing&quot; asphalt, Erik Schlangen, 2012 — https://www.ted.com/talks/erik_schlangen_a_self_healing_asphalt — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1667` — Use data to build better schools, Andreas Schleicher, 2012 — https://www.ted.com/talks/andreas_schleicher_use_data_to_build_better_schools — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:167` — 10 ways the world could end, Stephen Petranek, 2002 — https://www.ted.com/talks/stephen_petranek_10_ways_the_world_could_end — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1691` — The good news on poverty (Yes, there's good news), Bono, 2013 — https://www.ted.com/talks/bono_the_good_news_on_poverty_yes_there_s_good_news — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1696` — We need better drugs -- now, Francis Collins, 2012 — https://www.ted.com/talks/francis_collins_we_need_better_drugs_now — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1703` — How a dead duck changed my life, Kees Moeliker, 2013 — https://www.ted.com/talks/kees_moeliker_how_a_dead_duck_changed_my_life — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1707` — The emergence of &quot;4D printing&quot;, Skylar Tibbits, 2013 — https://www.ted.com/talks/skylar_tibbits_the_emergence_of_4d_printing — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:172` — Designing for simplicity, John Maeda, 2007 — https://www.ted.com/talks/john_maeda_designing_for_simplicity — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1729` — The silent drama of photography, Sebastião Salgado, 2013 — https://www.ted.com/talks/sebastiao_salgado_the_silent_drama_of_photography — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1738` — How to escape education's death valley, Sir Ken Robinson, 2013 — https://www.ted.com/talks/sir_ken_robinson_how_to_escape_education_s_death_valley — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1739` — Teachers need real feedback, Bill Gates, 2013 — https://www.ted.com/talks/bill_gates_teachers_need_real_feedback — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1742` — Why we need strangeness, Maria Bezaitis, 2013 — https://www.ted.com/talks/maria_bezaitis_why_we_need_strangeness — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:175` — Kids can teach themselves, Sugata Mitra, 2007 — https://www.ted.com/talks/sugata_mitra_kids_can_teach_themselves — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1752` — Why I brought Pac-Man to MoMA, Paola Antonelli, 2013 — https://www.ted.com/talks/paola_antonelli_why_i_brought_pac_man_to_moma — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1754` — How behavioral science can lower your energy bill, Alex Laskey, 2013 — https://www.ted.com/talks/alex_laskey_how_behavioral_science_can_lower_your_energy_bill — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1757` — How I named, shamed and jailed, Anas Aremeyaw Anas, 2013 — https://www.ted.com/talks/anas_aremeyaw_anas_how_i_named_shamed_and_jailed — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:17603` — Inside the fight against Russia's fake news empire, Olga Yurkova, 2018 — https://www.ted.com/talks/olga_yurkova_inside_the_fight_against_russia_s_fake_news_empire — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1762` — Why we will rely on robots, Rodney Brooks, 2013 — https://www.ted.com/talks/rodney_brooks_why_we_will_rely_on_robots — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1767` — A Saudi woman who dared to drive, Manal al-Sharif, 2013 — https://www.ted.com/talks/manal_al_sharif_a_saudi_woman_who_dared_to_drive — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1770` — Meet BRCK, Internet access built for Africa, Juliana Rotich, 2013 — https://www.ted.com/talks/juliana_rotich_meet_brck_internet_access_built_for_africa — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1772` — The doubt essential to faith, Lesley Hazleton, 2013 — https://www.ted.com/talks/lesley_hazleton_the_doubt_essential_to_faith — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1773` — The dangers of willful blindness, Margaret Heffernan, 2013 — https://www.ted.com/talks/margaret_heffernan_the_dangers_of_willful_blindness — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1776` — Anatomy of a New Yorker cartoon, Bob Mankoff, 2013 — https://www.ted.com/talks/bob_mankoff_anatomy_of_a_new_yorker_cartoon — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1778` — A tale of two political systems, Eric X. Li, 2013 — https://www.ted.com/talks/eric_x_li_a_tale_of_two_political_systems — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:17851` — How to get empowered, not overpowered, by AI, Max Tegmark, 2018 — https://www.ted.com/talks/max_tegmark_how_to_get_empowered_not_overpowered_by_ai — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1788` — The voice of the natural world, Bernie Krause, 2013 — https://www.ted.com/talks/bernie_krause_the_voice_of_the_natural_world — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1790` — The art of bow-making, Dong Woo Jang, 2013 — https://www.ted.com/talks/dong_woo_jang_the_art_of_bow_making — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:17922` — Why the secret to success is setting the right goals, John Doerr, 2018 — https://www.ted.com/talks/john_doerr_why_the_secret_to_success_is_setting_the_right_goals — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1803` — Don't kill your language, Suzanne Talhouk, 2012 — https://www.ted.com/talks/suzanne_talhouk_don_t_kill_your_language — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1806` — Design for all 5 senses, Jinsop Lee, 2013 — https://www.ted.com/talks/jinsop_lee_design_for_all_5_senses — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1812` — Making peace is a marathon, May El-Khalil, 2013 — https://www.ted.com/talks/may_el_khalil_making_peace_is_a_marathon — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1819` — 3 reasons we still haven’t gotten rid of malaria, Sonia Shah, 2013 — https://www.ted.com/talks/sonia_shah_3_reasons_we_still_haven_t_gotten_rid_of_malaria — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:182` — The illustrated woman, Maira Kalman, 2007 — https://www.ted.com/talks/maira_kalman_the_illustrated_woman — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1824` — Leather and meat without killing animals, Andras Forgacs, 2013 — https://www.ted.com/talks/andras_forgacs_leather_and_meat_without_killing_animals — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1831` — The unheard story of David and Goliath, Malcolm Gladwell, 2013 — https://www.ted.com/talks/malcolm_gladwell_the_unheard_story_of_david_and_goliath — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1836` — Why we shouldn't trust markets with our civic life, Michael Sandel, 2013 — https://www.ted.com/talks/michael_sandel_why_we_shouldn_t_trust_markets_with_our_civic_life — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1848` — What will a future without secrets look like?, Alessandro Acquisti, 2013 — https://www.ted.com/talks/alessandro_acquisti_what_will_a_future_without_secrets_look_like — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1852` — An ode to envy, Parul Sehgal, 2013 — https://www.ted.com/talks/parul_sehgal_an_ode_to_envy — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1855` — Government -- investor, risk-taker, innovator, Mariana Mazzucato, 2013 — https://www.ted.com/talks/mariana_mazzucato_government_investor_risk_taker_innovator — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1856` — Life in the &quot;digital now&quot;, Abha Dawesar, 2013 — https://www.ted.com/talks/abha_dawesar_life_in_the_digital_now — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1857` — Why stay in Chernobyl? Because it's home., Holly Morris, 2013 — https://www.ted.com/talks/holly_morris_why_stay_in_chernobyl_because_it_s_home — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1859` — The deadly genius of drug cartels, Rodrigo Canales, 2013 — https://www.ted.com/talks/rodrigo_canales_the_deadly_genius_of_drug_cartels — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:18592` — Bridges should be beautiful, Ian Firth, 2018 — https://www.ted.com/talks/ian_firth_bridges_should_be_beautiful — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1872` — A drone's-eye view of conservation, Lian Pin Koh, 2013 — https://www.ted.com/talks/lian_pin_koh_a_drone_s_eye_view_of_conservation — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1873` — What doctors can learn from each other, Stefan Larsson, 2013 — https://www.ted.com/talks/stefan_larsson_what_doctors_can_learn_from_each_other — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1876` — No roads? There's a drone for that, Andreas Raptopoulos, 2013 — https://www.ted.com/talks/andreas_raptopoulos_no_roads_there_s_a_drone_for_that — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1879` — What is so special about the human brain?, Suzana Herculano-Houzel, 2013 — https://www.ted.com/talks/suzana_herculano_houzel_what_is_so_special_about_the_human_brain — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1893` — Welcome to the age of the industrial internet, Marco Annunziata, 2013 — https://www.ted.com/talks/marco_annunziata_welcome_to_the_age_of_the_industrial_internet — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:19` — How technology evolves, Kevin Kelly, 2005 — https://www.ted.com/talks/kevin_kelly_how_technology_evolves — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1908` — Robots with &quot;soul&quot;, Guy Hoffman, 2013 — https://www.ted.com/talks/guy_hoffman_robots_with_soul — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:191` — The habits of happiness, Matthieu Ricard, 2004 — https://www.ted.com/talks/matthieu_ricard_the_habits_of_happiness — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:19140` — Why you should love gross science, Anna Rothschild, 2016 — https://www.ted.com/talks/anna_rothschild_why_you_should_love_gross_science — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1916` — Puppies! Now that I’ve got your attention, complexity theory, Nicolas Perony, 2013 — https://www.ted.com/talks/nicolas_perony_puppies_now_that_i_ve_got_your_attention_complexity_theory — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:19174` — Are there universal expressions of emotion?, Sophie Zadeh, 2018 — https://www.ted.com/talks/sophie_zadeh_are_there_universal_expressions_of_emotion — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1918` — How we turned the tide on domestic violence (Hint: the Polaroid helped), Esta Soler, 2013 — https://www.ted.com/talks/esta_soler_how_we_turned_the_tide_on_domestic_violence_hint_the_polaroid_helped — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1921` — Art that craves your attention, Aparna Rao, 2013 — https://www.ted.com/talks/aparna_rao_art_that_craves_your_attention — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1928` — Synthetic voices, as unique as fingerprints, Rupal Patel, 2013 — https://www.ted.com/talks/rupal_patel_synthetic_voices_as_unique_as_fingerprints — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:194` — Beauty, truth and ... physics?, Murray Gell-Mann, 2007 — https://www.ted.com/talks/murray_gell_mann_beauty_truth_and_physics — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1944` — You don't need an app for that, Toby Shapshak, 2013 — https://www.ted.com/talks/toby_shapshak_you_don_t_need_an_app_for_that — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1948` — The long reach of reason, Steven Pinker and Rebecca Newberger Goldstein, 2012 — https://www.ted.com/talks/steven_pinker_and_rebecca_newberger_goldstein_the_long_reach_of_reason — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1949` — My wish: To launch a new era of openness in business, Charmian Gooch, 2014 — https://www.ted.com/talks/charmian_gooch_my_wish_to_launch_a_new_era_of_openness_in_business — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:195` — The sticky wonder of gecko feet, Robert Full, 2005 — https://www.ted.com/talks/robert_full_the_sticky_wonder_of_gecko_feet — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1972` — Be passionate. Be courageous. Be your best., Gabby Giffords and Mark Kelly, 2014 — https://www.ted.com/talks/gabby_giffords_and_mark_kelly_be_passionate_be_courageous_be_your_best — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:19756` — A new way to remove CO2 from the atmosphere, Jennifer Wilcox, 2018 — https://www.ted.com/talks/jennifer_wilcox_a_new_way_to_remove_co2_from_the_atmosphere — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1982` — Tiny satellites show us the Earth as it changes in near-real-time, Will Marshall, 2014 — https://www.ted.com/talks/will_marshall_tiny_satellites_show_us_the_earth_as_it_changes_in_near_real_time — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:19851` — A new way to monitor vital signs (that can see through walls), Dina Katabi, 2018 — https://www.ted.com/talks/dina_katabi_a_new_way_to_monitor_vital_signs_that_can_see_through_walls — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:199` — A performance of &quot;Mathemagic&quot;, Arthur Benjamin, 2005 — https://www.ted.com/talks/arthur_benjamin_a_performance_of_mathemagic — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:1993` — Comics that ask &quot;what if?&quot;, Randall Munroe, 2014 — https://www.ted.com/talks/randall_munroe_comics_that_ask_what_if — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2008` — How to talk to veterans about war, Wes Moore, 2014 — https://www.ted.com/talks/wes_moore_how_to_talk_to_veterans_about_war — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:20259` — The genius behind some of the world's most famous buildings, Renzo Piano, 2018 — https://www.ted.com/talks/renzo_piano_the_genius_behind_some_of_the_world_s_most_famous_buildings — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2026` — What's next in 3D printing, Avi Reichental, 2014 — https://www.ted.com/talks/avi_reichental_what_s_next_in_3d_printing — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:20268` — You may be accidentally investing in cigarette companies, Bronwyn King, 2017 — https://www.ted.com/talks/bronwyn_king_you_may_be_accidentally_investing_in_cigarette_companies — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:20319` — How do cigarettes affect the body?, Krishna Sudhir, 2018 — https://www.ted.com/talks/krishna_sudhir_how_do_cigarettes_affect_the_body — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2034` — How to speak so that people want to listen, Julian Treasure, 2013 — https://www.ted.com/talks/julian_treasure_how_to_speak_so_that_people_want_to_listen — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2035` — The 1s and 0s behind cyber warfare, Chris Domas, 2013 — https://www.ted.com/talks/chris_domas_the_1s_and_0s_behind_cyber_warfare — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2037` — Can prejudice ever be a good thing?, Paul Bloom, 2014 — https://www.ted.com/talks/paul_bloom_can_prejudice_ever_be_a_good_thing — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:205` — The mystery box, J.J. Abrams, 2007 — https://www.ted.com/talks/j_j_abrams_the_mystery_box — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:20519` — Why we choke under pressure -- and how to avoid it, Sian Leah Beilock, 2017 — https://www.ted.com/talks/sian_leah_beilock_why_we_choke_under_pressure_and_how_to_avoid_it — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2057` — How prisons can help inmates live meaningful lives, Dan Pacholke, 2014 — https://www.ted.com/talks/dan_pacholke_how_prisons_can_help_inmates_live_meaningful_lives — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2061` — A Magna Carta for the web, Tim Berners-Lee, 2014 — https://www.ted.com/talks/tim_berners_lee_a_magna_carta_for_the_web — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2068` — Find your voice against gender violence, Meera Vijayann, 2014 — https://www.ted.com/talks/meera_vijayann_find_your_voice_against_gender_violence — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:209` — Rebuilding a neighborhood with beauty, dignity, hope, Bill Strickland, 2002 — https://www.ted.com/talks/bill_strickland_rebuilding_a_neighborhood_with_beauty_dignity_hope — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2095` — The courage to tell a hidden story, Eman Mohammed, 2014 — https://www.ted.com/talks/eman_mohammed_the_courage_to_tell_a_hidden_story — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:20975` — A love letter to realism in a time of grief, Mark Pollock and Simone George, 2018 — https://www.ted.com/talks/mark_pollock_and_simone_george_a_love_letter_to_realism_in_a_time_of_grief — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2124` — 4 lessons I learned from taking a stand against drugs and gun violence, Ilona Szabó de Carvalho, 2014 — https://www.ted.com/talks/ilona_szabo_de_carvalho_4_lessons_i_learned_from_taking_a_stand_against_drugs_and_gun_violence — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:213` — A song of the city, Jaime Lerner, 2007 — https://www.ted.com/talks/jaime_lerner_a_song_of_the_city — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2130` — Why we need to end the War on Drugs, Ethan Nadelmann, 2014 — https://www.ted.com/talks/ethan_nadelmann_why_we_need_to_end_the_war_on_drugs — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2139` — How to protect fast-growing cities from failing, Robert Muggah, 2014 — https://www.ted.com/talks/robert_muggah_how_to_protect_fast_growing_cities_from_failing — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2148` — The world's most boring television ... and why it's hilariously addictive, Thomas Hellum, 2014 — https://www.ted.com/talks/thomas_hellum_the_world_s_most_boring_television_and_why_it_s_hilariously_addictive — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2149` — The small and surprisingly dangerous detail the police track about you, Catherine Crump, 2014 — https://www.ted.com/talks/catherine_crump_the_small_and_surprisingly_dangerous_detail_the_police_track_about_you — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2158` — Go ahead, make up new words!, Erin McKean, 2014 — https://www.ted.com/talks/erin_mckean_go_ahead_make_up_new_words — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2164` — A forensic anthropologist who brings closure for the &quot;disappeared&quot;, Fredy Peccerelli, 2014 — https://www.ted.com/talks/fredy_peccerelli_a_forensic_anthropologist_who_brings_closure_for_the_disappeared — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:21650` — The myth of Hercules, Alex Gendler, 2018 — https://www.ted.com/talks/alex_gendler_the_myth_of_hercules — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2166` — Hopeful lessons from the battle to save rainforests, Tasso Azevedo, 2014 — https://www.ted.com/talks/tasso_azevedo_hopeful_lessons_from_the_battle_to_save_rainforests — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2167` — Creative problem-solving in the face of extreme limits, Navi Radjou, 2014 — https://www.ted.com/talks/navi_radjou_creative_problem_solving_in_the_face_of_extreme_limits — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:21804` — How AI could compose a personalized soundtrack to your life, Pierre Barreau, 2018 — https://www.ted.com/talks/pierre_barreau_how_ai_could_compose_a_personalized_soundtrack_to_your_life — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2182` — How to run a company with (almost) no rules, Ricardo Semler, 2014 — https://www.ted.com/talks/ricardo_semler_how_to_run_a_company_with_almost_no_rules — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2183` — Why the buildings of the future will be shaped by ... you, Marc Kushner, 2014 — https://www.ted.com/talks/marc_kushner_why_the_buildings_of_the_future_will_be_shaped_by_you — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:22` — Why people believe weird things, Michael Shermer, 2006 — https://www.ted.com/talks/michael_shermer_why_people_believe_weird_things — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2207` — What I learned as a kid in jail, Ismael Nazario, 2014 — https://www.ted.com/talks/ismael_nazario_what_i_learned_as_a_kid_in_jail — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2210` — How to manage for collective creativity, Linda Hill, 2014 — https://www.ted.com/talks/linda_hill_how_to_manage_for_collective_creativity — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2231` — My desperate journey with a human smuggler, Barat Ali Batoor, 2014 — https://www.ted.com/talks/barat_ali_batoor_my_desperate_journey_with_a_human_smuggler — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2232` — The best kindergarten you’ve ever seen, Takaharu Tezuka, 2014 — https://www.ted.com/talks/takaharu_tezuka_the_best_kindergarten_you_ve_ever_seen — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2241` — The case for engineering our food, Pamela Ronald, 2015 — https://www.ted.com/talks/pamela_ronald_the_case_for_engineering_our_food — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2248` — A song for my hero, the woman who rowed into a hurricane, Dawn Landes, 2015 — https://www.ted.com/talks/dawn_landes_a_song_for_my_hero_the_woman_who_rowed_into_a_hurricane — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2252` — Rethinking infidelity ... a talk for anyone who has ever loved, Esther Perel, 2015 — https://www.ted.com/talks/esther_perel_rethinking_infidelity_a_talk_for_anyone_who_has_ever_loved — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2254` — Chimps have feelings and thoughts. They should also have rights, Steven Wise, 2015 — https://www.ted.com/talks/steven_wise_chimps_have_feelings_and_thoughts_they_should_also_have_rights — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2255` — The joy of surfing in ice-cold water, Chris Burkard, 2015 — https://www.ted.com/talks/chris_burkard_the_joy_of_surfing_in_ice_cold_water — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2262` — What does my headscarf mean to you?, Yassmin Abdel-Magied, 2014 — https://www.ted.com/talks/yassmin_abdel_magied_what_does_my_headscarf_mean_to_you — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2263` — How this FBI strategy is actually creating US-based terrorists, Trevor Aaronson, 2015 — https://www.ted.com/talks/trevor_aaronson_how_this_fbi_strategy_is_actually_creating_us_based_terrorists — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:22752` — Why museums are returning cultural treasures, Chip Colwell, 2017 — https://www.ted.com/talks/chip_colwell_why_museums_are_returning_cultural_treasures — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2277` — Do we see reality as it is?, Donald Hoffman, 2015 — https://www.ted.com/talks/donald_hoffman_do_we_see_reality_as_it_is — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2284` — Confessions of a bad feminist, Roxane Gay, 2015 — https://www.ted.com/talks/roxane_gay_confessions_of_a_bad_feminist — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2289` — What do we do when antibiotics don't work any more?, Maryn McKenna, 2015 — https://www.ted.com/talks/maryn_mckenna_what_do_we_do_when_antibiotics_don_t_work_any_more — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2294` — The math behind basketball's wildest moves, Rajiv Maheswaran, 2015 — https://www.ted.com/talks/rajiv_maheswaran_the_math_behind_basketball_s_wildest_moves — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:23087` — The simple genius of a good graphic, Tommy McCall, 2018 — https://www.ted.com/talks/tommy_mccall_the_simple_genius_of_a_good_graphic — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:231` — My days as a young rebel, Frank Gehry, 1990 — https://www.ted.com/talks/frank_gehry_my_days_as_a_young_rebel — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2310` — How I learned to communicate my inner life with Asperger's, Alix Generous, 2015 — https://www.ted.com/talks/alix_generous_how_i_learned_to_communicate_my_inner_life_with_asperger_s — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2332` — How to find work you love, Scott Dinsmore, 2012 — https://www.ted.com/talks/scott_dinsmore_how_to_find_work_you_love — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2333` — Don't ask where I'm from, ask where I'm a local, Taiye Selasi, 2014 — https://www.ted.com/talks/taiye_selasi_don_t_ask_where_i_m_from_ask_where_i_m_a_local — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2336` — 4 powerful poems about Parkinson's and growing older, Robin Morgan, 2015 — https://www.ted.com/talks/robin_morgan_4_powerful_poems_about_parkinson_s_and_growing_older — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2337` — How I stopped the Taliban from shutting down my school, Sakena Yacoobi, 2015 — https://www.ted.com/talks/sakena_yacoobi_how_i_stopped_the_taliban_from_shutting_down_my_school — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2344` — Design at the intersection of technology and biology, Neri Oxman, 2015 — https://www.ted.com/talks/neri_oxman_design_at_the_intersection_of_technology_and_biology — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2354` —  How CRISPR lets us edit our DNA, Jennifer Doudna, 2015 — https://www.ted.com/talks/jennifer_doudna_how_crispr_lets_us_edit_our_dna — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2364` — Social services are broken. How we can fix them, Hilary Cottam, 2015 — https://www.ted.com/talks/hilary_cottam_social_services_are_broken_how_we_can_fix_them — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2365` — Art that lets you talk back to NSA spies, Mathias Jud, 2015 — https://www.ted.com/talks/mathias_jud_art_that_lets_you_talk_back_to_nsa_spies — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:23658` —  How I'm using LEGO to teach Arabic, Ghada Wali, 2017 — https://www.ted.com/talks/ghada_wali_how_i_m_using_lego_to_teach_arabic — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2367` — The coolest animal you know nothing about ... and how we can save it, Patrícia Medici, 2015 — https://www.ted.com/talks/patricia_medici_the_coolest_animal_you_know_nothing_about_and_how_we_can_save_it — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2372` — How I'm working for change inside my church, Chelsea Shields, 2015 — https://www.ted.com/talks/chelsea_shields_how_i_m_working_for_change_inside_my_church — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2375` — Why great architecture should tell a story, Ole Scheeren, 2015 — https://www.ted.com/talks/ole_scheeren_why_great_architecture_should_tell_a_story — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2378` — The exhilarating peace of freediving, Guillaume Néry, 2013 — https://www.ted.com/talks/guillaume_nery_the_exhilarating_peace_of_freediving — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:23799` — Situational irony: The opposite of what you think, Christopher Warner, 2012 — https://www.ted.com/talks/christopher_warner_situational_irony_the_opposite_of_what_you_think — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:23813` — Is light a particle or a wave?, Colm Kelleher, 2013 — https://www.ted.com/talks/colm_kelleher_is_light_a_particle_or_a_wave — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:23843` — How Mendel's pea plants helped us understand genetics, Hortensia Jiménez Díaz, 2013 — https://www.ted.com/talks/hortensia_jimenez_diaz_how_mendel_s_pea_plants_helped_us_understand_genetics — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:23889` — What's an algorithm?, David J. Malan, 2013 — https://www.ted.com/talks/david_j_malan_what_s_an_algorithm — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:23903` — What color is Tuesday? Exploring synesthesia, Richard E. Cytowic, 2013 — https://www.ted.com/talks/richard_e_cytowic_what_color_is_tuesday_exploring_synesthesia — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:23915` — How to set the table, Anna Post, 2013 — https://www.ted.com/talks/anna_post_how_to_set_the_table — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:23919` — If superpowers were real: Immortality, Joy Lin, 2013 — https://www.ted.com/talks/joy_lin_if_superpowers_were_real_immortality — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:23956` — Should you trust your first impression?, Peter Mende-Siedlecki, 2013 — https://www.ted.com/talks/peter_mende_siedlecki_should_you_trust_your_first_impression — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2399` — What makes a good life? Lessons from the longest study on happiness, Robert Waldinger, 2015 — https://www.ted.com/talks/robert_waldinger_what_makes_a_good_life_lessons_from_the_longest_study_on_happiness — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:24021` — The Infinite Hotel Paradox, Jeff Dekofsky, 2014 — https://www.ted.com/talks/jeff_dekofsky_the_infinite_hotel_paradox — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:24036` — Why do we cry? The three types of tears, Alex Gendler, 2014 — https://www.ted.com/talks/alex_gendler_why_do_we_cry_the_three_types_of_tears — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:24053` — Why is ketchup so hard to pour?, George Zaidan, 2014 — https://www.ted.com/talks/george_zaidan_why_is_ketchup_so_hard_to_pour — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2406` — I love being a police officer, but we need reform, Melvin Russell, 2015 — https://www.ted.com/talks/melvin_russell_i_love_being_a_police_officer_but_we_need_reform — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:24060` — How tsunamis work, Alex Gendler, 2014 — https://www.ted.com/talks/alex_gendler_how_tsunamis_work — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2407` — How I turned a deadly plant into a thriving business, Achenyo Idachaba, 2015 — https://www.ted.com/talks/achenyo_idachaba_how_i_turned_a_deadly_plant_into_a_thriving_business — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2410` — Shape-shifting tech will change work as we know it, Sean Follmer, 2015 — https://www.ted.com/talks/sean_follmer_shape_shifting_tech_will_change_work_as_we_know_it — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2416` — Should you be able to patent a human gene?, Tania Simoncelli, 2014 — https://www.ted.com/talks/tania_simoncelli_should_you_be_able_to_patent_a_human_gene — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:24171` — The sonic boom problem, Katerina Kaouri, 2015 — https://www.ted.com/talks/katerina_kaouri_the_sonic_boom_problem — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:24183` — The real story behind Archimedes' Eureka!, Armand D'Angour, 2015 — https://www.ted.com/talks/armand_d_angour_the_real_story_behind_archimedes_eureka — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:24199` — How to unboil an egg, Eleanor Nelsen, 2015 — https://www.ted.com/talks/eleanor_nelsen_how_to_unboil_an_egg — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:242` — Questioning the universe, Stephen Hawking, 2008 — https://www.ted.com/talks/stephen_hawking_questioning_the_universe — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:24205` — The wars that inspired Game of Thrones, Alex Gendler, 2015 — https://www.ted.com/talks/alex_gendler_the_wars_that_inspired_game_of_thrones — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:24255` — What makes the Great Wall of China so extraordinary, Megan Campisi and Pen-Pen Chen, 2015 — https://www.ted.com/talks/megan_campisi_and_pen_pen_chen_what_makes_the_great_wall_of_china_so_extraordinary — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:24262` — Where does gold come from?, David Lunney, 2015 — https://www.ted.com/talks/david_lunney_where_does_gold_come_from — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2428` — The problem with race-based medicine, Dorothy Roberts, 2015 — https://www.ted.com/talks/dorothy_roberts_the_problem_with_race_based_medicine — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:243` — New thinking on the climate crisis, Al Gore, 2008 — https://www.ted.com/talks/al_gore_new_thinking_on_the_climate_crisis — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:24323` — How do schools of fish swim in harmony?, Nathan S. Jacobs, 2016 — https://www.ted.com/talks/nathan_s_jacobs_how_do_schools_of_fish_swim_in_harmony — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:24379` — The paradox of value, Akshita Agarwal, 2016 — https://www.ted.com/talks/akshita_agarwal_the_paradox_of_value — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2441` — The case for optimism on climate change, Al Gore, 2016 — https://www.ted.com/talks/al_gore_the_case_for_optimism_on_climate_change — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2443` — Uber's plan to get more people into fewer cars, Travis Kalanick, 2016 — https://www.ted.com/talks/travis_kalanick_uber_s_plan_to_get_more_people_into_fewer_cars — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:24447` — How to practice effectively...for just about anything, Annie Bosler and Don Greene, 2017 — https://www.ted.com/talks/annie_bosler_and_don_greene_how_to_practice_effectively_for_just_about_anything — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:24457` — Meet the tardigrade, the toughest animal on Earth, Thomas Boothby, 2017 — https://www.ted.com/talks/thomas_boothby_meet_the_tardigrade_the_toughest_animal_on_earth — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2447` — How Airbnb designs for trust, Joe Gebbia, 2016 — https://www.ted.com/talks/joe_gebbia_how_airbnb_designs_for_trust — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:24509` — Will the ocean ever run out of fish?, Ayana Elizabeth Johnson and Jennifer Jacquet, 2017 — https://www.ted.com/talks/ayana_elizabeth_johnson_and_jennifer_jacquet_will_the_ocean_ever_run_out_of_fish — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2453` — A prosecutor's vision for a better justice system, Adam Foss, 2016 — https://www.ted.com/talks/adam_foss_a_prosecutor_s_vision_for_a_better_justice_system — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2461` — A futuristic vision of the age of holograms, Alex Kipman, 2016 — https://www.ted.com/talks/alex_kipman_a_futuristic_vision_of_the_age_of_holograms — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2462` — How young Africans found a voice on Twitter, Siyanda Mohutsiwa, 2016 — https://www.ted.com/talks/siyanda_mohutsiwa_how_young_africans_found_a_voice_on_twitter — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2463` — The beauty of human skin in every color, Angélica Dass, 2016 — https://www.ted.com/talks/angelica_dass_the_beauty_of_human_skin_in_every_color — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2467` — A new superweapon in the fight against cancer, Paula Hammond, 2015 — https://www.ted.com/talks/paula_hammond_a_new_superweapon_in_the_fight_against_cancer — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2475` — How megacities are changing the map of the world, Parag Khanna, 2016 — https://www.ted.com/talks/parag_khanna_how_megacities_are_changing_the_map_of_the_world — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2489` — A provocative way to finance the fight against climate change, Michael Metcalfe, 2015 — https://www.ted.com/talks/michael_metcalfe_a_provocative_way_to_finance_the_fight_against_climate_change — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:25054` — How whistle-blowers shape history, Kelly Richmond Pope, 2017 — https://www.ted.com/talks/kelly_richmond_pope_how_whistle_blowers_shape_history — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2508` — The beauty of being a misfit, Lidia Yuknavitch, 2016 — https://www.ted.com/talks/lidia_yuknavitch_the_beauty_of_being_a_misfit — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2518` — What's so sexy about math?, Cédric Villani, 2016 — https://www.ted.com/talks/cedric_villani_what_s_so_sexy_about_math — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2522` — 3 reasons why we can win the fight against poverty, Andrew Youn, 2016 — https://www.ted.com/talks/andrew_youn_3_reasons_why_we_can_win_the_fight_against_poverty — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2533` — How computers are learning to be creative, Blaise Agüera y Arcas, 2016 — https://www.ted.com/talks/blaise_aguera_y_arcas_how_computers_are_learning_to_be_creative — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:25340` — Why should you read &quot;Waiting for Godot&quot;?, Iseult Gillespie, 2018 — https://www.ted.com/talks/iseult_gillespie_why_should_you_read_waiting_for_godot — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2540` — A forgotten Space Age technology could change how we grow food, Lisa Dyson, 2016 — https://www.ted.com/talks/lisa_dyson_a_forgotten_space_age_technology_could_change_how_we_grow_food — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2546` — How to grow a forest in your backyard, Shubhendu Sharma, 2016 — https://www.ted.com/talks/shubhendu_sharma_how_to_grow_a_forest_in_your_backyard — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2551` — Nature is everywhere -- we just need to learn to see it, Emma Marris, 2016 — https://www.ted.com/talks/emma_marris_nature_is_everywhere_we_just_need_to_learn_to_see_it — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2554` — The future of money, Neha Narula, 2016 — https://www.ted.com/talks/neha_narula_the_future_of_money — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:25595` — Why being respectful to your coworkers is good for business, Christine Porath, 2018 — https://www.ted.com/talks/christine_porath_why_being_respectful_to_your_coworkers_is_good_for_business — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2565` — What we can do to die well, Timothy Ihrig, 2013 — https://www.ted.com/talks/timothy_ihrig_what_we_can_do_to_die_well — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:25671` — How I climbed a 3,000-foot vertical cliff — without ropes, Alex Honnold, 2018 — https://www.ted.com/talks/alex_honnold_how_i_climbed_a_3_000_foot_vertical_cliff_without_ropes — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2571` — The spellbinding art of human anatomy, Vanessa Ruiz, 2015 — https://www.ted.com/talks/vanessa_ruiz_the_spellbinding_art_of_human_anatomy — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2572` — Bring on the female superheroes!, Christopher Bell, 2015 — https://www.ted.com/talks/christopher_bell_bring_on_the_female_superheroes — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2574` — Why you should talk to strangers, Kio Stark, 2016 — https://www.ted.com/talks/kio_stark_why_you_should_talk_to_strangers — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2585` — Why you should know how much your coworkers get paid, David Burkus, 2016 — https://www.ted.com/talks/david_burkus_why_you_should_know_how_much_your_coworkers_get_paid — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2587` — There's no such thing as not voting, Eric Liu, 2016 — https://www.ted.com/talks/eric_liu_there_s_no_such_thing_as_not_voting — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2588` — America's forgotten working class, J.D. Vance, 2016 — https://www.ted.com/talks/j_d_vance_america_s_forgotten_working_class — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2590` — Technology hasn't changed love. Here's why, Helen Fisher, 2016 — https://www.ted.com/talks/helen_fisher_technology_hasn_t_changed_love_here_s_why — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2594` — What reality are you creating for yourself?, Isaac Lidsky, 2016 — https://www.ted.com/talks/isaac_lidsky_what_reality_are_you_creating_for_yourself — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2600` — How loss helped one artist find beauty in imperfection, Alyssa Monks, 2015 — https://www.ted.com/talks/alyssa_monks_how_loss_helped_one_artist_find_beauty_in_imperfection — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2604` — We've stopped trusting institutions and started trusting strangers, Rachel Botsman, 2016 — https://www.ted.com/talks/rachel_botsman_we_ve_stopped_trusting_institutions_and_started_trusting_strangers — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2606` — Machine intelligence makes human morals more important, Zeynep Tufekci, 2016 — https://www.ted.com/talks/zeynep_tufekci_machine_intelligence_makes_human_morals_more_important — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2608` — The unexpected challenges of a country's first election, Philippa Neave, 2016 — https://www.ted.com/talks/philippa_neave_the_unexpected_challenges_of_a_country_s_first_election — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2609` — What a driverless world could look like, Wanis Kabbaj, 2016 — https://www.ted.com/talks/wanis_kabbaj_what_a_driverless_world_could_look_like — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2618` — How the US should use its superpower status, Ian Bremmer, 2016 — https://www.ted.com/talks/ian_bremmer_how_the_us_should_use_its_superpower_status — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2627` — What happens when you have a disease doctors can't diagnose, Jennifer Brea, 2016 — https://www.ted.com/talks/jennifer_brea_what_happens_when_you_have_a_disease_doctors_can_t_diagnose — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2632` — What will humans look like in 100 years?, Juan Enriquez, 2016 — https://www.ted.com/talks/juan_enriquez_what_will_humans_look_like_in_100_years — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2638` — What I learned from 100 days of rejection, Jia Jiang, 2015 — https://www.ted.com/talks/jia_jiang_what_i_learned_from_100_days_of_rejection — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2644` — Why curiosity is the key to science and medicine, Kevin B. Jones, 2015 — https://www.ted.com/talks/kevin_b_jones_why_curiosity_is_the_key_to_science_and_medicine — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2648` — Could a drug prevent depression and PTSD?, Beck Brachman, 2016 — https://www.ted.com/talks/beck_brachman_could_a_drug_prevent_depression_and_ptsd — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2652` — Are you a giver or a taker?, Adam Grant, 2016 — https://www.ted.com/talks/adam_grant_are_you_a_giver_or_a_taker — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2658` — The lies we tell pregnant women, Sofia Jawed-Wessel, 2016 — https://www.ted.com/talks/sofia_jawed_wessel_the_lies_we_tell_pregnant_women — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2660` — The next step in nanotechnology, George Tulevski, 2016 — https://www.ted.com/talks/george_tulevski_the_next_step_in_nanotechnology — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2671` — The incredible inventions of intuitive AI, Maurice Conti, 2016 — https://www.ted.com/talks/maurice_conti_the_incredible_inventions_of_intuitive_ai — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2673` — Help discover ancient ruins -- before it's too late, Sarah Parcak, 2016 — https://www.ted.com/talks/sarah_parcak_help_discover_ancient_ruins_before_it_s_too_late — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2674` — Why you should love statistics, Alan Smith, 2016 — https://www.ted.com/talks/alan_smith_why_you_should_love_statistics — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2675` — How jails extort the poor, Salil Dudani, 2016 — https://www.ted.com/talks/salil_dudani_how_jails_extort_the_poor — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:268` — A hospital tour in Nigeria, Seyi Oyesola, 2007 — https://www.ted.com/talks/seyi_oyesola_a_hospital_tour_in_nigeria — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2680` — New nanotech to detect cancer early, Joshua Smith, 2016 — https://www.ted.com/talks/joshua_smith_new_nanotech_to_detect_cancer_early — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2681` — My son was a Columbine shooter. This is my story, Sue Klebold, 2016 — https://www.ted.com/talks/sue_klebold_my_son_was_a_columbine_shooter_this_is_my_story — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2683` — What it's like to be a parent in a war zone, Aala El-Khani, 2016 — https://www.ted.com/talks/aala_el_khani_what_it_s_like_to_be_a_parent_in_a_war_zone — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:269` — Memes and &quot;temes&quot;, Susan Blackmore, 2008 — https://www.ted.com/talks/susan_blackmore_memes_and_temes — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:26913` — The case for a decentralized internet, Tamas Kocsis, 2018 — https://www.ted.com/talks/tamas_kocsis_the_case_for_a_decentralized_internet — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2694` — The data behind Hollywood's sexism, Stacy Smith, 2016 — https://www.ted.com/talks/stacy_smith_the_data_behind_hollywood_s_sexism — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2695` — Nationalism vs. globalism: the new political divide, Yuval Noah Harari, 2017 — https://www.ted.com/talks/yuval_noah_harari_nationalism_vs_globalism_the_new_political_divide — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:270` — The &quot;bottom billion&quot;, Paul Collier, 2008 — https://www.ted.com/talks/paul_collier_the_bottom_billion — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2708` — What young women believe about their own sexual pleasure, Peggy Orenstein, 2016 — https://www.ted.com/talks/peggy_orenstein_what_young_women_believe_about_their_own_sexual_pleasure — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2712` — Asking for help is a strength, not a weakness, Michele L. Sullivan, 2016 — https://www.ted.com/talks/michele_l_sullivan_asking_for_help_is_a_strength_not_a_weakness — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2718` — 3 ways to spot a bad statistic, Mona Chalabi, 2017 — https://www.ted.com/talks/mona_chalabi_3_ways_to_spot_a_bad_statistic — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2730` — In praise of conflict, Jonathan Marks, 2017 — https://www.ted.com/talks/jonathan_marks_in_praise_of_conflict — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2734` — How do you build a sacred space?, Siamak Hariri, 2017 — https://www.ted.com/talks/siamak_hariri_how_do_you_build_a_sacred_space — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2737` — How fake news does real harm, Stephanie Busari, 2017 — https://www.ted.com/talks/stephanie_busari_how_fake_news_does_real_harm — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:27383` — How to disagree productively and find common ground, Julia Dhar, 2018 — https://www.ted.com/talks/julia_dhar_how_to_disagree_productively_and_find_common_ground — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2741` — How I learned to read -- and trade stocks -- in prison, Curtis &quot;Wall Street&quot; Carroll, 2016 — https://www.ted.com/talks/curtis_wall_street_carroll_how_i_learned_to_read_and_trade_stocks_in_prison — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2749` — How playing an instrument benefits your brain, Anita Collins, 2014 — https://www.ted.com/talks/anita_collins_how_playing_an_instrument_benefits_your_brain — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:27674` — The myth of Sisyphus, Alex Gendler, 2018 — https://www.ted.com/talks/alex_gendler_the_myth_of_sisyphus — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2777` — Poetry, music and identity, Jorge Drexler, 2017 — https://www.ted.com/talks/jorge_drexler_poetry_music_and_identity — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2781` — 3 principles for creating safer AI, Stuart Russell, 2017 — https://www.ted.com/talks/stuart_russell_3_principles_for_creating_safer_ai — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2782` — How pollution is changing the ocean's chemistry, Triona McGrath, 2016 — https://www.ted.com/talks/triona_mcgrath_how_pollution_is_changing_the_ocean_s_chemistry — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2785` — Poverty isn't a lack of character; it's a lack of cash, Rutger Bregman, 2017 — https://www.ted.com/talks/rutger_bregman_poverty_isn_t_a_lack_of_character_it_s_a_lack_of_cash — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2786` — Why I speak up about living with epilepsy, Sitawa Wafula, 2017 — https://www.ted.com/talks/sitawa_wafula_why_i_speak_up_about_living_with_epilepsy — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:27952` — The importance of diversity in the comic book universe, Sana Amanat, 2014 — https://www.ted.com/talks/sana_amanat_the_importance_of_diversity_in_the_comic_book_universe — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2799` — Why you should define your fears instead of your goals, Tim Ferriss, 2017 — https://www.ted.com/talks/tim_ferriss_why_you_should_define_your_fears_instead_of_your_goals — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2804` — How I built a jet suit, Richard Browning, 2017 — https://www.ted.com/talks/richard_browning_how_i_built_a_jet_suit — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2813` — Why journalists have an obligation to challenge power, Jorge Ramos, 2017 — https://www.ted.com/talks/jorge_ramos_why_journalists_have_an_obligation_to_challenge_power — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2826` — Can art amend history?, Titus Kaphar, 2017 — https://www.ted.com/talks/titus_kaphar_can_art_amend_history — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2836` — How your brain decides what is beautiful, Anjan Chatterjee, 2016 — https://www.ted.com/talks/anjan_chatterjee_how_your_brain_decides_what_is_beautiful — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2840` — A practical way to help the homeless find work and safety, Richard J. Berry, 2017 — https://www.ted.com/talks/richard_j_berry_a_practical_way_to_help_the_homeless_find_work_and_safety — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2845` — The era of blind faith in big data must end, Cathy O'Neil, 2017 — https://www.ted.com/talks/cathy_o_neil_the_era_of_blind_faith_in_big_data_must_end — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2849` — You owe it to yourself to experience a total solar eclipse, David Baron, 2017 — https://www.ted.com/talks/david_baron_you_owe_it_to_yourself_to_experience_a_total_solar_eclipse — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2855` — A smog vacuum cleaner and other magical city designs, Daan Roosegaarde, 2017 — https://www.ted.com/talks/daan_roosegaarde_a_smog_vacuum_cleaner_and_other_magical_city_designs — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2859` — How to build a company where the best ideas win, Ray Dalio, 2017 — https://www.ted.com/talks/ray_dalio_how_to_build_a_company_where_the_best_ideas_win — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2863` — &quot;The Sacred Art of the Ori&quot;, Laolu Senbanjo, 2017 — https://www.ted.com/talks/laolu_senbanjo_the_sacred_art_of_the_ori — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2865` — Would you live in a floating city in the sky?, Tomás Saraceno, 2017 — https://www.ted.com/talks/tomas_saraceno_would_you_live_in_a_floating_city_in_the_sky — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2870` — What intelligent machines can learn from a school of fish, Radhika Nagpal, 2017 — https://www.ted.com/talks/radhika_nagpal_what_intelligent_machines_can_learn_from_a_school_of_fish — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2875` — A forgotten ancient grain that could help Africa prosper, Pierre Thiam, 2017 — https://www.ted.com/talks/pierre_thiam_a_forgotten_ancient_grain_that_could_help_africa_prosper — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:288` — One Laptop per Child, two years on, Nicholas Negroponte, 2007 — https://www.ted.com/talks/nicholas_negroponte_one_laptop_per_child_two_years_on — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2885` — Mind-blowing, magnified portraits of insects, Levon Biss, 2017 — https://www.ted.com/talks/levon_biss_mind_blowing_magnified_portraits_of_insects — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2890` — What it's like to be a woman in Hollywood, Naomi McDougall Jones, 2016 — https://www.ted.com/talks/naomi_mcdougall_jones_what_it_s_like_to_be_a_woman_in_hollywood — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:2894` — 3 fears about screen time for kids -- and why they're not true, Sara DeWitt, 2017 — https://www.ted.com/talks/sara_dewitt_3_fears_about_screen_time_for_kids_and_why_they_re_not_true — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:29263` — The work that makes all other work possible, Ai-jen Poo, 2018 — https://www.ted.com/talks/ai_jen_poo_the_work_that_makes_all_other_work_possible — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:30295` — The joyful, perplexing world of puzzle hunts, Alex Rosenthal, 2018 — https://www.ted.com/talks/alex_rosenthal_the_joyful_perplexing_world_of_puzzle_hunts — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:31122` — Why should you read &quot;Fahrenheit 451&quot;?, Iseult Gillespie, 2019 — https://www.ted.com/talks/iseult_gillespie_why_should_you_read_fahrenheit_451 — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:31376` — A mother and son's photographic journey through dementia, Tony Luciani, 2018 — https://www.ted.com/talks/tony_luciani_a_mother_and_son_s_photographic_journey_through_dementia — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:31630` — A powerful way to unleash your natural creativity, Tim Harford, 2018 — https://www.ted.com/talks/tim_harford_a_powerful_way_to_unleash_your_natural_creativity — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:319` — The next 5,000 days of the web, Kevin Kelly, 2007 — https://www.ted.com/talks/kevin_kelly_the_next_5_000_days_of_the_web — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:320` — A computer that works like the brain, Kwabena Boahen, 2007 — https://www.ted.com/talks/kwabena_boahen_a_computer_that_works_like_the_brain — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:321` — The math and magic of origami, Robert Lang, 2008 — https://www.ted.com/talks/robert_lang_the_math_and_magic_of_origami — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:32269` — The uncomplicated truth about women's sexuality, Sarah Barmak, 2016 — https://www.ted.com/talks/sarah_barmak_the_uncomplicated_truth_about_women_s_sexuality — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:32414` — How doctors can help low-income patients (and still make a profit), P.J. Parmar, 2018 — https://www.ted.com/talks/p_j_parmar_how_doctors_can_help_low_income_patients_and_still_make_a_profit — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:326` — Shedding light on dark matter, Patricia Burchat, 2008 — https://www.ted.com/talks/patricia_burchat_shedding_light_on_dark_matter — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:330` — How I became an activist, Ory Okolloh, 2007 — https://www.ted.com/talks/ory_okolloh_how_i_became_an_activist — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:335` — Our next giant leap, Peter Diamandis, 2005 — https://www.ted.com/talks/peter_diamandis_our_next_giant_leap — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:3364` — A pro wrestler's guide to confidence, Mike Kinney, 2017 — https://www.ted.com/talks/mike_kinney_a_pro_wrestler_s_guide_to_confidence — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:3367` — The new age of corporate monopolies, Margrethe Vestager, 2017 — https://www.ted.com/talks/margrethe_vestager_the_new_age_of_corporate_monopolies — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:33800` — The sexual deception of orchids, Anne Gaskett, 2019 — https://www.ted.com/talks/anne_gaskett_the_sexual_deception_of_orchids — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:339` — The web is more than &quot;better TV&quot;, Peter Hirshberg, 2007 — https://www.ted.com/talks/peter_hirshberg_the_web_is_more_than_better_tv — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:34369` — What if all US health care costs were transparent?, Jeanne Pinder, 2018 — https://www.ted.com/talks/jeanne_pinder_what_if_all_us_health_care_costs_were_transparent — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:344` — How to survive a nuclear attack, Irwin Redlener, 2008 — https://www.ted.com/talks/irwin_redlener_how_to_survive_a_nuclear_attack — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:346` — A free digital library, Brewster Kahle, 2007 — https://www.ted.com/talks/brewster_kahle_a_free_digital_library — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:35` — How we discovered DNA, James Watson, 2005 — https://www.ted.com/talks/james_watson_how_we_discovered_dna — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:351` — Health and the human mind, Marvin Minsky, 2003 — https://www.ted.com/talks/marvin_minsky_health_and_the_human_mind — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:359` — The Blur Building and other tech-empowered architecture, Liz Diller, 2007 — https://www.ted.com/talks/liz_diller_the_blur_building_and_other_tech_empowered_architecture — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:3596` — Sci-fi stories that imagine a future Africa, Nnedi Okorafor, 2017 — https://www.ted.com/talks/nnedi_okorafor_sci_fi_stories_that_imagine_a_future_africa — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:361` — Are games better than life?, David Perry, 2006 — https://www.ted.com/talks/david_perry_are_games_better_than_life — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:3618` — Why must artists be poor?, Hadi Eldebek, 2016 — https://www.ted.com/talks/hadi_eldebek_why_must_artists_be_poor — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:3633` — What AI is -- and isn't, Sebastian Thrun and Chris Anderson, 2017 — https://www.ted.com/talks/sebastian_thrun_and_chris_anderson_what_ai_is_and_isn_t — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:36409` — An unexpected tool for understanding inequality: abstract math, Eugenia Cheng, 2018 — https://www.ted.com/talks/eugenia_cheng_an_unexpected_tool_for_understanding_inequality_abstract_math — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:36659` — A short history of trans people's long fight for equality, Samy Nour Younes, 2018 — https://www.ted.com/talks/samy_nour_younes_a_short_history_of_trans_people_s_long_fight_for_equality — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:3694` — How we're using drones to deliver blood and save lives, Keller Rinaudo Cliffton, 2017 — https://www.ted.com/talks/keller_rinaudo_cliffton_how_we_re_using_drones_to_deliver_blood_and_save_lives — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:37123` — Why are earthquakes so hard to predict?, Jean-Baptiste P. Koehl, 2019 — https://www.ted.com/talks/jean_baptiste_p_koehl_why_are_earthquakes_so_hard_to_predict — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:374` — Aliens, love -- where are they?, John Hodgman, 2008 — https://www.ted.com/talks/john_hodgman_aliens_love_where_are_they — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:375` — On glamour, Virginia Postrel, 2004 — https://www.ted.com/talks/virginia_postrel_on_glamour — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:38` — The accelerating power of technology, Ray Kurzweil, 2005 — https://www.ted.com/talks/ray_kurzweil_the_accelerating_power_of_technology — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:392` — Tales of creativity and play, Tim Brown, 2008 — https://www.ted.com/talks/tim_brown_tales_of_creativity_and_play — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:393` — The science of scent, Luca Turin, 2005 — https://www.ted.com/talks/luca_turin_the_science_of_scent — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:394` — Science and democracy, Lee Smolin, 2003 — https://www.ted.com/talks/lee_smolin_science_and_democracy — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:395` — A complicated hero in the war on dictatorship, Samantha Power, 2008 — https://www.ted.com/talks/samantha_power_a_complicated_hero_in_the_war_on_dictatorship — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:400` — Tidying up art, Ursus Wehrli, 2006 — https://www.ted.com/talks/ursus_wehrli_tidying_up_art — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:402` — The Long Now, Stewart Brand, 2004 — https://www.ted.com/talks/stewart_brand_the_long_now — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:403` — A tour of Nollywood, Nigeria's booming film industry, Franco Sacchi, 2007 — https://www.ted.com/talks/franco_sacchi_a_tour_of_nollywood_nigeria_s_booming_film_industry — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:406` — A foie gras parable, Dan Barber, 2008 — https://www.ted.com/talks/dan_barber_a_foie_gras_parable — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:40712` — The Chinese myth of the white snake and the meddling monk, Shunan Teng, 2019 — https://www.ted.com/talks/shunan_teng_the_chinese_myth_of_the_white_snake_and_the_meddling_monk — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:409` — The mysterious lives of giant trees, Richard Preston, 2008 — https://www.ted.com/talks/richard_preston_the_mysterious_lives_of_giant_trees — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:40930` — The lies our culture tells us about what matters -- and a better way to live, David Brooks, 2019 — https://www.ted.com/talks/david_brooks_the_lies_our_culture_tells_us_about_what_matters_and_a_better_way_to_live — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:41224` — Digital humans that look just like us, Doug Roble, 2019 — https://www.ted.com/talks/doug_roble_digital_humans_that_look_just_like_us — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:41225` — The anti-CEO playbook, Hamdi Ulukaya, 2019 — https://www.ted.com/talks/hamdi_ulukaya_the_anti_ceo_playbook — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:416` — A plea for bees, Dennis vanEngelsdorp, 2008 — https://www.ted.com/talks/dennis_vanengelsdorp_a_plea_for_bees — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:41678` — How to deconstruct racism, one headline at a time, Baratunde Thurston, 2019 — https://www.ted.com/talks/baratunde_thurston_how_to_deconstruct_racism_one_headline_at_a_time — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:418` — My library of human imagination, Jay Walker, 2008 — https://www.ted.com/talks/jay_walker_my_library_of_human_imagination — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:43293` — The healing power of reading, Michelle Kuo, 2018 — https://www.ted.com/talks/michelle_kuo_the_healing_power_of_reading — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:433` — The art and craft of bread, Peter Reinhart, 2008 — https://www.ted.com/talks/peter_reinhart_the_art_and_craft_of_bread — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:43333` — The political power of being a good neighbor, Michael Tubbs, 2019 — https://www.ted.com/talks/michael_tubbs_the_political_power_of_being_a_good_neighbor — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:436` — Design and discovery, David Carson, 2003 — https://www.ted.com/talks/david_carson_design_and_discovery — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:44204` — 3 ways to measure your adaptability -- and how to improve it, Natalie Fratto, 2019 — https://www.ted.com/talks/natalie_fratto_3_ways_to_measure_your_adaptability_and_how_to_improve_it — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:44823` — Origami robots that reshape and transform themselves, Jamie Paik, 2019 — https://www.ted.com/talks/jamie_paik_origami_robots_that_reshape_and_transform_themselves — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:45412` — TED talk #45412 (page not resolved: HTTPError) — https://www.ted.com/talks/view/id/45412 — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:45973` — How craving attention makes you less creative, Joseph Gordon-Levitt, 2019 — https://www.ted.com/talks/joseph_gordon_levitt_how_craving_attention_makes_you_less_creative — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:462` — Our loss of wisdom, Barry Schwartz, 2009 — https://www.ted.com/talks/barry_schwartz_our_loss_of_wisdom — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:464` — The El Sistema music revolution, José Antonio Abreu, 2009 — https://www.ted.com/talks/jose_antonio_abreu_the_el_sistema_music_revolution — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:46589` — Family, hope and resilience on the migrant trail, Jon Lowenstein, 2019 — https://www.ted.com/talks/jon_lowenstein_family_hope_and_resilience_on_the_migrant_trail — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:46598` — What I learned about freedom after escaping North Korea, Yeonmi Park, 2019 — https://www.ted.com/talks/yeonmi_park_what_i_learned_about_freedom_after_escaping_north_korea — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:467` — My wish: Protect our oceans, Sylvia Earle, 2009 — https://www.ted.com/talks/sylvia_earle_my_wish_protect_our_oceans — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:472` — My underground art explorations, Miru Kim, 2008 — https://www.ted.com/talks/miru_kim_my_underground_art_explorations — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:475` — How to restore a rainforest, Willie Smits, 2009 — https://www.ted.com/talks/willie_smits_how_to_restore_a_rainforest — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:477` — Learning from dirty jobs, Mike Rowe, 2008 — https://www.ted.com/talks/mike_rowe_learning_from_dirty_jobs — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:48268` — Einstein's twin paradox explained, Amber Stuver, 2019 — https://www.ted.com/talks/amber_stuver_einstein_s_twin_paradox_explained — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:483` — Play is more than just fun, Stuart Brown, 2008 — https://www.ted.com/talks/stuart_brown_play_is_more_than_just_fun — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:48493` — How porn changes the way teens think about sex, Emily F. Rothman, 2018 — https://www.ted.com/talks/emily_f_rothman_how_porn_changes_the_way_teens_think_about_sex — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:48857` — Creativity builds nations, Muthoni Drummer Queen, 2019 — https://www.ted.com/talks/muthoni_drummer_queen_creativity_builds_nations — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:49` — Behind the design of Seattle's library, Joshua Prince-Ramus, 2006 — https://www.ted.com/talks/joshua_prince_ramus_behind_the_design_of_seattle_s_library — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:49046` — Reducing corruption takes a specific kind of investment, Efosa Ojomo, 2019 — https://www.ted.com/talks/efosa_ojomo_reducing_corruption_takes_a_specific_kind_of_investment — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:49433` — This ancient rock is changing our theory on the origin of life, Tara Djokic, 2019 — https://www.ted.com/talks/tara_djokic_this_ancient_rock_is_changing_our_theory_on_the_origin_of_life — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:49439` — What causes an economic recession?, Richard Coffin, 2019 — https://www.ted.com/talks/richard_coffin_what_causes_an_economic_recession — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:49440` — What happens in your brain when you taste food, Camilla Arndal Andersen, 2019 — https://www.ted.com/talks/camilla_arndal_andersen_what_happens_in_your_brain_when_you_taste_food — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:495` — Cool tricks your phone can do, David Pogue, 2008 — https://www.ted.com/talks/david_pogue_cool_tricks_your_phone_can_do — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:506` — Scenes from &quot;My Architect&quot;, Nathaniel Kahn, 2002 — https://www.ted.com/talks/nathaniel_kahn_scenes_from_my_architect — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:50855` — Why it's so hard to make healthy decisions, David Asch, 2018 — https://www.ted.com/talks/david_asch_why_it_s_so_hard_to_make_healthy_decisions — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:50856` — How changing your story can change your life, Lori Gottlieb, 2019 — https://www.ted.com/talks/lori_gottlieb_how_changing_your_story_can_change_your_life — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:50930` — How motivation can fix public systems, Abhishek Gopalka, 2019 — https://www.ted.com/talks/abhishek_gopalka_how_motivation_can_fix_public_systems — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:50958` — The paradox of efficiency, Edward Tenner, 2019 — https://www.ted.com/talks/edward_tenner_the_paradox_of_efficiency — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:51` — Winning the oil endgame, Amory Lovins, 2005 — https://www.ted.com/talks/amory_lovins_winning_the_oil_endgame — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:51070` — Urban architecture inspired by mountains, clouds and volcanoes, Ma Yansong, 2019 — https://www.ted.com/talks/ma_yansong_urban_architecture_inspired_by_mountains_clouds_and_volcanoes — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:51105` — How to save a language from extinction, Daniel Bögre Udell, 2019 — https://www.ted.com/talks/daniel_bogre_udell_how_to_save_a_language_from_extinction — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:512` — A new ecosystem for electric cars, Shai Agassi, 2009 — https://www.ted.com/talks/shai_agassi_a_new_ecosystem_for_electric_cars — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:515` — To upgrade is human, Gregory Stock, 2003 — https://www.ted.com/talks/gregory_stock_to_upgrade_is_human — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:51698` — The business case for working with your toughest critics, Bob Langert, 2019 — https://www.ted.com/talks/bob_langert_the_business_case_for_working_with_your_toughest_critics — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:52190` — How can we support the emotional well-being of teachers?, Sydney Jensen, 2019 — https://www.ted.com/talks/sydney_jensen_how_can_we_support_the_emotional_well_being_of_teachers — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:52396` — Why I draw with robots, Sougwen Chung, 2019 — https://www.ted.com/talks/sougwen_chung_why_i_draw_with_robots — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:52469` — How you can use impostor syndrome to your benefit, Mike Cannon-Brookes, 2017 — https://www.ted.com/talks/mike_cannon_brookes_how_you_can_use_impostor_syndrome_to_your_benefit — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:526` — Growing evidence of brain plasticity, Michael Merzenich, 2004 — https://www.ted.com/talks/michael_merzenich_growing_evidence_of_brain_plasticity — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:53211` — The unforeseen consequences of a fast-paced world, Kathryn Bouskill, 2018 — https://www.ted.com/talks/kathryn_bouskill_the_unforeseen_consequences_of_a_fast_paced_world — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:538` — The tribes we lead, Seth Godin, 2009 — https://www.ted.com/talks/seth_godin_the_tribes_we_lead — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:54394` — Why I protest for climate justice, Jane Fonda, 2019 — https://www.ted.com/talks/jane_fonda_why_i_protest_for_climate_justice — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:558` — A call to reinvent liberal arts education, Liz Coleman, 2009 — https://www.ted.com/talks/liz_coleman_a_call_to_reinvent_liberal_arts_education — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:56901` — How bees can keep the peace between elephants and humans, Lucy King, 2019 — https://www.ted.com/talks/lucy_king_how_bees_can_keep_the_peace_between_elephants_and_humans — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:57063` — Dictators hate political cartoons -- so I keep drawing them, Rayma Suprani, 2019 — https://www.ted.com/talks/rayma_suprani_dictators_hate_political_cartoons_so_i_keep_drawing_them — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:572` — Success is a continuous journey, Richard St. John, 2009 — https://www.ted.com/talks/richard_st_john_success_is_a_continuous_journey — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:57701` — Licking bees and pulping trees: The reign of a wasp queen, Kenny Coogan, 2020 — https://www.ted.com/talks/kenny_coogan_licking_bees_and_pulping_trees_the_reign_of_a_wasp_queen — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:584` — New rules for rebuilding a broken nation, Paul Collier, 2009 — https://www.ted.com/talks/paul_collier_new_rules_for_rebuilding_a_broken_nation — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:59` — My wish: Three actions for Africa, Bono, 2005 — https://www.ted.com/talks/bono_my_wish_three_actions_for_africa — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:590` — The design genius of Charles + Ray Eames, Eames Demetrios, 2007 — https://www.ted.com/talks/eames_demetrios_the_design_genius_of_charles_ray_eames — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:59148` — Vultures: The acid-puking, plague-busting heroes of the ecosystem, Kenny Coogan, 2020 — https://www.ted.com/talks/kenny_coogan_vultures_the_acid_puking_plague_busting_heroes_of_the_ecosystem — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:599` — Playing with space and light, Olafur Eliasson, 2009 — https://www.ted.com/talks/olafur_eliasson_playing_with_space_and_light — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:60` — Four American characters, Anna Deavere Smith, 2005 — https://www.ted.com/talks/anna_deavere_smith_four_american_characters — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:604` — Wiring a web for global good, Gordon Brown, 2009 — https://www.ted.com/talks/gordon_brown_wiring_a_web_for_global_good — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:60411` — The tale of the doctor who defied Death, Iseult Gillespie, 2020 — https://www.ted.com/talks/iseult_gillespie_the_tale_of_the_doctor_who_defied_death — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:61` — How the &quot;ghost map&quot; helped end a killer disease, Steven Johnson, 2006 — https://www.ted.com/talks/steven_johnson_how_the_ghost_map_helped_end_a_killer_disease — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:63241` — Can we edit memories?, Amy Milton, 2019 — https://www.ted.com/talks/amy_milton_can_we_edit_memories — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:633` — The real story of McMafia -- how global crime networks work, Misha Glenny, 2009 — https://www.ted.com/talks/misha_glenny_the_real_story_of_mcmafia_how_global_crime_networks_work — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:644` — A third way to think about aid, Jacqueline Novogratz, 2009 — https://www.ted.com/talks/jacqueline_novogratz_a_third_way_to_think_about_aid — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:645` — Mapping the future of countries, Parag Khanna, 2009 — https://www.ted.com/talks/parag_khanna_mapping_the_future_of_countries — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:646` — Designers -- think big!, Tim Brown, 2009 — https://www.ted.com/talks/tim_brown_designers_think_big — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:653` — Optical illusions show how we see, Beau Lotto, 2009 — https://www.ted.com/talks/beau_lotto_optical_illusions_show_how_we_see — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:659` — A brain in a supercomputer, Henry Markram, 2009 — https://www.ted.com/talks/henry_markram_a_brain_in_a_supercomputer — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:660` — The 4 ways sound affects us, Julian Treasure, 2009 — https://www.ted.com/talks/julian_treasure_the_4_ways_sound_affects_us — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:67` — How juries are fooled by statistics, Peter Donnelly, 2005 — https://www.ted.com/talks/peter_donnelly_how_juries_are_fooled_by_statistics — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:7` — Simplicity sells, David Pogue, 2006 — https://www.ted.com/talks/david_pogue_simplicity_sells — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:701` — The hunt for a supermassive black hole, Andrea Ghez, 2009 — https://www.ted.com/talks/andrea_ghez_the_hunt_for_a_supermassive_black_hole — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:702` — The ancient ingenuity of water harvesting, Anupam Mishra, 2009 — https://www.ted.com/talks/anupam_mishra_the_ancient_ingenuity_of_water_harvesting — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:704` — The fight against sex slavery, Sunitha Krishnan, 2009 — https://www.ted.com/talks/sunitha_krishnan_the_fight_against_sex_slavery — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:71` — A life of purpose, Rick Warren, 2006 — https://www.ted.com/talks/rick_warren_a_life_of_purpose — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:712` — The intricate economics of terrorism, Loretta Napoleoni, 2009 — https://www.ted.com/talks/loretta_napoleoni_the_intricate_economics_of_terrorism — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:715` — Dragonflies that fly across oceans, Charles Anderson, 2009 — https://www.ted.com/talks/charles_anderson_dragonflies_that_fly_across_oceans — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:716` — Metaphorically speaking, James Geary, 2009 — https://www.ted.com/talks/james_geary_metaphorically_speaking — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:717` — A new way to fight corruption, Shaffi Mather, 2009 — https://www.ted.com/talks/shaffi_mather_a_new_way_to_fight_corruption — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:718` — Fusion is energy's future, Steven Cowley, 2009 — https://www.ted.com/talks/steven_cowley_fusion_is_energy_s_future — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:738` — All things are Moleeds, Charles Fleischer, 2005 — https://www.ted.com/talks/charles_fleischer_all_things_are_moleeds — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:744` — Growing new organs, Anthony Atala, 2009 — https://www.ted.com/talks/anthony_atala_growing_new_organs — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:750` — Building a theater that remakes itself, Joshua Prince-Ramus, 2009 — https://www.ted.com/talks/joshua_prince_ramus_building_a_theater_that_remakes_itself — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:757` — Solving social problems with a nudge, Sendhil Mullainathan, 2009 — https://www.ted.com/talks/sendhil_mullainathan_solving_social_problems_with_a_nudge — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:76` — The gentle genius of bonobos, Susan Savage-Rumbaugh, 2004 — https://www.ted.com/talks/susan_savage_rumbaugh_the_gentle_genius_of_bonobos — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:773` — The world needs all kinds of minds, Temple Grandin, 2010 — https://www.ted.com/talks/temple_grandin_the_world_needs_all_kinds_of_minds — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:776` — How brains learn to see, Pawan Sinha, 2009 — https://www.ted.com/talks/pawan_sinha_how_brains_learn_to_see — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:789` — Take Turns, Gary Lauder, 2010 — https://www.ted.com/talks/gary_lauder_take_turns — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:791` — Medical miracle on Everest, Ken Kamler, 2009 — https://www.ted.com/talks/ken_kamler_medical_miracle_on_everest — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:82` — Luke, a new prosthetic arm for soldiers, Dean Kamen, 2007 — https://www.ted.com/talks/dean_kamen_luke_a_new_prosthetic_arm_for_soldiers — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:821` — Every pollen grain has a story, Jonathan Drori, 2010 — https://www.ted.com/talks/jonathan_drori_every_pollen_grain_has_a_story — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:826` — Photos that changed the world, Jonathan Klein, 2010 — https://www.ted.com/talks/jonathan_klein_photos_that_changed_the_world — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:837` — Build a tower, build a team, Tom Wujec, 2010 — https://www.ted.com/talks/tom_wujec_build_a_tower_build_a_team — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:838` — Political change with pen and paper, Omar Ahmad, 2010 — https://www.ted.com/talks/omar_ahmad_political_change_with_pen_and_paper — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:84` — My wish: Let my photographs bear witness, James Nachtwey, 2007 — https://www.ted.com/talks/james_nachtwey_my_wish_let_my_photographs_bear_witness — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:8419` — You aren't at the mercy of your emotions -- your brain creates them, Lisa Feldman Barrett, 2017 — https://www.ted.com/talks/lisa_feldman_barrett_you_aren_t_at_the_mercy_of_your_emotions_your_brain_creates_them — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:8421` — How to put the power of law in people's hands, Vivek Maru, 2017 — https://www.ted.com/talks/vivek_maru_how_to_put_the_power_of_law_in_people_s_hands — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:850` — How we wrecked the ocean, Jeremy Jackson, 2010 — https://www.ted.com/talks/jeremy_jackson_how_we_wrecked_the_ocean — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:853` — Could this laser zap malaria?, Nathan Myhrvold, 2010 — https://www.ted.com/talks/nathan_myhrvold_could_this_laser_zap_malaria — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:855` — Math class needs a makeover, Dan Meyer, 2010 — https://www.ted.com/talks/dan_meyer_math_class_needs_a_makeover — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:859` — Can we eat to starve cancer?, William Li, 2010 — https://www.ted.com/talks/william_li_can_we_eat_to_starve_cancer — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:866` — Lessons from fashion's free culture, Johanna Blakley, 2010 — https://www.ted.com/talks/johanna_blakley_lessons_from_fashion_s_free_culture — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:8780` — What's it like to be a robot?, Leila Takayama, 2017 — https://www.ted.com/talks/leila_takayama_what_s_it_like_to_be_a_robot — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:881` — Debate: Does the world need nuclear energy?, Stewart Brand + Mark Z. Jacobson, 2010 — https://www.ted.com/talks/stewart_brand_mark_z_jacobson_debate_does_the_world_need_nuclear_energy — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:887` — Let's raise kids to be entrepreneurs, Cameron Herold, 2010 — https://www.ted.com/talks/cameron_herold_let_s_raise_kids_to_be_entrepreneurs — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:892` — Education innovation in the slums, Charles Leadbeater, 2010 — https://www.ted.com/talks/charles_leadbeater_education_innovation_in_the_slums — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:898` — Retrofitting suburbia, Ellen Dunham-Jones, 2010 — https://www.ted.com/talks/ellen_dunham_jones_retrofitting_suburbia — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:9` — To invent is to give, Dean Kamen, 2002 — https://www.ted.com/talks/dean_kamen_to_invent_is_to_give — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:9126` — The virginity fraud, Nina Dølvik Brochmann and Ellen Støkken Dahl, 2017 — https://www.ted.com/talks/nina_dolvik_brochmann_and_ellen_stokken_dahl_the_virginity_fraud — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:914` — The oil spill's unseen villains -- and victims, Carl Safina, 2010 — https://www.ted.com/talks/carl_safina_the_oil_spill_s_unseen_villains_and_victims — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:925` — The oil spill's toxic trade-off, Susan Shaw, 2010 — https://www.ted.com/talks/susan_shaw_the_oil_spill_s_toxic_trade_off — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:93` — The paradox of choice, Barry Schwartz, 2005 — https://www.ted.com/talks/barry_schwartz_the_paradox_of_choice — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:932` — Meet Milo, the virtual boy, Peter Molyneux, 2010 — https://www.ted.com/talks/peter_molyneux_meet_milo_the_virtual_boy — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:937` — The beauty of data visualization, David McCandless, 2010 — https://www.ted.com/talks/david_mccandless_the_beauty_of_data_visualization — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:938` — Inside an Antarctic time machine, Lee Hotz, 2010 — https://www.ted.com/talks/lee_hotz_inside_an_antarctic_time_machine — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:9463` — The gift and power of emotional courage, Susan David, 2017 — https://www.ted.com/talks/susan_david_the_gift_and_power_of_emotional_courage — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:9464` — The thrilling potential for off-grid solar energy, Amar Inamdar, 2017 — https://www.ted.com/talks/amar_inamdar_the_thrilling_potential_for_off_grid_solar_energy — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:949` — The child-driven education, Sugata Mitra, 2010 — https://www.ted.com/talks/sugata_mitra_the_child_driven_education — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:951` — An independent diplomat, Carne Ross, 2009 — https://www.ted.com/talks/carne_ross_an_independent_diplomat — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:954` — Discovering ancient climates in oceans and ice, Rob Dunbar, 2010 — https://www.ted.com/talks/rob_dunbar_discovering_ancient_climates_in_oceans_and_ice — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:958` — How social networks predict epidemics, Nicholas Christakis, 2010 — https://www.ted.com/talks/nicholas_christakis_how_social_networks_predict_epidemics — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:961` — Where good ideas come from, Steven Johnson, 2010 — https://www.ted.com/talks/steven_johnson_where_good_ideas_come_from — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:963` — Why I am an HIV/AIDS activist, Annie Lennox, 2010 — https://www.ted.com/talks/annie_lennox_why_i_am_an_hiv_aids_activist — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:9687` — How architecture can create dignity for all, John Cary, 2017 — https://www.ted.com/talks/john_cary_how_architecture_can_create_dignity_for_all — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:971` — Are mushrooms the new plastic?, Eben Bayer, 2010 — https://www.ted.com/talks/eben_bayer_are_mushrooms_the_new_plastic — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:9781` — How protest is redefining democracy around the world, Zachariah Mampilly, 2017 — https://www.ted.com/talks/zachariah_mampilly_how_protest_is_redefining_democracy_around_the_world — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `ted:9988` — The surprising ingredient that makes businesses work better, Marco Alverà, 2017 — https://www.ted.com/talks/marco_alvera_the_surprising_ingredient_that_makes_businesses_work_better — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
+- `wn:101383` — Protester says Japanese whalers shot him, Wikinews contributors, March 7, 2008 — https://en.wikinews.org/w/index.php?oldid=4824549 — CC BY 2.5 (Wikinews contributors)
+- `wn:10167` — Galloway and Pasqua deny any wrongdoing on their part in the oil-for-food program, Wikinews contributors, May 17, 2005 — https://en.wikinews.org/w/index.php?oldid=4818714 — CC BY 2.5 (Wikinews contributors)
+- `wn:101833` — National Hockey League news: March 12, 2008, Wikinews contributors, March 12, 2008 — https://en.wikinews.org/w/index.php?oldid=4822606 — CC BY 2.5 (Wikinews contributors)
+- `wn:103834` — UEFA Cup: April 10, 2008, Wikinews contributors, April 10, 2008 — https://en.wikinews.org/w/index.php?oldid=4828326 — CC BY 2.5 (Wikinews contributors)
+- `wn:10427` — Cubans protest communism, Wikinews contributors, May 22, 2005 — https://en.wikinews.org/w/index.php?oldid=4816445 — CC BY 2.5 (Wikinews contributors)
+- `wn:104394` — Pyrotechnics at Ecuador nightclub rock concert trigger 15-fatality fire, Wikinews contributors, April 21, 2008 — https://en.wikinews.org/w/index.php?oldid=4824625 — CC BY 2.5 (Wikinews contributors)
+- `wn:105309` — Clinical signs a 'reliable measure' of HIV treatment progress, Wikinews contributors, May 5, 2008 — https://en.wikinews.org/w/index.php?oldid=4816033 — CC BY 2.5 (Wikinews contributors)
+- `wn:106969` — X performs at the TLA in Philadelphia, Wikinews contributors, May 30, 2008 — https://en.wikinews.org/w/index.php?oldid=4830507 — CC BY 2.5 (Wikinews contributors)
+- `wn:10749` — Los Angeles firefighters battle Mt. Washington blaze, Wikinews contributors — https://en.wikinews.org/w/index.php?oldid=4821357 — CC BY 2.5 (Wikinews contributors)
+- `wn:107897` — NASA's Phoenix Lander has an oven full of Martian soil, Wikinews contributors, June 11, 2008 — https://en.wikinews.org/w/index.php?oldid=4822395 — CC BY 2.5 (Wikinews contributors)
+- `wn:108271` — Mozilla sets record for most software downloads in 24 hours, Wikinews contributors, June 18, 2008 — https://en.wikinews.org/w/index.php?oldid=4822244 — CC BY 2.5 (Wikinews contributors)
+- `wn:108996` — Ulysses spacecraft retires after 17 year mission, Wikinews contributors, July 1, 2008 — https://en.wikinews.org/w/index.php?oldid=4829273 — CC BY 2.5 (Wikinews contributors)
+- `wn:109993` — Betancourt calls for release of all FARC hostages, Wikinews contributors, July 20, 2008 — https://en.wikinews.org/w/index.php?oldid=4814472 — CC BY 2.5 (Wikinews contributors)
+- `wn:111400` — US to deliver humanitarian aid to Georgia, Wikinews contributors, August 13, 2008 — https://en.wikinews.org/w/index.php?oldid=4829156 — CC BY 2.5 (Wikinews contributors)
+- `wn:112474` — Great White offers US$1 million settlement over Station nightclub fire, Wikinews contributors, September 3, 2008 — https://en.wikinews.org/w/index.php?oldid=4819075 — CC BY 2.5 (Wikinews contributors)
+- `wn:112483` — Wikinews Shorts: September 3, 2008, Wikinews contributors — https://en.wikinews.org/w/index.php?oldid=4831480 — CC BY 2.5 (Wikinews contributors)
+- `wn:113174` — Wikinews interviews Prince Christopher I of the Principality of Vikesland on his micronation's recent space launch, Wikinews contributors, September 20, 2008 — https://en.wikinews.org/w/index.php?oldid=4830195 — CC BY 2.5 (Wikinews contributors)
+- `wn:114026` — Vancouver-Kingsway riding is clash between NDP and Liberals, Wikinews contributors, 28 September 2008 — https://en.wikinews.org/w/index.php?oldid=4829465 — CC BY 2.5 (Wikinews contributors)
+- `wn:114598` — Tattoo with identifying details leads to prosecution of thief in Bristol, UK, Wikinews contributors, October 7, 2008 — https://en.wikinews.org/w/index.php?oldid=4827130 — CC BY 2.5 (Wikinews contributors)
+- `wn:117645` — Lashkar-e-Toiba implicated in Mumbai attacks, Wikinews contributors, December 4, 2008 — https://en.wikinews.org/w/index.php?oldid=4821089 — CC BY 2.5 (Wikinews contributors)
+- `wn:119716` — Trial date scheduled for Austrian man who kept his daughter in a dungeon for 24 years, Wikinews contributors, January 23, 2009 — https://en.wikinews.org/w/index.php?oldid=4827733 — CC BY 2.5 (Wikinews contributors)
+- `wn:119994` — Accident on set of British television program Heartbeat, Wikinews contributors, January 27, 2009 — https://en.wikinews.org/w/index.php?oldid=4812887 — CC BY 2.5 (Wikinews contributors)
+- `wn:120932` — Fake impotence drugs linked to low blood sugar outbreak, Wikinews contributors, February 12, 2009 — https://en.wikinews.org/w/index.php?oldid=4817652 — CC BY 2.5 (Wikinews contributors)
+- `wn:12128` — Michelin's tyre mistake sends US Formula One Grand Prix into farce, Wikinews contributors, June 19, 2005 — https://en.wikinews.org/w/index.php?oldid=4811282 — CC BY 2.5 (Wikinews contributors)
+- `wn:122299` — Jury considers Curt Dagenais court case, Wikinews contributors, March 11, 2009 — https://en.wikinews.org/w/index.php?oldid=4820823 — CC BY 2.5 (Wikinews contributors)
+- `wn:1229988` — Inquiry finds proper maintenance might have prevented 2009 North Sea helicopter disaster, Wikinews contributors, March 16, 2014 — https://en.wikinews.org/w/index.php?oldid=4820013 — CC BY 2.5 (Wikinews contributors)
+- `wn:1235103` — Texas police name 'person of interest' in DeBerry woman's disappearance, Wikinews contributors, March 19, 2014 — https://en.wikinews.org/w/index.php?oldid=4827285 — CC BY 2.5 (Wikinews contributors)
+- `wn:124196` — G20 protests: Inside a labour march, Wikinews contributors — https://en.wikinews.org/w/index.php?oldid=4818678 — CC BY 2.5 (Wikinews contributors)
+- `wn:12493` — Dannie Abse hurt, wife killed in car accident, Wikinews contributors, June 13, 2005 — https://en.wikinews.org/w/index.php?oldid=4816550 — CC BY 2.5 (Wikinews contributors)
+- `wn:126694` — Fußball-Bundesliga 2008–09: Wolfsburg win first season title, Wikinews contributors, May 24, 2009 — https://en.wikinews.org/w/index.php?oldid=4818673 — CC BY 2.5 (Wikinews contributors)
+- `wn:126916` — Interview with Anna Mikkola, Finnish Left Alliance candidate for European Parliament, Wikinews contributors, May 29, 2009 — https://en.wikinews.org/w/index.php?oldid=4820090 — CC BY 2.5 (Wikinews contributors)
+- `wn:127883` — Nepali capital Kathmandu shut down after rebel strike, Wikinews contributors, June 16, 2009 — https://en.wikinews.org/w/index.php?oldid=4822692 — CC BY 2.5 (Wikinews contributors)
+- `wn:128814` — Virgin lizard reproduces, Wikinews contributors, July 4, 2009 — https://en.wikinews.org/w/index.php?oldid=4829579 — CC BY 2.5 (Wikinews contributors)
+- `wn:130146` — Thomas Cook occupiers arrested, released; company to return to negotiating table, Wikinews contributors, August 4, 2009 — https://en.wikinews.org/w/index.php?oldid=4827412 — CC BY 2.5 (Wikinews contributors)
+- `wn:13431` — Live 8 concerts around the world to "End Poverty Now", Wikinews contributors, July 2, 2005 — https://en.wikinews.org/w/index.php?oldid=4811227 — CC BY 2.5 (Wikinews contributors)
+- `wn:139668` — Prosecutors begin NY State Sen. Hiram Monserrate felony assault case, Wikinews contributors, September 22, 2009 — https://en.wikinews.org/w/index.php?oldid=5007970 — CC BY 2.5 (Wikinews contributors)
+- `wn:139823` — 'Last Ottoman' dies at age 97, Wikinews contributors, September 25, 2009 — https://en.wikinews.org/w/index.php?oldid=4812140 — CC BY 2.5 (Wikinews contributors)
+- `wn:141454` — Man charged with assaulting British singer Leona Lewis, Wikinews contributors, October 16, 2009 — https://en.wikinews.org/w/index.php?oldid=4821610 — CC BY 2.5 (Wikinews contributors)
+- `wn:141551` — Pakistani military launches ground offensive against Taliban and al-Qaeda, Wikinews contributors, October 19, 2009 — https://en.wikinews.org/w/index.php?oldid=4823867 — CC BY 2.5 (Wikinews contributors)
+- `wn:141652` — US free speech lawyer Marc Randazza discusses Glenn Beck parody, Wikinews contributors, October 19, 2009 — https://en.wikinews.org/w/index.php?oldid=4829002 — CC BY 2.5 (Wikinews contributors)
+- `wn:14194` — London bombing death toll rises to 'more than 50', Wikinews contributors, July 8, 2005 — https://en.wikinews.org/w/index.php?oldid=4811232 — CC BY 2.5 (Wikinews contributors)
+- `wn:144954` — Soviet statue returns to Moscow, Wikinews contributors, November 30, 2009 — https://en.wikinews.org/w/index.php?oldid=4826432 — CC BY 2.5 (Wikinews contributors)
+- `wn:146365` — Chinese dissident goes on trial for subversion, Wikinews contributors, December 23, 2009 — https://en.wikinews.org/w/index.php?oldid=4815891 — CC BY 2.5 (Wikinews contributors)
+- `wn:147429` — Two Palestinians reportedly shot dead by Israeli troops, Wikinews contributors, January 10, 2010 — https://en.wikinews.org/w/index.php?oldid=4827927 — CC BY 2.5 (Wikinews contributors)
+- `wn:147821` — Countries around the world send aid, help to Haiti, Wikinews contributors, January 14, 2010 — https://en.wikinews.org/w/index.php?oldid=4816278 — CC BY 2.5 (Wikinews contributors)
+- `wn:148165` — World's oldest dog dies at age 20, Wikinews contributors, January 18, 2010 — https://en.wikinews.org/w/index.php?oldid=4830475 — CC BY 2.5 (Wikinews contributors)
+- `wn:148546` — Man who shot Pope released from prison in Turkey, Wikinews contributors, January 19, 2010 — https://en.wikinews.org/w/index.php?oldid=4821667 — CC BY 2.5 (Wikinews contributors)
+- `wn:15956` — Four small explosions strike London's transport system, Wikinews contributors, July 21, 2005 — https://en.wikinews.org/w/index.php?oldid=4811026 — CC BY 2.5 (Wikinews contributors)
+- `wn:161220` — Gardner pleads not guilty to Chelsea King murder, Wikinews contributors, March 7, 2010 — https://en.wikinews.org/w/index.php?oldid=4818726 — CC BY 2.5 (Wikinews contributors)
+- `wn:1618` — Lycos Europe ends its anti-spam campaign, Wikinews contributors — https://en.wikinews.org/w/index.php?oldid=4821387 — CC BY 2.5 (Wikinews contributors)
+- `wn:162828` — Kidnapped Spanish aid worker is released, Wikinews contributors, March 13, 2010 — https://en.wikinews.org/w/index.php?oldid=4820927 — CC BY 2.5 (Wikinews contributors)
+- `wn:16675` — Bush likely to appoint Bolton during congressional recess, Wikinews contributors, July 25, 2005 — https://en.wikinews.org/w/index.php?oldid=4810799 — CC BY 2.5 (Wikinews contributors)
+- `wn:16889` — CAFTA faces tough vote in U.S. House, Wikinews contributors, July 27, 2005 — https://en.wikinews.org/w/index.php?oldid=4810802 — CC BY 2.5 (Wikinews contributors)
+- `wn:17785` — Baugur Group among others buy Illum Warehouse Denmark, Wikinews contributors, August 5, 2005 — https://en.wikinews.org/w/index.php?oldid=4810726 — CC BY 2.5 (Wikinews contributors)
+- `wn:17791` — British Airways to fly to Iceland, Wikinews contributors, August 5, 2005 — https://en.wikinews.org/w/index.php?oldid=4810772 — CC BY 2.5 (Wikinews contributors)
+- `wn:17944` — Netanyahu quits over Israel's pullout plan, Wikinews contributors, August 7, 2005 — https://en.wikinews.org/w/index.php?oldid=4811327 — CC BY 2.5 (Wikinews contributors)
+- `wn:184281` — Bus attack in India kills many, Wikinews contributors, May 17, 2010 — https://en.wikinews.org/w/index.php?oldid=4815116 — CC BY 2.5 (Wikinews contributors)
+- `wn:186836` — Oil spilled after ships collide in Singapore, Wikinews contributors, May 25, 2010 — https://en.wikinews.org/w/index.php?oldid=4823488 — CC BY 2.5 (Wikinews contributors)
+- `wn:1894746` — Gas explosion flattens Mexico City maternity hospital, Wikinews contributors, January 31, 2015 — https://en.wikinews.org/w/index.php?oldid=4818738 — CC BY 2.5 (Wikinews contributors)
+- `wn:18974` — U.S. Army intelligence had detected 9/11 terrorists year before, says officer, Wikinews contributors, August 18, 2005 — https://en.wikinews.org/w/index.php?oldid=4811682 — CC BY 2.5 (Wikinews contributors)
+- `wn:190224` — Eight injured after train derails in Argyll, Scotland, Wikinews contributors, June 8, 2010 — https://en.wikinews.org/w/index.php?oldid=4817126 — CC BY 2.5 (Wikinews contributors)
+- `wn:192625` — New 'failed states index' report published, Wikinews contributors, June 23, 2010 — https://en.wikinews.org/w/index.php?oldid=4822719 — CC BY 2.5 (Wikinews contributors)
+- `wn:19895` — Lance Armstrong disputes French doping results, Wikinews contributors, August 27, 2005 — https://en.wikinews.org/w/index.php?oldid=4811212 — CC BY 2.5 (Wikinews contributors)
+- `wn:199169` — Football: Coach of North Korea condemned to hard labor, Wikinews contributors, August 6, 2010 — https://en.wikinews.org/w/index.php?oldid=4818114 — CC BY 2.5 (Wikinews contributors)
+- `wn:20190` — Shoppers World hosts arts event, Wikinews contributors, August 27, 2005 — https://en.wikinews.org/w/index.php?oldid=4811534 — CC BY 2.5 (Wikinews contributors)
+- `wn:21254` — Australian PM Howard under fire over AU$1.40/L pump prices, Wikinews contributors, September  7, 2005 — https://en.wikinews.org/w/index.php?oldid=4810708 — CC BY 2.5 (Wikinews contributors)
+- `wn:21802` — Oracle to acquire Siebel for USD 5.85bn, Wikinews contributors, September 13, 2005 — https://en.wikinews.org/w/index.php?oldid=4823679 — CC BY 2.5 (Wikinews contributors)
+- `wn:22536` — Jet Blue airliner lands with broken nose gear, Wikinews contributors, September 21, 2005 — https://en.wikinews.org/w/index.php?oldid=4811185 — CC BY 2.5 (Wikinews contributors)
+- `wn:235169` — BBC receives 8,400 complaints over 'EastEnders' cot death story, Wikinews contributors, January 9, 2011 — https://en.wikinews.org/w/index.php?oldid=4814245 — CC BY 2.5 (Wikinews contributors)
+- `wn:239546` — Over 400 attend Scottish singer-songwriter Gerry Rafferty's funeral, Wikinews contributors, January 23, 2011 — https://en.wikinews.org/w/index.php?oldid=4823738 — CC BY 2.5 (Wikinews contributors)
+- `wn:240672` — Wikinews interviews Jim Hedges, U.S. Prohibition Party presidential candidate, Wikinews contributors, January 29, 2011 — https://en.wikinews.org/w/index.php?oldid=4830165 — CC BY 2.5 (Wikinews contributors)
+- `wn:24336` — Australian opposition minister gives speech on poverty, Wikinews contributors, October 20, 2005 — https://en.wikinews.org/w/index.php?oldid=4814052 — CC BY 2.5 (Wikinews contributors)
+- `wn:249746` — Special report on Japanese tsunami emergency in Pichilemu, Chile, Wikinews contributors, March 12, 2011 — https://en.wikinews.org/w/index.php?oldid=4826532 — CC BY 2.5 (Wikinews contributors)
+- `wn:2505571` — Netherlands out of Euro 2016 as van Persie scores own goal against Czech Republic, Wikinews contributors, October 14, 2015 — https://en.wikinews.org/w/index.php?oldid=5024689 — CC BY 2.5 (Wikinews contributors)
+- `wn:251192` — UN carries out first review of US human rights record, Wikinews contributors, March 19, 2011 — https://en.wikinews.org/w/index.php?oldid=4828638 — CC BY 2.5 (Wikinews contributors)
+- `wn:251392` — Ex US Secretary of State Warren Christopher dead aged 85, Wikinews contributors, March 20, 2011 — https://en.wikinews.org/w/index.php?oldid=4817420 — CC BY 2.5 (Wikinews contributors)
+- `wn:251789` — Gene mutation produces autism-like traits in mice, Wikinews contributors, March 23, 2011 — https://en.wikinews.org/w/index.php?oldid=4818772 — CC BY 2.5 (Wikinews contributors)
+- `wn:25186` — Cuban funds tied to Lula campaign, Brazilian magazine alleges, Wikinews contributors — https://en.wikinews.org/w/index.php?oldid=4816441 — CC BY 2.5 (Wikinews contributors)
+- `wn:25653` — Chemical weapons used in Iraq by US military, says Italian documentary, Wikinews contributors, November  8, 2005 — https://en.wikinews.org/w/index.php?oldid=4815707 — CC BY 2.5 (Wikinews contributors)
+- `wn:259513` — British snooker commentator Ted Lowe dies aged 90, Wikinews contributors, May 1, 2011 — https://en.wikinews.org/w/index.php?oldid=4815011 — CC BY 2.5 (Wikinews contributors)
+- `wn:263035` — Two dead as earthquake strikes Kütahya, Turkey, Wikinews contributors, May 22, 2011 — https://en.wikinews.org/w/index.php?oldid=4827965 — CC BY 2.5 (Wikinews contributors)
+- `wn:263472` — Tornado touches down in Joplin, Missouri, Wikinews contributors, May 23, 2011 — https://en.wikinews.org/w/index.php?oldid=4827615 — CC BY 2.5 (Wikinews contributors)
+- `wn:265626` — Scottish singer Jai McDowall wins fifth Britain's Got Talent series, Wikinews contributors, June 7, 2011 — https://en.wikinews.org/w/index.php?oldid=4825800 — CC BY 2.5 (Wikinews contributors)
+- `wn:26979` — Tennessee town mulls 'stop work order' as construction of controversial grain tanks begins, Wikinews contributors, December 3, 2005 — https://en.wikinews.org/w/index.php?oldid=4827225 — CC BY 2.5 (Wikinews contributors)
+- `wn:27159` — Joseph De Veuster voted greatest Belgian, Wikinews contributors, December  2, 2005 — https://en.wikinews.org/w/index.php?oldid=4820762 — CC BY 2.5 (Wikinews contributors)
+- `wn:27246` — Turkish islamic militant claims interrogation and torture by CIA agents, Wikinews contributors, December  10, 2005 — https://en.wikinews.org/w/index.php?oldid=4827855 — CC BY 2.5 (Wikinews contributors)
+- `wn:27435` — Passenger claims to have bomb, killed by air marshals at Miami International Airport, Wikinews contributors, December  7, 2005 — https://en.wikinews.org/w/index.php?oldid=4823961 — CC BY 2.5 (Wikinews contributors)
+- `wn:2786203` — Wikinews interviews three figures from Donald Trump's political past, Wikinews contributors, March 13, 2016 — https://en.wikinews.org/w/index.php?oldid=4830279 — CC BY 2.5 (Wikinews contributors)
+- `wn:2789353` — Leicester City wins first Premier League as Spurs and Chelsea held for 2-2 draw, Wikinews contributors, May 4, 2016 — https://en.wikinews.org/w/index.php?oldid=5024723 — CC BY 2.5 (Wikinews contributors)
+- `wn:2790279` — Telegraph publishes letter from 300 business leaders who back UK leaving EU, Wikinews contributors, May 17, 2016 — https://en.wikinews.org/w/index.php?oldid=4827188 — CC BY 2.5 (Wikinews contributors)
+- `wn:2798351` — Scientists claim decrease in hotness of Bhut Jolokia, Wikinews contributors, September 14, 2016 — https://en.wikinews.org/w/index.php?oldid=4825687 — CC BY 2.5 (Wikinews contributors)
+- `wn:2800770` — Wikinews attends ComiCon in Tyler, Texas, Wikinews contributors, November 1, 2016 — https://en.wikinews.org/w/index.php?oldid=4830058 — CC BY 2.5 (Wikinews contributors)
+- `wn:2806693` — Frank Lampard announces retirement from football, Wikinews contributors, February 5, 2017 — https://en.wikinews.org/w/index.php?oldid=4818533 — CC BY 2.5 (Wikinews contributors)
+- `wn:2825725` — Turkey, US embassies resume issuing non-immigrant visas, Wikinews contributors, November 9, 2017 — https://en.wikinews.org/w/index.php?oldid=4827847 — CC BY 2.5 (Wikinews contributors)
+- `wn:2836121` — Fourth U.S. state governor orders net neutrality in government contracts, Wikinews contributors, February 18, 2018 — https://en.wikinews.org/w/index.php?oldid=4818483 — CC BY 2.5 (Wikinews contributors)
+- `wn:28385` — Dick Cheney makes surprise Iraq visit, Wikinews contributors, December 18, 2005 — https://en.wikinews.org/w/index.php?oldid=4816740 — CC BY 2.5 (Wikinews contributors)
+- `wn:2842545` — Indian Supreme Court orders transfer of Asifa Bano gang rape and murder case to Pathankot, Wikinews contributors, May 10, 2018 — https://en.wikinews.org/w/index.php?oldid=4880550 — CC BY 2.5 (Wikinews contributors)
+- `wn:2860199` — Iranian cargo plane crashes into Karaj houses, Wikinews contributors, January 15, 2019 — https://en.wikinews.org/w/index.php?oldid=4820221 — CC BY 2.5 (Wikinews contributors)
+- `wn:2870410` — Hong Kong protesters surround downtown police complex, Wikinews contributors, June 23, 2019 — https://en.wikinews.org/w/index.php?oldid=4819508 — CC BY 2.5 (Wikinews contributors)
+- `wn:2880416` — UK urges US to waive immunity for diplomat's wife involved in fatal collision, Wikinews contributors, October 10, 2019 — https://en.wikinews.org/w/index.php?oldid=4828586 — CC BY 2.5 (Wikinews contributors)
+- `wn:2880582` — Kurds announce deal with Assad's government as Turkey invades Syria's northeast, Wikinews contributors, October 15, 2019 — https://en.wikinews.org/w/index.php?oldid=4820993 — CC BY 2.5 (Wikinews contributors)
+- `wn:2890697` — Bloomberg, Warren end US presidential campaigns following Super Tuesday, Wikinews contributors, March 6, 2020 — https://en.wikinews.org/w/index.php?oldid=4814573 — CC BY 2.5 (Wikinews contributors)
+- `wn:2891974` — Iranian International Master Dorsa Derakhshani discusses her chess career with Wikinews, Wikinews contributors, April 14, 2020 — https://en.wikinews.org/w/index.php?oldid=5007963 — CC BY 2.5 (Wikinews contributors)
+- `wn:2893319` — Neuroscientists tell Wikinews about empathy and harm aversion observed in lab rats, Wikinews contributors, April 30, 2020 — https://en.wikinews.org/w/index.php?oldid=4822707 — CC BY 2.5 (Wikinews contributors)
+- `wn:2896533` — Neanderthals 'knew what they were doing': Archæologist Dr Naomi Martisius discusses her findings about Neanderthals' behaviour with Wikinews, Wikinews contributors, June 28, 2020 — https://en.wikinews.org/w/index.php?oldid=4822655 — CC BY 2.5 (Wikinews contributors)
+- `wn:2897504` — Astronomer Anthony Boccaletti discusses observation of birth of potential exoplanet with Wikinews, Wikinews contributors, July 7, 2020 — https://en.wikinews.org/w/index.php?oldid=5024826 — CC BY 2.5 (Wikinews contributors)
+- `wn:2919080` — Wikinews interviews Adrian Mizher, independent candidate for Texas' 6th congressional district special election, Wikinews contributors, April 7, 2021 — https://en.wikinews.org/w/index.php?oldid=4830081 — CC BY 2.5 (Wikinews contributors)
+- `wn:29316` — Uproar over sexual EU spoof posters in Austria, Wikinews contributors, December 30, 2005 — https://en.wikinews.org/w/index.php?oldid=4829421 — CC BY 2.5 (Wikinews contributors)
+- `wn:2944707` — Chinese Foreign Minister visits India amid recent standoff in Ladakh, Wikinews contributors, March 26, 2022 — https://en.wikinews.org/w/index.php?oldid=4815871 — CC BY 2.5 (Wikinews contributors)
+- `wn:2944907` — Second data recorder is found for China Eastern flight 5735, Wikinews contributors, March 29, 2022 — https://en.wikinews.org/w/index.php?oldid=4825845 — CC BY 2.5 (Wikinews contributors)
+- `wn:2947131` — Brothers Sunshine Coast pick up first win in senior rugby at Australia's University of the Sunshine Coast, Wikinews contributors, May 2, 2022 — https://en.wikinews.org/w/index.php?oldid=4815058 — CC BY 2.5 (Wikinews contributors)
+- `wn:2947195` — Ballarat candidates debate climate at election forum, Wikinews contributors, May 8, 2022 — https://en.wikinews.org/w/index.php?oldid=4814301 — CC BY 2.5 (Wikinews contributors)
+- `wn:2956` — Peace agreement signed in Sudan, Wikinews contributors, January 9, 2005 — https://en.wikinews.org/w/index.php?oldid=4823993 — CC BY 2.5 (Wikinews contributors)
+- `wn:297364` — Wikinews interviews Buddy Roemer, U.S. Republican Party presidential candidate, Wikinews contributors, October 30, 2011 — https://en.wikinews.org/w/index.php?oldid=4830116 — CC BY 2.5 (Wikinews contributors)
+- `wn:3022282` — New York judge rules terrorism charges legally insufficient in Mangione case, Wikinews contributors, September 18, 2025 — https://en.wikinews.org/w/index.php?oldid=4970450 — CC BY 2.5 (Wikinews contributors)
+- `wn:3022940` — Russian "Art Night" in Crimea: Wikinews interviews Traveler Viktor Pinchuk, Wikinews contributors, November 9, 2025 — https://en.wikinews.org/w/index.php?oldid=4975641 — CC BY 2.5 (Wikinews contributors)
+- `wn:3033220` — Avalanche in Italy's Dolomite mountains kills five German climbers, Wikinews contributors, November 4, 2025 — https://en.wikinews.org/w/index.php?oldid=4975106 — CC BY 2.5 (Wikinews contributors)
+- `wn:3067792` — Bruce Gallanter interviews Elliott Sharp, Joe Fonda at Downtown Music Gallery event, Wikinews contributors, January 22, 2026 — https://en.wikinews.org/w/index.php?oldid=5004394 — CC BY 2.5 (Wikinews contributors)
+- `wn:310400` — Wikinews interviews Darcy Richardson, Democratic Party presidential challenger to Barack Obama, Wikinews contributors, November 25, 2011 — https://en.wikinews.org/w/index.php?oldid=4830126 — CC BY 2.5 (Wikinews contributors)
+- `wn:31362` — Prosecutors continue investigation as Livedoor faces possible delisting, Wikinews contributors, January 20, 2006 — https://en.wikinews.org/w/index.php?oldid=4824542 — CC BY 2.5 (Wikinews contributors)
+- `wn:31440` — Ayman al-Zawahiri releases new tape, Wikinews contributors, January 21, 2006 — https://en.wikinews.org/w/index.php?oldid=4814208 — CC BY 2.5 (Wikinews contributors)
+- `wn:31929` — Hamas wins Palestinian election, Wikinews contributors, January 26, 2006 — https://en.wikinews.org/w/index.php?oldid=4819299 — CC BY 2.5 (Wikinews contributors)
+- `wn:32397` — President Bush delivers 2006 State of the Union Address, Wikinews contributors, February 1, 2006 — https://en.wikinews.org/w/index.php?oldid=4824432 — CC BY 2.5 (Wikinews contributors)
+- `wn:3268` — Purged Chinese leader Zhao Ziyang dies at 85, Wikinews contributors, January 17, 2005 — https://en.wikinews.org/w/index.php?oldid=4824609 — CC BY 2.5 (Wikinews contributors)
+- `wn:33602` — Evolution may occur faster than once thought, scientists claim, Wikinews contributors, February 15, 2006 — https://en.wikinews.org/w/index.php?oldid=4817417 — CC BY 2.5 (Wikinews contributors)
+- `wn:33671` — Switzerland: charges dropped in the Aubonne bridge affair, Wikinews contributors — https://en.wikinews.org/w/index.php?oldid=4826985 — CC BY 2.5 (Wikinews contributors)
+- `wn:3379` — Romanian artists auction off their works for tsunami victims, Wikinews contributors, January 20, 2005 — https://en.wikinews.org/w/index.php?oldid=4825282 — CC BY 2.5 (Wikinews contributors)
+- `wn:341702` — Woman gives birth on New Jersey PATH train, Wikinews contributors, January 17, 2012 — https://en.wikinews.org/w/index.php?oldid=4830387 — CC BY 2.5 (Wikinews contributors)
+- `wn:34591` — India and U.S.A. work toward nuclear fuel agreement, Wikinews contributors, February 28, 2006 — https://en.wikinews.org/w/index.php?oldid=4819825 — CC BY 2.5 (Wikinews contributors)
+- `wn:34893` — Black Box Voting finds anomalies in electronic voting logs of 2004 U.S. election, Wikinews contributors, March 4, 2006 — https://en.wikinews.org/w/index.php?oldid=4814523 — CC BY 2.5 (Wikinews contributors)
+- `wn:368337` — Armed robbers steal valuable statuettes from Olympia museum, Greece, Wikinews contributors, February 17, 2012 — https://en.wikinews.org/w/index.php?oldid=4813512 — CC BY 2.5 (Wikinews contributors)
+- `wn:37155` — Greek court rules worship of ancient Greek deities is legal, Wikinews contributors, March 27, 2006 — https://en.wikinews.org/w/index.php?oldid=565143 — CC BY 2.5 (Wikinews contributors)
+- `wn:38229` — Row ensues as CalMac starts Sunday ferry crossing service to Lewis and Harris, Wikinews contributors, April 9, 2006 — https://en.wikinews.org/w/index.php?oldid=1811546 — CC BY 2.5 (Wikinews contributors)
+- `wn:39106` — Linux distributors agree on standard for desktop software, Wikinews contributors, April 24, 2006 — https://en.wikinews.org/w/index.php?oldid=4821267 — CC BY 2.5 (Wikinews contributors)
+- `wn:40115` — Anti-censorship developers targeting China's "Great Firewall", Wikinews contributors, May 8, 2006 — https://en.wikinews.org/w/index.php?oldid=4509087 — CC BY 2.5 (Wikinews contributors)
+- `wn:40396` — AEK Athens fans damage ferry-boat in Greece, Wikinews contributors, May 11, 2006 — https://en.wikinews.org/w/index.php?oldid=1618761 — CC BY 2.5 (Wikinews contributors)
+- `wn:41467` — Australian Government under pressure to reveal nuclear sites, Wikinews contributors, May 25, 2006 — https://en.wikinews.org/w/index.php?oldid=1977235 — CC BY 2.5 (Wikinews contributors)
+- `wn:41814` — Two boys dead after their father throws them off hotel balcony, Wikinews contributors, May 28, 2006 — https://en.wikinews.org/w/index.php?oldid=1983070 — CC BY 2.5 (Wikinews contributors)
+- `wn:41815` — Interview with LibriVox founder Hugh McGuire, Wikinews contributors, May 28, 2006 — https://en.wikinews.org/w/index.php?oldid=2584509 — CC BY 2.5 (Wikinews contributors)
+- `wn:41883` — In the land of the open source elves: Interview with "Battle for Wesnoth" creator David White, Wikinews contributors, June 1, 2006 — https://en.wikinews.org/w/index.php?oldid=4819807 — CC BY 2.5 (Wikinews contributors)
+- `wn:42549` — Australian PM announces nuclear taskforce, Wikinews contributors, June 7, 2006 — https://en.wikinews.org/w/index.php?oldid=1977217 — CC BY 2.5 (Wikinews contributors)
+- `wn:43312` — Three people die in New South Wales, Australia car accidents, Wikinews contributors, June 17, 2006 — https://en.wikinews.org/w/index.php?oldid=565972 — CC BY 2.5 (Wikinews contributors)
+- `wn:43373` — Brazil beat Australia with two second half goals in Group F, Wikinews contributors, June 18, 2006 — https://en.wikinews.org/w/index.php?oldid=848439 — CC BY 2.5 (Wikinews contributors)
+- `wn:43521` — Poland win 2-1 against Costa Rica in Group A, Wikinews contributors, June 20, 2006 — https://en.wikinews.org/w/index.php?oldid=851903 — CC BY 2.5 (Wikinews contributors)
+- `wn:43846` — Pamela Anderson visits Greece, promoting the MAC AIDS Fund, Wikinews contributors, June 26, 2006 — https://en.wikinews.org/w/index.php?oldid=4823901 — CC BY 2.5 (Wikinews contributors)
+- `wn:43897` — Australian government provides $15.8 million for North Adelaide Technical College, Wikinews contributors, June 27, 2006 — https://en.wikinews.org/w/index.php?oldid=4814026 — CC BY 2.5 (Wikinews contributors)
+- `wn:43933` — France out-wit Spain 3-1 and clinch quarter-final spot, Wikinews contributors, June 27, 2006 — https://en.wikinews.org/w/index.php?oldid=4415514 — CC BY 2.5 (Wikinews contributors)
+- `wn:43998` — Chameleon snake discovered in Borneo, Wikinews contributors, June 28, 2006 — https://en.wikinews.org/w/index.php?oldid=4815658 — CC BY 2.5 (Wikinews contributors)
+- `wn:44362` — Wiki sites share ad revenue with editors, Wikinews contributors, July 2, 2006 — https://en.wikinews.org/w/index.php?oldid=566152 — CC BY 2.5 (Wikinews contributors)
+- `wn:45114` — Investigation into Mumbai train bombings begins, Wikinews contributors, July 13, 2006 — https://en.wikinews.org/w/index.php?oldid=3157421 — CC BY 2.5 (Wikinews contributors)
+- `wn:45898` — Lebanon faces humanitarian crisis, Wikinews contributors, July 23, 2006 — https://en.wikinews.org/w/index.php?oldid=1696880 — CC BY 2.5 (Wikinews contributors)
+- `wn:45991` — New Zealand man arrested for murdering teacher, Wikinews contributors, July 25, 2006 — https://en.wikinews.org/w/index.php?oldid=4531783 — CC BY 2.5 (Wikinews contributors)
+- `wn:46259` — All Blacks retain Bledisloe Cup, Wikinews contributors, July 29, 2006 — https://en.wikinews.org/w/index.php?oldid=2630191 — CC BY 2.5 (Wikinews contributors)
+- `wn:484723` — Australian Gliders glide past China women's national wheelchair basketball team, Wikinews contributors, July 20, 2012 — https://en.wikinews.org/w/index.php?oldid=4813884 — CC BY 2.5 (Wikinews contributors)
+- `wn:504776` — Wikinews tours London Paralympic Village wheelchair repair workshop, Wikinews contributors, September 1, 2012 — https://en.wikinews.org/w/index.php?oldid=4830295 — CC BY 2.5 (Wikinews contributors)
+- `wn:50983` — Interview with Olive Rose Steele, City Council candidate for Ward 6 in Mississauga, Canada, Wikinews contributors, September 27, 2006 — https://en.wikinews.org/w/index.php?oldid=4820103 — CC BY 2.5 (Wikinews contributors)
+- `wn:55286` — Polish mine explosion kills 8, Wikinews contributors, November 22, 2006 — https://en.wikinews.org/w/index.php?oldid=4824283 — CC BY 2.5 (Wikinews contributors)
+- `wn:562833` — Exclusive: 'The Scientology Reformation' author examines Tom Cruise and David Miscavige, Wikinews contributors, October 19, 2012 — https://en.wikinews.org/w/index.php?oldid=4817444 — CC BY 2.5 (Wikinews contributors)
+- `wn:60133` — Big Brother star meets Tony Blair, Wikinews contributors, February 7, 2007 — https://en.wikinews.org/w/index.php?oldid=4814480 — CC BY 2.5 (Wikinews contributors)
+- `wn:611925` — UK police charge presenter Stuart Hall over indecent assault allegations, Wikinews contributors, December 5, 2012 — https://en.wikinews.org/w/index.php?oldid=4828532 — CC BY 2.5 (Wikinews contributors)
+- `wn:61365` — New South Pole Telescope to study dark energy, Wikinews contributors, February 28, 2007 — https://en.wikinews.org/w/index.php?oldid=2327685 — CC BY 2.5 (Wikinews contributors)
+- `wn:61924` — NHL: Penguins and government officials reach "Impasse" over new arena, Wikinews contributors, March 6, 2007 — https://en.wikinews.org/w/index.php?oldid=4576307 — CC BY 2.5 (Wikinews contributors)
+- `wn:62624` — Kids game portal BBC Jam to close after competition complaints, Wikinews contributors, March 15, 2007 — https://en.wikinews.org/w/index.php?oldid=1978670 — CC BY 2.5 (Wikinews contributors)
+- `wn:63121` — Sydney ferry hits ship, bridge, Wikinews contributors, March 22, 2007 — https://en.wikinews.org/w/index.php?oldid=4826993 — CC BY 2.5 (Wikinews contributors)
+- `wn:63126` — 2007 Cricket World Cup: New Zealand vs Canada, Wikinews contributors, March 22, 2007 — https://en.wikinews.org/w/index.php?oldid=568504 — CC BY 2.5 (Wikinews contributors)
+- `wn:63272` — Labor retains power in NSW, earning fourth consecutive term, Wikinews contributors, March 24, 2007 — https://en.wikinews.org/w/index.php?oldid=4510824 — CC BY 2.5 (Wikinews contributors)
+- `wn:63548` — US charges Australian David Hicks, Wikinews contributors, March 26, 2007 — https://en.wikinews.org/w/index.php?oldid=1503323 — CC BY 2.5 (Wikinews contributors)
+- `wn:63780` — UEFA Euro 2008: March 28th qualification game roundup, Wikinews contributors, March 28, 2007 — https://en.wikinews.org/w/index.php?oldid=4828334 — CC BY 2.5 (Wikinews contributors)
+- `wn:63800` — Final Harry Potter book's cover art released, Wikinews contributors, March 28, 2007 — https://en.wikinews.org/w/index.php?oldid=568609 — CC BY 2.5 (Wikinews contributors)
+- `wn:63853` — NHL: Hecht leads Sabres over Devils, Wikinews contributors, March 28, 2007 — https://en.wikinews.org/w/index.php?oldid=4576218 — CC BY 2.5 (Wikinews contributors)
+- `wn:64180` — Woman charged with offering her child for sex, Wikinews contributors, April 2, 2007 — https://en.wikinews.org/w/index.php?oldid=4830376 — CC BY 2.5 (Wikinews contributors)
+- `wn:64936` — NFL: Ricky Williams applies for reinstatement, Wikinews contributors, April 6, 2007 — https://en.wikinews.org/w/index.php?oldid=4822475 — CC BY 2.5 (Wikinews contributors)
+- `wn:6902` — Dresden city council wants DNA matching for doggy-doo, Wikinews contributors, March 31, 2005 — https://en.wikinews.org/w/index.php?oldid=4816888 — CC BY 2.5 (Wikinews contributors)
+- `wn:69464` — UK's Radio 1 "Big Weekend" closes, sinister plot game continues, Wikinews contributors, May 20, 2007 — https://en.wikinews.org/w/index.php?oldid=4828601 — CC BY 2.5 (Wikinews contributors)
+- `wn:709516` — Wikinews interviews American zoologists about pirate perches' chemical camouflage, Wikinews contributors, March 29, 2013 — https://en.wikinews.org/w/index.php?oldid=4830083 — CC BY 2.5 (Wikinews contributors)
+- `wn:71706` — Judges agree on rules for Khmer Rouge tribunal, Wikinews contributors, June 13, 2007 — https://en.wikinews.org/w/index.php?oldid=4820806 — CC BY 2.5 (Wikinews contributors)
+- `wn:71794` — Fossilized remains of birdlike dinosaur found in China, Wikinews contributors, June 14, 2007 — https://en.wikinews.org/w/index.php?oldid=4818400 — CC BY 2.5 (Wikinews contributors)
+- `wn:718706` — Wikinews interviews USA wheelchair curler David Palmer, Wikinews contributors, April 8, 2013 — https://en.wikinews.org/w/index.php?oldid=4830237 — CC BY 2.5 (Wikinews contributors)
+- `wn:72276` — Thai scientist has deodorized the stinky 'king of fruits', Wikinews contributors, June 21, 2007 — https://en.wikinews.org/w/index.php?oldid=4827322 — CC BY 2.5 (Wikinews contributors)
+- `wn:737213` — Fifth Expo Gastronomía finishes in Caracas, Wikinews contributors, May 12, 2013 — https://en.wikinews.org/w/index.php?oldid=4817790 — CC BY 2.5 (Wikinews contributors)
+- `wn:74026` — PETA protests Burberry in White Plains, NY, Wikinews contributors, July 11, 2007 — https://en.wikinews.org/w/index.php?oldid=4823776 — CC BY 2.5 (Wikinews contributors)
+- `wn:74650` — Tour de France: Cédric Vasseur wins stage 10, Wikinews contributors, July 18, 2007 — https://en.wikinews.org/w/index.php?oldid=4864323 — CC BY 2.5 (Wikinews contributors)
+- `wn:75841` — UK PM Brown meets with US President Bush at Camp David, Wikinews contributors, July 31, 2007 — https://en.wikinews.org/w/index.php?oldid=4828390 — CC BY 2.5 (Wikinews contributors)
+- `wn:78430` — Number of suspects in Finnish dogfighting case rises to ten, Wikinews contributors, August 31, 2007 — https://en.wikinews.org/w/index.php?oldid=4823338 — CC BY 2.5 (Wikinews contributors)
+- `wn:78513` — Finland win first ever Eurovision Dance Contest 2007 held in London, Wikinews contributors, September 1, 2007 — https://en.wikinews.org/w/index.php?oldid=4817845 — CC BY 2.5 (Wikinews contributors)
+- `wn:79505` — Brian Melo crowned winner of Canadian Idol, Wikinews contributors, September 12, 2007 — https://en.wikinews.org/w/index.php?oldid=4814835 — CC BY 2.5 (Wikinews contributors)
+- `wn:79868` — Hamas preparing for Israeli 'incursion' into Gaza, Wikinews contributors, September 15, 2007 — https://en.wikinews.org/w/index.php?oldid=4819295 — CC BY 2.5 (Wikinews contributors)
+- `wn:801058` — Sallie Mae leads Consumer Financial Protection Bureau complaints about student loans, Wikinews contributors, October 1, 2013 — https://en.wikinews.org/w/index.php?oldid=4825560 — CC BY 2.5 (Wikinews contributors)
+- `wn:804158` — Bank of America leads Consumer Financial Protection Bureau complaints about mortgages, Wikinews contributors, October 3, 2013 — https://en.wikinews.org/w/index.php?oldid=4814330 — CC BY 2.5 (Wikinews contributors)
+- `wn:80552` — Mime Marcel Marceau dies at age 84, Wikinews contributors, September 23, 2007 — https://en.wikinews.org/w/index.php?oldid=4822059 — CC BY 2.5 (Wikinews contributors)
+- `wn:80683` — John Howard sets green energy targets, Wikinews contributors, September 25, 2007 — https://en.wikinews.org/w/index.php?oldid=4820730 — CC BY 2.5 (Wikinews contributors)
+- `wn:80837` — Bomb-like device attached to Florida bank teller amid robbery, Wikinews contributors, September 26, 2007 — https://en.wikinews.org/w/index.php?oldid=4814706 — CC BY 2.5 (Wikinews contributors)
+- `wn:81847` — Oral Roberts University president accused of illegal political donations and financial misappropriation, Wikinews contributors, October 5, 2007 — https://en.wikinews.org/w/index.php?oldid=1469517 — CC BY 2.5 (Wikinews contributors)
+- `wn:82602` — Satirist Stephen Colbert runs for U.S. President, Wikinews contributors, October 17, 2007 — https://en.wikinews.org/w/index.php?oldid=4825625 — CC BY 2.5 (Wikinews contributors)
+- `wn:83036` — WiMAX Forum Taipei Showcase & Conference starts for M-Taiwan and WiMAX applications, Wikinews contributors, October 23, 2007 — https://en.wikinews.org/w/index.php?oldid=4829831 — CC BY 2.5 (Wikinews contributors)
+- `wn:84711` — Deadly shooting at high school in Finland, Wikinews contributors, November 7, 2007 — https://en.wikinews.org/w/index.php?oldid=4816610 — CC BY 2.5 (Wikinews contributors)
+- `wn:85674` — LTTE carry out airstrike on air force base in Sri Lanka, Wikinews contributors, March 26, 2007 — https://en.wikinews.org/w/index.php?oldid=4821013 — CC BY 2.5 (Wikinews contributors)
+- `wn:86138` — Teenage girl shot dead by Swiss army recruit, Wikinews contributors, November 28, 2007 — https://en.wikinews.org/w/index.php?oldid=4827173 — CC BY 2.5 (Wikinews contributors)
+- `wn:88840` — 2007 was particularly good year for aviation safety, Wikinews contributors, January 4, 2008 — https://en.wikinews.org/w/index.php?oldid=4812445 — CC BY 2.5 (Wikinews contributors)
+- `wn:96127` — Hydrogen gas cloud to smash into Milky Way galaxy, Wikinews contributors, January 13, 2008 — https://en.wikinews.org/w/index.php?oldid=4819667 — CC BY 2.5 (Wikinews contributors)
+- `wn:98027` — International manhunt for alleged kidney harvester, Wikinews contributors, February 1, 2008 — https://en.wikinews.org/w/index.php?oldid=4820065 — CC BY 2.5 (Wikinews contributors)
+- `wn:98959` — Randall Munroe, writer of xkcd, talks about the comic, politics and the internet, Wikinews contributors, March 4, 2008 — https://en.wikinews.org/w/index.php?oldid=4824725 — CC BY 2.5 (Wikinews contributors)
