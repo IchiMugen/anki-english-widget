@@ -7,10 +7,12 @@
 
 Licence policy (what may be shipped where):
   * private deck  — any source below, as short quotes for personal study;
-  * public deck   — only "public": true sources: public domain, CC BY, CC BY-SA, and TED (CC BY-NC-ND 4.0;
-                    owner's decision 2026-11-28: the project is non-commercial, quotes are verbatim — no
-                    adaptation — and every quote carries its attribution). Film subtitles (copyrighted
-                    dialogue, subtitle translators) are never shipped publicly.
+  * public deck   — the same sources as the private one (owner's decision 2026-11-28: the project is
+                    non-commercial, made for personal study, and everyone uses it for themselves). Every quote
+                    is verbatim and carries its attribution (talk / film / book / article). Known risk, accepted
+                    by the owner: film dialogue and subtitle translations are not openly licensed — a takedown
+                    request would remove the file, so the code must keep working without data/corpus.
+                    "public" below marks openly licensed sources (for reports), it no longer filters the deck.
 """
 from __future__ import annotations
 
