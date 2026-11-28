@@ -1,0 +1,37 @@
+# Слова, которые сознательно НЕ берём в колоду (tools/coverage.py не считает их пробелом в словаре).
+# Правило пользователя (2026-11-28): в словаре должно быть каждое слово из примеров, кроме лёгких и однокоренных.
+# 1) прозрачные однокоренные: русский перевод — тот же корень, понятен без карточки (транслит выдал бы ответ)
+police design percent control technology data social energy history test attack focus machine official officer
+risk policy project model computer music minute sex program system company information government process product
+center centre class development color colour political individual film role action practice site organization
+industry national standard culture material sport president bank firm factor financial campaign pause page park
+manager international structure section region medium management final economy function image station production
+contract comment series director college method analysis hotel club movie discussion nation mile unit card interview
+television conference investment organize potential file bar strategy network operation normal instance style theory
+document central career resource basis author basic restaurant professional debate credit original university agency
+dollar candidate version communication agent traditional budget block scene element telephone committee stress radio
+administration text context principle collection band tour alternative software progress politics user federal
+percentage status partner taxi sector expert camp procedure email global contrast photograph photo conflict gas
+category secretary transport concept reform football reaction mass cultural scheme crisis engineer tradition
+experiment code active religious environmental actor tape sum monitor soldier finance concert shock wine camera
+theater theatre cycle coffee museum historical route bomb army editor minister temperature troop technical corporate
+studio tourist component signal factory leadership literature channel brand export import register arrest analyze
+analyse protest index column electronic mobile chart academic scientific professor minimum estate critic variable
+online phrase pilot resolution exhibition producer regional politician liberal disk aircraft metal panel appointment
+maximum initiative plastic discipline extreme mechanism democracy classic interaction presidential manufacturer
+climate tennis protein chance fund criticism criticize pension electricity publication territory regularly gender
+sponsor recommendation commission farmer practical typical mathematics math journalist gene criteria convention
+examination revolution intellectual drama entertainment specialist profile cable phenomenon formula meter terrorist
+depression currency database ratio symbol demonstration analyst platform designer album tank extension mode portion
+radical statistic resort parallel frequency philosophy attribute digital formation deposit advocate operator virus
+offense consultant historian visual ethnic clinical segment compound league dialog dialogue capability correspond
+motor evolution architecture journal illustration privilege seminar president video audio internet business office
+bus doctor hospital idea problem minute moment person party plan cent coordinate ok energy
+# 2) самые базовые конкретные слова (уровень A1, знакомы до колоды)
+egg milk cat dog sun moon king queen pig cow horse bird fish tea cup shoe hat coat car bus train boat sea apple
+bread cake beer pizza chicken meat rice salt water fire tree flower garden door window table chair bed kitchen
+bathroom bedroom room house home street city town shop money baby boy girl man woman wife husband mother father
+brother sister son daughter friend family head hand foot leg arm eye mouth face hair body heart blood
+red blue green yellow white black gray grey pink brown orange
+monday tuesday wednesday thursday friday saturday sunday january february march april may june july august
+september october november december morning evening night today tomorrow yesterday week month year hour
