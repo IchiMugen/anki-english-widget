@@ -107,6 +107,7 @@
 
   // Desktop: the add-on puts window.ET_CARD into the card HTML. AnkiDroid: JS API (async).
   // Anything else (AnkiMobile, preview): no info -> the easiest exercise.
+  var EXTRA = false;   // shown in a temporary (filtered) deck: extra practice that counts in the main progress
   function cardInfo(cb) {
     if (window.ET_CARD) { cb(window.ET_CARD); return; }
     var api = host() === 'ankidroid' ? ankiDroid() : null;
@@ -115,6 +116,13 @@
     function once(v) { if (!done) { done = true; cb(v); } }
     function val(r) { return r && typeof r === 'object' && 'value' in r ? r.value : r; }
     setTimeout(function () { once(null); }, 600);
+    // a temporary deck (AnkiDroid «Дополнительное обучение» = Anki custom study): the same cards, answers go
+    // into their own history and schedule, i.e. the main progress — the card only says where it is shown
+    try {
+      var dn = typeof api.ankiGetDeckName === 'function' ? api.ankiGetDeckName() : null;
+      var mark = function (n) { n = val(n); EXTRA = !!n && String(n).indexOf('English Trainer') !== 0; };
+      if (dn && typeof dn.then === 'function') dn.then(mark, function () {}); else if (dn) mark(dn);
+    } catch (e) {}
     try {
       var t = api.ankiGetCardType(), i = api.ankiGetCardInterval();
       if (t && typeof t.then === 'function') {
@@ -237,7 +245,8 @@
   function chip() {
     return '<span class="et-chip">' + (CTX ? 'КОНТЕКСТ' : TO_EN ? 'RU <i>→</i> EN' : 'EN <i>→</i> RU') + '</span>' +
       (HARD ? '<span class="et-chip et-chip-hard" title="Часто забываешь это слово">трудное</span>' : '') +
-      (PRACTICE ? '<span class="et-chip et-chip-practice" title="Не влияет на расписание">закрепление</span>' : '');
+      (PRACTICE ? '<span class="et-chip et-chip-practice" title="Не влияет на расписание">закрепление</span>' : '') +
+      (EXTRA ? '<span class="et-chip et-chip-practice" title="Временная колода: ответы идут в основной прогресс">доп. занятие</span>' : '');
   }
   function mountAudio(slotId, srcId) {
     var src = document.getElementById(srcId || 'et-audio-src');
