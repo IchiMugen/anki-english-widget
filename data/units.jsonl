@@ -2119,3 +2119,354 @@
 {"guid":"Ig3lGA]8>u","en":"buyer","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["покупатель"]}],"corpus":{"batch":"auto2","examples":["sub-16279485-63bee","sub-11010098-63bee","sub-20865762-63bee","sub-7813719-63bee","ted-354590-63bee","ted-305762-63bee","ted-294392-63bee","wn-83131-04e1db63-63bee"],"notes":[],"rejected":[]}}
 {"guid":"fEQEt)Jr|p","en":"mutual","pos":"adj","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["взаимный"]}],"corpus":{"batch":"auto2","examples":["sub-21530716-b1972","sub-14843128-b1972","sub-19173097-b1972","sub-25552707-b1972","ted-208895-b1972","ted-213148-b1972","ted-15829-b1972","wn-68975-06ac993c-b1972"],"notes":[],"rejected":[]}}
 {"guid":"bDfdQ/BOVj","en":"to motivate","pos":"verb","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["мотивировать","побуждать"]}],"corpus":{"batch":"auto2","examples":["sub-25191481-bc1b7","sub-16482928-bc1b7","sub-8425521-bc1b7","sub-24332448-bc1b7","ted-12169-bc1b7","ted-224730-bc1b7","ted-118318-bc1b7","wn-2811068-0e88ac43-bc1b7"],"notes":[],"rejected":[]}}
+{"guid":"cljykmIaN","en":"leader","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["руководитель","вожак"]}]}
+{"guid":"I$-B<kwS6>","en":"client","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["заказчик"]}]}
+{"guid":"voI4f_v:H9","en":"authority","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["власть","полномочия","авторитет"]}]}
+{"guid":"j60JKj^[n[","en":"universe","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["вселенная"]}]}
+{"guid":"ya[ij$pEZ=","en":"border","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["граница"]}]}
+{"guid":"mkHwUd^=x+","en":"truck","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["грузовик"]}]}
+{"guid":"qU4d?)**xU","en":"happiness","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["счастье"]}]}
+{"guid":"M-zb:)DJ)|","en":"cop","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["коп","полицейский"]}]}
+{"guid":"Q>AGdS/Ykz","en":"performance","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["выступление","производительность"]}]}
+{"guid":"g?e!>ujQe|","en":"species","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["вид животных или растений"]}]}
+{"guid":"fn[g@@eq5I","en":"bunch","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["куча","пучок","связка"]}]}
+{"guid":"BV]sa2&_@H","en":"fake","pos":"adj","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["поддельный","фальшивый"]}]}
+{"guid":"B|5eK6:Z;W","en":"humanity","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["человечество","человечность"]}]}
+{"guid":"Nut|nqKa/<","en":"sir","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["сэр","господин"]}]}
+{"guid":"s<4(4@,-M5","en":"literally","pos":"adv","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["буквально"]}]}
+{"guid":"Hy~shm(Nt>","en":"emotional","pos":"adj","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["эмоциональный","волнующий"]}]}
+{"guid":"x>+=Vbqpxw","en":"lung","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["лёгкое"]}]}
+{"guid":"pc[`wJl?t^","en":"trigger","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["спусковой крючок","толчок"]}]}
+{"guid":"H:k:~)Cgxp","en":"reportedly","pos":"adv","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["по сообщениям"]}]}
+{"guid":"yh4Ei0mPIW","en":"to publish","pos":"verb","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["публиковать","издавать"]}]}
+{"guid":"b){xjB<y09","en":"trash","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["мусор"]}]}
+{"guid":"w}6!TeCC&Y","en":"satellite","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["спутник"]}]}
+{"guid":"iyuYA,TW}T","en":"creature","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["существо","создание"]}]}
+{"guid":"h@|aTlN0X~","en":"helicopter","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["вертолёт"]}]}
+{"guid":"PRDuT3]N{L","en":"incredible","pos":"adj","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["невероятный"]}]}
+{"guid":"Ak<WT(eYeP","en":"to hire","pos":"verb","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["нанимать"]}]}
+{"guid":"q*B&kJ9b.-","en":"intelligent","pos":"adj","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["умный","разумный"]}]}
+{"guid":"f%)~-WAk[1","en":"remote","pos":"adj","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["удалённый","отдалённый"]}]}
+{"guid":"tTq5xcZE3d","en":"to swim","pos":"verb","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["плавать"]}]}
+{"guid":"zjZ:jwJZ&}","en":"shirt","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["рубашка"]}]}
+{"guid":"P(7U3WE5jP","en":"trick","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["уловка","фокус"]}]}
+{"guid":"j(E{r<Q_Ec","en":"killer","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["убийца"]}]}
+{"guid":"FvqSd!cYT`","en":"nerve","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["смелость","наглость"]}]}
+{"guid":"mKmVDAiz.=","en":"to kiss","pos":"verb","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["целовать"]}]}
+{"guid":"j6ggl@Ieqw","en":"dot","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["точка"]}]}
+{"guid":"jh9De(xhKu","en":"voter","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["избиратель"]}]}
+{"guid":"D3x;5BJkvz","en":"master","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["хозяин","знаток"]}]}
+{"guid":"nJo:~L2{o]","en":"to enable","pos":"verb","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["давать возможность","позволять"]}]}
+{"guid":"M`<>FRtK(H","en":"log","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["бревно","журнал записей"]}]}
+{"guid":"QeVb<yK_{y","en":"weird","pos":"adj","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["странный","чудной"]}]}
+{"guid":"b:gvDVL4s>","en":"to wed","pos":"verb","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["венчаться","жениться"]}]}
+{"guid":"qX{c!w-$s?","en":"drill","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["учения","сверло"]}]}
+{"guid":"gBmgFJ[T??","en":"bee","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["пчела"]}]}
+{"guid":"p:.(.udGF^","en":"to cheat","pos":"verb","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["жульничать","изменять"]}]}
+{"guid":"hd;I,N(8_N","en":"penalty","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["наказание","штраф"]}]}
+{"guid":"M#7#^1?$0*","en":"to swear","pos":"verb","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["клясться","ругаться"]}]}
+{"guid":"E#@miinHdu","en":"defendant","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["обвиняемый","ответчик"]}]}
+{"guid":"JX71P-km4b","en":"facial","pos":"adj","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["лицевой"]}]}
+{"guid":"K};*F]QFR:","en":"to chase","pos":"verb","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["гнаться","преследовать по пятам"]}]}
+{"guid":"M+C)ZLY#dn","en":"boss","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["начальник"]}]}
+{"guid":"qtS^CT&+:O","en":"sin","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["грех"]}]}
+{"guid":"B)/TPu<{;#","en":"tremendous","pos":"adj","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["огромный","потрясающий"]}]}
+{"guid":"Q}xp9/f^zQ","en":"to obtain","pos":"verb","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["получать","добывать"]}]}
+{"guid":"O;G5Nxca*c","en":"corporation","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["крупная компания"]}]}
+{"guid":"wAbmiw:c4.","en":"honestly","pos":"adv","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["честно говоря"]}]}
+{"guid":"d3gejoLI5b","en":"onto","pos":"linking","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["на (о движении)"]}]}
+{"guid":"wpX$_NA8L!","en":"carbon","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["углерод"]}]}
+{"guid":"Lg#F-lzNf=","en":"lightning","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["молния"]}]}
+{"guid":"r}(-9ZdtS>","en":"shame","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["стыд","жалость"]}]}
+{"guid":"LX&J$N-)V/","en":"fence","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["забор"]}]}
+{"guid":"Q:%J$Dx`aP","en":"thrill","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["трепет","острые ощущения"]}]}
+{"guid":"zpB)pY)MS{","en":"ceremony","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["церемония","обряд"]}]}
+{"guid":"J6Q&qLWr)[","en":"oxygen","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["кислород"]}]}
+{"guid":"nPpAH(4R(I","en":"innocent","pos":"adj","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["невиновный","невинный"]}]}
+{"guid":"P@g9%/7RK8","en":"motion","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["движение"]}]}
+{"guid":"&G{mi#Blv","en":"to dump","pos":"verb","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["сваливать","бросать"]}]}
+{"guid":"d/~yf_d;WQ","en":"differently","pos":"adv","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["по-другому","иначе"]}]}
+{"guid":"d+6:I`JR$L","en":"particle","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["частица"]}]}
+{"guid":"B]-&f?/d7C","en":"testimony","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["показания"]}]}
+{"guid":"B-au[*oq|,","en":"earthquake","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["землетрясение"]}]}
+{"guid":"f.^+oh!7?9","en":"tail","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["хвост"]}]}
+{"guid":"D;#j9D?mW/","en":"hook","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["крюк","крючок"]}]}
+{"guid":"LGWP)yA=J^","en":"east","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["восток"]}]}
+{"guid":"PqNz020A(f","en":"luckily","pos":"adv","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["к счастью"]}]}
+{"guid":"pY?O@U9,V!","en":"uncomfortable","pos":"adj","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["неудобный","неловкий"]}]}
+{"guid":"Rf4@X!c6YH","en":"to donate","pos":"verb","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["жертвовать"]}]}
+{"guid":"o2ivDQzu9G","en":"gold","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["золото"]}]}
+{"guid":"Hz/gFz&<jj","en":"asleep","pos":"adj","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["спящий"]}]}
+{"guid":"eI3k0jiP1;","en":"poison","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["яд"]}]}
+{"guid":"CmzN#H|sB!","en":"compromise","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["уступка","взаимная уступка"]}]}
+{"guid":"iHH?p=d2cX","en":"to explore","pos":"verb","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["исследовать","осваивать"]}]}
+{"guid":"fP^%~7]XWU","en":"publicly","pos":"adv","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["открыто","во всеуслышание"]}]}
+{"guid":"zk3D8eQi34","en":"effectively","pos":"adv","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["фактически","результативно"]}]}
+{"guid":"Lf59c8VFNO","en":"to crush","pos":"verb","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["раздавить","сокрушить"]}]}
+{"guid":"78sL=y_hM","en":"to stab","pos":"verb","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["ударить ножом"]}]}
+{"guid":"eX|jpEWfRY","en":"donor","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["жертвователь"]}]}
+{"guid":"hyXQbWarrJ","en":"to haul","pos":"verb","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["тащить","перевозить"]}]}
+{"guid":"tC4Tx?C0^;","en":"cave","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["пещера"]}]}
+{"guid":"r|F/{j5N.o","en":"bullet","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["пуля"]}]}
+{"guid":"Ix>*SzSTDs","en":"incredibly","pos":"adv","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["невероятно"]}]}
+{"guid":"QCT9~Y_:C?","en":"refugee","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["беженец"]}]}
+{"guid":"xT79!wJMbW","en":"engagement","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["помолвка","вовлечённость"]}]}
+{"guid":"MT[0I@&jMl","en":"offensive","pos":"adj","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["оскорбительный","наступательный"]}]}
+{"guid":"tNvhY<_YPW","en":"socially","pos":"adv","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["в обществе","социально"]}]}
+{"guid":"F5_b@iP3K7","en":"fortune","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["состояние","удача"]}]}
+{"guid":"H($#l:/0{","en":"survivor","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["выживший"]}]}
+{"guid":"PxM>7^N0dq","en":"invention","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["изобретение"]}]}
+{"guid":"iB-N`oCYpf","en":"suicide","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["самоубийство"]}]}
+{"guid":"fm@VY#]~*X","en":"dust","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["пыль"]}]}
+{"guid":"iF+QEoo}]f","en":"horn","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["рог","гудок"]}]}
+{"guid":"O;e[t;?H-#","en":"concrete","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["бетон"]}]}
+{"guid":"mf:`dM}5n)","en":"to heal","pos":"verb","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["заживать","исцелять"]}]}
+{"guid":"e=R*sJo5*>","en":"alert","pos":"adj","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["бдительный","начеку"]}]}
+{"guid":"bX9b@8LlBx","en":"skull","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["череп"]}]}
+{"guid":"GjW_6d8%UO","en":"to flap","pos":"verb","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["хлопать","махать крыльями"]}]}
+{"guid":"lo>Rv$;@RP","en":"sweat","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["пот"]}]}
+{"guid":"P=fHPj/D~k","en":"inch","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["дюйм"]}]}
+{"guid":"yE.RRG3DNO","en":"to bite","pos":"verb","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["кусать"]}]}
+{"guid":"ppY=|02P[C","en":"to fold","pos":"verb","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["складывать","сгибать"]}]}
+{"guid":"g=5gPw^N*h","en":"kidney","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["почка"]}]}
+{"guid":"ky!J;rV2Cj","en":"exit","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["выход"]}]}
+{"guid":"ppAbC.aM6W","en":"midnight","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["полночь"]}]}
+{"guid":"Mc`)MC0fHC","en":"miracle","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["чудо"]}]}
+{"guid":"o-%s/`&%{I","en":"cure","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["лекарство","излечение"]}]}
+{"guid":"C|$N1S3cs}","en":"to underestimate","pos":"verb","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["недооценивать"]}]}
+{"guid":"kx0LbbLl?J","en":"to terrify","pos":"verb","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["ужасать"]}]}
+{"guid":"pvR&7vp/kZ","en":"to evolve","pos":"verb","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["развиваться","эволюционировать"]}]}
+{"guid":"t+H/3R>6#-","en":"to worship","pos":"verb","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["поклоняться"]}]}
+{"guid":"Nv_Tz(,zK,","en":"to boost","pos":"verb","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["повышать","усиливать"]}]}
+{"guid":"b?{Wf?+4T9","en":"confrontation","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["столкновение","противостояние"]}]}
+{"guid":"PcZHE)3u9x","en":"announcement","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["объявление"]}]}
+{"guid":"r`h/?!oapN","en":"amongst","pos":"linking","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["среди"]}]}
+{"guid":"ndpYXCZ?Lg","en":"uncle","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["дядя"]}]}
+{"guid":"dj5uOSe*~9","en":"officially","pos":"adv","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["официально"]}]}
+{"guid":"rEp6=bUfgN","en":"counter","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["прилавок","стойка"]}]}
+{"guid":"cu5;t-++4E","en":"bribe","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["взятка"]}]}
+{"guid":"qv{PY?B-/C","en":"to punch","pos":"verb","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["ударить кулаком"]}]}
+{"guid":"v(c/;9T3Rn","en":"chamber","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["палата","камера"]}]}
+{"guid":"OwPl:;y!X1","en":"forth","pos":"adv","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["вперёд","далее"]}]}
+{"guid":"H^&G$L|o?+","en":"birthday","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["день рождения"]}]}
+{"guid":"cq>oPY*/xO","en":"profound","pos":"adj","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["глубокий","глубочайший"]}]}
+{"guid":"#Ga.1+]c}","en":"safely","pos":"adv","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["благополучно","безопасно"]}]}
+{"guid":"rNF;[J[LwC","en":"jail","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["тюрьма","арест"]}]}
+{"guid":"OBLAxeC$#j","en":"whale","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["кит"]}]}
+{"guid":"og*CS9^3~}","en":"magnetic","pos":"adj","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["притягательный","магнитный"]}]}
+{"guid":"e~~vvee[E)","en":"lap","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["колени","круг"]}]}
+{"guid":"zH]mZ=,1EG","en":"towel","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["полотенце"]}]}
+{"guid":"w-x-W1n!zD","en":"god","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["бог"]}]}
+{"guid":"Ht_&]$ijC{","en":"gut","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["кишка","чутьё"]}]}
+{"guid":"eF<DCW|v$>","en":"unexpected","pos":"adj","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["неожиданный"]}]}
+{"guid":"eH,{z|fx.p","en":"transportation","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["перевозка"]}]}
+{"guid":"N-{uw<xZ@-","en":"despair","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["отчаяние"]}]}
+{"guid":"Nyhbq}BzTS","en":"prediction","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["предсказание","прогноз"]}]}
+{"guid":"x~3t95M]1Z","en":"tissue","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["ткань организма","бумажная салфетка"]}]}
+{"guid":"sM)&D-;$4Z","en":"upstairs","pos":"adv","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["наверху","наверх"]}]}
+{"guid":"z6l+V|n:vF","en":"cream","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["сливки"]}]}
+{"guid":"Gi{}unf|B>","en":"stranger","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["незнакомец"]}]}
+{"guid":"B`.HWW,W#}","en":"liquid","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["жидкость"]}]}
+{"guid":"c%ZT&_$|Y[","en":"immediate","pos":"adj","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["немедленный","ближайший"]}]}
+{"guid":"c8YX8RAZM=","en":"grandfather","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["дедушка"]}]}
+{"guid":"A6jy~P;9mg","en":"squad","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["отряд","команда"]}]}
+{"guid":"zn<vqceT,b","en":"to evacuate","pos":"verb","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["эвакуировать"]}]}
+{"guid":"NPeRu2B/Es","en":"assault","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["нападение"]}]}
+{"guid":"nR0;Ja7JbN","en":"normally","pos":"adv","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["обычно","как правило"]}]}
+{"guid":"fkmG@e}ySS","en":"boot","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["ботинок","багажник"]}]}
+{"guid":"zjH(L{5H{]","en":"attorney","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["адвокат","поверенный"]}]}
+{"guid":"x))@QXBHT$","en":"mortgage","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["ипотека"]}]}
+{"guid":"Oz7tH;Fxf(","en":"possession","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["владение","имущество"]}]}
+{"guid":"KkT3Pj8?hD","en":"rope","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["верёвка","канат"]}]}
+{"guid":"KlPfk>c(Gy","en":"to mount","pos":"verb","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["садиться верхом","устанавливать"]}]}
+{"guid":"og|P#gV/3u","en":"stomach","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["желудок","живот"]}]}
+{"guid":"rvN2J$to]T","en":"zero","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["ноль"]}]}
+{"guid":"KP1o{|V}mM","en":"shower","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["душ","ливень"]}]}
+{"guid":"Gto2d[Ts9=","en":"reflection","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["отражение","размышление"]}]}
+{"guid":"IKU7bs5(/n","en":"to injure","pos":"verb","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["ранить","травмировать"]}]}
+{"guid":"v$Hf^zjV>2","en":"to flip","pos":"verb","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["переворачивать","щёлкать"]}]}
+{"guid":"iXyk}7c,pv","en":"to invent","pos":"verb","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["изобретать","выдумывать"]}]}
+{"guid":"t{zwZ*8~vY","en":"to pant","pos":"verb","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["тяжело дышать"]}]}
+{"guid":"h=Q:}ioqJF","en":"vessel","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["судно","сосуд"]}]}
+{"guid":"nQ{|#~DPl<","en":"shark","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["акула"]}]}
+{"guid":"nOD2c5e,EG","en":"to wipe","pos":"verb","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["вытирать"]}]}
+{"guid":"uzkyj$),#B","en":"to rebuild","pos":"verb","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["восстанавливать","отстраивать заново"]}]}
+{"guid":"oUg&E2oc+Z","en":"knife","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["нож"]}]}
+{"guid":"p(e{G!4P~<","en":"aunt","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["тётя"]}]}
+{"guid":"N*oo<ksZf~","en":"stem","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["стебель","ствол"]}]}
+{"guid":"j+m^e}.~cp","en":"plentiful","pos":"adj","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["обильный"]}]}
+{"guid":"I$Jv.{,&LM","en":"blade","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["лезвие","лопасть"]}]}
+{"guid":"JY5Nd$qiW(","en":"to click","pos":"verb","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["щёлкать","нажимать"]}]}
+{"guid":"O|[rOC!<U7","en":"shore","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["берег"]}]}
+{"guid":"nI#97%fwRz","en":"to bless","pos":"verb","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["благословлять"]}]}
+{"guid":"nLSb0r;l5q","en":"to infect","pos":"verb","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["заражать"]}]}
+{"guid":"O]@b3o1oiE","en":"gossip","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["сплетни"]}]}
+{"guid":"tT~E1=]5X6","en":"wisdom","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["мудрость"]}]}
+{"guid":"caVL+5/#YC","en":"hereby","pos":"adv","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["настоящим","этим"]}]}
+{"guid":"gO9KM1l@|^","en":"royal","pos":"adj","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["королевский"]}]}
+{"guid":"zuaN@rtU|r","en":"to lodge","pos":"verb","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["подавать жалобу","поселиться"]}]}
+{"guid":"uvX>x:|g:}","en":"flame","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["пламя"]}]}
+{"guid":"m/ES_<yrcO","en":"lion","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["лев"]}]}
+{"guid":"t{9_Vi/0<w","en":"scary","pos":"adj","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["страшный"]}]}
+{"guid":"D$z)ae(7-i","en":"superior","pos":"adj","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["превосходящий","начальник"]}]}
+{"guid":"G0_pC{kJyu","en":"imagination","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["воображение"]}]}
+{"guid":"hRckAI:XV_","en":"wherever","pos":"linking","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["где бы ни","куда бы ни"]}]}
+{"guid":"OmVjD04I*g","en":"whoever","pos":"linking","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["кто бы ни"]}]}
+{"guid":"I<;J$bu0$;","en":"creativity","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["творчество","изобретательность"]}]}
+{"guid":"Dn/Jm?18)l","en":"to punish","pos":"verb","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["наказывать"]}]}
+{"guid":"PA/F^3tuBE","en":"reserve","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["запас","заповедник"]}]}
+{"guid":"fh.Dl;!=X2","en":"predator","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["хищник"]}]}
+{"guid":"OOL;qwhR9d","en":"void","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["пустота"]}]}
+{"guid":"A*`2!LzBVB","en":"toll","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["плата за проезд","число жертв"]}]}
+{"guid":"Ki[;DcgfkV","en":"gesture","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["жест"]}]}
+{"guid":"u]Lfo,1ZEW","en":"sixth","pos":"adj","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["шестой"]}]}
+{"guid":"q3NoWy>ApW","en":"fraud","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["мошенничество"]}]}
+{"guid":"yVdKLA.^)h","en":"ongoing","pos":"adj","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["продолжающийся","текущий"]}]}
+{"guid":"M&LJ;Wa7e`","en":"whip","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["кнут","плеть"]}]}
+{"guid":"GEn<(Dam~#","en":"leak","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["утечка"]}]}
+{"guid":"H;PXYp}lw^","en":"puzzle","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["головоломка","загадка"]}]}
+{"guid":"wA0fi,*ioS","en":"warrior","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["воин"]}]}
+{"guid":"q[[;F8$YxB","en":"joy","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["радость"]}]}
+{"guid":"BShtJAS&+f","en":"horror","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["ужас"]}]}
+{"guid":"tPAR>-j5~t","en":"gunshot","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["выстрел из оружия"]}]}
+{"guid":"bp*T-8l9kF","en":"to disable","pos":"verb","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["выводить из строя","отключать"]}]}
+{"guid":"s-5jsC`)87","en":"inequality","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["неравенство"]}]}
+{"guid":"KLqH*2o%z~","en":"dirt","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["грязь"]}]}
+{"guid":"dY]*dV!rg?","en":"mouse","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["мышь"]}]}
+{"guid":"f@E)=Zfj$!","en":"classroom","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["учебная комната"]}]}
+{"guid":"xQgyb3gi/V","en":"mail","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["почта"]}]}
+{"guid":"zlqj)4ML@D","en":"approval","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["одобрение"]}]}
+{"guid":"M?{V_t6RWQ","en":"to drown","pos":"verb","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["тонуть","утонуть"]}]}
+{"guid":"D0`4N.lLNv","en":"spokesman","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["официальный представитель"]}]}
+{"guid":"cfSXQOV}dU","en":"grandmother","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["бабушка"]}]}
+{"guid":"k=2Vga:;8m","en":"to disagree","pos":"verb","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["не соглашаться"]}]}
+{"guid":"L_WKIJ(b,Z","en":"rat","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["крыса"]}]}
+{"guid":"hv~:i/(OqV","en":"greenhouse","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["теплица","парниковый"]}]}
+{"guid":"zTGcHH}SD<","en":"footage","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["видеозапись","отснятый материал"]}]}
+{"guid":"Qp+hLYXzY?","en":"alarm","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["тревога","будильник"]}]}
+{"guid":"PnieXcL:YF","en":"jury","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["присяжные"]}]}
+{"guid":"sdy,02hlAj","en":"to scan","pos":"verb","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["просматривать","сканировать"]}]}
+{"guid":"j8NmQ(wx_V","en":"to weigh","pos":"verb","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["весить","взвешивать"]}]}
+{"guid":"Op^fo5cG>0","en":"lad","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["парень","юноша"]}]}
+{"guid":"Fu!w)pj>*h","en":"irrelevant","pos":"adj","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["неуместный","не относящийся к делу"]}]}
+{"guid":"kii|KbbV2C","en":"countless","pos":"adj","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["бесчисленный"]}]}
+{"guid":"6?=.!*}=j","en":"morality","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["нравственность"]}]}
+{"guid":"i~}PlB;J2v","en":"lifetime","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["жизнь","срок жизни"]}]}
+{"guid":"l/k!zb5u4g","en":"fool","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["дурак"]}]}
+{"guid":"j^iy)hW$J.","en":"overnight","pos":"adv","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["за ночь","на ночь"]}]}
+{"guid":"t8qN!+HMk>","en":"bully","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["хулиган","задира"]}]}
+{"guid":"p;l]{Y{39b","en":"barely","pos":"adv","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["едва","еле"]}]}
+{"guid":"floJ1(F?;_","en":"dude","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["чувак"]}]}
+{"guid":"NB$2RL/16{","en":"poetry","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["поэзия","стихи"]}]}
+{"guid":"q[`sDh*cB#","en":"loser","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["неудачник"]}]}
+{"guid":"zZZM2c*a]0","en":"curse","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["проклятие"]}]}
+{"guid":"fR=[SOIOF5","en":"ignorance","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["невежество","незнание"]}]}
+{"guid":"jHzcZ?~.Nd","en":"anytime","pos":"adv","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["в любое время"]}]}
+{"guid":"x#U`ssYZEI","en":"partial","pos":"adj","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["частичный"]}]}
+{"guid":"os^!NwoB%Y","en":"apology","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["извинение"]}]}
+{"guid":"MKan]%;&&w","en":"to confess","pos":"verb","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["признаваться","исповедоваться"]}]}
+{"guid":"HnPG8`)7:)","en":"collar","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["воротник","ошейник"]}]}
+{"guid":"o!dJrA3Znl","en":"to melt","pos":"verb","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["таять","плавить"]}]}
+{"guid":"J]y{j=:3tG","en":"magnificent","pos":"adj","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["великолепный"]}]}
+{"guid":"IXe~(Yj)G9","en":"painful","pos":"adj","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["болезненный"]}]}
+{"guid":"o!0y|kCQyd","en":"unhappy","pos":"adj","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["несчастный"]}]}
+{"guid":"EzWo?i{oGa","en":"funeral","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["похороны"]}]}
+{"guid":"B~iPryw+ca","en":"to toss","pos":"verb","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["подбрасывать","бросать"]}]}
+{"guid":"o*(Tg;(pt!","en":"cute","pos":"adj","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["милый","симпатичный"]}]}
+{"guid":"Kel^yU?@=r","en":"artistic","pos":"adj","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["художественный"]}]}
+{"guid":"u[iPyn`:)V","en":"freely","pos":"adv","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["свободно"]}]}
+{"guid":"nhG1(2&%HA","en":"accent","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["акцент"]}]}
+{"guid":"Q{,r9`cl/3","en":"grain","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["зерно","крупица"]}]}
+{"guid":"e-;/FN}e++","en":"to dive","pos":"verb","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["нырять"]}]}
+{"guid":"N#fh+48Olw","en":"grave","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["могила"]}]}
+{"guid":"dlX-BfKDaX","en":"someday","pos":"adv","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["когда-нибудь"]}]}
+{"guid":"Im<dU7uleF","en":"pending","pos":"adj","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["ожидающий решения"]}]}
+{"guid":"y9)50[`QpE","en":"to dedicate","pos":"verb","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["посвящать"]}]}
+{"guid":"C^FmIYK}(K","en":"backwards","pos":"adv","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["назад","задом наперёд"]}]}
+{"guid":"Q<aw!~&N:w","en":"peaceful","pos":"adj","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["мирный","спокойный"]}]}
+{"guid":"q,HU=Pqd`x","en":"rubble","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["обломки","щебень"]}]}
+{"guid":"FcGG@*d~84","en":"craft","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["ремесло","судно"]}]}
+{"guid":"m3->Qc4w#m","en":"ill","pos":"adj","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["больной"]}]}
+{"guid":"G^j0c`?tQD","en":"to hospitalize","pos":"verb","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["госпитализировать"]}]}
+{"guid":"Qg+|UQ4#(x","en":"to bleed","pos":"verb","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["кровоточить"]}]}
+{"guid":"Mny`cL>~t2","en":"rubber","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["резина"]}]}
+{"guid":"OFTNlSu-Uu","en":"to annoy","pos":"verb","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["раздражать"]}]}
+{"guid":"A3*W^n]u}h","en":"casualty","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["пострадавший","жертва"]}]}
+{"guid":"6o130WNN_","en":"conviction","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["убеждённость","судимость"]}]}
+{"guid":"M}@/),-h44","en":"bicycle","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["велосипед"]}]}
+{"guid":"i(D`oZ>Mp#","en":"courage","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["храбрость","мужество"]}]}
+{"guid":"uU(@P*4J31","en":"to swallow","pos":"verb","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["глотать"]}]}
+{"guid":"wJW/[o65%;","en":"west","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["запад"]}]}
+{"guid":"n*m797o1?a","en":"distant","pos":"adj","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["далёкий"]}]}
+{"guid":"sR~2sec`Ds","en":"trait","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["черта характера"]}]}
+{"guid":"o:Z%yCVKfI","en":"pursuit","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["погоня","стремление"]}]}
+{"guid":"NzF7*6+x@:","en":"clarity","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["ясность"]}]}
+{"guid":"t;(BZb~~_=","en":"firefighter","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["пожарный"]}]}
+{"guid":"G11Ms4~i&h","en":"needle","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["игла"]}]}
+{"guid":"ccX4t?UwDK","en":"horrible","pos":"adj","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["ужасный","кошмарный"]}]}
+{"guid":"M..,`tU1y|","en":"meaningful","pos":"adj","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["значимый","осмысленный"]}]}
+{"guid":"F6]D5?%|I-","en":"idiot","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["идиот"]}]}
+{"guid":"FCs*VdLj;a","en":"outer","pos":"adj","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["внешний","наружный"]}]}
+{"guid":"xB_:u$,+<2","en":"lip","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["губа"]}]}
+{"guid":"Is1b8*f;Bp","en":"to violate","pos":"verb","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["нарушать"]}]}
+{"guid":"k~n.l[Z_J<","en":"quest","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["поиски","поход"]}]}
+{"guid":"HI%>w{.G}y","en":"marketplace","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["рынок","торговая площадка"]}]}
+{"guid":"tXo)TI]Wkb","en":"worldwide","pos":"adv","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["во всём мире"]}]}
+{"guid":"N?c>MznCuU","en":"to equip","pos":"verb","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["оснащать"]}]}
+{"guid":"J@J4RwbOE;","en":"deadly","pos":"adj","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["смертельный"]}]}
+{"guid":"x~ta&mUeUw","en":"conspiracy","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["заговор"]}]}
+{"guid":"xTsk+mDqJa","en":"gunman","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["стрелок","вооружённый преступник"]}]}
+{"guid":"yw7kh59h44","en":"scrap","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["обрывок","лом"]}]}
+{"guid":"CZ2IxS.1/<","en":"passion","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["страсть"]}]}
+{"guid":"B.)nCKW*)Y","en":"harmony","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["гармония","согласие"]}]}
+{"guid":"PgxV:,wDx$","en":"robber","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["грабитель"]}]}
+{"guid":"H3S4jnK|k{","en":"to embrace","pos":"verb","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["обнимать","принимать"]}]}
+{"guid":"J,Zx4@%eL8","en":"ant","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["муравей"]}]}
+{"guid":"C(OZH<LdX_","en":"stair","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["ступенька","лестница"]}]}
+{"guid":"JZtRU=tit[","en":"ugly","pos":"adj","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["уродливый","некрасивый"]}]}
+{"guid":"?{09.BbY1","en":"to scratch","pos":"verb","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["царапать","чесать"]}]}
+{"guid":"xx(zz1&!>g","en":"frankly","pos":"adv","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["откровенно говоря"]}]}
+{"guid":"p8tT`W<iJ!","en":"secondly","pos":"linking","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["во-вторых"]}]}
+{"guid":"DtpPMWzyA0","en":"scar","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["шрам"]}]}
+{"guid":"G-z4[a<av]","en":"to bypass","pos":"verb","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["обходить","минуя"]}]}
+{"guid":"F8sAljr[#@","en":"footprint","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["след ноги"]}]}
+{"guid":"N~A?r;))E{","en":"to interfere","pos":"verb","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["вмешиваться","мешать"]}]}
+{"guid":"j=NbqnI]|E","en":"grief","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["горе"]}]}
+{"guid":"Fyq;^n!52A","en":"rack","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["стойка","полка"]}]}
+{"guid":"jy}InMI`/E","en":"pollen","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["пыльца"]}]}
+{"guid":"B!5}p3|0,1","en":"to flee","pos":"verb","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["бежать","спасаться бегством"]}]}
+{"guid":"w{O?6B80q?","en":"strict","pos":"adj","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["строгий"]}]}
+{"guid":"nZ*}-B,!dO","en":"strip","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["полоса","полоска"]}]}
+{"guid":"JjOq&9s#|[","en":"to cease","pos":"verb","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["прекращать"]}]}
+{"guid":"A.*G3=LaUc","en":"sincerely","pos":"adv","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["искренне"]}]}
+{"guid":"PrN0C14*e5","en":"to assemble","pos":"verb","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["собирать","собираться вместе"]}]}
+{"guid":"M}L:<8FdV~","en":"fortunately","pos":"adv","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["к счастью","по счастью"]}]}
+{"guid":"i$oYQR~#G<","en":"prayer","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["молитва"]}]}
+{"guid":"y/zi_z?:NA","en":"to drain","pos":"verb","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["осушать","сливать"]}]}
+{"guid":"bgdBoq@@!`","en":"to beg","pos":"verb","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["умолять","просить милостыню"]}]}
+{"guid":"e&{}n>xluQ","en":"signature","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["подпись"]}]}
+{"guid":"n#6}(qgkCy","en":"to manifest","pos":"verb","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["проявляться"]}]}
+{"guid":"pvZmmehpgM","en":"to confront","pos":"verb","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["противостоять","сталкиваться лицом к лицу"]}]}
+{"guid":"PRTKJm4gmr","en":"to exploit","pos":"verb","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["использовать в своих целях"]}]}
+{"guid":"LfomU+kc}B","en":"to surrender","pos":"verb","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["сдаваться"]}]}
+{"guid":"HH|QL$)#(8","en":"pill","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["таблетка"]}]}
+{"guid":"HBXB3r-hIr","en":"aspect","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["сторона"]}]}
+{"guid":"j?u:](!%<g","en":"to instruct","pos":"verb","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["поручать","обучать"]}]}
+{"guid":"fu(pk`MWU|","en":"precious","pos":"adj","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["драгоценный"]}]}
+{"guid":"bOL+2#]%W5","en":"to yell","pos":"verb","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["орать","кричать на"]}]}
+{"guid":"A*]t5}FrD=","en":"to erase","pos":"verb","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["стирать"]}]}
+{"guid":"P~dHfo!NEz","en":"venue","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["место проведения"]}]}
+{"guid":"`Mj6@)YD(","en":"sympathy","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["сочувствие"]}]}
+{"guid":"n8gLJeZAj!","en":"revenge","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["месть"]}]}
+{"guid":"w|k<LUr|/d","en":"to twist","pos":"verb","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["крутить","искажать"]}]}
+{"guid":"K}*JY?XTz2","en":"repeatedly","pos":"adv","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["неоднократно"]}]}
+{"guid":"t.3@1?8X=W","en":"endless","pos":"adj","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["бесконечный"]}]}
+{"guid":"s+I&lqF02D","en":"glue","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["клей"]}]}
+{"guid":"j]VL4Pq$PQ","en":"constituent","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["избиратель округа","составная часть"]}]}
+{"guid":"HH1:,WacB5","en":"to intensify","pos":"verb","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["усиливать"]}]}
+{"guid":"yU;`Btcj?.","en":"to pray","pos":"verb","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["молиться"]}]}
+{"guid":"j;=[%HprFt","en":"folk","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["люди","народный"]}]}
+{"guid":"mxGL<56C.B","en":"tongue","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["язык","язык во рту"]}]}
+{"guid":"qOnR^=<w0#","en":"purple","pos":"adj","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["фиолетовый"]}]}
+{"guid":"nv~J=H}&l-","en":"flu","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["грипп"]}]}
+{"guid":"G7C>YVTJ~s","en":"oven","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["духовка"]}]}
