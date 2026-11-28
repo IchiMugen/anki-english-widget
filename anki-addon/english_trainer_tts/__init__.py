@@ -203,13 +203,21 @@ def prefetch(text: str) -> None:
 
 
 def _on_js_message(handled, message: str, context):
-    """Card → add-on: et_say:<text>, et_prefetch:<text>, et_log:<json>, et_auto_easeN."""
+    """Card → add-on: et_say:<text>, et_prefetch:<text>, et_log:<json>, et_autonext:0|1, et_auto_easeN."""
     from aqt.reviewer import Reviewer
     if message.startswith("et_say:"):
         say(message[7:])
         return (True, None)
     if message.startswith("et_prefetch:"):
         prefetch(message[12:])
+        return (True, None)
+    if message.startswith("et_autonext:"):       # the card's switch «листать самому» — kept in the config for good
+        try:
+            cfg = mw.addonManager.getConfig(__name__.split(".")[0]) or {}
+            cfg["auto_next"] = message[12:] == "1"
+            mw.addonManager.writeConfig(__name__.split(".")[0], cfg)
+        except Exception as e:
+            print("English Trainer auto-next:", e)
         return (True, None)
     if message.startswith("et_log:"):
         if isinstance(context, Reviewer) and context.card:
@@ -241,6 +249,12 @@ def _card_state(text: str, card, kind: str) -> str:
             info = mastery.card_info(mw.col, card)
             try:   # cards left in this lesson (the template shows the lesson report on the last one)
                 info["left"] = sum(mw.col.sched.counts())
+            except Exception:
+                pass
+            try:   # the switch «листать самому после верного ответа», remembered across restarts
+                an = (mw.addonManager.getConfig(__name__.split(".")[0]) or {}).get("auto_next")
+                if isinstance(an, bool):
+                    info["autonext"] = an
             except Exception:
                 pass
             state = json.dumps(info, ensure_ascii=False)
