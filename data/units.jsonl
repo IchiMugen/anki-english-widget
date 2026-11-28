@@ -2174,7 +2174,7 @@
 {"guid":"Q}xp9/f^zQ","en":"to obtain","pos":"verb","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["получать","добывать"]}]}
 {"guid":"O;G5Nxca*c","en":"corporation","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["крупная компания"]}]}
 {"guid":"wAbmiw:c4.","en":"honestly","pos":"adv","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["честно говоря"]}]}
-{"guid":"d3gejoLI5b","en":"onto","pos":"linking","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["на (о движении)"]}]}
+{"guid":"d3gejoLI5b","en":"onto","pos":"linking","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["на","в сторону"]}]}
 {"guid":"wpX$_NA8L!","en":"carbon","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["углерод"]}]}
 {"guid":"Lg#F-lzNf=","en":"lightning","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["молния"]}]}
 {"guid":"r}(-9ZdtS>","en":"shame","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["стыд","жалость"]}]}
@@ -2253,7 +2253,7 @@
 {"guid":"#Ga.1+]c}","en":"safely","pos":"adv","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["благополучно","безопасно"]}]}
 {"guid":"rNF;[J[LwC","en":"jail","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["тюрьма","арест"]}]}
 {"guid":"OBLAxeC$#j","en":"whale","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["кит"]}]}
-{"guid":"og*CS9^3~}","en":"magnetic","pos":"adj","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["притягательный","магнитный"]}]}
+{"guid":"og*CS9^3~}","en":"magnetic","pos":"adj","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["притягательный"]}]}
 {"guid":"e~~vvee[E)","en":"lap","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["колени","круг"]}]}
 {"guid":"zH]mZ=,1EG","en":"towel","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["полотенце"]}]}
 {"guid":"w-x-W1n!zD","en":"god","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["бог"]}]}
@@ -2345,7 +2345,7 @@
 {"guid":"zTGcHH}SD<","en":"footage","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["видеозапись","отснятый материал"]}]}
 {"guid":"Qp+hLYXzY?","en":"alarm","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["тревога","будильник"]}]}
 {"guid":"PnieXcL:YF","en":"jury","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["присяжные"]}]}
-{"guid":"sdy,02hlAj","en":"to scan","pos":"verb","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["просматривать","сканировать"]}]}
+{"guid":"sdy,02hlAj","en":"to scan","pos":"verb","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["просматривать","пробегать глазами"]}]}
 {"guid":"j8NmQ(wx_V","en":"to weigh","pos":"verb","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["весить","взвешивать"]}]}
 {"guid":"Op^fo5cG>0","en":"lad","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["парень","юноша"]}]}
 {"guid":"Fu!w)pj>*h","en":"irrelevant","pos":"adj","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["неуместный","не относящийся к делу"]}]}
