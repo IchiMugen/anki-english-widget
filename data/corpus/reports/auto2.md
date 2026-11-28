@@ -6,18 +6,18 @@
 | Показатель | Значение |
 |---|---|
 | Слов обработано | 1194 |
-| Реальных примеров принято | 8938 |
-| Уникальных источников | 6945 |
+| Реальных примеров принято | 8937 |
+| Уникальных источников | 6944 |
 | Значений подтверждено (есть хотя бы 1 пример) | 1193 из 1194 |
 | Кандидатов просмотрено | 0 |
-| Отклонено (не взято из кандидатов) | 0, из них с записанной причиной: 0 |
-| Требуют ручной проверки (needs_review) | 8938 |
+| Отклонено (не взято из кандидатов) | 0, из них с записанной причиной: 1 |
+| Требуют ручной проверки (needs_review) | 8937 |
 | Перевод из источника (переводчики TED / субтитров) | 7750 |
 | Перевод сделан моделью | 0 |
 
-**Типы источников:** сериалы — 3717, выступления TED — 3303, новости — 1188, фильмы — 730
+**Типы источников:** сериалы — 3717, выступления TED — 3303, новости — 1187, фильмы — 730
 
-**Регистр:** spoken-scripted — 4447, spoken-prepared — 3303, written-news — 1188
+**Регистр:** spoken-scripted — 4447, spoken-prepared — 3303, written-news — 1187
 
 ## Слова
 
@@ -1030,7 +1030,7 @@
 | zero | 8 | сериалы 4, выступления TED 3, новости 1 | — |  |
 | shower | 8 | сериалы 4, выступления TED 3, новости 1 | — |  |
 | reflection | 8 | сериалы 4, выступления TED 3, новости 1 | — |  |
-| to injure | 8 | сериалы 4, выступления TED 3, новости 1 | — |  |
+| to injure | 7 | сериалы 4, выступления TED 3 | — |  |
 | to flip | 8 | фильмы 1, сериалы 3, выступления TED 3, новости 1 | — |  |
 | to invent | 8 | сериалы 3, фильмы 1, выступления TED 3, новости 1 | — |  |
 | to pant | 0 | — | m1 (тяжело дышать) | реальных примеров не найдено |
@@ -8565,7 +8565,6 @@
 - **to injure** — We've all heard stories of athletes performing feats while physically injured. — нет перевода
 - **to injure** — The brain also increases cortical representation when a body part is injured in order to heighten sensations that alert us to danger. — нет перевода
 - **to injure** — The possibility of riots that could injure marchers and undermine their message of peaceful protest was a huge concern. — нет перевода
-- **to injure** — Patients are being turned away at hospitals to free room for those injured by the attacks. — нет перевода
 - **to insist** — He insisted on money orders and cashier's checks. — нет перевода
 - **to insist** — Exactly, the computer. Our client insists that he took it with him into the hotel room. — нет перевода
 - **to insist** — Well, you were the one who insisted on the Western Church, right? — нет перевода
@@ -16265,7 +16264,6 @@
 - `wn:13613` — Re-creation of 1919 cross-Atlantic flight is successful, Wikinews contributors, June 4, 2005 — https://en.wikinews.org/w/index.php?oldid=4824751 — CC BY 2.5 (Wikinews contributors)
 - `wn:13626` — NASA's Deep Impact probe strikes comet successfully, Wikinews contributors, July 4, 2005 — https://en.wikinews.org/w/index.php?oldid=4811320 — CC BY 2.5 (Wikinews contributors)
 - `wn:13841` — Exit Festival 05 begins tomorrow, Wikinews contributors, July 6, 2005 — https://en.wikinews.org/w/index.php?oldid=4810947 — CC BY 2.5 (Wikinews contributors)
-- `wn:13860` — Coordinated terrorist attack hits London, Wikinews contributors, July 7, 2005 — https://en.wikinews.org/w/index.php?oldid=4810883 — CC BY 2.5 (Wikinews contributors)
 - `wn:13903` — International stock markets tumble after UK blasts, Wikinews contributors, July 7, 2005 — https://en.wikinews.org/w/index.php?oldid=4811136 — CC BY 2.5 (Wikinews contributors)
 - `wn:139059` — Man banned from keeping animals after forcing cat to inhale cannabis, Wikinews contributors, September 11, 2009 — https://en.wikinews.org/w/index.php?oldid=4821600 — CC BY 2.5 (Wikinews contributors)
 - `wn:139174` — Mortar raid kills 15 in Somalia, Wikinews contributors, September 12, 2009 — https://en.wikinews.org/w/index.php?oldid=4822197 — CC BY 2.5 (Wikinews contributors)
