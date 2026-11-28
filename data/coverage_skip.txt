@@ -35,3 +35,6 @@ brother sister son daughter friend family head hand foot leg arm eye mouth face 
 red blue green yellow white black gray grey pink brown orange
 monday tuesday wednesday thursday friday saturday sunday january february march april may june july august
 september october november december morning evening night today tomorrow yesterday week month year hour
+# 3) национальности и страны — однокоренные (американский, британский…)
+american british english european french german spanish italian russian chinese japanese indian african australian
+canadian mexican arab iranian iraqi israeli korean irish scottish greek polish swedish dutch turkish ukrainian
