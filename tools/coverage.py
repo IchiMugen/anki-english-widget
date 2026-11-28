@@ -31,6 +31,7 @@ SKIP = ROOT / "data" / "coverage_skip.txt"
 EASY_RANK = 300          # the 300 most frequent NGSL lemmas: function words and the most basic vocabulary
 EASY_EXTRA = """
 ok okay yeah yes no hey hi hello oh uh um ah wow please sorry thanks thank mr mrs ms dr mom mum dad mommy daddy
+th de al co non anti semi ndash mph mm huh hmm emily etc ex pro ok
 someone somebody anyone anybody everyone everybody noone nobody something anything everything nothing myself yourself himself herself itself ourselves yourselves themselves forever upon per shall
 gonna wanna gotta ain't y'all ya cause 'cause till
 one two three four five six seven eight nine ten eleven twelve twenty thirty forty fifty hundred thousand

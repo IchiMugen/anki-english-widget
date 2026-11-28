@@ -38,3 +38,28 @@ september october november december morning evening night today tomorrow yesterd
 # 3) национальности и страны — однокоренные (американский, британский…)
 american british english european french german spanish italian russian chinese japanese indian african australian
 canadian mexican arab iranian iraqi israeli korean irish scottish greek polish swedish dutch turkish ukrainian
+# 4) однокоренные из примеров (покрытие 2026-11-28)
+contact planet ocean sexual genetic robot organ atmosphere electrical magic civilization chocolate molecule alcohol
+galaxy quantum sensor update lab app website biological interact trauma asset physic de gay super carbonate fluid
+diverse prime explosion artificial pound counsel net infrastructure epidemic tsunami nomination partnership
+democratic alien ecosystem manipulate electric diagnose globe license captain riot coma artery transit tumor
+festival chaos fragment download habitat vampire chess sustainable ai chronic probe religion musical potentially
+dinosaur canvas bacteria toxin coalition basketball biology violation atom detention embassy mayor extremist
+investigator essence inflation ecological communicate potato psychological bike gravity optimistic antibiotic
+server nutrition lieutenant installation genome chemistry physically myth breach economist diagnosis activate
+regulate lethal maternal mortality zone preliminary diversity chat vaccine laptop deficit constitution limitation
+conservation marine transaction universal portrait fantastic marker tournament clip intense invasion participation
+tragedy homicide architect immigration brazilian christian lens phase enforcement maintenance kilometer legend
+colony compass cartoon immune error tattoo neural performer calculation authentic collective mystery virtual
+cigarette mechanical controversial opera poster medication detective orbit van grid narrative scandal neuron
+respiratory execution circuit transparent drone merger domain campus organic minimize stability summit ski
+humanitarian hurricane explosive technician sensory celebration minus romantic activism testosterone toilet metaphor
+module ton telescope physician elite champion globalization diagram missile province accountant container spectrum
+logic battery neutron molecular magnitude composition surgeon fatal horizontal continuous transformation bonus
+ritual inspector demographic technological rally entrepreneur dataset automobile comic anonymous constitute
+voucher mediate intensity astronomer algorithm astronaut commodity terror automatic copyright circulation
+relativity smartphones utility viable electron senator impulse generator cricket emission sculpture dioxide
+subjective density shuttle cocaine plantation asian equity specialize magnet cortex meme autopsy sergeant advisor
+radiation veteran symmetry fiction pulse stimulate economic solar
+# грубые слова субтитров — понятны по контексту, в колоду не берём
+bloody suck crap piss bullshit damn hell penis orgasm
