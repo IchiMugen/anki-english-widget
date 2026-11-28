@@ -2,6 +2,7 @@
 
     python corpus/bulk.py scan      # one pass over every corpus -> corpus_raw/bulk/candidates.jsonl.gz
     python corpus/bulk.py select    # choose examples -> data/corpus/examples.jsonl (batch "auto1")
+    python corpus/bulk.py scan --new / select --new / sources   # new vocabulary batch only (batch "auto2")
 
 Units whose examples were reviewed by the model (picks files, batch pilotNN…) are left as they are.
 
@@ -38,7 +39,11 @@ OUT = RAW / "bulk"
 CAPS = {"sub": 150, "ted": 80, "gut": 40, "wn": 40}
 QUOTA = {"ted": 3, "sub": 4, "gut": 0, "wn": 1}   # books: only in model-reviewed batches (old usage ≠ modern meaning)
 MAX_PER_UNIT = 8
-BATCH = "auto1"
+# --new: only words that have no corpus record yet (a new vocabulary batch); examples of all other
+# words stay exactly as they are (scan samples at random, so a full re-run would change them)
+NEW = "--new" in sys.argv
+BATCH = "auto2" if NEW else "auto1"
+CANDS = "candidates_new.jsonl.gz" if NEW else "candidates.jsonl.gz"
 L = lang.get("en")
 
 
@@ -49,7 +54,7 @@ def reviewed(u: dict) -> bool:
 
 
 def todo_units() -> list[dict]:
-    return [u for u in units.load().values() if not reviewed(u)]
+    return [u for u in units.load().values() if not reviewed(u) and not (NEW and "corpus" in u)]
 
 
 def index(us: list[dict]):
@@ -184,11 +189,11 @@ def cmd_scan() -> None:
         allc[g] += rows
     for g, rows in scan_texts("wn", wikinews_docs(), idx, pats, multi).items():
         allc[g] += rows
-    with gzip.open(OUT / "candidates.jsonl.gz", "wt", encoding="utf-8") as f:
+    with gzip.open(OUT / CANDS, "wt", encoding="utf-8") as f:
         for g, rows in allc.items():
             for r in rows:
                 f.write(json.dumps(dict(r, guid=g), ensure_ascii=False) + "\n")
-    print(f"candidates for {len(allc)} of {len(us)} units -> {OUT / 'candidates.jsonl.gz'}")
+    print(f"candidates for {len(allc)} of {len(us)} units -> {OUT / CANDS}")
 
 
 # ----------------------------------------------------------------------------- select
@@ -283,15 +288,16 @@ def cmd_select() -> None:
     from corpus import collect
     U = units.load()
     rows = defaultdict(list)
-    with gzip.open(OUT / "candidates.jsonl.gz", "rt", encoding="utf-8") as f:
+    todo = {u["guid"] for u in todo_units()}
+    with gzip.open(OUT / CANDS, "rt", encoding="utf-8") as f:
         for line in f:
             r = json.loads(line)
             rows[r.pop("guid")].append(r)
-    ex = {k: v for k, v in collect.load_examples().items() if v.get("batch") != BATCH}
+    ex = {k: v for k, v in collect.load_examples().items() if NEW or v.get("batch") != BATCH}
     t0 = time.time()
     done = 0
     for u in U.values():
-        if reviewed(u):
+        if u["guid"] not in todo:
             continue
         chosen = pick(u, rows.get(u["guid"], []))
         ids = []
