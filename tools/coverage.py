@@ -89,7 +89,7 @@ def easy() -> set[str]:
 def skipped() -> set[str]:
     if not SKIP.exists():
         return set()
-    return {ln.split("#")[0].strip().lower() for ln in SKIP.read_text(encoding="utf-8").splitlines() if ln.split("#")[0].strip()}
+    return {w.lower() for ln in SKIP.read_text(encoding="utf-8").splitlines() for w in ln.split("#")[0].split()}
 
 
 def analyse(sentence: str, wn, tagger) -> list[tuple[str, str, str]]:
