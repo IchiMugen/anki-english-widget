@@ -487,7 +487,26 @@
   var LEVELS = [['beginner', 'Начальный', 'самые простые слова сначала, больше подсказок'],
                 ['medium', 'Средний', 'простые и средние вперемешку'],
                 ['advanced', 'Продвинутый', 'больше сложных слов, сразу ввод']];
-  function getLevel() { try { return localStorage.getItem('et-level') || ''; } catch (e) { return ''; } }
+  function getLevel() {
+    if (window.ET_CARD && typeof window.ET_CARD.level === 'string' && window.ET_CARD.level) return window.ET_CARD.level;
+    try { return localStorage.getItem('et-level') || ''; } catch (e) { return ''; }
+  }
+  // a small «Уровень: …» under the card: one tap opens the three choices again
+  function levelLink() {
+    if (!levelOn() || !getLevel() || PRACTICE || document.getElementById('et-lvl')) return;
+    var name = ''; LEVELS.forEach(function (l) { if (l[0] === getLevel()) name = l[1]; });
+    var b = document.createElement('button');
+    b.id = 'et-lvl'; b.type = 'button'; b.className = 'et-autotoggle';
+    b.textContent = 'Уровень: ' + name + ' — поменять';
+    b.addEventListener('click', function (e) {
+      e.stopPropagation();
+      try { localStorage.removeItem('et-level'); } catch (err) {}
+      if (window.ET_CARD) window.ET_CARD.level = '';
+      b.parentNode.removeChild(b);
+      levelPicker(function () { SIDE === 'back' ? renderBack() : renderFront(); levelLink(); });
+    });
+    root.parentNode.appendChild(b);
+  }
   function levelOn() { return !!(window.ET_UPDATE && window.ET_UPDATE.repo); }
   function tierOf() { return / level::a1-a2 /.test(TAGS) ? 0 : / level::(b2-c1|c1-c2) /.test(TAGS) ? 2 : 1; }
   function newSeen() { return sessLoad().filter(function (x) { return x.n; }).length + (+(localStorage.getItem('et-new0') || 0)); }
@@ -500,7 +519,7 @@
   }
   function levelPicker(done) {
     root.innerHTML = '<section class="et-glass et-level et-in"><div class="et-level-title">Ваш уровень английского?</div>' +
-      '<div class="et-level-sub">Под него подстроятся уроки. Поменять можно позже в меню колоды.</div>' +
+      '<div class="et-level-sub">Под него подстроятся уроки. Поменять можно в любой момент — внизу карточки.</div>' +
       LEVELS.map(function (l) {
         return '<button type="button" class="et-level-btn" data-level="' + l[0] + '"><b>' + l[1] + '</b><span>' + l[2] + '</span></button>';
       }).join('') + '</section>';
@@ -1062,4 +1081,5 @@
     root.innerHTML = '<div class="et-error">English Trainer: ошибка шаблона — ' + esc(err && err.message) + '</div>';
   }
   try { updateBanner(); } catch (e) {}
+  try { levelLink(); } catch (e) {}
 })();
