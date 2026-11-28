@@ -26,12 +26,28 @@ import build  # noqa: E402
 import units  # noqa: E402
 
 NGSL = ROOT / "corpus_raw" / "ngsl" / "NGSL_12_stats.csv"
+FAMILIES = ROOT / "corpus_raw" / "ngsl" / "NGSL_12_lemmatized_for_teaching.csv"   # head,form,form…
 SKIP = ROOT / "data" / "coverage_skip.txt"
 EASY_RANK = 300          # the 300 most frequent NGSL lemmas: function words and the most basic vocabulary
 EASY_EXTRA = """
 ok okay yeah yes no hey hi hello oh uh um ah wow please sorry thanks thank mr mrs ms dr mom mum dad mommy daddy
 gonna wanna gotta ain't y'all ya cause 'cause till
+one two three four five six seven eight nine ten eleven twelve twenty thirty forty fifty hundred thousand
+million billion first second third fourth fifth half dozen
 """.split()
+
+
+def families() -> dict[str, str]:
+    """form -> NGSL headword (did/didn/done -> do, your/yours -> you, children -> child)."""
+    fam = {}
+    if FAMILIES.exists():
+        for line in FAMILIES.read_text(encoding="utf-8").splitlines():
+            if line.startswith("#") or not line.strip():
+                continue
+            parts = [p.strip().lower() for p in line.split(",") if p.strip()]
+            for f in parts:
+                fam.setdefault(f, parts[0])
+    return fam
 TOKEN = re.compile(r"[A-Za-z]+(?:['’][A-Za-z]+)?")
 CONTRACTION = {"n't": None, "'s": None, "'re": None, "'ve": None, "'ll": None, "'d": None, "'m": None}
 
@@ -43,6 +59,9 @@ def _wn():
 
 def _pos(tag: str) -> str:
     return {"V": "v", "N": "n", "J": "a", "R": "r"}.get(tag[:1], "n")
+
+
+FAM: dict[str, str] = {}
 
 
 def deck_lemmas() -> tuple[set[str], dict[str, int]]:
@@ -76,21 +95,32 @@ def skipped() -> set[str]:
 def analyse(sentence: str, wn, tagger) -> list[tuple[str, str, str]]:
     """[(surface, tag, lemma)] for the content tokens of a sentence (names and numbers dropped)."""
     toks = TOKEN.findall(sentence.replace("’", "'"))
-    toks = [t.split("'")[0] if t.lower().endswith(("n't", "'s", "'re", "'ve", "'ll", "'d", "'m")) else t for t in toks]
+    def base(t):
+        lt = t.lower()
+        if lt in ("can't", "won't", "shan't"):
+            return {"can't": "can", "won't": "will", "shan't": "shall"}[lt]
+        if lt.endswith("n't"):
+            return t[:-3]
+        return t.split("'")[0] if lt.endswith(("'s", "'re", "'ve", "'ll", "'d", "'m")) else t
+    toks = [base(t) for t in toks]
     tagged = tagger(toks)
     out = []
     for i, (w, tag) in enumerate(tagged):
         if not w or tag in ("NNP", "NNPS") or (w[0].isupper() and i > 0 and tag.startswith("NN")):
             continue
         lw = w.lower()
-        out.append((w, tag, wn.lemmatize(lw, _pos(tag))))
+        lem = FAM.get(lw) or wn.lemmatize(lw, _pos(tag))
+        out.append((w, tag, FAM.get(lem, lem)))
     return out
 
 
 def main() -> int:
     from nltk import pos_tag
     wn = _wn()
+    FAM.update(families())
     known, order = deck_lemmas()
+    known |= {FAM.get(w, w) for w in list(known)}
+    order.update({FAM.get(w, w): i for w, i in list(order.items()) if FAM.get(w, w) not in order})
     ez, sk = easy(), skipped()
     U = units.load()
     Q = units.load_corpus()
