@@ -1539,7 +1539,7 @@
 {"guid":"BAK[KV^-@t","en":"to rent","pos":"verb","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["снимать","сдавать в аренду"]}]}
 {"guid":"o5#YX%Eu&`","en":"shot","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["выстрел","снимок"]}]}
 {"guid":"qZR.@c+|Hx","en":"appearance","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["внешность","появление"]}]}
-{"guid":"J&=dTVA?+~","en":"to guarantee","pos":"verb","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["гарантировать","ручаться"]}]}
+{"guid":"J&=dTVA?+~","en":"to guarantee","pos":"verb","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["ручаться","обещать"]}]}
 {"guid":"tIuK0ohiLB","en":"till","pos":"linking","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["до","пока не"]}]}
 {"guid":"LR|RwBl4HW","en":"judgment","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["суждение","решение суда"]}]}
 {"guid":"G?Rtv6+>ir","en":"odd","pos":"adj","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["странный","нечётный"]}]}
@@ -1622,7 +1622,7 @@
 {"guid":"m|?teTW|e+","en":"hill","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["холм"]}]}
 {"guid":"i@wi?uA;b[","en":"considerable","pos":"adj","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["значительный","немалый"]}]}
 {"guid":"R[`.~P%D}","en":"instruction","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["указание","распоряжение"]}]}
-{"guid":"kCZ}|YY4|1","en":"intelligence","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["интеллект","разведка"]}]}
+{"guid":"kCZ}|YY4|1","en":"intelligence","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["ум","разведка"]}]}
 {"guid":"K|7/Sw,/NM","en":"surely","pos":"adv","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["конечно","несомненно"]}]}
 {"guid":"xwlv.M{7SF","en":"guard","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["охранник"]}]}
 {"guid":"dr%SKr-kFo","en":"somewhat","pos":"adv","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["несколько","отчасти"]}]}
@@ -1730,7 +1730,7 @@
 {"guid":"gHt+%;9x}A","en":"to disappoint","pos":"verb","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["разочаровывать"]}]}
 {"guid":"x+!?mrf;@f","en":"assumption","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["предположение","допущение"]}]}
 {"guid":"Ck.@|sVjTN","en":"passage","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["отрывок","проход"]}]}
-{"guid":"F6X^&W>9|Y","en":"reputation","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["доброе имя","репутация"]}]}
+{"guid":"F6X^&W>9|Y","en":"reputation","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["доброе имя"]}]}
 {"guid":"KtH,/3]./F","en":"negotiation","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["переговоры"]}]}
 {"guid":"LzAqy4EN4a","en":"pocket","pos":"noun","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["карман"]}]}
 {"guid":"dm+18WEwG1","en":"lucky","pos":"adj","status":"insufficient_authentic_data","meanings":[{"id":"m1","ru":["везучий","удачливый"]}]}
