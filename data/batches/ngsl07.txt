@@ -351,7 +351,6 @@ to resist | сопротивляться; противиться | level::B1-B2 
 absolute | абсолютный; полный | level::B1-B2 pos::adj
 to dare | осмеливаться; сметь | level::B1-B2 pos::verb
 barrier | барьер; преграда | level::B1-B2 pos::noun
-to get rid of | избавиться от | level::B1-B2 pos::phrase
 divorce | развод | level::B1-B2 pos::noun
 to ruin | разрушать; губить | level::B1-B2 pos::verb
 to bury | хоронить; закапывать | level::B1-B2 pos::verb
