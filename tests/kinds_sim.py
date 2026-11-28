@@ -164,9 +164,9 @@ def main():
                 check(f"{host} auto {d} {act}", log, want, forbid=["et_practice:"])
     # «листать самому»: not chosen -> waits for «Дальше» (no ease sent); the add-on's remembered choice wins
     for name, force, want, forbid in (
-            ("default waits", "localStorage.removeItem('et-autonext');", ["et_log:"], ["ease3"]),
+            ("default waits", "localStorage.removeItem('et-autonext');", ["ans"], ["ease3"]),
             ("remembered on", "localStorage.setItem('et-autonext', '0'); ET_CARD.autonext = true;", ["et_log:", "ease3"], []),
-            ("remembered off", "ET_CARD.autonext = false;", ["et_log:"], ["ease3"])):
+            ("remembered off", "ET_CARD.autonext = false;", ["ans"], ["ease3"])):
         n += 1
         p = tmp / f"p{n}.html"
         p.write_text(page("en-ru", "choice", "desktop", "right", force=FORCE_SETTING % '"choice"' + force), encoding="utf-8")
