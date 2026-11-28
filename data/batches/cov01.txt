@@ -1,8 +1,8 @@
 # Покрытие примеров, партия 1 (2026-11-28): слова, которых чаще всего не хватало в реальных примерах колоды
 # (tools/coverage.py → data/coverage_missing.tsv, 4+ примеров). Однокоренные и грубые — в data/coverage_skip.txt.
 
-leader | руководитель; лидер | level::B1-B2 pos::noun
-client | клиент; заказчик | level::B1-B2 pos::noun
+leader | руководитель; вожак | level::B1-B2 pos::noun
+client | заказчик | level::B1-B2 pos::noun
 authority | власть; полномочия; авторитет | level::B2-C1 pos::noun
 universe | вселенная | level::B1-B2 pos::noun
 border | граница | level::B1-B2 pos::noun
@@ -31,19 +31,18 @@ intelligent | умный; разумный | level::B1-B2 pos::adj
 remote | удалённый; отдалённый | level::B1-B2 pos::adj
 to swim | плавать | level::A1-A2 pos::verb
 shirt | рубашка | level::A1-A2 pos::noun
-trick | трюк; уловка | level::B1-B2 pos::noun
+trick | уловка; фокус | level::B1-B2 pos::noun
 killer | убийца | level::B1-B2 pos::noun
-nerve | нерв; смелость | level::B1-B2 pos::noun
+nerve | смелость; наглость | level::B1-B2 pos::noun
 to kiss | целовать | level::A1-A2 pos::verb
 dot | точка | level::A1-A2 pos::noun
-rocket | ракета | level::B1-B2 pos::noun
 voter | избиратель | level::B1-B2 pos::noun
-master | мастер; хозяин | level::B1-B2 pos::noun
+master | хозяин; знаток | level::B1-B2 pos::noun
 to enable | давать возможность; позволять | level::B2-C1 pos::verb
 log | бревно; журнал записей | level::B1-B2 pos::noun
 weird | странный; чудной | level::A1-A2 pos::adj
 to wed | венчаться; жениться | level::B2-C1 pos::verb
-drill | дрель; учения | level::B1-B2 pos::noun
+drill | учения; сверло | level::B1-B2 pos::noun
 bee | пчела | level::A1-A2 pos::noun
 to cheat | жульничать; изменять | level::B1-B2 pos::verb
 penalty | наказание; штраф | level::B1-B2 pos::noun
@@ -55,7 +54,7 @@ boss | начальник | level::A1-A2 pos::noun
 sin | грех | level::B1-B2 pos::noun
 tremendous | огромный; потрясающий | level::B2-C1 pos::adj
 to obtain | получать; добывать | level::B2-C1 pos::verb
-corporation | корпорация; крупная компания | level::B1-B2 pos::noun
+corporation | крупная компания | level::B1-B2 pos::noun
 honestly | честно говоря | level::B1-B2 pos::adv
 onto | на (о движении) | level::B1-B2 pos::linking
 carbon | углерод | level::B1-B2 pos::noun
@@ -81,13 +80,13 @@ to donate | жертвовать | level::B1-B2 pos::verb
 gold | золото | level::A1-A2 pos::noun
 asleep | спящий | level::A1-A2 pos::adj
 poison | яд | level::B1-B2 pos::noun
-compromise | компромисс; уступка | level::B2-C1 pos::noun
+compromise | уступка; взаимная уступка | level::B2-C1 pos::noun
 to explore | исследовать; осваивать | level::B1-B2 pos::verb
-publicly | публично; открыто | level::B2-C1 pos::adv
+publicly | открыто; во всеуслышание | level::B2-C1 pos::adv
 effectively | фактически; результативно | level::B2-C1 pos::adv
 to crush | раздавить; сокрушить | level::B2-C1 pos::verb
 to stab | ударить ножом | level::B2-C1 pos::verb
-donor | донор; жертвователь | level::B2-C1 pos::noun
+donor | жертвователь | level::B2-C1 pos::noun
 to haul | тащить; перевозить | level::B2-C1 pos::verb
 cave | пещера | level::A1-A2 pos::noun
 bullet | пуля | level::B1-B2 pos::noun
@@ -102,7 +101,7 @@ invention | изобретение | level::B1-B2 pos::noun
 suicide | самоубийство | level::B1-B2 pos::noun
 dust | пыль | level::B1-B2 pos::noun
 horn | рог; гудок | level::B1-B2 pos::noun
-concrete | бетон; конкретный | level::B2-C1 pos::noun
+concrete | бетон | level::B2-C1 pos::noun
 to heal | заживать; исцелять | level::B1-B2 pos::verb
 alert | бдительный; начеку | level::B2-C1 pos::adj
 skull | череп | level::B1-B2 pos::noun
@@ -115,7 +114,6 @@ kidney | почка | level::B1-B2 pos::noun
 exit | выход | level::A1-A2 pos::noun
 midnight | полночь | level::A1-A2 pos::noun
 miracle | чудо | level::B1-B2 pos::noun
-flag | флаг | level::A1-A2 pos::noun
 cure | лекарство; излечение | level::B1-B2 pos::noun
 to underestimate | недооценивать | level::B2-C1 pos::verb
 to terrify | ужасать | level::B2-C1 pos::verb
@@ -137,18 +135,18 @@ profound | глубокий; глубочайший | level::B2-C1 pos::adj
 safely | благополучно; безопасно | level::B1-B2 pos::adv
 jail | тюрьма; арест | level::B1-B2 pos::noun
 whale | кит | level::A1-A2 pos::noun
-magnetic | магнитный | level::B1-B2 pos::adj
+magnetic | притягательный; магнитный | level::B1-B2 pos::adj
 lap | колени; круг | level::B1-B2 pos::noun
 towel | полотенце | level::A1-A2 pos::noun
 god | бог | level::A1-A2 pos::noun
 gut | кишка; чутьё | level::B2-C1 pos::noun
 unexpected | неожиданный | level::B1-B2 pos::adj
-transportation | транспорт; перевозка | level::B1-B2 pos::noun
+transportation | перевозка | level::B1-B2 pos::noun
 despair | отчаяние | level::B2-C1 pos::noun
 prediction | предсказание; прогноз | level::B1-B2 pos::noun
 tissue | ткань организма; бумажная салфетка | level::B2-C1 pos::noun
 upstairs | наверху; наверх | level::A1-A2 pos::adv
-cream | сливки; крем | level::A1-A2 pos::noun
+cream | сливки | level::A1-A2 pos::noun
 stranger | незнакомец | level::A1-A2 pos::noun
 liquid | жидкость | level::B1-B2 pos::noun
 immediate | немедленный; ближайший | level::B1-B2 pos::adj
@@ -162,7 +160,7 @@ attorney | адвокат; поверенный | level::B2-C1 pos::noun
 mortgage | ипотека | level::B2-C1 pos::noun
 possession | владение; имущество | level::B2-C1 pos::noun
 rope | верёвка; канат | level::A1-A2 pos::noun
-to mount | монтировать; садиться на коня | level::B2-C1 pos::verb
+to mount | садиться верхом; устанавливать | level::B2-C1 pos::verb
 stomach | желудок; живот | level::A1-A2 pos::noun
 zero | ноль | level::A1-A2 pos::noun
 shower | душ; ливень | level::A1-A2 pos::noun
@@ -204,7 +202,6 @@ void | пустота | level::B2-C1 pos::noun
 toll | плата за проезд; число жертв | level::B2-C1 pos::noun
 gesture | жест | level::B1-B2 pos::noun
 sixth | шестой | level::A1-A2 pos::adj
-ingredient | ингредиент; составляющая | level::B1-B2 pos::noun
 fraud | мошенничество | level::B2-C1 pos::noun
 ongoing | продолжающийся; текущий | level::B2-C1 pos::adj
 whip | кнут; плеть | level::B2-C1 pos::noun
@@ -218,7 +215,7 @@ to disable | выводить из строя; отключать | level::B2-C1
 inequality | неравенство | level::B2-C1 pos::noun
 dirt | грязь | level::A1-A2 pos::noun
 mouse | мышь | level::A1-A2 pos::noun
-classroom | класс; учебная комната | level::A1-A2 pos::noun
+classroom | учебная комната | level::A1-A2 pos::noun
 mail | почта | level::A1-A2 pos::noun
 approval | одобрение | level::B1-B2 pos::noun
 to drown | тонуть; утонуть | level::B1-B2 pos::verb
@@ -230,7 +227,7 @@ greenhouse | теплица; парниковый | level::B1-B2 pos::noun
 footage | видеозапись; отснятый материал | level::B2-C1 pos::noun
 alarm | тревога; будильник | level::B1-B2 pos::noun
 jury | присяжные | level::B2-C1 pos::noun
-to scan | сканировать; просматривать | level::B1-B2 pos::verb
+to scan | просматривать; сканировать | level::B1-B2 pos::verb
 to weigh | весить; взвешивать | level::B1-B2 pos::verb
 lad | парень; юноша | level::B1-B2 pos::noun
 irrelevant | неуместный; не относящийся к делу | level::B2-C1 pos::adj
@@ -251,7 +248,6 @@ partial | частичный | level::B2-C1 pos::adj
 apology | извинение | level::B1-B2 pos::noun
 to confess | признаваться; исповедоваться | level::B1-B2 pos::verb
 collar | воротник; ошейник | level::B1-B2 pos::noun
-jungle | джунгли | level::A1-A2 pos::noun
 to melt | таять; плавить | level::B1-B2 pos::verb
 magnificent | великолепный | level::B1-B2 pos::adj
 painful | болезненный | level::B1-B2 pos::adj
@@ -287,13 +283,11 @@ distant | далёкий | level::B1-B2 pos::adj
 trait | черта характера | level::B2-C1 pos::noun
 pursuit | погоня; стремление | level::B2-C1 pos::noun
 clarity | ясность | level::B2-C1 pos::noun
-to paralyze | парализовать | level::B2-C1 pos::verb
 firefighter | пожарный | level::A1-A2 pos::noun
 needle | игла | level::B1-B2 pos::noun
 horrible | ужасный; кошмарный | level::A1-A2 pos::adj
 meaningful | значимый; осмысленный | level::B2-C1 pos::adj
 idiot | идиот | level::B1-B2 pos::noun
-garage | гараж | level::A1-A2 pos::noun
 outer | внешний; наружный | level::B1-B2 pos::adj
 lip | губа | level::A1-A2 pos::noun
 to violate | нарушать | level::B2-C1 pos::verb
@@ -309,10 +303,8 @@ passion | страсть | level::B1-B2 pos::noun
 harmony | гармония; согласие | level::B1-B2 pos::noun
 robber | грабитель | level::B1-B2 pos::noun
 to embrace | обнимать; принимать | level::B2-C1 pos::verb
-coral | коралл | level::B1-B2 pos::noun
 ant | муравей | level::A1-A2 pos::noun
 stair | ступенька; лестница | level::A1-A2 pos::noun
-bust | бюст; провал | level::B2-C1 pos::noun
 ugly | уродливый; некрасивый | level::A1-A2 pos::adj
 to scratch | царапать; чесать | level::B1-B2 pos::verb
 frankly | откровенно говоря | level::B1-B2 pos::adv
@@ -337,10 +329,10 @@ to beg | умолять; просить милостыню | level::B1-B2 pos::v
 signature | подпись | level::B1-B2 pos::noun
 to manifest | проявляться | level::B2-C1 pos::verb
 to confront | противостоять; сталкиваться лицом к лицу | level::B2-C1 pos::verb
-to exploit | эксплуатировать; использовать | level::B2-C1 pos::verb
+to exploit | использовать в своих целях | level::B2-C1 pos::verb
 to surrender | сдаваться | level::B2-C1 pos::verb
 pill | таблетка | level::A1-A2 pos::noun
-aspect | аспект; сторона | level::B2-C1 pos::noun
+aspect | сторона | level::B2-C1 pos::noun
 to instruct | поручать; обучать | level::B2-C1 pos::verb
 precious | драгоценный | level::B1-B2 pos::adj
 to yell | орать; кричать на | level::B1-B2 pos::verb
@@ -349,7 +341,6 @@ venue | место проведения | level::B2-C1 pos::noun
 sympathy | сочувствие | level::B1-B2 pos::noun
 revenge | месть | level::B1-B2 pos::noun
 to twist | крутить; искажать | level::B1-B2 pos::verb
-demon | демон | level::B1-B2 pos::noun
 repeatedly | неоднократно | level::B2-C1 pos::adv
 endless | бесконечный | level::B1-B2 pos::adj
 glue | клей | level::A1-A2 pos::noun
