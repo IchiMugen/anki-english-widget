@@ -876,7 +876,8 @@
     var day = new Date().toISOString().slice(0, 10), st = null;
     try { st = JSON.parse(localStorage.getItem('et-upd') || 'null'); } catch (e) { st = null; }
     function show(s) {
-      if (!s || !s.url || !newer(s.tag, U.version) || document.getElementById('et-upd')) return;
+      if (!s || !/^https:\/\/github\.com\//.test(s.url || '') || !newer(s.tag, U.version) ||
+          document.getElementById('et-upd')) return;
       var a = document.createElement('a');
       a.id = 'et-upd';
       a.className = 'et-update';
