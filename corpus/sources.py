@@ -7,9 +7,10 @@
 
 Licence policy (what may be shipped where):
   * private deck  — any source below, as short quotes for personal study;
-  * public deck   — only "public": true sources (public domain, CC BY, CC BY-SA). TED (CC BY-NC-ND)
-                    and film subtitles (copyrighted) are never shipped publicly: there only the
-                    reference (title + URL) may appear, not the text.
+  * public deck   — only "public": true sources: public domain, CC BY, CC BY-SA, and TED (CC BY-NC-ND 4.0;
+                    owner's decision 2026-11-28: the project is non-commercial, quotes are verbatim — no
+                    adaptation — and every quote carries its attribution). Film subtitles (copyrighted
+                    dialogue, subtitle translators) are never shipped publicly.
 """
 from __future__ import annotations
 
@@ -27,7 +28,7 @@ UA = "english-trainer-corpus/1.0 (personal vocabulary study)"
 TODAY = datetime.date.today().isoformat()
 
 KINDS = {
-    "ted": dict(type="talk", register="spoken-prepared", public=False, via="OPUS TED2020 v1",
+    "ted": dict(type="talk", register="spoken-prepared", public=True, via="OPUS TED2020 v1",
                 license="TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators"),
     "sub": dict(type="film", register="spoken-scripted", public=False, via="OPUS OpenSubtitles v2018",
                 license="copyrighted film/series dialogue; short quote for personal study only; "
