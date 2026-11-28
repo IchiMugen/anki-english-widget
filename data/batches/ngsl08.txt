@@ -1,0 +1,267 @@
+# NGSL 1.2, партия 8 (2026-11-28): остаток списка NGSL (после неё в NGSL остаются только лёгкие и однокоренные).
+
+sort | вид; сорт; разновидность | level::A1-A2 pos::noun
+to accord | соответствовать; предоставлять | level::B2-C1 pos::verb
+behavior | поведение | level::B1-B2 pos::noun
+mine | шахта; мина | level::B1-B2 pos::noun
+to excite | волновать; возбуждать интерес | level::B1-B2 pos::verb
+proper | надлежащий; настоящий | level::B1-B2 pos::adj
+theme | тема | level::B1-B2 pos::noun
+association | объединение; ассоциация | level::B2-C1 pos::noun
+chairman | председатель | level::B1-B2 pos::noun
+ideal | идеальный | level::B1-B2 pos::adj
+poll | опрос; голосование | level::B2-C1 pos::noun
+county | графство; округ | level::B2-C1 pos::noun
+settlement | поселение; урегулирование | level::B2-C1 pos::noun
+northern | северный | level::A1-A2 pos::adj
+to illustrate | иллюстрировать; наглядно показывать | level::B2-C1 pos::verb
+lake | озеро | level::A1-A2 pos::noun
+to qualify | получать право; проходить отбор | level::B2-C1 pos::verb
+competitive | конкурентный; соревновательный | level::B2-C1 pos::adj
+self | своё «я»; личность | level::B2-C1 pos::noun
+diet | рацион; диета | level::B1-B2 pos::noun
+to complicate | усложнять | level::B1-B2 pos::verb
+concentration | сосредоточенность; концентрация | level::B2-C1 pos::noun
+implication | последствие; подтекст | level::B2-C1 pos::noun
+educational | образовательный | level::B1-B2 pos::adj
+breast | грудь | level::B1-B2 pos::noun
+premise | предпосылка; помещение | level::B2-C1 pos::noun
+uniform | форма; униформа | level::B1-B2 pos::noun
+port | порт; гавань | level::B1-B2 pos::noun
+arrival | прибытие; приезд | level::B1-B2 pos::noun
+contemporary | современный | level::B2-C1 pos::adj
+pub | паб; пивная | level::A1-A2 pos::noun
+essay | сочинение; эссе | level::B1-B2 pos::noun
+tune | мелодия | level::B1-B2 pos::noun
+to breed | разводить; размножаться | level::B2-C1 pos::verb
+to pose | позировать; создавать проблему | level::B2-C1 pos::verb
+agricultural | сельскохозяйственный | level::B2-C1 pos::adj
+web | паутина; сеть | level::B1-B2 pos::noun
+exam | экзамен | level::A1-A2 pos::noun
+vice | порок | level::B2-C1 pos::noun
+dimension | измерение; размер | level::B2-C1 pos::noun
+ally | союзник | level::B2-C1 pos::noun
+mate | приятель; напарник | level::B1-B2 pos::noun
+bowl | миска; чаша | level::A1-A2 pos::noun
+bath | ванна | level::A1-A2 pos::noun
+tap | кран; лёгкий стук | level::B1-B2 pos::noun
+to entitle | давать право; озаглавливать | level::B2-C1 pos::verb
+involvement | участие; причастность | level::B2-C1 pos::noun
+establishment | учреждение; основание | level::B2-C1 pos::noun
+pen | ручка | level::A1-A2 pos::noun
+to characterize | характеризовать; описывать | level::B2-C1 pos::verb
+infant | младенец | level::B2-C1 pos::noun
+musician | музыкант | level::A1-A2 pos::noun
+significance | значение; важность | level::B2-C1 pos::noun
+keen | увлечённый; острый | level::B1-B2 pos::adj
+eastern | восточный | level::A1-A2 pos::adj
+custom | обычай | level::B1-B2 pos::noun
+cap | кепка; крышка | level::A1-A2 pos::noun
+prompt | быстрый; немедленный | level::B2-C1 pos::adj
+charm | обаяние; очарование | level::B1-B2 pos::noun
+venture | рискованное предприятие; затея | level::B2-C1 pos::noun
+stroke | инсульт; удар; мазок | level::B2-C1 pos::noun
+frequent | частый | level::B1-B2 pos::adj
+measurement | измерение | level::B1-B2 pos::noun
+to depress | угнетать; подавлять | level::B2-C1 pos::verb
+rail | рельс; перила | level::B1-B2 pos::noun
+laboratory | лаборатория | level::B1-B2 pos::noun
+promotion | повышение в должности; продвижение | level::B1-B2 pos::noun
+to fulfill | выполнять; исполнять | level::B2-C1 pos::verb
+roughly | примерно; грубо | level::B1-B2 pos::adv
+skirt | юбка | level::A1-A2 pos::noun
+evaluation | оценивание | level::B2-C1 pos::noun
+weakness | слабость | level::B1-B2 pos::noun
+glance | взгляд мельком | level::B1-B2 pos::noun
+contest | конкурс; состязание | level::B1-B2 pos::noun
+brush | щётка; кисть | level::A1-A2 pos::noun
+to embarrass | смущать; ставить в неловкое положение | level::B1-B2 pos::verb
+aggressive | агрессивный; напористый | level::B1-B2 pos::adj
+chest | грудь; сундук | level::B1-B2 pos::noun
+literary | литературный | level::B2-C1 pos::adj
+to govern | управлять; править | level::B2-C1 pos::verb
+to praise | хвалить | level::B1-B2 pos::verb
+silent | молчаливый; бесшумный | level::B1-B2 pos::adj
+pump | насос | level::B1-B2 pos::noun
+publisher | издатель | level::B1-B2 pos::noun
+compensation | компенсация; возмещение | level::B2-C1 pos::noun
+classical | классический | level::B1-B2 pos::adj
+versus | против | level::B2-C1 pos::linking
+to modify | изменять; видоизменять | level::B2-C1 pos::verb
+flash | вспышка | level::B1-B2 pos::noun
+friendship | дружба | level::A1-A2 pos::noun
+profession | профессия | level::A1-A2 pos::noun
+equation | уравнение | level::B2-C1 pos::noun
+to entertain | развлекать; принимать гостей | level::B1-B2 pos::verb
+historic | исторический; знаменательный | level::B1-B2 pos::adj
+therapy | терапия; лечение | level::B1-B2 pos::noun
+throat | горло | level::B1-B2 pos::noun
+to tackle | браться за; решать проблему | level::B2-C1 pos::verb
+to exceed | превышать | level::B2-C1 pos::verb
+expenditure | расходы; затраты | level::B2-C1 pos::noun
+pregnant | беременная | level::B1-B2 pos::adj
+gear | снаряжение; передача | level::B1-B2 pos::noun
+poet | поэт | level::A1-A2 pos::noun
+pile | куча; стопка | level::B1-B2 pos::noun
+mixture | смесь | level::B1-B2 pos::noun
+automatically | автоматически; само собой | level::B1-B2 pos::adv
+scholar | учёный; стипендиат | level::B2-C1 pos::noun
+dramatically | резко; значительно | level::B2-C1 pos::adv
+stake | доля; ставка | level::B2-C1 pos::noun
+clause | пункт договора; придаточное предложение | level::B2-C1 pos::noun
+fancy | причудливый; модный | level::B1-B2 pos::adj
+clothing | одежда | level::A1-A2 pos::noun
+for the sake of | ради | level::B2-C1 pos::phrase
+shelf | полка | level::A1-A2 pos::noun
+wooden | деревянный | level::A1-A2 pos::adj
+boom | бум; резкий рост | level::B2-C1 pos::noun
+tale | сказка; рассказ | level::B1-B2 pos::noun
+consequently | следовательно; в результате | level::B2-C1 pos::linking
+pot | горшок; кастрюля | level::A1-A2 pos::noun
+to strengthen | укреплять; усиливать | level::B1-B2 pos::verb
+whilst | пока; тогда как | level::B2-C1 pos::linking
+bin | мусорное ведро | level::A1-A2 pos::noun
+to undergo | проходить; подвергаться | level::B2-C1 pos::verb
+to allege | утверждать без доказательств | level::B2-C1 pos::verb
+pride | гордость | level::B1-B2 pos::noun
+inquiry | расследование; запрос | level::B2-C1 pos::noun
+to resign | уходить в отставку | level::B2-C1 pos::verb
+shell | раковина; скорлупа | level::B1-B2 pos::noun
+distinct | отчётливый; особый | level::B2-C1 pos::adj
+humor | юмор | level::A1-A2 pos::noun
+indication | признак; указание | level::B2-C1 pos::noun
+wise | мудрый | level::B1-B2 pos::adj
+to neglect | пренебрегать; запускать | level::B2-C1 pos::verb
+to compose | сочинять; составлять | level::B2-C1 pos::verb
+shelter | укрытие; приют | level::B1-B2 pos::noun
+mere | всего лишь; простой | level::B2-C1 pos::adj
+pipe | труба; трубка | level::B1-B2 pos::noun
+destruction | разрушение | level::B1-B2 pos::noun
+to whisper | шептать | level::B1-B2 pos::verb
+rear | задний; тыльный | level::B2-C1 pos::adj
+presumably | предположительно | level::B2-C1 pos::adv
+cooperation | сотрудничество | level::B1-B2 pos::noun
+civilian | мирный житель | level::B2-C1 pos::noun
+coin | монета | level::A1-A2 pos::noun
+racial | расовый | level::B2-C1 pos::adj
+to greet | приветствовать; здороваться | level::B1-B2 pos::verb
+hopefully | надеюсь; с надеждой | level::B1-B2 pos::adv
+sanction | санкция; разрешение | level::B2-C1 pos::noun
+paragraph | абзац | level::A1-A2 pos::noun
+maker | производитель; создатель | level::B1-B2 pos::noun
+belt | ремень; пояс | level::A1-A2 pos::noun
+tourism | туризм | level::B1-B2 pos::noun
+to shine | сиять; светить | level::A1-A2 pos::verb
+motivation | мотивация; побуждение | level::B1-B2 pos::noun
+firmly | твёрдо; крепко | level::B2-C1 pos::adv
+interior | интерьер; внутренний | level::B2-C1 pos::noun
+nowhere | нигде; никуда | level::B1-B2 pos::adv
+championship | чемпионат | level::B1-B2 pos::noun
+servant | слуга | level::B1-B2 pos::noun
+immigrant | иммигрант; переселенец | level::B1-B2 pos::noun
+excess | избыток | level::B2-C1 pos::noun
+complexity | сложность | level::B2-C1 pos::noun
+liability | ответственность; обязательство | level::B2-C1 pos::noun
+surprisingly | удивительно; неожиданно | level::B1-B2 pos::adv
+to extract | извлекать; добывать | level::B2-C1 pos::verb
+implementation | внедрение; выполнение | level::B2-C1 pos::noun
+golden | золотой | level::A1-A2 pos::adj
+stamp | марка; штамп | level::A1-A2 pos::noun
+guideline | рекомендация; руководящий принцип | level::B2-C1 pos::noun
+envelope | конверт | level::A1-A2 pos::noun
+to consume | потреблять | level::B2-C1 pos::verb
+luxury | роскошь | level::B1-B2 pos::noun
+weekly | еженедельный | level::A1-A2 pos::adj
+printer | принтер | level::A1-A2 pos::noun
+firstly | во-первых | level::B1-B2 pos::linking
+adventure | приключение | level::A1-A2 pos::noun
+to exhaust | истощать; утомлять | level::B2-C1 pos::verb
+attraction | достопримечательность; притяжение | level::B1-B2 pos::noun
+quietly | тихо | level::A1-A2 pos::adv
+castle | замок | level::A1-A2 pos::noun
+determination | решимость | level::B2-C1 pos::noun
+altogether | в целом; полностью | level::B2-C1 pos::adv
+carpet | ковёр | level::A1-A2 pos::noun
+cluster | скопление; группа | level::B2-C1 pos::noun
+confusion | путаница; замешательство | level::B1-B2 pos::noun
+to hurry | спешить; торопить | level::A1-A2 pos::verb
+raw | сырой | level::B1-B2 pos::adj
+grammar | грамматика | level::A1-A2 pos::noun
+to revise | пересматривать; повторять материал | level::B1-B2 pos::verb
+hint | намёк; подсказка | level::B1-B2 pos::noun
+bell | колокол; звонок | level::A1-A2 pos::noun
+panic | паника | level::B1-B2 pos::noun
+slope | склон | level::B1-B2 pos::noun
+to reckon | считать; полагать | level::B2-C1 pos::verb
+silly | глупый; дурацкий | level::A1-A2 pos::adj
+harbor | гавань | level::B1-B2 pos::noun
+comedy | комедия | level::A1-A2 pos::noun
+storage | хранение; хранилище | level::B1-B2 pos::noun
+sheep | овца | level::A1-A2 pos::noun
+lover | любовник; любитель | level::B1-B2 pos::noun
+substitute | замена; заменитель | level::B2-C1 pos::noun
+supplement | добавка; приложение | level::B2-C1 pos::noun
+adjustment | корректировка; приспособление | level::B2-C1 pos::noun
+reasonably | достаточно; разумно | level::B1-B2 pos::adv
+filter | фильтр | level::B1-B2 pos::noun
+abstract | абстрактный; отвлечённый | level::B2-C1 pos::adj
+tent | палатка | level::A1-A2 pos::noun
+precise | точный; чёткий | level::B2-C1 pos::adj
+shade | тень; оттенок | level::B1-B2 pos::noun
+to summarize | подводить итог; кратко излагать | level::B1-B2 pos::verb
+to leap | прыгать; скакнуть | level::B2-C1 pos::verb
+to snap | щёлкнуть; сорваться | level::B2-C1 pos::verb
+probability | вероятность | level::B2-C1 pos::noun
+leather | кожа материал | level::B1-B2 pos::noun
+uncertainty | неопределённость | level::B2-C1 pos::noun
+monthly | ежемесячный | level::A1-A2 pos::adj
+to comprise | включать в себя; состоять из | level::B2-C1 pos::verb
+to stir | помешивать; волновать | level::B2-C1 pos::verb
+excitement | волнение; азарт | level::B1-B2 pos::noun
+to sigh | вздыхать | level::B1-B2 pos::verb
+pregnancy | беременность | level::B1-B2 pos::noun
+experimental | экспериментальный; опытный | level::B2-C1 pos::adj
+slice | ломтик; кусочек | level::A1-A2 pos::noun
+to wander | бродить; блуждать | level::B1-B2 pos::verb
+empire | империя | level::B1-B2 pos::noun
+subsequently | впоследствии | level::B2-C1 pos::adv
+gentle | мягкий; нежный | level::B1-B2 pos::adj
+attendance | посещаемость; присутствие | level::B2-C1 pos::noun
+ownership | собственность; владение | level::B2-C1 pos::noun
+qualification | квалификация; подготовка | level::B2-C1 pos::noun
+to suspend | приостанавливать; подвешивать | level::B2-C1 pos::verb
+functional | функциональный; рабочий | level::B2-C1 pos::adj
+voluntary | добровольный | level::B2-C1 pos::adj
+pale | бледный | level::B1-B2 pos::adj
+stain | пятно | level::B1-B2 pos::noun
+athlete | спортсмен | level::B1-B2 pos::noun
+structural | структурный | level::B2-C1 pos::adj
+alongside | рядом с; наряду с | level::B2-C1 pos::linking
+to unite | объединять | level::B1-B2 pos::verb
+gently | мягко; осторожно | level::B1-B2 pos::adv
+to gaze | пристально глядеть | level::B2-C1 pos::verb
+to fade | тускнеть; угасать | level::B2-C1 pos::verb
+to cough | кашлять | level::A1-A2 pos::verb
+hypothesis | гипотеза; предположение | level::B2-C1 pos::noun
+theoretical | теоретический | level::B2-C1 pos::adj
+curtain | штора; занавес | level::A1-A2 pos::noun
+darkness | темнота | level::B1-B2 pos::noun
+registration | регистрация; запись | level::B1-B2 pos::noun
+listener | слушатель | level::B1-B2 pos::noun
+tender | нежный; ласковый | level::B2-C1 pos::adj
+faithfully | верно; преданно | level::B2-C1 pos::adv
+autumn | осень | level::A1-A2 pos::noun
+cheek | щека | level::A1-A2 pos::noun
+attachment | привязанность; вложение | level::B2-C1 pos::noun
+holder | владелец; держатель | level::B2-C1 pos::noun
+to grin | широко улыбаться | level::B1-B2 pos::verb
+rose | роза | level::A1-A2 pos::noun
+noun | существительное | level::A1-A2 pos::noun
+fortunate | удачливый; счастливый | level::B1-B2 pos::adj
+lazy | ленивый | level::A1-A2 pos::adj
+to insure | страховать | level::B1-B2 pos::verb
+ashamed | пристыжённый | level::B1-B2 pos::adj
+to found | основывать | level::B1-B2 pos::verb
+hunger | голод | level::B1-B2 pos::noun
+thirst | жажда | level::B1-B2 pos::noun
+solar | солнечный | level::B1-B2 pos::adj
