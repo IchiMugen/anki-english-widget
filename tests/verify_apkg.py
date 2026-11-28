@@ -34,7 +34,7 @@ try:
     print(f"note type OK, deck OK: {len(nids)} notes, {len(cids)} cards")
     import csv
     rows_csv = list(csv.DictReader(open(ROOT / "data" / "words.csv", encoding="utf-8-sig")))
-    n_ex = sum(1 for r in rows_csv if r["Example"].strip())
+    n_ex = len(rows_csv)   # build.py always fills Example (a real quote or "—"), so every word has its context card
     assert len(nids) == len(rows_csv) and len(cids) == 2 * len(nids) + n_ex, (len(cids), len(nids), n_ex)
 
     # Rendering through Anki's real template engine
