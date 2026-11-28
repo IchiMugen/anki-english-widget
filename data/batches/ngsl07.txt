@@ -19,7 +19,7 @@ to confuse | путать; сбивать с толку | level::B1-B2 pos::verb
 southern | южный | level::A1-A2 pos::adj
 output | выпуск продукции; выход | level::B2-C1 pos::noun
 beauty | красота | level::A1-A2 pos::noun
-massive | огромный; массивный | level::B1-B2 pos::adj
+massive | мощный; крупный | level::B1-B2 pos::adj
 to install | устанавливать программу | level::B1-B2 pos::verb
 to calculate | вычислять; подсчитывать | level::B1-B2 pos::verb
 upper | верхний | level::B1-B2 pos::adj
@@ -36,12 +36,11 @@ originally | изначально; первоначально | level::B1-B2 pos
 aside | в сторону; в стороне | level::B1-B2 pos::adv
 comfort | утешение; удобство | level::B1-B2 pos::noun
 severe | суровый; тяжёлый | level::B1-B2 pos::adj
-prospect | перспектива; виды на будущее | level::B2-C1 pos::noun
+prospect | виды на будущее; шанс | level::B2-C1 pos::noun
 plot | сюжет; заговор; участок | level::B1-B2 pos::noun
 neck | шея | level::A1-A2 pos::noun
 primarily | главным образом; прежде всего | level::B2-C1 pos::adv
 to integrate | объединять; встраивать | level::B2-C1 pos::verb
-criticism | критика | level::B1-B2 pos::noun
 to bet | спорить на деньги; держать пари | level::B1-B2 pos::verb
 to retain | удерживать; сохранять за собой | level::B2-C1 pos::verb
 sequence | последовательность | level::B2-C1 pos::noun
@@ -66,28 +65,26 @@ crop | урожай; сельхозкультура | level::B1-B2 pos::noun
 minority | меньшинство | level::B1-B2 pos::noun
 origin | происхождение; источник | level::B1-B2 pos::noun
 interpretation | толкование | level::B2-C1 pos::noun
-gentleman | джентльмен; господин | level::A1-A2 pos::noun
-landscape | пейзаж; ландшафт | level::B1-B2 pos::noun
+gentleman | господин | level::A1-A2 pos::noun
+landscape | пейзаж | level::B1-B2 pos::noun
 to educate | обучать; воспитывать | level::B1-B2 pos::verb
 fault | вина; неисправность | level::B1-B2 pos::noun
 to exhibit | выставлять; проявлять | level::B2-C1 pos::verb
 minor | незначительный; второстепенный | level::B1-B2 pos::adj
 to hunt | охотиться | level::A1-A2 pos::verb
-storm | буря; шторм | level::A1-A2 pos::noun
+storm | буря | level::A1-A2 pos::noun
 thick | толстый; густой | level::A1-A2 pos::adj
 achievement | достижение | level::B1-B2 pos::noun
 to dominate | господствовать; преобладать | level::B2-C1 pos::verb
 supplier | поставщик | level::B1-B2 pos::noun
-prize | приз; награда | level::A1-A2 pos::noun
+prize | награда; выигрыш | level::A1-A2 pos::noun
 typically | как правило; обычно | level::B1-B2 pos::adv
 peer | ровесник; коллега того же уровня | level::B2-C1 pos::noun
-pension | пенсия | level::B1-B2 pos::noun
 wing | крыло | level::A1-A2 pos::noun
 acquisition | приобретение; поглощение компании | level::B2-C1 pos::noun
 laughter | смех | level::B1-B2 pos::noun
 deeply | глубоко | level::B1-B2 pos::adv
 recognition | признание; распознавание | level::B2-C1 pos::noun
-electricity | электричество | level::A1-A2 pos::noun
 assistance | помощь; содействие | level::B1-B2 pos::noun
 roof | крыша | level::A1-A2 pos::noun
 retirement | выход на пенсию | level::B1-B2 pos::noun
@@ -112,7 +109,6 @@ to undertake | браться за; предпринимать | level::B2-C1 po
 retail | розничная торговля | level::B2-C1 pos::noun
 wire | провод | level::B1-B2 pos::noun
 unlikely | маловероятный | level::B1-B2 pos::adj
-publication | публикация; издание | level::B2-C1 pos::noun
 slight | небольшой; лёгкий | level::B1-B2 pos::adj
 unknown | неизвестный | level::A1-A2 pos::adj
 framework | рамки; структура | level::B2-C1 pos::noun
@@ -148,10 +144,10 @@ secondary | вторичный; второстепенный | level::B2-C1 pos:
 welfare | благополучие; соцпомощь | level::B2-C1 pos::noun
 to recruit | набирать; нанимать | level::B2-C1 pos::verb
 to exclude | исключать | level::B2-C1 pos::verb
-string | верёвка; струна | level::B1-B2 pos::noun
+string | верёвка; бечёвка | level::B1-B2 pos::noun
 cloud | облако | level::A1-A2 pos::noun
 to inspire | вдохновлять | level::B1-B2 pos::verb
-grand | величественный; грандиозный | level::B1-B2 pos::adj
+grand | величественный; торжественный | level::B1-B2 pos::adj
 hence | следовательно; поэтому | level::B2-C1 pos::linking
 crew | экипаж; съёмочная группа | level::B1-B2 pos::noun
 pupil | ученик; зрачок | level::A1-A2 pos::noun
@@ -160,7 +156,7 @@ to assist | помогать; содействовать | level::B1-B2 pos::ver
 to restore | восстанавливать; реставрировать | level::B2-C1 pos::verb
 to alter | изменять; переделывать | level::B2-C1 pos::verb
 to perceive | воспринимать; замечать | level::B2-C1 pos::verb
-routine | распорядок; рутина | level::B1-B2 pos::noun
+routine | распорядок; привычный порядок | level::B1-B2 pos::noun
 to sink | тонуть; погружаться | level::B1-B2 pos::verb
 to stare | пристально смотреть; глазеть | level::B1-B2 pos::verb
 anymore | больше не; уже не | level::A1-A2 pos::adv
@@ -193,7 +189,6 @@ perception | восприятие | level::B2-C1 pos::noun
 naturally | естественно; конечно | level::B1-B2 pos::adv
 currency | валюта | level::B1-B2 pos::noun
 initially | сначала; поначалу | level::B1-B2 pos::adv
-territory | территория; область | level::B1-B2 pos::noun
 stream | ручей; поток | level::B1-B2 pos::noun
 rarely | редко | level::A1-A2 pos::adv
 height | высота; рост | level::A1-A2 pos::noun
@@ -217,7 +212,7 @@ steel | сталь | level::B1-B2 pos::noun
 to transform | преобразовывать; превращать | level::B2-C1 pos::verb
 wound | рана | level::B1-B2 pos::noun
 restriction | ограничение | level::B2-C1 pos::noun
-foundation | фундамент; основание; фонд | level::B1-B2 pos::noun
+foundation | фундамент; основание | level::B1-B2 pos::noun
 strain | напряжение; нагрузка | level::B2-C1 pos::noun
 innovation | нововведение | level::B2-C1 pos::noun
 singer | певец | level::A1-A2 pos::noun
@@ -242,7 +237,7 @@ nowadays | в наше время | level::B1-B2 pos::adv
 poem | стихотворение | level::A1-A2 pos::noun
 competitor | конкурент; соперник | level::B1-B2 pos::noun
 vegetable | овощ | level::A1-A2 pos::noun
-curve | изгиб; кривая | level::B1-B2 pos::noun
+curve | изгиб | level::B1-B2 pos::noun
 knee | колено | level::A1-A2 pos::noun
 depth | глубина | level::B1-B2 pos::noun
 entrance | вход | level::A1-A2 pos::noun
@@ -255,7 +250,7 @@ independence | независимость | level::B1-B2 pos::noun
 sugar | сахар | level::A1-A2 pos::noun
 inner | внутренний; душевный | level::B1-B2 pos::adj
 harm | вред | level::B1-B2 pos::noun
-to consult | советоваться; консультироваться | level::B1-B2 pos::verb
+to consult | советоваться; обращаться за советом | level::B1-B2 pos::verb
 shadow | тень | level::B1-B2 pos::noun
 smooth | гладкий; плавный | level::B1-B2 pos::adj
 intervention | вмешательство | level::B2-C1 pos::noun
@@ -264,11 +259,10 @@ similarly | аналогично; подобным образом | level::B1-B2
 to behave | вести себя | level::A1-A2 pos::verb
 loud | громкий | level::A1-A2 pos::adj
 subsequent | последующий | level::B2-C1 pos::adj
-infection | инфекция; заражение | level::B1-B2 pos::noun
+infection | заражение | level::B1-B2 pos::noun
 jacket | куртка; пиджак | level::A1-A2 pos::noun
 efficiency | эффективность; продуктивность | level::B2-C1 pos::noun
 dirty | грязный | level::A1-A2 pos::adj
-regularly | регулярно | level::B1-B2 pos::adv
 iron | железо; утюг | level::A1-A2 pos::noun
 to broadcast | транслировать; передавать в эфир | level::B1-B2 pos::verb
 membership | членство | level::B1-B2 pos::noun
@@ -285,16 +279,13 @@ poverty | бедность | level::B1-B2 pos::noun
 crazy | сумасшедший; безумный | level::A1-A2 pos::adj
 to cite | ссылаться на; цитировать | level::B2-C1 pos::verb
 newly | недавно; вновь | level::B2-C1 pos::adv
-gender | пол; гендер | level::B2-C1 pos::noun
-sponsor | спонсор; поручитель | level::B2-C1 pos::noun
-dealer | торговец; дилер | level::B1-B2 pos::noun
+dealer | торговец | level::B1-B2 pos::noun
 button | кнопка; пуговица | level::A1-A2 pos::noun
 desert | пустыня | level::A1-A2 pos::noun
 occasionally | иногда; время от времени | level::B1-B2 pos::adv
 shareholder | акционер | level::B2-C1 pos::noun
 discovery | открытие; находка | level::B1-B2 pos::noun
 resistance | сопротивление | level::B2-C1 pos::noun
-to criticize | критиковать | level::B1-B2 pos::verb
 to grab | хватать; схватить | level::B1-B2 pos::verb
 to lend | одалживать; давать взаймы | level::A1-A2 pos::verb
 exposure | воздействие; разоблачение | level::B2-C1 pos::noun
@@ -331,7 +322,7 @@ cousin | двоюродный брат; двоюродная сестра | leve
 stupid | глупый | level::A1-A2 pos::adj
 twin | близнец | level::A1-A2 pos::noun
 forecast | прогноз | level::B1-B2 pos::noun
-to adapt | приспосабливаться; адаптировать | level::B1-B2 pos::verb
+to adapt | приспосабливаться; приспосабливать | level::B1-B2 pos::verb
 sand | песок | level::A1-A2 pos::noun
 to react | реагировать | level::B1-B2 pos::verb
 lecture | лекция | level::B1-B2 pos::noun
@@ -346,15 +337,15 @@ to regret | сожалеть | level::B1-B2 pos::verb
 to dismiss | отклонять; увольнять | level::B2-C1 pos::verb
 margin | поле страницы; разница | level::B2-C1 pos::noun
 beneath | под; ниже | level::B2-C1 pos::linking
-opponent | противник; оппонент | level::B1-B2 pos::noun
+opponent | противник | level::B1-B2 pos::noun
 to resist | сопротивляться; противиться | level::B1-B2 pos::verb
-absolute | абсолютный; полный | level::B1-B2 pos::adj
+absolute | полный; безусловный | level::B1-B2 pos::adj
 to dare | осмеливаться; сметь | level::B1-B2 pos::verb
-barrier | барьер; преграда | level::B1-B2 pos::noun
+barrier | преграда; препятствие | level::B1-B2 pos::noun
 divorce | развод | level::B1-B2 pos::noun
 to ruin | разрушать; губить | level::B1-B2 pos::verb
 to bury | хоронить; закапывать | level::B1-B2 pos::verb
-tendency | склонность; тенденция | level::B1-B2 pos::noun
+tendency | склонность | level::B1-B2 pos::noun
 survival | выживание | level::B1-B2 pos::noun
 to possess | обладать; владеть | level::B2-C1 pos::verb
 permission | разрешение | level::B1-B2 pos::noun
@@ -372,7 +363,7 @@ coal | уголь | level::B1-B2 pos::noun
 random | случайный | level::B1-B2 pos::adj
 successfully | успешно | level::B1-B2 pos::adv
 to burst | лопаться; врываться | level::B1-B2 pos::verb
-privilege | привилегия; честь | level::B2-C1 pos::noun
+privilege | преимущество; льгота | level::B2-C1 pos::noun
 buyer | покупатель | level::A1-A2 pos::noun
 mutual | взаимный | level::B2-C1 pos::adj
 to motivate | мотивировать; побуждать | level::B1-B2 pos::verb
