@@ -126,7 +126,11 @@ def gap_options(rows):
         verb, multi = r["English"].lower().startswith("to "), len(en.split()) > 1
         pos, hard = tag(r, "pos"), tag(r, "level") == "B2-C1"
         picked, seen_ru = [], set(ru)
-        for j in range(i - 1, -1, -1):
+        if not pos:
+            out.append(None)              # no part of speech tag: keep the look-alike options of the row
+            continue
+        # earlier words first (most recent first); the very first words of the deck borrow the nearest next ones
+        for j in list(range(i - 1, -1, -1)) + list(range(i + 1, len(rows))):
             o = rows[j]
             if tag(o, "pos") != pos or (not hard and tag(o, "level") == "B2-C1"):
                 continue
