@@ -124,7 +124,7 @@
     // into their own history and schedule, i.e. the main progress — the card only says where it is shown
     try {
       var dn = typeof api.ankiGetDeckName === 'function' ? api.ankiGetDeckName() : null;
-      var mark = function (n) { n = val(n); EXTRA = !!n && String(n).indexOf('English Trainer') !== 0; };
+      var mark = function (n) { n = val(n); EXTRA = !!n && String(n) !== 'English Trainer'; };   // «Ещё занятие» or custom study
       if (dn && typeof dn.then === 'function') dn.then(mark, function () {}); else if (dn) mark(dn);
     } catch (e) {}
     try {

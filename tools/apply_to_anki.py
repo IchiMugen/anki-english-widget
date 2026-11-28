@@ -147,10 +147,14 @@ def apply(path):
         did = col.decks.id_for_name(DECK)
 
         cids = list(col.find_cards(f'"note:{NOTETYPE}"'))
+        # a filtered deck («Ещё занятие») is emptied the proper way (cards go home with their schedule) and kept
+        for d in {col.get_card(c).did for c in cids} - {did}:
+            if col.decks.get(d, default=False) and col.decks.get(d).get("dyn"):
+                col.sched.empty_filtered_deck(d)
         old_decks = {col.get_card(c).did for c in cids} - {did}
         col.set_deck(cids, did)
         for d in old_decks:
-            if not col.find_cards(f"did:{d}"):
+            if not col.find_cards(f"did:{d}") and not col.decks.get(d).get("dyn"):
                 col.decks.remove([d])
         preset_note = ensure_preset(col, did)
 

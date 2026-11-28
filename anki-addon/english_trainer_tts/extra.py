@@ -62,7 +62,10 @@ def refresh(col) -> int:
             col.sched.empty_filtered_deck(did)
         return 0
     if extra_now == 0:
-        col.sched.rebuild_filtered_deck(did)
+        try:
+            col.sched.rebuild_filtered_deck(did)
+        except Exception:      # nothing to practise right now (FilteredDeckError) — the deck stays empty
+            return 0
     return len(col.find_cards(f'deck:"{NAME}"'))
 
 
