@@ -34,7 +34,7 @@
   // the user's own switch on the card (per device): after a correct answer go on by itself, or wait for «Дальше»
   function autoNext() { try { return localStorage.getItem('et-autonext') !== '0'; } catch (e) { return true; } }
   function setAutoNext(on) { try { localStorage.setItem('et-autonext', on ? '1' : '0'); } catch (e) {} }
-  var BACK_TOKEN = 0;
+  var BACK_TOKEN = 0, QUIET = false;
   var RETRY = CFG.retryAfterError !== false;
   var PRACTICE = window.ET_PRACTICE || null;
 
@@ -818,7 +818,8 @@
     bindSay();
     each('.et-seg button', function (b) { b.disabled = true; });
     // the sentence of this exercise aloud, after the word (Anki plays the word itself)
-    if (K.x && status !== 'graded' && CFG.exampleAudio !== false) say(K.x.en);
+    if (K.x && status !== 'graded' && CFG.exampleAudio !== false && !QUIET) say(K.x.en);
+    QUIET = false;
 
     each('[data-ease]', function (b) {
       b.addEventListener('click', function () { grade(st, +b.getAttribute('data-ease')); });
@@ -827,7 +828,8 @@
       b.addEventListener('click', function (e) {
         e.stopPropagation();
         setAutoNext(!auto);
-        renderBack();   // the same answer, now with (or without) the automatic step
+        QUIET = true;
+        renderBack();   // the same answer, now with (or without) the automatic step (no audio replay)
       });
     });
 
