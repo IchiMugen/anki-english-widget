@@ -38,16 +38,15 @@ def ensure(col) -> int | None:
     if did and col.decks.get(did).get("dyn"):
         return did
     from anki.decks_pb2 import Deck
-    fd = col.sched.get_or_create_filtered_deck(0)
-    fd.name = NAME
-    cfg = fd.config
-    cfg.reschedule = True
-    del cfg.search_terms[:]
-    for search, limit, order in TERMS:
-        cfg.search_terms.append(Deck.Filtered.SearchTerm(
-            search=search, limit=limit, order=getattr(Deck.Filtered.SearchTerm.Order, order)))
-    out = col.sched.add_or_update_filtered_deck(fd)
-    return out.id
+    # created empty (adding a filtered deck through the scheduler fails when nothing matches yet)
+    did = col.decks.new_filtered(NAME)
+    deck = col.decks.get(did)
+    deck["terms"] = [[search, limit, Deck.Filtered.SearchTerm.Order.Value(order)] for search, limit, order in TERMS]
+    deck["resched"] = True
+    col.decks.save(deck)
+    col.sched.empty_filtered_deck(did)
+    col.decks.select(col.decks.id_for_name(MAIN))   # new_filtered selects the new deck: give the main one back
+    return did
 
 
 def refresh(col) -> int:
