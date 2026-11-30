@@ -18,6 +18,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 EX = ROOT / "data" / "corpus" / "examples.jsonl"
 FIX = ROOT / "data" / "corpus" / "ru_fixes.jsonl"
+WN = ROOT / "data" / "corpus" / "ru_wn"
 
 
 def main() -> int:
@@ -28,6 +29,33 @@ def main() -> int:
             fixes[f["id"]] = f
     rows = [json.loads(l) for l in EX.read_text(encoding="utf-8").splitlines() if l.strip()]
     n = Counter()
+    # Wikinews has no translation at all: data/corpus/ru_wn/quotes.tsv (n<TAB>quote) + wNN.txt (n|перевод or n|D)
+    wn_q = {}
+    for line in (WN / "quotes.tsv").read_text(encoding="utf-8").splitlines():
+        k, q = line.split("	", 1)
+        wn_q[k] = q
+    wn = {}
+    for f in sorted(WN.glob("w*.txt")):
+        for line in f.read_text(encoding="utf-8").splitlines():
+            if "|" in line:
+                k, t = line.split("|", 1)
+                wn[wn_q[k]] = t.strip()
+    alive0 = Counter(e["guid"] for e in rows if "rejected" not in e.get("status", []))
+    for e in rows:
+        t = wn.get(e["quote"])
+        if t is None or e["id"] in fixes or (e.get("ru") and e.get("ru_by") != "model"):
+            continue
+        if t == "D":
+            if "rejected" not in e.get("status", []) and alive0[e["guid"]] > 1:
+                e.setdefault("status", []).append("rejected")
+                e["reject_reason"] = "garbled news line (no clear sentence)"
+                alive0[e["guid"]] -= 1
+                n["wn_drop"] += 1
+        elif e.get("ru") != t:
+            e["ru"] = t
+            e["ru_by"] = "model"
+            e.setdefault("checks", {})["translation"] = "model"
+            n["wn_ru"] += 1
     for e in rows:
         f = fixes.get(e["id"])
         if not f:
