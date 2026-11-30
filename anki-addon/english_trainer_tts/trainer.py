@@ -67,6 +67,7 @@ HEADER_H = 30
 # Compact layout for the widget only (scoped by html.et-w; phone and normal Anki unaffected)
 WIDGET_CSS = """
 html.et-w, html.et-w body { overflow: hidden !important; }
+html.et-w.et-w-scroll { overflow-y: auto !important; }   /* a long answer scrolls (FIT_JS) */
 html.et-w ::-webkit-scrollbar { width: 5px; }
 html.et-w ::-webkit-scrollbar-thumb { background: rgba(128,128,128,.35); border-radius: 3px; }
 html.et-w ::-webkit-scrollbar-track { background: transparent; }
@@ -96,9 +97,12 @@ html.et-w .et-btn { font-size: 14px !important; padding: 9px 12px !important; }
 html.et-w .et-btn-block { margin-top: 8px !important; }
 html.et-w .et-kbd { display: none !important; }
 html.et-w .et-section { padding: 10px 12px !important; margin-bottom: 8px !important; }
-html.et-w .et-section h4 { font-size: 11px !important; margin-bottom: 4px !important; }
-html.et-w .et-example { font-size: 15px !important; }
-html.et-w .et-expl, html.et-w .et-fb-note { font-size: 13px !important; }
+html.et-w .et-section h4 { font-size: 12px !important; margin-bottom: 4px !important; }
+html.et-w .et-section { font-size: 15px !important; line-height: 1.45 !important; }
+html.et-w .et-example { font-size: 16px !important; }
+html.et-w .et-example-ru, html.et-w .et-situation { font-size: 15px !important; }
+html.et-w .et-src { font-size: 13px !important; }
+html.et-w .et-expl, html.et-w .et-fb-note { font-size: 15px !important; }
 html.et-w .et-fb { margin-top: 8px !important; }
 html.et-w .et-fb-line { font-size: 15px !important; }
 html.et-w .et-res { padding: 10px 12px !important; }
@@ -254,22 +258,18 @@ class _DragStrip(QWidget):
 FIT_JS = r'''<script>
 document.documentElement.classList.add('et-w');
 (function () {
-  // The widget keeps a fixed size; a card taller than the window is scaled down to fit,
-  // so nothing ever scrolls and the window never jumps.
-  var t = null;
+  // The widget keeps a fixed size. A card a little taller than the window is shrunk a little (to 92%, still
+  // readable); a longer one scrolls instead — shrinking it all to fit made the text unreadably small
+  // (owner, 2026-11-30).
+  var MIN = 0.92, t = null;
   function fit() {
     var et = document.querySelector('.et');
     if (!et) return;
-    et.style.transform = ''; et.style.width = '';
+    et.style.zoom = '';
     var h = et.offsetHeight, avail = window.innerHeight;
-    if (h > avail + 1) {
-      var s = avail / h;
-      et.style.transformOrigin = 'top left';
-      et.style.width = (100 / s) + '%';
-      s = avail / et.offsetHeight;  // wider layout is a bit shorter — measure again
-      et.style.width = (100 / s) + '%';
-      et.style.transform = 'scale(' + s + ')';
-    }
+    var s = h > avail + 1 ? Math.max(MIN, avail / h) : 1;
+    if (s < 1) et.style.zoom = s;
+    document.documentElement.classList.toggle('et-w-scroll', h * s > avail + 1);
   }
   function soon() { clearTimeout(t); t = setTimeout(fit, 30); }
   new MutationObserver(soon).observe(document.documentElement,
