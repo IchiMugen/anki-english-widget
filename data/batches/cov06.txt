@@ -100,7 +100,6 @@ accidental | случайный | level::B2-C1 pos::adj
 disgust | отвращение | level::B2-C1 pos::noun
 to portray | изображать | level::B2-C1 pos::verb
 rebel | мятежник; бунтарь | level::B2-C1 pos::noun
-to gut | потрошить | level::B2-C1 pos::verb
 fleet | флот; парк машин | level::B2-C1 pos::noun
 nephew | племянник | level::B1-B2 pos::noun
 butt | зад; окурок | level::B1-B2 pos::noun
@@ -156,7 +155,6 @@ constructive | конструктивный; созидательный | level:
 advisory | консультативный | level::B2-C1 pos::adj
 gem | драгоценный камень; жемчужина | level::B2-C1 pos::noun
 to scatter | разбрасывать; рассеиваться | level::B2-C1 pos::verb
-to melt | таять; плавить | level::A1-A2 pos::verb
 cobblestone | булыжник | level::B2-C1 pos::noun
 hallway | коридор; прихожая | level::B1-B2 pos::noun
 marital | супружеский | level::B2-C1 pos::adj
