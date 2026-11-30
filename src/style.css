@@ -640,3 +640,5 @@ mark {
 /* the form of the word in this sentence: «saw — прошедшее время глагола see (see · saw · seen)» (ui.js formHtml) */
 .et-form { margin-top: 6px; font-size: 14px; line-height: 1.4; color: var(--text); opacity: .9; }
 .et-form b { font-weight: 650; color: var(--muted); }
+/* the word's other translations under the one this sentence uses (ui.js ruWordHtml) */
+.et-also { font-size: 14px; font-weight: 500; color: var(--muted); margin-top: 4px; letter-spacing: 0; }

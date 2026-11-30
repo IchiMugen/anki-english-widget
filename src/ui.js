@@ -294,6 +294,33 @@
   }
   function each(sel, fn) { Array.prototype.forEach.call(root.querySelectorAll(sel), fn); }
   function exById(id) { for (var i = 0; i < XS.length; i++) if (XS[i].id === id) return XS[i]; return null; }
+  // Which of the word's Russian translations this sentence uses: «It takes up half the room» → «занимать»,
+  // not «начинать заниматься» (owner, 2026-11-30). Every word of the translation must appear (by its stem) in
+  // the sentence's Russian; the longest such translation wins; -1 when none does.
+  function senseIdx(x) {
+    if (!x || !x.ru || RU.length < 2) return -1;
+    var words = x.ru.toLowerCase().replace(/ё/g, 'е').split(/[^а-я-]+/);
+    var best = -1, bestLen = 0;
+    RU.forEach(function (alt, i) {
+      var parts = alt.toLowerCase().replace(/ё/g, 'е').replace(/\(.*?\)/g, ' ').split(/[^а-я-]+/)
+        .filter(function (w) { return w.length >= 4; });
+      if (!parts.length) return;
+      var ok = parts.every(function (w) {
+        var stem = w.slice(0, Math.max(4, w.length - 3));
+        return words.some(function (v) { return v.indexOf(stem) === 0; });
+      });
+      if (ok && alt.length > bestLen) { best = i; bestLen = alt.length; }
+    });
+    return best;
+  }
+  // the prompt word: the sense of this sentence big, the word's other translations small («также: …»)
+  function ruWordHtml(x) {
+    var i = senseIdx(x);
+    if (i < 0) return altsHtml(RU);
+    var rest = RU.filter(function (_, j) { return j !== i; });
+    return '<span class="et-alt">' + esc(RU[i]) + '</span>' +
+      '<div class="et-also">также: ' + rest.map(esc).join(' · ') + '</div>';
+  }
   function meaningOf(x) {
     var ms = (DATA && DATA.m) || [];
     for (var i = 0; i < ms.length; i++) if (ms[i].id === (x && x.m)) return ms[i];
@@ -435,7 +462,7 @@
     var shown = TO_EN && !back ? sentenceMasked : sentenceMarked;
     if (x && shown) under = '<div class="et-hint" lang="en">' + shown + '</div>';
     var rvw = D.hint && HARD && !back ? [['hint', 'Подсказка', esc(D.hint)]] : [];
-    return head + '<div class="et-word" lang="' + (TO_EN ? 'ru' : 'en') + '">' + altsHtml(TO_EN ? RU : EN) + '</div>' +
+    return head + '<div class="et-word" lang="' + (TO_EN ? 'ru' : 'en') + '">' + (TO_EN ? ruWordHtml(x) : altsHtml(EN)) + '</div>' +
       (TO_EN ? '' : '<div class="et-audio-slot" id="et-audio-q"></div>') + under + revealsHtml(rvw) + '</section>';
   }
   function bindReveals() {
