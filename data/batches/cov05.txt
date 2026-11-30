@@ -37,7 +37,6 @@ sewer | канализация | level::B2-C1 pos::noun
 elusive | неуловимый | level::B2-C1 pos::adj
 terribly | ужасно | level::B1-B2 pos::adv
 to disembark | высаживаться; сходить на берег | level::B2-C1 pos::verb
-sweater | свитер | level::A1-A2 pos::noun
 purchaser | покупатель | level::B2-C1 pos::noun
 collision | столкновение | level::B2-C1 pos::noun
 striker | нападающий; забастовщик | level::B2-C1 pos::noun
