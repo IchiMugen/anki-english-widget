@@ -818,9 +818,16 @@
       if (e.ctrlKey || e.altKey || e.metaKey) { active = false; t.blur(); return; }
       if (onKey(e.key)) { e.preventDefault(); e.stopPropagation(); }
     });
-    t.addEventListener('blur', function () {
-      if (active) setTimeout(function () { if (active && document.body.contains(t)) try { t.focus({ preventScroll: true }); } catch (e) {} }, 0);
-    });
+    // Taking the focus back must not kill a text selection (owner, 2026-11-30: copy a word from an example):
+    // while the mouse is down, or while some text is selected, the trap waits; a plain click brings it back.
+    var down = false;
+    function selected() { try { return String(window.getSelection() || '').trim() !== ''; } catch (e) { return false; } }
+    function refocus() {
+      if (active && !down && !selected() && document.body.contains(t)) try { t.focus({ preventScroll: true }); } catch (e) {}
+    }
+    document.addEventListener('mousedown', function () { down = true; }, true);
+    document.addEventListener('mouseup', function () { down = false; setTimeout(refocus, 0); }, true);
+    t.addEventListener('blur', function () { if (active) setTimeout(refocus, 0); });
     setTimeout(function () { try { t.focus({ preventScroll: true }); } catch (e) {} }, 30);
   }
 
@@ -1031,6 +1038,8 @@
       later(function () { if (token === BACK_TOKEN) grade(st, 3, waitsForAudio); }, delay);
       root.addEventListener('click', function (e) {
         if (token !== BACK_TOKEN) return;
+        var sel = ''; try { sel = String(window.getSelection() || '').trim(); } catch (err) {}
+        if (sel) return;   // selecting text to copy is not a tap «дальше»
         if (!e.target.closest || !e.target.closest('.replay-button, .et-reveal, .et-autotoggle')) grade(st, 3);
       });
     } else if (host() && !retry) {
