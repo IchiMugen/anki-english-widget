@@ -14,7 +14,7 @@ intricate | замысловатый; запутанный | level::B2-C1 pos::a
 turtle | черепаха | level::A1-A2 pos::noun
 to invade | вторгаться | level::B2-C1 pos::verb
 brake | тормоз | level::B1-B2 pos::noun
-to pierce | пронзать; прокалывать | level::B2-C1 pos::verb
+to pierce | пронзать; протыкать | level::B2-C1 pos::verb
 bang | хлопок; грохот | level::B1-B2 pos::noun
 to chew | жевать | level::B1-B2 pos::verb
 toy | игрушка | level::A1-A2 pos::noun
@@ -166,7 +166,7 @@ revelation | откровение; разоблачение | level::B2-C1 pos::
 storytelling | рассказывание историй | level::B2-C1 pos::noun
 offshore | морской; офшорный | level::B2-C1 pos::adj
 velocity | скорость | level::B2-C1 pos::noun
-inefficient | неэффективный; малопроизводительный | level::B2-C1 pos::adj
+inefficient | малопроизводительный; расточительный | level::B2-C1 pos::adj
 inaccessible | недоступный | level::B2-C1 pos::adj
 flawless | безупречный | level::B2-C1 pos::adj
 inspection | осмотр; проверка | level::B2-C1 pos::noun
