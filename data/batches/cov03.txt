@@ -36,7 +36,7 @@ to spawn | порождать; метать икру | level::B2-C1 pos::verb
 hostage | заложник | level::B2-C1 pos::noun
 nonetheless | тем не менее | level::B2-C1 pos::adv
 to seize | хватать; захватывать | level::B2-C1 pos::verb
-minimal | минимальный; ничтожный | level::B2-C1 pos::adj
+minimal | ничтожный; наименьший | level::B2-C1 pos::adj
 indigenous | коренной | level::B2-C1 pos::adj
 to ponder | обдумывать; размышлять | level::B2-C1 pos::verb
 to internalize | усваивать; держать в себе | level::B2-C1 pos::verb
@@ -50,14 +50,13 @@ to lengthen | удлинять | level::B2-C1 pos::verb
 amidst | среди; посреди | level::B2-C1 pos::adv
 to exert | прилагать усилия; оказывать давление | level::B2-C1 pos::verb
 cattle | скот | level::B1-B2 pos::noun
-speculation | домыслы; спекуляция | level::B2-C1 pos::noun
+speculation | домыслы; догадки | level::B2-C1 pos::noun
 warrant | ордер | level::B2-C1 pos::noun
 respectable | уважаемый; приличный | level::B2-C1 pos::adj
 perpetrator | преступник; виновник | level::B2-C1 pos::noun
 poacher | браконьер | level::B2-C1 pos::noun
 glory | слава | level::B2-C1 pos::noun
 shaft | шахта; вал; древко | level::B2-C1 pos::noun
-mathematically | математически | level::B2-C1 pos::adv
 to administer | управлять; вводить лекарство | level::B2-C1 pos::verb
 adoption | усыновление; принятие | level::B2-C1 pos::noun
 underneath | под; внизу | level::B1-B2 pos::adv
@@ -107,7 +106,7 @@ jar | банка | level::A1-A2 pos::noun
 accelerator | ускоритель; педаль газа | level::B2-C1 pos::noun
 controversy | спор; разногласия | level::B2-C1 pos::noun
 girlfriend | девушка; подруга | level::A1-A2 pos::noun
-statue | статуя; изваяние | level::B1-B2 pos::noun
+statue | изваяние | level::B1-B2 pos::noun
 pin | булавка; значок; пин-код | level::B1-B2 pos::noun
 socket | розетка; гнездо | level::B2-C1 pos::noun
 destiny | судьба; предназначение | level::B2-C1 pos::noun
@@ -126,7 +125,7 @@ lever | рычаг | level::B2-C1 pos::noun
 shutdown | остановка работы; закрытие | level::B2-C1 pos::noun
 petition | петиция; прошение | level::B2-C1 pos::noun
 bitter | горький | level::B1-B2 pos::adj
-revolutionary | революционный; переворотный | level::B2-C1 pos::adj
+revolutionary | новаторский; переворотный | level::B2-C1 pos::adj
 timeline | хронология; сроки | level::B2-C1 pos::noun
 darling | дорогой; милый | level::B1-B2 pos::noun
 downstairs | внизу; вниз по лестнице | level::A1-A2 pos::adv
@@ -148,7 +147,7 @@ reliability | надёжность | level::B2-C1 pos::noun
 exquisitely | изысканно; утончённо | level::B2-C1 pos::adv
 morally | морально; нравственно | level::B2-C1 pos::adv
 cage | клетка | level::B1-B2 pos::noun
-faculty | факультет; способность; преподаватели | level::B2-C1 pos::noun
+faculty | способность; преподавательский состав | level::B2-C1 pos::noun
 receipt | чек; квитанция | level::B1-B2 pos::noun
 accessible | доступный | level::B2-C1 pos::adj
 transparency | прозрачность; открытость | level::B2-C1 pos::noun
@@ -158,9 +157,8 @@ embarrassment | смущение; неловкость | level::B2-C1 pos::noun
 venom | яд | level::B2-C1 pos::noun
 handsome | красивый | level::A1-A2 pos::adj
 to stumble | спотыкаться | level::B2-C1 pos::verb
-airport | аэропорт | level::A1-A2 pos::noun
 kindly | любезно; ласково | level::B1-B2 pos::adv
-to compensate | возмещать; компенсировать | level::B2-C1 pos::verb
+to compensate | возмещать | level::B2-C1 pos::verb
 fitness | физическая форма | level::B1-B2 pos::noun
 spokesperson | представитель; пресс-секретарь | level::B2-C1 pos::noun
 onion | лук | level::A1-A2 pos::noun
@@ -170,7 +168,7 @@ separation | разделение; расставание | level::B2-C1 pos::no
 awesome | потрясающий; крутой | level::A1-A2 pos::adj
 plague | чума; бедствие | level::B2-C1 pos::noun
 unaffected | незатронутый | level::B2-C1 pos::adj
-discomfort | неудобство; дискомфорт | level::B2-C1 pos::noun
+discomfort | неудобство | level::B2-C1 pos::noun
 founder | основатель | level::B1-B2 pos::noun
 to speculate | строить догадки | level::B2-C1 pos::verb
 goon | громила; головорез | level::B2-C1 pos::noun
@@ -187,7 +185,7 @@ bush | куст | level::B1-B2 pos::noun
 infidelity | неверность; измена | level::B2-C1 pos::noun
 to await | ожидать | level::B2-C1 pos::verb
 cargo | груз | level::B1-B2 pos::noun
-paranoid | мнительный; параноидальный | level::B2-C1 pos::adj
+paranoid | мнительный | level::B2-C1 pos::adj
 jerk | придурок; рывок | level::B1-B2 pos::noun
 ignorant | невежественный | level::B2-C1 pos::adj
 nickname | прозвище | level::B1-B2 pos::noun
@@ -196,7 +194,7 @@ replacement | замена | level::B1-B2 pos::noun
 lockdown | карантин; изоляция | level::B2-C1 pos::noun
 rosy | розовый; радужный | level::B2-C1 pos::adj
 aisle | проход между рядами | level::B1-B2 pos::noun
-referee | судья в спорте; рефери | level::B1-B2 pos::noun
+referee | судья в спорте | level::B1-B2 pos::noun
 dumb | тупой; глупый | level::B1-B2 pos::adj
 infected | заражённый | level::B1-B2 pos::adj
 interference | вмешательство; помехи | level::B2-C1 pos::noun
