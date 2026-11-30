@@ -6,18 +6,18 @@
 | Показатель | Значение |
 |---|---|
 | Слов обработано | 2318 |
-| Реальных примеров принято | 17063 |
-| Уникальных источников | 11074 |
+| Реальных примеров принято | 17062 |
+| Уникальных источников | 11073 |
 | Значений подтверждено (есть хотя бы 1 пример) | 2317 из 2318 |
 | Кандидатов просмотрено | 0 |
 | Отклонено (не взято из кандидатов) | 0, из них с записанной причиной: 1 |
-| Требуют ручной проверки (needs_review) | 17063 |
+| Требуют ручной проверки (needs_review) | 17062 |
 | Перевод из источника (переводчики TED / субтитров) | 6800 |
 | Перевод сделан моделью | 9398 |
 
-**Типы источников:** сериалы — 7152, выступления TED — 6140, новости — 2293, фильмы — 1478
+**Типы источников:** сериалы — 7152, выступления TED — 6140, новости — 2292, фильмы — 1478
 
-**Регистр:** spoken-scripted — 8630, spoken-prepared — 6140, written-news — 2293
+**Регистр:** spoken-scripted — 8630, spoken-prepared — 6140, written-news — 2292
 
 ## Слова
 
@@ -1752,7 +1752,7 @@
 | kindness | 8 | сериалы 4, выступления TED 3, новости 1 | — |  |
 | privately | 7 | сериалы 3, фильмы 1, выступления TED 2, новости 1 | — |  |
 | to inspect | 8 | фильмы 1, сериалы 3, выступления TED 3, новости 1 | — |  |
-| to dip | 7 | сериалы 4, выступления TED 2, новости 1 | — |  |
+| to dip | 6 | сериалы 4, выступления TED 2 | — |  |
 | teen | 8 | сериалы 4, выступления TED 3, новости 1 | — |  |
 | to starve | 8 | сериалы 4, выступления TED 3, новости 1 | — |  |
 | evacuation | 8 | сериалы 3, фильмы 1, выступления TED 3, новости 1 | — |  |
@@ -15851,7 +15851,6 @@
 - **to dip** — And he can dip the chips into the nacho cheese. — нет перевода
 - **to dip** — Also you can cut up carrots, and you can dip them. — нет перевода
 - **to dip** — To do this, I dip them in a thick, brown wax before taking them to a shooting range where I re-sculpted them using bullets. — нет перевода
-- **to dip** — The value of the pound has dipped, and the London crude oil price has dropped. — нет перевода
 - **to disable** — There are layers and layers of security protocols in there, and they're being disabled, one by one. — перевод модели
 - **to disable** — Just don't disable the firewalls. — перевод модели
 - **to disable** — The break-ins were professional jobs Topflight security systems disabled. — перевод модели
@@ -29029,7 +29028,6 @@
 - `wn:13626` — NASA's Deep Impact probe strikes comet successfully, Wikinews contributors, July 4, 2005 — https://en.wikinews.org/w/index.php?oldid=4811320 — CC BY 2.5 (Wikinews contributors)
 - `wn:13753` — Sunnis fighting al-Qa'eda insurgents in Western Iraq, Wikinews contributors, July 5, 2005 — https://en.wikinews.org/w/index.php?oldid=4811592 — CC BY 2.5 (Wikinews contributors)
 - `wn:13841` — Exit Festival 05 begins tomorrow, Wikinews contributors, July 6, 2005 — https://en.wikinews.org/w/index.php?oldid=4810947 — CC BY 2.5 (Wikinews contributors)
-- `wn:13860` — Coordinated terrorist attack hits London, Wikinews contributors, July 7, 2005 — https://en.wikinews.org/w/index.php?oldid=4810883 — CC BY 2.5 (Wikinews contributors)
 - `wn:13903` — International stock markets tumble after UK blasts, Wikinews contributors, July 7, 2005 — https://en.wikinews.org/w/index.php?oldid=4811136 — CC BY 2.5 (Wikinews contributors)
 - `wn:139059` — Man banned from keeping animals after forcing cat to inhale cannabis, Wikinews contributors, September 11, 2009 — https://en.wikinews.org/w/index.php?oldid=4821600 — CC BY 2.5 (Wikinews contributors)
 - `wn:139097` — California lawmaker denies affairs after sexual discussion becomes public, Wikinews contributors, September 11, 2009 — https://en.wikinews.org/w/index.php?oldid=4815267 — CC BY 2.5 (Wikinews contributors)
