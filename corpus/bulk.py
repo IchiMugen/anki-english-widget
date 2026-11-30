@@ -326,6 +326,25 @@ def cmd_select() -> None:
     import coverage
     REUSE.update(_norm(v["quote"]) for v in ex.values() if v.get("quote"))
     KNOWN.update(coverage.deck_lemmas()[0] | coverage.easy() | coverage.skipped())
+    # sentences already on cards are candidates too (they may be missing from the random scan sample)
+    idx, pats, _ = index([u for u in U.values() if u["guid"] in todo])
+    seen = defaultdict(set)
+    for g, rs in rows.items():
+        seen[g] = {_norm(r["quote"]) for r in rs}
+    added = 0
+    for v in list(ex.values()):
+        kind, _, sid = str(v.get("src", "")).partition(":")
+        if kind not in ("sub", "ted") or not v.get("ru") or not v.get("quote"):
+            continue
+        q = v["quote"]
+        for g in {g for w in set(re.findall(r"[a-z']+", q.lower())) for g in idx.get(w, ())}:
+            if _norm(q) in seen[g] or not pats[g].search(q):
+                continue
+            seen[g].add(_norm(q))
+            rows[g].append({"kind": kind, "line": (v.get("loc") or {}).get("line"), "quote": q, "ru": v["ru"],
+                            "form": "", "doc": sid if kind == "sub" else "", "before": "", "after": ""})
+            added += 1
+    print(f"deck sentences added as candidates: {added}")
     t0 = time.time()
     done = 0
     for u in U.values():
