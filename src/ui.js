@@ -402,12 +402,12 @@
         sayBtn(x.en) + revealsHtml(hint) + '</section>';
     }
     if (kind === 'situation') {
-      return head + '<div class="et-situation" lang="ru">' + esc(x.ru) + '</div>' +
+      return head + '<div class="et-situation" lang="ru">' + ruHtml(x.ru) + '</div>' +
         '<div class="et-word et-word-ctx" lang="en">' + (back ? sentenceMarked : sentenceMasked) + '</div>' +
         (back ? sayBtn(x.en) : '') + revealsHtml(hint) + '</section>';
     }
     if (kind === 'produce') {
-      return head + '<div class="et-word et-word-ctx" lang="ru">' + esc(x.ru) + '</div>' +
+      return head + '<div class="et-word et-word-ctx" lang="ru">' + ruHtml(x.ru) + '</div>' +
         '<div class="et-hint">Используй: <b lang="en">' + esc(EN[0]) + '</b></div>' + '</section>';
     }
     if (kind === 'sentence') {
@@ -425,7 +425,7 @@
         '<div class="et-word" lang="ru">' + altsHtml(RU) + '</div>' + revealsHtml(hint) + '</section>';
     }
     if (CTX || kind === 'contrast') {
-      var tr = x && x.ru ? esc(x.ru) : altsHtml(RU);
+      var tr = x && x.ru ? ruHtml(x.ru) : altsHtml(RU);
       var rv = back ? [] : [['ru', 'Перевод', tr, 'ru']].concat(hint);
       return head + '<div class="et-word et-word-ctx" lang="en">' + (x ? (back ? sentenceMarked : sentenceMasked || '—') : '—') + '</div>' +
         (back && x ? sayBtn(x.en) : '') + revealsHtml(rv) + '</section>';
@@ -838,9 +838,17 @@
   function srcLine(x) {
     return x && x.s ? '<div class="et-src">— ' + esc(x.s) + '</div>' : '';
   }
+  // a translation: what the English line does not say (only the video did) is in [brackets] — shown muted
+  function ruHtml(s) {
+    return esc(s).replace(/\[([^\]]+)\]/g, '<span class="et-ctx" title="в английской фразе этого нет — понятно из контекста">[$1]</span>');
+  }
+  // the form of the word in this sentence (x.g, grammar.py): «saw — прошедшее время глагола see (see · saw · seen)»
+  function formHtml(x) {
+    return x && x.g ? '<div class="et-form"><b>Форма:</b> ' + esc(x.g) + '</div>' : '';
+  }
   function exampleRow(x) {
     return '<div class="et-example-row"><div class="et-example" lang="en">' + C.markTarget(x.en, x.t, EN) +
-      (x.ru ? '<div class="et-example-ru" lang="ru">' + esc(x.ru) + '</div>' : '') + srcLine(x) + '</div>' + sayBtn(x.en) + '</div>';
+      (x.ru ? '<div class="et-example-ru" lang="ru">' + ruHtml(x.ru) + '</div>' : '') + formHtml(x) + srcLine(x) + '</div>' + sayBtn(x.en) + '</div>';
   }
   // one more context, only on request (never all examples at once)
   function moreExamplesHtml(n) {
@@ -882,7 +890,7 @@
     }
     if (CTX || kind === 'situation' || kind === 'listen' || kind === 'meaning' || kind === 'contrast') {
       // the sentence is already on screen; show its translation (and the word's meaning)
-      var tr = (x && x.ru ? '<div class="et-expl" lang="ru">' + esc(x.ru) + '</div>' : '') + srcLine(x) +
+      var tr = (x && x.ru ? '<div class="et-expl" lang="ru">' + ruHtml(x.ru) + '</div>' : '') + formHtml(x) + srcLine(x) +
         '<div class="et-expl" lang="ru">' + (meaningCard ? '' : '<b lang="en">' + esc(EN[0]) + '</b> — ') + altsHtml(RU) + '</div>' + sense;
       if (brief) return section('Перевод', tr) + (HARD ? hint : '');
       h += section('Перевод', tr) + hint;
