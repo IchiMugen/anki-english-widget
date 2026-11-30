@@ -56,6 +56,20 @@ def main() -> int:
             e["ru_by"] = "model"
             e.setdefault("checks", {})["translation"] = "model"
             n["wn_ru"] += 1
+    # the full review of source translations (owner, 2026-11-30: «перевести все без кривых субтитров»):
+    # data/corpus/ru_rev/queue.tsv (n, risk, ids, quote, ru) + rNNN.txt with only the changed lines (n|перевод, n|D)
+    RV = ROOT / "data" / "corpus" / "ru_rev"
+    if (RV / "queue.tsv").exists():
+        q_ids = {}
+        for line in (RV / "queue.tsv").read_text(encoding="utf-8").splitlines():
+            k, _risk, ids, _q, _ru = line.split("	", 4)
+            q_ids[k] = ids.split(",")
+        for f in sorted(RV.glob("r*.txt")):
+            for line in f.read_text(encoding="utf-8").splitlines():
+                if "|" in line:
+                    k, t = line.split("|", 1)
+                    for i in q_ids[k.strip()]:
+                        fixes.setdefault(i, {"id": i, "do": "drop"} if t.strip() == "D" else {"id": i, "do": "ru", "ru": t.strip()})
     for e in rows:
         f = fixes.get(e["id"])
         if not f:
@@ -70,7 +84,8 @@ def main() -> int:
             ch["translation"] = "model-context"
         elif f["do"] == "drop":
             st = e.setdefault("status", [])
-            if "rejected" not in st:
+            if "rejected" not in st and alive0[e["guid"]] > 1:
+                alive0[e["guid"]] -= 1
                 st.append("rejected")
                 e["reject_reason"] = "translation/quote misaligned (ctx_check)"
                 n["drop"] += 1
