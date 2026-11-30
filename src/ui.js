@@ -303,10 +303,10 @@
     var best = -1, bestLen = 0;
     RU.forEach(function (alt, i) {
       var parts = alt.toLowerCase().replace(/ё/g, 'е').replace(/\(.*?\)/g, ' ').split(/[^а-я-]+/)
-        .filter(function (w) { return w.length >= 4; });
+        .filter(function (w) { return w.length >= 3; });
       if (!parts.length) return;
       var ok = parts.every(function (w) {
-        var stem = w.slice(0, Math.max(4, w.length - 3));
+        var stem = w.length <= 4 ? w : w.slice(0, Math.max(4, w.length - 3));
         return words.some(function (v) { return v.indexOf(stem) === 0; });
       });
       if (ok && alt.length > bestLen) { best = i; bestLen = alt.length; }
