@@ -104,11 +104,16 @@ def note(en: str, pos: str | None, target: str) -> str:
         return ""
     bw, tw = base.split(), t.split()
     head, f = bw[0], tw[0]
+    pos = (pos or "").lower()
+    if pos == "phrasal" and len(bw) == 2 and len(tw) == 3 and tw[2] == bw[1]:
+        # bring it up: a short pronoun goes between the verb and its particle
+        split = f"{t}: короткое слово (it, him, this…) встаёт между глаголом и частицей ({base} → {t})"
+        form = _verb(head, f) if f != head else ""
+        return split + ("; " + form if form else "")
     if f == head:
         return ""
     if len(bw) > 1 and len(tw) == len(bw) and tw[1:] != bw[1:]:
         return ""                                   # a different phrase, not just another form of its verb
-    pos = (pos or "").lower()
     is_verb = pos in VERBISH and (en.strip().lower().startswith("to ") or pos in ("verb", "phrasal", "linking"))
     if is_verb:
         return _verb(head, f)
@@ -120,6 +125,8 @@ def note(en: str, pos: str | None, target: str) -> str:
         if f in noun_forms(head):
             return f"{f} — множественное число от {head}"
         return ""
+    if pos == "adj" and f in (head + "ly", head[:-1] + "ily", head[:-2] + "ly", head + "ally"):
+        return f"{f} — наречие от {head} (+ -ly): отвечает на вопрос «как?»"
     if pos in ("adj", "adv"):
         if head in COMPARE_IRREG:
             c, s = COMPARE_IRREG[head]
