@@ -53,8 +53,31 @@ def reviewed(u: dict) -> bool:
     return bool(b) and not b.startswith("auto")
 
 
+REDO = "--redo" in sys.argv     # with --new: select again for the units of the last scan (candidates_new)
+
+
 def todo_units() -> list[dict]:
-    return [u for u in units.load().values() if not reviewed(u) and not (NEW and "corpus" in u)]
+    return [u for u in units.load().values() if not reviewed(u) and not (NEW and not REDO and "corpus" in u)]
+
+
+# Owner's rule (2026-12-01): a new word is remembered better when its sentence is one the deck already uses
+# for other words, and when the rest of the sentence is vocabulary already learned. REUSE = normalised quotes
+# already on cards, KNOWN = deck lemmas + easy words (tools/coverage.py); both only re-rank real quotes.
+REUSE: set = set()
+KNOWN: set = set()
+
+
+def _norm(q: str) -> str:
+    return re.sub(r"\W+", " ", q.lower()).strip()
+
+
+def familiarity(quote: str) -> float:
+    words = re.findall(r"[a-z]+", quote.lower())
+    if not words:
+        return 0.0
+    def known(w):
+        return w in KNOWN or w.rstrip("s") in KNOWN or w[:-2] in KNOWN or w[:-3] in KNOWN
+    return sum(1 for w in words if known(w)) / len(words)
 
 
 def index(us: list[dict]):
@@ -234,6 +257,8 @@ def pick(u: dict, rows: list[dict]) -> list[dict]:
             sc += 1.5 if imdb >= 1000000 else 0.8 if imdb >= 400000 else 0
         n = len(r["quote"].split())
         sc += 0.5 if 8 <= n <= 16 else 0
+        sc += 4 if _norm(r["quote"]) in REUSE else 0
+        sc += 3 * familiarity(r["quote"])
         cands.append((-sc, h(r["quote"]), m, r))
     cands.sort(key=lambda x: (x[0], x[1]))
     chosen, docs, texts, per_kind = [], set(), set(), defaultdict(int)
@@ -293,7 +318,14 @@ def cmd_select() -> None:
         for line in f:
             r = json.loads(line)
             rows[r.pop("guid")].append(r)
-    ex = {k: v for k, v in collect.load_examples().items() if NEW or v.get("batch") != BATCH}
+    if REDO:
+        todo &= set(rows)
+    ex = {k: v for k, v in collect.load_examples().items()
+          if (NEW or v.get("batch") != BATCH) and not (REDO and v.get("guid") in todo)}
+    sys.path.insert(0, str(ROOT / "tools"))
+    import coverage
+    REUSE.update(_norm(v["quote"]) for v in ex.values() if v.get("quote"))
+    KNOWN.update(coverage.deck_lemmas()[0] | coverage.easy() | coverage.skipped())
     t0 = time.time()
     done = 0
     for u in U.values():
