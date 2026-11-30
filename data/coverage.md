@@ -2,159 +2,159 @@
 
 Создаётся `tools/coverage.py`. Слово считается известным, если оно есть в колоде (или лёгкое / однокоренное — их список: топ-300 NGSL, `EASY_EXTRA`, `data/coverage_skip.txt`).
 
-- примеров в карточках: 26329
-- полностью понятных (все слова, кроме изучаемого, в колоде или лёгкие): 18570 (70%)
-- разных отсутствующих слов: 6931; встречаются в 3+ примерах: 617
+- примеров в карточках: 29428
+- полностью понятных (все слова, кроме изучаемого, в колоде или лёгкие): 22149 (75%)
+- разных отсутствующих слов: 6787; встречаются в 3+ примерах: 256
 
 | слово | в примерах | пример |
 |---|---|---|
-| bench | 6 | Yeah, but I'm not one of those cheesy ones that puts my headshots on bus benches and groce |
-| soup | 6 | And maybe some Chicken noodle soup in a cup, in, like, the mug, you know? |
-| obsess | 5 | FYI, there are way too many people obsessed with this sicko. |
-| massively | 5 | Overdose is massively down, HIV is massively down among addicts. |
-| digest | 5 | Bang! Smack! Wallop, Bing, Bong, Boom! Digest-digests, digest-digest-digests. |
-| glow | 5 | The other reason is this amazing bush glows. |
-| herd | 5 | The people herded sheep, cattle, yaks and camels. |
-| inspiration | 5 | They told me a list of inspirations: blogs, celebrity news, fashion information. |
-| bump | 5 | The Brazilian crowd is bumping in Europe and I have a killer connection in Amsterdam. |
-| alibi | 5 | We can show that you consistently lied to investigating officers and constructed a false a |
-| dough | 5 | How do you put out a cookie dough fire? |
-| vagina | 5 | If you use it during sex, trying to be politically correct, "Darling, would you stroke my  |
-| triumph | 5 | And the only foreseeable outcomes are triumph -- glorious triumph -- or abject, ignominiou |
-| medal | 5 | Bolt won three Olympics gold medals in this year's Olympics edition in Rio de Janeiro. |
-| tonne | 5 | The country currently needs to import 1.2 million tonnes of food to avoid famine as rural  |
-| sticker | 5 | So I put little stickers on the light switch and on the water faucet, and every time I tur |
-| loosen | 5 | You know, we thought we loosened your uncle's grip when we found his "secret room." |
-| viral | 5 | But when they do, these cross-species infections, or viral host jumps, have the potential  |
-| turkey | 5 | This is a turkey in Wisconsin on the premises of the Ethan Allen juvenile correctional ins |
-| calendar | 5 | Guys, I just realized that the interpretations of the Mayan calendar were slightly off. |
-| readily | 5 | Horned lizards readily consume harvester ants, resisting their envenomed sting with specia |
-| cartel | 5 | But a dangerous man in Banshee, to the cartel, is still nothing but a mosquito. |
-| fry | 5 | Whereas many Europeans make toast with a frying pan, of course, and many students make toa |
-| sledge | 5 | Today, privately, whilst being towed along by the sledge, I had a little weep. |
-| forgiveness | 4 | And to be without sin requires absolute forgiveness. |
-| useless | 4 | But in Prague, my colleagues are all absolutely useless. |
-| portal | 4 | Until, that is, the professor accidentally stepped through a time portal. |
-| permanently | 4 | Infinite Loop reports that this has led to people accidentally permanently installing Wind |
-| vomit | 4 | One day Bumba, in pain from a stomach ache, vomited up the sun. |
-| accelerate | 4 | We want to accelerate adoption of sustainable building and development practices. |
-| assembly | 4 | The Norwegian national assembly voted Wednesday to change the existing marriage and adopti |
-| hive | 4 | Those waiting rooms really are a hive of interaction, advice and support. |
-| halfway | 4 | The halfway program advisers have already weighed in on that. |
-| ethnicity | 4 | You could make guesses about my ethnicity, my political affiliation, my religious beliefs. |
-| testify | 4 | However, the court has decided to let him testify anyway this afternoon. |
-| tropical | 4 | Vast areas of tropical forest are used for agriculture. |
-| pearl | 4 | And like a pearl necklace, all the stations and stops are nicely and neatly aligned along  |
-| innovative | 4 | I am very happy and honored to be amidst very, very innovative and intelligent people. |
-| incarcerate | 4 | There is, however, ample evidence to show that incarcerating people increases their risk o |
-| outdoors | 4 | People visited cemeteries for funerals, but also for anniversaries, holidays, or simply an |
-| st | 4 | Thank you for coming to the 1 st annual New Directions regionals set list nominations part |
-| serotonin | 4 | This, for example, is an antibody staining against serotonin transporters in a slice of mo |
-| transporter | 4 | This, for example, is an antibody staining against serotonin transporters in a slice of mo |
-| carve | 4 | It was this antique instrument made more than a century ago, hand-carved from a rare wood, |
-| acute | 4 | She was there for eight months, and she was released on a diagnosis of acute anxiety. |
-| resemble | 4 | In appearance, he resembled Mahatma Gandhi, minus the loincloth, plus orthopedic boots. |
-| dilemma | 4 | They're gray not because they're unsure, but because they believe that the moral dilemma f |
-| destructive | 4 | When users click an email attachment, their PCs become infected with destructive, self-rep |
-| octopus | 4 | The defensive octopus tries to face away from the attacker until it's the critical moment  |
-| defender | 4 | This gives a tremendous advantage to the attacker, because the defender doesn't know who t |
-| doll | 4 | The cast of ghouls includes a human doll, several creepy clowns and other scary attraction |
-| dash | 4 | "Autumn" brings eager hunters dashing out in pursuit of their prey. |
-| pelvis | 4 | She was born with very badly deformed back legs and pelvis. |
-| peanut | 4 | What, just show up with a bunch of balloons and peanut brittle? |
-| residential | 4 | The balloon climbed into the air before collapsing in a residential area in the park. |
-| ankle | 4 | I remember, she had some sort of injury to her ankle, an Ace bandage, and she had crutches |
-| perimeter | 4 | The industry publication stated the aircraft overran the runway and broke through a perime |
-| worm | 4 | And out of the tops of these tube worms are these beautiful red plumes. |
-| comet | 4 | 'On the night of my birth, 'a comet appeared in the sky and bells rang out.' |
-| cling | 4 | I clung to the bizarre idea that Gunther is not dead, but simply went into isolation. |
-| rd | 4 | Barca went ahead in the 43rd minute on a bizarre goal from Yaya Toure. |
-| razor | 4 | Hamid probably brought the razor blade with him. |
-| pistol | 4 | But also the knife, the razor blade, the hammer and the pistol with one bullet. |
-| sew | 4 | This thing was sewn by silkworms raised by blind Tibetan Monks or something. |
-| offspring | 4 | She bites to get a blood meal to feed her offspring. |
-| sanctuary | 4 | I will tell Christian that he is a lion, a sanctuary of bravery and brilliance. |
-| blooming | 4 | I like my garden peaceful and quiet with big, beautiful, blooming buds. |
-| erosion | 4 | Now, the flow of time is embedded in everything, in the erosion of a grain of sand, in the |
-| beetle | 4 | When the bug was in the gut, he'd send back by return post some dung beetles. |
-| drizzle | 4 | To cook, simply sauté in butter and salt or roast and drizzle with chocolate for a crunchy |
-| toe | 4 | I particularly enjoyed the Miley Cyrus camel toe episode. |
-| sulfur | 4 | We tasted organics -- carbon, hydrogen, oxygen, nitrogen, phosphorus, sulfur -- they were  |
-| annually | 4 | This is in addition to a similar amount clear-cut annually for cattle grazing or farming. |
-| cascade | 4 | And what followed was a cascade of fake porn videos featuring people's favorite female cel |
-| vault | 4 | The six vaults containing the treasure have been undisturbed for over a century. |
-| knuckle | 4 | If you listen carefully when the locomotive disconnects, you'll hear the characteristic cl |
-| arch | 4 | As did Islamic styles of architecture, with their characteristic arches and decorations. |
-| pine | 4 | Even winter had its charms, with the Christmassy bouquet emanating from pine trees. |
-| cloak | 4 | Oh, I cloak anxiety with indifference and reserved chatter. |
-| cart | 4 | Yeah, but I'm not one of those cheesy ones that puts my headshots on bus benches and groce |
-| believer | 4 | A devout believer who broke with the Church. |
-| titan | 4 | Perhaps now a clash of the titans can be avoided at the ceremony. |
-| pitcher | 4 | No, pitchers commonly go for a sandwich between pitches. |
-| casket | 4 | So that we could be kids, not casket or concrete. |
-| immortality | 4 | And one more physical consideration for immortality: Scars. |
-| tactic | 4 | You're not gonna find her using conventional tactics. |
-| vitamin | 4 | Animal protein has a tendency to block the conversion of vitamin D to the active form. |
-| exotic | 4 | She's an exotic dancer with convictions for fraud, theft and prostitution. |
-| ooh | 4 | Oh, ooh! I think I left cookies in the oven. |
-| palm | 4 | Of bluebell's palms on a pleasure craft contest. |
-| juice | 4 | Doc, that juice is hand-squeezed by a Tibetan monk and imported daily from Nagchu. |
-| inhale | 4 | And stupidly ignoring the dangers of inhaling methanol fumes. |
-| resurrect | 4 | See her dancing, summoning the dead, resurrecting new life. |
-| disabled | 4 | Nine years later, 12 of them were dead and 30 had become disabled. |
-| cull | 4 | They proposed to cull about half each year out of the estimated 1.5 million deer populatio |
-| hallucination | 4 | Delusions and hallucinations are hallmarks of the illness. |
-| flea | 4 | He was in a flea market surrounded by thousands of other dirty, dusty, moldy records. |
-| archer | 4 | Australian disability archers tend to do well in national competitions against able bodied |
-| pillow | 4 | If I want to illustrate the idea of discomfort, nothing better than these neck pillows. |
-| shatter | 4 | You want to talk about how it shattered his elbow? |
-| slippery | 4 | Design is a slippery and elusive phenomenon, which has meant different things at different |
-| noble | 4 | Yeah, for a noble purpose. To spare me the social embarrassment of having a drug-addled fi |
-| dimensional | 4 | Kismet has an underlying, three-dimensional emotional space, a vector space, of where it i |
-| bureaucracy | 4 | There's so much bureaucracy here I knew the paperwork would be endless otherwise. |
-| predictable | 4 | There's no randomness involved at all, but it's not entirely predictable. |
-| removal | 4 | Honestly, this is like the witch equivalent of zit removal. |
-| volcanic | 4 | Unlike earthquakes, hurricanes or volcanic eruptions, an asteroid impact can be precisely  |
-| mentality | 4 | It's essential that we understand the mentality of these killers. |
-| passport | 4 | I had passports, everybody in the family say I am Nicholas Barclay. |
-| railway | 4 | After cutting her arm with a broken glass, she fell into a fitful, exhausted sleep on the  |
-| wholesale | 4 | The wholesale extinctions, the impact on the environment. |
-| transgender | 4 | We took a very, very small sample of eyewitness videos that showed abuse against transgend |
-| slaughter | 4 | Sheep and other animals are frequently slaughtered, especially during the Islamic Sacrific |
-| detain | 4 | I was detained and interrogated in a filthy room for hours. |
-| unfold | 4 | Local residents and fisherman say they could hear people screaming for help as the acciden |
-| cholera | 4 | You had these scenes of entire families dying over the course of 48 hours of cholera, alon |
-| shrapnel | 4 | Ali sustained shrapnel injuries to his forehead and torso. |
-| wrist | 4 | His hands were cut off at the wrists and the head had received numerous fractures. |
-| sperm | 4 | He said, "If I keep tossing myself off I get fresh sperm being made." |
-| coffin | 4 | Imagine a two meter by two meter area full of coffins, jewelry and incredible statuary. |
-| eyebrow | 4 | And then the lover, Sighing like furnace, with a woeful ballad Made to his mistress’ eyebr |
-| fission | 4 | Sure, we can alter elements by nuclear fusion or nuclear fission. |
-| anesthesia | 4 | To get a clear image, I'd have to put you and the baby under general anesthesia, and I...  |
-| dum | 4 | But now his stupid, dum-dum-face girlfriend has officially barred him from being alone wit |
-| kinda | 4 | Yeah. I think I'm gradually transforming her from truly terrible to only kinda terrible. |
-| sadness | 4 | It's much, much too much sadness, much too much grief at far too slight a cause. |
-| deed | 4 | Tales of your deeds will honor these halls for longer than you can imagine. |
-| transplant | 4 | So this guy has been transplanting hundreds of mouse heads. |
-| clap | 4 | her tongue, all brass knuckle slipping in between her lips her hips, are all laughter and  |
-| parasite | 4 | Once the parasites get in, the hosts don't get a say. |
-| accidental | 4 | Most retail sound is inappropriate and accidental, even hostile, and it has a dramatic eff |
-| historically | 4 | Many indigenous languages are dying due to historically forced assimilation. |
-| corruption | 4 | Now, this scarcity fueled widespread corruption in the industry. |
-| disgust | 4 | "The voters' disgust and resentment of the two major parties is infinitely greater than 30 |
-| portray | 4 | Do you know, by any chance, who was the first person accurately to portray small insects? |
-| rebel | 4 | But any boxes you pull off for inspection won’t make it onto this delivery run, depriving  |
-| gutted | 4 | The owners gutted it, but left some of it intact. |
-| fleet | 4 | And the gentleman I'm buying the flight from has a fleet of jets. |
-| nephew | 4 | If it's not the young lad, Colum's nephew. |
-| butt | 4 | I got to haul your lazy butt back to camp! |
-| illegally | 4 | Illegally legal, and legally illegally do you know the difference between the two? |
-| petal | 4 | These petals cost about a dollar each -- they're lightweight, injection-molded plastic, al |
-| plasma | 4 | Horned lizards readily consume harvester ants, resisting their envenomed sting with specia |
-| alleviate | 4 | Refresh has been scientifically proven to retain moisture and alleviate parched, dry skin. |
-| parch | 4 | Refresh has been scientifically proven to retain moisture and alleviate parched, dry skin. |
-| terrain | 4 | The terrain we would have to cross was brutal, wet grass, mud and steep wooded slopes. |
-| eh | 4 | Nothing like that to make you feel a bit naked, eh? |
-| scarf | 4 | They dressed like civilian peasants in black, silk pajamas with a checkered scarf. |
-| burrow | 4 | While hibernating in compost piles and underground burrows, many sleeping queens were eate |
-| weep | 4 | Today, privately, whilst being towed along by the sledge, I had a little weep. |
+| sole | 5 | You mean when he established sole authority and became emperor of Rome. |
+| bumper | 5 | I’m reminded of that wonderful teachers’ union bumper sticker: ‘if you think education’s e |
+| tomato | 5 | You really think Nick is gonna believe that a tomato just sprung up overnight? |
+| cotton | 4 | We were surrounded by thousands of acres of cotton fields. |
+| mattress | 4 | We believe that buying an affordable mattress Should be fun. |
+| unstable | 4 | Some of the Iranian sailors were becoming deliberately aggressive and unstable. |
+| neatly | 4 | And like a pearl necklace, all the stations and stops are nicely and neatly aligned along  |
+| corn | 4 | Let's chalk it up to turbulence and altitude and the blue corn chips. |
+| ceiling | 4 | A bright beam of light shooting through the hole in the ceiling. |
+| plume | 4 | And out of the tops of these tube worms are these beautiful red plumes. |
+| basin | 4 | To reuse their gloves, they wash them in this basin of dilute bleach, but you can see ther |
+| developer | 4 | The developer noted that he does not intend the site to become an aid to burglars. |
+| expertise | 4 | I appreciate your expertise, but I could do without the patronizing and condescension. |
+| grape | 4 | Hey, I just spilled grape juice on the couch and kind of blamed it on you. |
+| weed | 4 | What a cruel thing for a subject to do to young people, weed them out. |
+| pathway | 4 | Rather, it may be the myelination of neural pathways that gives these athletes and perform |
+| thrive | 4 | Our thoughts, our emotions and our stories that help us to thrive in an increasingly compl |
+| rye | 4 | People were forced to rely on stores of rye, but the rye was contaminated with fungus. |
+| fingertip | 4 | The cuts on his knuckles are straight, probably from smashing a window or a display case,  |
+| greed | 4 | It is a struggle within, a struggle against vice, sin, temptation, lust, greed. |
+| paste | 4 | I copied and pasted the lyrics to War, What Is It Good For? |
+| crab | 4 | You sound like the crab from Little Mermaid. |
+| malnutrition | 4 | Not just malnutrition in general, but there's a very cheap way of dealing with malnutritio |
+| whiskey | 4 | Seems the Orderly, he enjoyed a little bit too much whiskey today. |
+| fungi | 4 | In atmospheres lacking oxygen to produce these chemicals, yeast fungi have stunted growth  |
+| distribution | 4 | Climate change affects distribution of weeds, pests, and diseases. |
+| millimeter | 4 | Now, this has to be made very precisely, literally, the petals to microns and they have to |
+| extinct | 4 | Because, obviously, an animal that is very abundant, before it gets extinct, it becomes ra |
+| glide | 4 | It releases a chemical that thins out the surrounding mucus, allowing it to glide through  |
+| reclaim | 4 | So we've devised a way by which it may be possible for the protocell technology that we're |
+| methane | 4 | Look where the methane is, the methane is in a very rough terrain area. |
+| roam | 3 | In summer, bison roamed freely, almost continuously cropping the abundant green grass. |
+| refresh | 3 | I find these little vignettes, these little accidental pieces of design, to be refreshing. |
+| foul | 3 | The Toledo Police department does not suspect foul play, and considers the death to be acc |
+| shooter | 3 | Goalies often memorize the patterns of their opponents ahead of time, but penalty shooters |
+| intensive | 3 | Three children and one adult remain in intensive care. |
+| nightclub | 3 | The nightclub will conceal my base underneath and provide an alibi for where Oliver Queen  |
+| coastal | 3 | And then there's a coastal plain along the Mediterranean, where Tel Aviv is now. |
+| necklace | 3 | And like a pearl necklace, all the stations and stops are nicely and neatly aligned along  |
+| tutorial | 3 | Giving a chess tutorial to a rank amateur is not my idea of fun. |
+| ridicule | 3 | In addition to exploring ambiguity, kōans often ridiculed characters claiming total unders |
+| timeless | 3 | But every now and then, amidst the garbage, you stumble across that one timeless gem. |
+| ibuprofen | 3 | Say you swallow an ibuprofen tablet for a sore ankle. |
+| mist | 3 | One of the hallways is filled with mist, and there's another body in it. |
+| pee | 3 | But they do have these things called antique rugs that are great for peeing on. |
+| loincloth | 3 | In appearance, he resembled Mahatma Gandhi, minus the loincloth, plus orthopedic boots. |
+| orthopedic | 3 | In appearance, he resembled Mahatma Gandhi, minus the loincloth, plus orthopedic boots. |
+| decoration | 3 | As did Islamic styles of architecture, with their characteristic arches and decorations. |
+| medieval | 3 | Maybe you're a Roman foot soldier or a medieval archer or maybe you're a Zulu warrior. |
+| grind | 3 | And they were moving and grinding and moving their arms up and down each other. |
+| blaster | 3 | Those things are practically impervious to blasters, but they have one weak point in their |
+| temper | 3 | He’s reckless, and even if he is arrogant and conceited and bad-tempered, he’s awfully gen |
+| mischief | 3 | The 44-year-old was charged with assault, menacing and criminal mischief. |
+| misguided | 3 | Because I think you're spreading lies in a misguided attempt to reconcile with me. |
+| objectively | 3 | The boss is, purely objectively, a very attractive woman. |
+| smack | 3 | Walk up to it and smack it on the backside." |
+| forgery | 3 | Forgeries were painted over it, and it suffered very badly from mold. |
+| scholarship | 3 | Yeah, sucka, put the scholarships in the bag, yeah, yeah. |
+| mingle | 3 | Mingling, sampling, and customizing their collection, they also received a pre-packaged gi |
+| brittle | 3 | What, just show up with a bunch of balloons and peanut brittle? |
+| medically | 3 | Surgeons are called Mr. The job used to be done by barbers, who weren't medically trained. |
+| tanker | 3 | Oil is spilling into the bay as the tanker lists and starts to sink. |
+| supreme | 3 | Ancient and awful, supreme in artifice, bearer of power, be present here at my command and |
+| rune | 3 | Rahl believed the bearer of the rune would arrive one day, so he stationed an elite guard  |
+| dung | 3 | When the bug was in the gut, he'd send back by return post some dung beetles. |
+| nectar | 3 | Meanwhile, this beetle is bewitched by sweet-smelling nectar. |
+| aft | 3 | Behind you, and it's locked on to your aft weapons array. |
+| bleeding | 3 | The mass is probably benign, but it has grown big enough to cause some bleeding. |
+| complication | 3 | Rather, he had a "benign illness" with a series of complications. |
+| cane | 3 | His was a beautiful sword-cane with a white-gold handle and a silver blade. |
+| smear | 3 | Let's cut our fingers, and smear our blood on it. |
+| fin | 3 | This leads many fishermen to fill their boats with fins leaving millions of dead sharks be |
+| cashier | 3 | So one Sunday afternoon, a man walks into my cashier's booth with this beautiful jewelry b |
+| nigerian | 3 | This is in the Mandara mountains, near the Nigerian border in Cameroon, Mokoulek. |
+| boardroom | 3 | And they have bosses who scold them for doodling in the boardroom. |
+| enchanted | 3 | So I assume she had her enchanted bow so that she could actually get one. |
+| bureaucrat | 3 | Apparently a bureaucrat didn't pay his bribe on time. |
+| coronation | 3 | So, okay, so we get to the coronation spot by crossing the Rainbow Bridge. |
+| poorly | 3 | Briefly: our colleague, Ms. Leimbach-Knorr is doing poorly, but her chances of recovery ar |
+| divert | 3 | He doesn't want bright leaves to divert a visitor's attention. |
+| handcuff | 3 | However, these handcuff bruises are far too profound for her to have done them herself. |
+| interviewee | 3 | The interviewees also allege that the investigators are brutally detaining them. |
+| bait | 3 | Officials have baited traps with honey buns and doughnuts to try and catch the bear. |
+| symbolic | 3 | We have even done symbolic burials. |
+| roasted | 3 | Stuffed with roasted pumpkin... Sauteed in brown butter. |
+| cocoa | 3 | Salted Guérande butter, lavender honey, and... cocoa from Nigeria! |
+| calorie | 3 | What do you eat? One of my favorite dishes on expedition: butter and bacon. It's about a m |
+| mush | 3 | We rode camels in Northern Africa and mushed on dog sleds near the North Pole. |
+| sled | 3 | We rode camels in Northern Africa and mushed on dog sleds near the North Pole. |
+| lumpy | 3 | It was really lumpy, everybody thought I had breast cancer. |
+| chimpanzee | 3 | You don't see that in chimpanzees, and you don't see this very projecting canine. |
+| distributor | 3 | But I did take Peggy's distributor cap, so that slowed her down for a bit. |
+| woven | 3 | My funeral home sells a few caskets made out of things like woven willow and bamboo, but h |
+| micro | 3 | And in these cavities, these micro-cavities form, and as they fuse soils, they absorb wate |
+| veal | 3 | According to the Daily Mail the chefs cooked the celebrity tagliatelle ragu, veal, and cho |
+| undisturbed | 3 | The six vaults containing the treasure have been undisturbed for over a century. |
+| fictional | 3 | This certainly isn't the first time a fictional band has had a television series. |
+| tile | 3 | Once tiles are completed and returned for the event, participants receive a gift certifica |
+| maple | 3 | The stain on the old floors was maple cherry. |
+| adulthood | 3 | As you grow during childhood and age during adulthood, your personal identity changes slow |
+| raindrop | 3 | Tears drip from a chin like raindrops from a roof. |
+| antidote | 3 | And, choice is the antidote to coercion and condescension. |
+| hood | 3 | In honour of Star Wars Day, the skaters were introduced wearing Jedi-style hooded cloaks a |
+| uninhabited | 3 | Isla San Roque is an uninhabited bird rookery off Baja's sparsely populated central coast. |
+| outrageous | 3 | How had the other come to such outrageous conclusions about the world? |
+| superiority | 3 | Well it's a nice match with your condescension and superiority. |
+| radiant | 3 | Basically, when I look at my partner radiant and confident. |
+| productive | 3 | Consumption, in that sense, is an expression of their productive potential. |
+| underage | 3 | Other surveys have found that underage drinkers account for 20% of alcohol consumption. |
+| redefine | 3 | And how we see is by continually redefining normality. |
+| neurotransmitter | 3 | Stingray venom contains serotonin, a neurotransmitter that can induce severe muscle contra |
+| factual | 3 | The quotes were doctored to maximize the apparent contradiction, but were presented as fac |
+| pancreas | 3 | Your pancreas makes insulin to bring it back down, which is good, but insulin accelerates  |
+| wee | 3 | A wee bit of cooperation now might soften attitudes somewhere down the line. |
+| notoriously | 3 | Buttonquails are a notoriously cryptic and unobtrusive family of birds, and the species co |
+| rotator | 3 | Oh, no, you don't think it's the beginning of a mild rotator cuff injury, do you? |
+| pepper | 3 | Image:Sint-Niklaas_gaat_vreemd_30.jpg|Security guard Joeri demonstrates his hand cuffs and |
+| spear | 3 | And he did the same for daggers, axes, spears, shields and every other form of weaponry. |
+| weaponry | 3 | And he did the same for daggers, axes, spears, shields and every other form of weaponry. |
+| martial | 3 | House of Flying Daggers is a martial-arts action/romance film. |
+| ominous | 3 | Over and over you play this out, like some ominous dance with death just before dawn. |
+| exceptional | 3 | "Many of them for deeds of exceptional bravery and sacrifice." |
+| mimic | 3 | And there are some examples of projects that have deliberately tried to mimic ecosystems. |
+| spiritual | 3 | Denial of the ego is good first step in spiritual development. |
+| awaken | 3 | "How much he would awaken this desire in me, a desire that had always been there." |
+| cooler | 3 | No mother puts dirty diapers in a cooler. |
+| indirect | 3 | So there are two options: intelligent design, direct and indirect -- so God, or my friend. |
+| rusty | 3 | They had a dirt field, rusty goalposts and broken nets. |
+| optimist | 3 | And I think we have come to understand that the optimists rely on hope alone and they risk |
+| awe | 3 | If they give a second glance, I want it to be out of awe, not disgust. |
+| provisional | 3 | Alonso is on a distant 7th in the provisional standings. |
+| absent | 3 | I fear the people will fall to despair, absent her divine presence. |
+| malpractice | 3 | 'Financial fraud, business malpractice, 'bribing or coercing of doctors or NHS officials.' |
+| rag | 3 | It falls over, but it falls over like a rag doll, basically. |
+| afar | 3 | A race of advanced extraterrestrials watching our solar system from afar could confidently |
+| upcoming | 3 | American Gothic doom metal band Type O Negative have announced details of their upcoming t |
+| cohesive | 3 | It means the dough forms into a cohesive unit. |
+| escort | 3 | I escort all visitors around our nation and show them the sights, tell them about Molossia |
+| olive | 3 | Do you like dry two olive Bombay martinis with a shot of Chambord? |
+| sympathetic | 3 | So she'll be back to her dull, sympathetic self in no time. |
+| abdominal | 3 | Echo was negative, but he has severe abdominal pain. |
+| finale | 3 | In the third movement, sea eel, kanpyo, and egg comprise a traditional finale. |
+| volt | 3 | Amazon electric eel -- incredibly endangered, some of these species -- create 600 volts of |
+| a'twain | 3 | Let us throw and sweep a'twain Until the heavens themselves Drop their jaws in wonder and  |
+| allergy | 3 | Rms produce an enzyme that cut down on allergies. |
+| soccer | 3 | It's the equivalent of a mountain three kilometers high, sitting on a soccer field. |
+| anaemia | 3 | Symptoms include anaemia, trembling, sensitivity to sunlight and erosion of teeth. |
+| tremble | 3 | Symptoms include anaemia, trembling, sensitivity to sunlight and erosion of teeth. |
+| demise | 3 | Bertie County is kind of a prime example in the demise of rural America. |
+| perfection | 3 | Now, we cannot achieve perfection, but if we reach for it, then we can achieve excellence. |
