@@ -3,9 +3,8 @@
 
 to pop | хлопнуть; выскочить; заскочить | level::B1-B2 pos::verb
 to rape | насиловать | level::B2-C1 pos::verb
-pirate | пират | level::B1-B2 pos::noun
 prince | принц; князь | level::A1-A2 pos::noun
-protester | протестующий; демонстрант | level::B2-C1 pos::noun
+protester | демонстрант; митингующий | level::B2-C1 pos::noun
 bug | жук; ошибка в программе | level::B1-B2 pos::noun
 celebrity | знаменитость | level::B1-B2 pos::noun
 mainstream | основное течение; массовый | level::B2-C1 pos::noun
@@ -21,7 +20,6 @@ blast | взрыв; порыв | level::B2-C1 pos::noun
 to spray | брызгать; распылять | level::B1-B2 pos::verb
 pie | пирог | level::A1-A2 pos::noun
 to rotate | вращаться; чередовать | level::B2-C1 pos::verb
-boyfriend | парень; бойфренд | level::A1-A2 pos::noun
 pet | домашнее животное; питомец | level::A1-A2 pos::noun
 jet | реактивный самолёт; струя | level::B1-B2 pos::noun
 spark | искра | level::B1-B2 pos::noun
@@ -102,7 +100,6 @@ to forgive | прощать | level::A1-A2 pos::verb
 flaw | изъян; недостаток | level::B2-C1 pos::noun
 elevator | лифт | level::A1-A2 pos::noun
 curiosity | любопытство | level::B1-B2 pos::noun
-caricature | карикатура; шарж | level::B2-C1 pos::noun
 clash | столкновение; стычка | level::B2-C1 pos::noun
 dearly | горячо; дорого | level::B2-C1 pos::adv
 rib | ребро | level::B1-B2 pos::noun
@@ -115,7 +112,6 @@ temple | храм; висок | level::B1-B2 pos::noun
 runway | взлётная полоса; подиум | level::B2-C1 pos::noun
 bubble | пузырь | level::B1-B2 pos::noun
 dense | плотный; густой | level::B2-C1 pos::adj
-organizer | организатор | level::B1-B2 pos::noun
 waterfall | водопад | level::A1-A2 pos::noun
 headline | заголовок | level::B1-B2 pos::noun
 to compute | вычислять | level::B2-C1 pos::verb
@@ -129,15 +125,12 @@ sack | мешок | level::B1-B2 pos::noun
 afterwards | потом; впоследствии | level::B1-B2 pos::adv
 to deploy | развёртывать; размещать | level::B2-C1 pos::verb
 to descend | спускаться | level::B2-C1 pos::verb
-tunnel | туннель | level::B1-B2 pos::noun
 electoral | избирательный | level::B2-C1 pos::adj
 toothpaste | зубная паста | level::A1-A2 pos::noun
-bolt | болт; засов; молния | level::B2-C1 pos::noun
+bolt | засов; задвижка | level::B2-C1 pos::noun
 stiff | жёсткий; негнущийся | level::B1-B2 pos::adj
 patch | заплатка; участок; пластырь | level::B1-B2 pos::noun
-penny | пенни; копейка | level::B1-B2 pos::noun
 beef | говядина | level::A1-A2 pos::noun
-supermarket | супермаркет; универсам | level::A1-A2 pos::noun
 fusion | слияние; синтез | level::B2-C1 pos::noun
 caution | осторожность | level::B2-C1 pos::noun
 underway | идущий полным ходом | level::B2-C1 pos::adj
@@ -170,24 +163,20 @@ to plead | умолять; заявлять в суде | level::B2-C1 pos::verb
 nasty | противный; мерзкий | level::B1-B2 pos::adj
 jam | варенье; пробка | level::A1-A2 pos::noun
 steep | крутой | level::B1-B2 pos::adj
-costume | костюм для выступления; маскарадный костюм | level::B1-B2 pos::noun
+costume | наряд; маскарадный наряд | level::B1-B2 pos::noun
 to endure | терпеть; выносить | level::B2-C1 pos::verb
 kingdom | королевство | level::B1-B2 pos::noun
 devil | дьявол; чёрт | level::B1-B2 pos::noun
-lord | лорд; господин; Господь | level::B1-B2 pos::noun
-directive | указание; директива | level::B2-C1 pos::noun
+lord | господин; Господь | level::B1-B2 pos::noun
 importantly | что важно | level::B2-C1 pos::adv
-sensation | ощущение; сенсация | level::B2-C1 pos::noun
 faithful | верный | level::B2-C1 pos::adj
 deer | олень | level::A1-A2 pos::noun
 shield | щит | level::B1-B2 pos::noun
 suspicion | подозрение | level::B2-C1 pos::noun
 cookie | печенье | level::A1-A2 pos::noun
 altitude | высота над уровнем моря | level::B2-C1 pos::noun
-absurd | нелепый; абсурдный | level::B2-C1 pos::adj
 teammate | товарищ по команде | level::B1-B2 pos::noun
 amendment | поправка | level::B2-C1 pos::noun
-angel | ангел | level::A1-A2 pos::noun
 to weaken | ослаблять | level::B2-C1 pos::verb
 sore | больной; воспалённый | level::B1-B2 pos::adj
 vulture | стервятник; гриф | level::B2-C1 pos::noun
@@ -196,12 +185,11 @@ thankfully | к счастью | level::B1-B2 pos::adv
 to replicate | воспроизводить; копировать | level::B2-C1 pos::verb
 mankind | человечество | level::B1-B2 pos::noun
 unnecessary | ненужный; лишний | level::B1-B2 pos::adj
-empathy | сопереживание; эмпатия | level::B2-C1 pos::noun
 charter | устав; хартия | level::B2-C1 pos::noun
 monkey | обезьяна | level::A1-A2 pos::noun
 eruption | извержение | level::B2-C1 pos::noun
 airline | авиакомпания | level::B1-B2 pos::noun
-practically | практически; почти | level::B1-B2 pos::adv
+practically | почти; на деле | level::B1-B2 pos::adv
 to retrieve | извлекать; возвращать | level::B2-C1 pos::verb
 instant | мгновенный | level::B1-B2 pos::adj
 heaven | рай; небеса | level::B1-B2 pos::noun
@@ -252,7 +240,6 @@ bravery | храбрость | level::B1-B2 pos::noun
 outbreak | вспышка болезни; начало | level::B2-C1 pos::noun
 debris | обломки; мусор | level::B2-C1 pos::noun
 mushroom | гриб | level::A1-A2 pos::noun
-cupcake | кекс; капкейк | level::A1-A2 pos::noun
 resilient | стойкий; устойчивый | level::B2-C1 pos::adj
 marrow | костный мозг | level::B2-C1 pos::noun
 trunk | ствол; багажник; хобот | level::B1-B2 pos::noun
@@ -292,7 +279,6 @@ amazingly | удивительно | level::B1-B2 pos::adv
 simplicity | простота | level::B2-C1 pos::noun
 smoothly | гладко; плавно | level::B1-B2 pos::adv
 spokeswoman | пресс-секретарь | level::B2-C1 pos::noun
-appetite | аппетит | level::B1-B2 pos::noun
 corrupt | продажный; коррумпированный | level::B2-C1 pos::adj
 to strangle | душить | level::B2-C1 pos::verb
 silk | шёлк | level::B1-B2 pos::noun
