@@ -151,6 +151,8 @@ def card_data(u: dict | None, corpus: list[dict] | None = None, gap_wrong: list[
     for x in xs:
         if not str(x.get("id", "")).startswith("q-") or not x.get("s"):
             raise SyntheticExampleError(f"«{u.get('en')}»: example without a verified source: {x.get('en', '')[:60]}")
+    from grammar import note as form_note   # basic grammar after the answer: «saw — прошедшее время от see»
+    xs = [dict(x, g=g) if (g := form_note(u.get("en", ""), u.get("pos"), x.get("t", ""))) else x for x in xs]
     d = {"v": 1, "m": [{k: v for k, v in (("id", m["id"]), ("ru", m.get("ru", [])), ("def", m.get("def", "")),
                                           ("g", m.get("grammar", ""))) if v}
                        for m in u.get("meanings", [])],

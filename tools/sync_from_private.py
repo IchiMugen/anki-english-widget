@@ -64,6 +64,10 @@ def main(priv: Path) -> None:
         shutil.copy(priv / "data" / "corpus" / "difficulty.json", DECK / "corpus" / "difficulty.json")
     put(DECK / "corpus" / "__init__.py", "")
     put(DECK / "corpus" / "quality.py", rd("corpus/quality.py"))
+    # basic grammar on the card («saw — прошедшее время глагола see»): grammar.py + the irregular-verb table
+    put(DECK / "grammar.py", rd("grammar.py"))
+    put(DECK / "corpus" / "lang" / "__init__.py", rd("corpus/lang/__init__.py"))
+    put(DECK / "corpus" / "lang" / "en.py", rd("corpus/lang/en.py"))
     for t in ("kinds_sim.py", "test_core.js"):
         put(DECK / "tests" / t, rd(f"tests/{t}"))
     put(DECK / "tests" / "check_deck.py", sub(rd("tests/check_deck.py"), [
