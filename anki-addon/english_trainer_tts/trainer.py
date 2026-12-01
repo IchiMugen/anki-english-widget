@@ -58,8 +58,8 @@ def _safe(fn):
 
 CHECK_MS = 60_000
 IDLE_LIMIT = 60            # s without input = away from the computer
-GAP_AFTER_LESSON = 10 * 60
-EXTRA_NEW = 20             # the language switch: new cards added for today when the deck is done # let a few learning cards gather before the next pop-up
+GAP_AFTER_LESSON = 10 * 60 # let a few learning cards gather before the next pop-up
+EXTRA_NEW = 20             # the language switch: new cards added for today when the deck is done
 SYNC_EVERY = 15 * 60       # background collection sync while in the tray
 WIDGET_W, WIDGET_H = 380, 580   # card area; the header strip comes on top
 RADIUS = 12
