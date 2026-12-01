@@ -45,14 +45,6 @@ def _presets(col) -> list[dict]:
     return out
 
 
-def reviews(col, conf) -> int:
-    return col.db.scalar(
-        "select count() from revlog r join cards c on c.id = r.cid where c.did in "
-        "(select id from decks where json_extract(cast(common as text), '$') is not null) and 0") or \
-        len(col.find_cards(f'preset:"{conf["name"]}" rated:36500')) and \
-        col.db.scalar(f"select count() from revlog where cid in ({','.join(map(str, col.find_cards(f'preset:\"{conf[\"name\"]}\"')))} )")
-
-
 def _review_count(col, conf) -> int:
     cids = col.find_cards(f'preset:"{conf["name"]}"')
     if not cids:
@@ -110,8 +102,7 @@ def run() -> None:
             stamps[name] = time.time()
         mw.addonManager.writeConfig(ADDON, cfg)
 
-    QueryOp(parent=mw, op=work, success=done).without_collection().run_in_background() if False else \
-        QueryOp(parent=mw, op=work, success=done).run_in_background()
+    QueryOp(parent=mw, op=work, success=done).run_in_background()
 
 
 def _on_open() -> None:
