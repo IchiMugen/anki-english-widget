@@ -99,7 +99,19 @@ def pull():
         log("pulled: " + out.splitlines()[-1] if out else "pulled")
 
 
+def is_owner():
+    """Only the maintainer's computers commit and push. Everyone else who cloned the public repo just
+    receives updates (pull) — no commits, no push, so no GitHub login window ever appears there.
+    Owner = `git config etrainer.owner 1` (set by setup.bat for the maintainer) or a copy that still
+    pushes to the old private repo IchiMugen/english-trainer."""
+    if git("config", "--get", "etrainer.owner")[1].strip() == "1":
+        return True
+    return "IchiMugen/english-trainer" in git("remote", "get-url", "--push", "--all", "origin")[1]
+
+
 def commit_and_push():
+    if not is_owner():
+        return
     git("add", "-A")
     code, out = git("commit", "-m", f"autosync: {socket.gethostname()} {datetime.now():%Y-%m-%d %H:%M}")
     if code != 0 and "nothing to commit" not in out:

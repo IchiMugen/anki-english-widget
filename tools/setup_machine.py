@@ -85,7 +85,11 @@ def setup_addon():
 
 
 def setup_git_identity():
-    """Commits are made by the auto-sync daemon, so the repo needs an author on every machine."""
+    """Commits are made by the auto-sync daemon on the maintainer's computers (git config etrainer.owner 1)."""
+    owner = subprocess.run(["git", "config", "--get", "etrainer.owner"], cwd=ROOT, capture_output=True, text=True).stdout.strip()
+    if owner != "1":
+        print("обновления будут приходить сами (только скачивание, без отправки)")
+        return
     have = subprocess.run(["git", "config", "user.email"], cwd=ROOT, capture_output=True, text=True).stdout.strip()
     if not have:
         subprocess.check_call(["git", "config", "user.name", "IchiMugen"], cwd=ROOT)
