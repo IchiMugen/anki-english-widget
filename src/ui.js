@@ -560,7 +560,6 @@
     if (host() === 'desktop' && typeof window.pycmd === 'function') window.pycmd('et_level:' + U.level);
   }
   function levelOn() { return !!(window.ET_UPDATE && window.ET_UPDATE.repo); }
-  function tierOf() { return / level::a1-a2 /.test(TAGS) ? 0 : / level::(b2-c1|c1-c2) /.test(TAGS) ? 2 : 1; }
   function newSeen() { return sessLoad().filter(function (x) { return x.n; }).length + (+(localStorage.getItem('et-new0') || 0)); }
   function scaleInfo(info) {
     var lv = levelOn() ? getLevel() : '';
