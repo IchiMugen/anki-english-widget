@@ -177,7 +177,10 @@ def main():
         p.write_text(page("en-ru", "choice", "desktop", "right", force=FORCE_SETTING % '"choice"' + force), encoding="utf-8")
         check(f"auto-next {name}", run(p, exe), want, forbid=forbid + ["et_practice:"])
     # the learner's level (public deck): asked once, before the very first new word, never on a card afterwards
-    PUB = "window.ET_UPDATE = {repo: 'x/y', version: '0', level: %s}; localStorage.removeItem('et-level');"
+    # (fixed with a getter: the public template sets its own window.ET_UPDATE, the build's level)
+    PUB = ("(function () { var u = {repo: 'x/y', version: '0', level: %s}; Object.defineProperty(window, 'ET_UPDATE',"
+           " {configurable: true, get: function () { return u; }, set: function () {}}); })();"
+           " localStorage.removeItem('et-level');")
     for name, host, force, want, forbid in (
             ("asked on the first new word", "desktop", PUB % "''" + "ET_CARD.type = 0;",
              ["PICKER", "et_level:beginner", "CARD-AFTER-PICK"], ["PICKER-STUCK"]),
