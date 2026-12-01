@@ -24,7 +24,7 @@ from aqt import gui_hooks, mw
 from aqt.qt import (QAction, QColor, QEvent, QHBoxLayout, QLabel, QMenu, QObject, QPainter,
                     QPainterPath, QPen, QRectF, QRegion, QSystemTrayIcon, Qt, QTimer, QWidget)
 
-DECK = "English Trainer"
+DECK = "English Trainer"     # default; every top-level deck "<Language> Trainer" can be chosen in the widget
 PROJECT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.realpath(__file__))))
 TRAY_FLAG = os.path.join(PROJECT, "tools", ".start_tray")   # set by tools/reminder.py
 QUIT_FLAG = os.path.join(PROJECT, "tools", ".user_quit")    # read by tools/reminder.py
@@ -302,12 +302,26 @@ body { margin: 10px 12px !important; }
 
 
 # ---------- scheduler & settings ----------
-def _deck_id():
-    return mw.col.decks.id_for_name(DECK) if mw.col else None
+def trainer_decks() -> list[str]:
+    """All language decks of the system: top-level decks named "<Language> Trainer" (English first)."""
+    if not mw.col:
+        return [DECK]
+    names = [d.name for d in mw.col.decks.all_names_and_ids() if "::" not in d.name and d.name.endswith(" Trainer")]
+    return sorted(names, key=lambda n: (n != DECK, n)) or [DECK]
 
 
-def due_count() -> int:
-    did = _deck_id()
+def current_deck() -> str:
+    name = _cfg().get("deck") or DECK
+    decks = trainer_decks()
+    return name if name in decks else decks[0]
+
+
+def _deck_id(name: str | None = None):
+    return mw.col.decks.id_for_name(name or current_deck()) if mw.col else None
+
+
+def due_count(name: str | None = None) -> int:
+    did = _deck_id(name)
     if not did:
         return 0
     for n in mw.col.sched.deck_due_tree().children:
@@ -404,7 +418,7 @@ class Trainer(QObject):
         if self.tray or not QSystemTrayIcon.isSystemTrayAvailable():
             return
         self.tray = QSystemTrayIcon(mw.windowIcon(), mw)
-        self.tray.setToolTip("Anki — English Trainer")
+        self.tray.setToolTip("Anki — Trainer")
         menu = QMenu(mw)
         self.toggle_act = QAction("", menu)
         self.toggle_act.triggered.connect(self.toggle_mode)
@@ -419,6 +433,9 @@ class Trainer(QObject):
                 act = QAction(item[0], menu)
                 act.triggered.connect(item[1])
                 menu.addAction(act)
+        decks = QMenu("Язык (колода)", menu)
+        decks.aboutToShow.connect(lambda: self.fill_deck_menu(decks))
+        menu.insertMenu(menu.actions()[0], decks)
         self.tray.setContextMenu(menu)
         self.tray.activated.connect(self.on_tray_click)
         self.tray.show()
@@ -427,6 +444,43 @@ class Trainer(QObject):
         act.triggered.connect(lambda: self.set_mode("widget"))
         mw.form.menuTools.addAction(act)
         self.update_toggle_text()
+
+    def fill_deck_menu(self, menu: QMenu) -> None:
+        menu.clear()
+        cur = current_deck()
+        for name in trainer_decks():
+            n = due_count(name)
+            act = QAction(f"{name}" + (f"  ·  {n}" if n else ""), menu)
+            act.setCheckable(True)
+            act.setChecked(name == cur)
+            act.triggered.connect(lambda _=False, nm=name: self.switch_deck(nm))
+            menu.addAction(act)
+
+    @_safe
+    def deck_menu(self) -> None:
+        menu = QMenu(mw)
+        self.fill_deck_menu(menu)
+        if self.title:
+            menu.exec(self.title.mapToGlobal(self.title.rect().bottomLeft()))
+
+    @_safe
+    def switch_deck(self, name: str) -> None:
+        """Another language: the lesson goes on in that deck (or its deck screen when nothing is due)."""
+        if name == current_deck():
+            return
+        _cfg_set("deck", name)
+        _log(f"deck -> {name}")
+        self.update_header()
+        if due_count(name) > 0:
+            self.lesson = False
+            self.start_lesson(activate=True, popped=False)
+            self.start_review(force=True)
+        else:
+            self.lesson = False
+            mw.col.decks.select(_deck_id(name))
+            mw.moveToState("overview")
+            self.present(activate=True)
+        self.update_header()
 
     @_safe
     def practice_now(self) -> None:
@@ -612,8 +666,9 @@ class Trainer(QObject):
         lay = QHBoxLayout(h)
         lay.setContentsMargins(18, 0, 18, 0)
         lay.setSpacing(4)
-        title = QLabel("English Trainer")
-        title.setAttribute(Qt.WidgetAttribute.WA_TransparentForMouseEvents)
+        title = _HeaderButton(current_deck() + " ▾", "Выбрать язык (колоду)", self.deck_menu)
+        title.setContentsMargins(0, 0, 0, 0)
+        self.title = title
         self.counts = QLabel("")
         self.counts.setAttribute(Qt.WidgetAttribute.WA_TransparentForMouseEvents)
         lay.addWidget(title)
@@ -629,6 +684,8 @@ class Trainer(QObject):
         return h
 
     def update_header(self) -> None:
+        if self.title:
+            self.title.setText(current_deck() + " ▾")
         if self.btn_tray:
             self.btn_tray.setVisible(not self.lesson)  # no way out until the lesson is done
         if not self.counts:
@@ -700,6 +757,11 @@ class Trainer(QObject):
             if not mw.isVisible() and now - self.last_sync > SYNC_EVERY:
                 self.sync()  # phone reviews first; due cards are checked on the next tick
                 return
+            if due_count() == 0:
+                other = next((d for d in trainer_decks() if due_count(d) > 0), None)
+                if other:
+                    _cfg_set("deck", other)
+                    self.update_header()
             if due_count() > 0:
                 self.start_lesson(activate=False, popped=not mw.isVisible())
         except Exception:
