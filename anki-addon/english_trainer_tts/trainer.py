@@ -21,6 +21,7 @@ import sys
 import time
 
 from aqt import gui_hooks, mw
+from aqt.utils import tooltip
 from aqt.qt import (QAction, QColor, QEvent, QHBoxLayout, QLabel, QMenu, QObject, QPainter,
                     QPainterPath, QPen, QRectF, QRegion, QSystemTrayIcon, Qt, QTimer, QWidget)
 
@@ -57,7 +58,8 @@ def _safe(fn):
 
 CHECK_MS = 60_000
 IDLE_LIMIT = 60            # s without input = away from the computer
-GAP_AFTER_LESSON = 10 * 60 # let a few learning cards gather before the next pop-up
+GAP_AFTER_LESSON = 10 * 60
+EXTRA_NEW = 20             # the language switch: new cards added for today when the deck is done # let a few learning cards gather before the next pop-up
 SYNC_EVERY = 15 * 60       # background collection sync while in the tray
 WIDGET_W, WIDGET_H = 380, 580   # card area; the header strip comes on top
 RADIUS = 12
@@ -310,8 +312,11 @@ def trainer_decks() -> list[str]:
     return sorted(names, key=lambda n: (n != DECK, n)) or [DECK]
 
 
+_LESSON_DECK: list = []   # a pop-up lesson in another language (your chosen deck had nothing due) — not saved
+
+
 def current_deck() -> str:
-    name = _cfg().get("deck") or DECK
+    name = (_LESSON_DECK[0] if _LESSON_DECK else None) or _cfg().get("deck") or DECK
     decks = trainer_decks()
     return name if name in decks else decks[0]
 
@@ -465,23 +470,30 @@ class Trainer(QObject):
 
     @_safe
     def switch_deck(self, name: str) -> None:
-        """Another language: the lesson goes on in that deck (or its deck screen when nothing is due)."""
-        if name == current_deck():
-            return
+        """Another language: its lesson starts in the widget. Nothing due today but new cards left →
+        Anki's own «increase today's new card limit» (+EXTRA_NEW) for that deck, then the lesson."""
+        _LESSON_DECK.clear()
         _cfg_set("deck", name)
-        _log(f"deck -> {name}")
+        _log(f"deck -> {name} (due={due_count(name)})")
+        did = _deck_id(name)
+        mw.col.decks.select(did)
+        if due_count(name) == 0:
+            left = mw.col.db.scalar("select count() from cards where did=? and queue=0", did) or 0
+            if left:
+                mw.col.sched.extend_limits(min(EXTRA_NEW, left), 0)
+                _log(f"extend new limit +{min(EXTRA_NEW, left)} for {name}")
+        self.last_lesson_end = time.time()       # the timer leaves your choice alone for a while
         self.update_header()
         if due_count(name) > 0:
-            was_review = mw.state == "review"
-            self.lesson = False
-            self.start_lesson(activate=True, popped=False)
-            if was_review:
-                self.start_review(force=True)   # start_lesson keeps a running review — reload it in the new deck
+            self.lesson = True
+            self.popped = False
+            if not self.chrome:
+                self.present(activate=True, lesson=True)
+            self.start_review(force=True)
         else:
             self.lesson = False
-            mw.col.decks.select(_deck_id(name))
             mw.moveToState("overview")
-            self.present(activate=True)
+            tooltip(f"{name}: на сегодня всё — новых карточек не осталось")
         self.update_header()
 
     @_safe
@@ -759,10 +771,11 @@ class Trainer(QObject):
             if not mw.isVisible() and now - self.last_sync > SYNC_EVERY:
                 self.sync()  # phone reviews first; due cards are checked on the next tick
                 return
+            _LESSON_DECK.clear()
             if due_count() == 0:
                 other = next((d for d in trainer_decks() if due_count(d) > 0), None)
                 if other:
-                    _cfg_set("deck", other)
+                    _LESSON_DECK.append(other)   # only for this pop-up lesson; your choice stays
                     self.update_header()
             if due_count() > 0:
                 self.start_lesson(activate=False, popped=not mw.isVisible())
@@ -819,6 +832,7 @@ class Trainer(QObject):
             return
         self.lesson = False
         self.last_lesson_end = time.time()
+        _LESSON_DECK.clear()
         self.update_header()
         if self.popped:
             mw.hide()  # it came by itself — it leaves by itself
