@@ -22,33 +22,41 @@ DUE_FILE = os.path.join(PROJECT, "tools", "due.json")
 DAYS_AHEAD = 30
 
 
+def _decks(col) -> list[int]:
+    """Every language deck of the system ("<Language> Trainer"), English first."""
+    names = sorted((d.name for d in col.decks.all_names_and_ids()
+                    if "::" not in d.name and d.name.endswith(" Trainer")), key=lambda n: (n != DECK, n))
+    return [col.decks.id_for_name(n) for n in names]
+
+
 def snapshot(col, alive: bool = True) -> dict | None:
-    did = col.decks.id_for_name(DECK)
-    if not did:
-        return None
-    node = next((n for n in col.sched.deck_due_tree().children if n.deck_id == did), None)
-    if node is None:
+    """Sum over all language decks: the reminder wakes Anki when any of them has cards."""
+    dids = [d for d in _decks(col) if d]
+    nodes = {n.deck_id: n for n in col.sched.deck_due_tree().children}
+    dids = [d for d in dids if d in nodes]
+    if not dids:
         return None
     today = col.sched.today
     cutoff = col.sched.day_cutoff  # epoch seconds when "today" ends in Anki
-    learning = [due for (due,) in col.db.all(
-        "select due from cards where did=? and queue=1", did)]
+    ids = ",".join(str(d) for d in dids)
+    learning = [due for (due,) in col.db.all(f"select due from cards where did in ({ids}) and queue=1")]
     rev_days = {}
-    for queue, due in col.db.all("select queue, due from cards where did=? and queue in (2,3)", did):
+    for queue, due in col.db.all(f"select queue, due from cards where did in ({ids}) and queue in (2,3)"):
         k = max(due - today, 0)
         if k <= DAYS_AHEAD:
             rev_days[k] = rev_days.get(k, 0) + 1
-    conf = col.decks.config_dict_for_deck_id(did)
-    new_total = col.db.scalar("select count() from cards where did=? and queue=0", did) or 0
+    new_per_day = sum(col.decks.config_dict_for_deck_id(d)["new"]["perDay"] for d in dids)
+    new_total = col.db.scalar(f"select count() from cards where did in ({ids}) and queue=0") or 0
     return {
         "written": int(time.time()),
         "alive": alive,
         "day_cutoff": cutoff,
-        # counts for the current Anki day, with the deck's daily limits applied
-        "today": {"new": node.new_count, "learn": node.learn_count, "review": node.review_count},
+        # counts for the current Anki day, with the decks' daily limits applied
+        "today": {"new": sum(nodes[d].new_count for d in dids), "learn": sum(nodes[d].learn_count for d in dids),
+                  "review": sum(nodes[d].review_count for d in dids)},
         "learning_due": sorted(learning),          # epoch seconds, intraday steps
         "review_by_day": {str(k): v for k, v in sorted(rev_days.items())},  # 0 = today
-        "new_per_day": conf["new"]["perDay"],
+        "new_per_day": new_per_day,
         "new_total": new_total,
         "learn_ahead": col.get_config("collapseTime", 1200),
     }

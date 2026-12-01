@@ -472,9 +472,11 @@ class Trainer(QObject):
         _log(f"deck -> {name}")
         self.update_header()
         if due_count(name) > 0:
+            was_review = mw.state == "review"
             self.lesson = False
             self.start_lesson(activate=True, popped=False)
-            self.start_review(force=True)
+            if was_review:
+                self.start_review(force=True)   # start_lesson keeps a running review — reload it in the new deck
         else:
             self.lesson = False
             mw.col.decks.select(_deck_id(name))

@@ -245,8 +245,11 @@ def _card_state(text: str, card, kind: str) -> str:
     """Give the card template the card's state (window.ET_CARD): the auto mode picks
     choice / typing from it. Read-only: nothing about scheduling changes."""
     try:
-        if card.note_type()["name"] == NOTETYPE and not kind.startswith("clayout"):
-            info = mastery.card_info(mw.col, card)
+        name = card.note_type()["name"]
+        other_lang = name != NOTETYPE and name.split(" · ")[0].endswith(" Trainer")   # Romanian Trainer · слово …
+        if (name == NOTETYPE or other_lang) and not kind.startswith("clayout"):
+            info = ({"type": card.type, "ivl": card.ivl, "lapses": card.lapses} if other_lang
+                    else mastery.card_info(mw.col, card))
             try:   # cards left in this lesson (the template shows the lesson report on the last one)
                 info["left"] = sum(mw.col.sched.counts())
             except Exception:
