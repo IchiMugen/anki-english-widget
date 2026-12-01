@@ -334,3 +334,4 @@ from . import due  # noqa: E402,F401  (due-card snapshot for the desktop reminde
 from . import trainer  # noqa: E402,F401  (tray + floating lesson widget)
 from . import practice  # noqa: E402,F401  (Reinforcement: extra practice outside the schedule)
 from . import extra  # noqa: E402,F401  («Ещё занятие»: filtered sub-deck, filled once the lesson is done)
+from . import fsrs_auto  # noqa: E402,F401  (FSRS «Оптимизировать» by itself, monthly, every language deck)

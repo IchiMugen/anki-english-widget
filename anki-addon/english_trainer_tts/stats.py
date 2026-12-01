@@ -106,7 +106,7 @@ def tag_hard_words(col) -> int:
 def fsrs_hint(col, deck_id) -> str:
     conf = col.decks.config_dict_for_deck_id(deck_id)
     if conf.get("fsrsParams6") or conf.get("fsrsParams5"):
-        return ""
+        return ""   # personal parameters are set; fsrs_auto.py refreshes them monthly
     nt = col.models.by_name(NOTETYPE)
     revs = col.db.scalar(
         "select count() from revlog r join cards c on c.id = r.cid join notes n on n.id = c.nid where n.mid = ?",
@@ -114,9 +114,8 @@ def fsrs_hint(col, deck_id) -> str:
     if revs < OPTIMIZE_AFTER:
         return (f"<div style='opacity:.6;font-size:12px;margin-top:6px'>FSRS учится на твоих ответах: "
                 f"{revs} из {OPTIMIZE_AFTER} повторений до личной настройки.</div>")
-    return ("<div style='margin-top:10px;padding:8px 10px;border-radius:10px;background:rgba(245,166,35,.15)'>"
-            "<b>Пора обучить FSRS под тебя:</b> Параметры колоды → FSRS → <b>Оптимизировать</b>. "
-            "Повторяй раз в месяц.</div>")
+    return ("<div style='opacity:.6;font-size:12px;margin-top:6px'>FSRS настраивается под тебя автоматически "
+            "(раз в месяц, через минуту после запуска Anki).</div>")
 
 
 def render_pacing(p) -> str:
