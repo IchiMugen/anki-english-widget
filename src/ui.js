@@ -526,25 +526,38 @@
   var LEVELS = [['beginner', 'Начальный', 'самые простые слова сначала, больше подсказок'],
                 ['medium', 'Средний', 'простые и средние вперемешку'],
                 ['advanced', 'Продвинутый', 'больше сложных слов, сразу ввод']];
+  // The level is asked ONCE, at the very start, and never shown on the cards again (owner, 2026-12-01:
+  // «уровень выбрал и идёшь с начала до про; переключатель нужен только в старте»). Where it comes from:
+  // the add-on's setting (desktop) → the level of the installed file (English_Trainer_beginner.apkg …)
+  // → this device's memory. Changing it later: Tools → «English Trainer: уровень…» on the computer.
+  function stored(k) {
+    var v = '';
+    try { v = localStorage.getItem(k) || ''; } catch (e) {}
+    if (!v) try { v = sessionStorage.getItem(k) || ''; } catch (e) {}
+    return v;
+  }
+  function store(k, v) {
+    try { localStorage.setItem(k, v); } catch (e) {}
+    try { sessionStorage.setItem(k, v); } catch (e) {}
+  }
   function getLevel() {
     if (window.ET_CARD && typeof window.ET_CARD.level === 'string' && window.ET_CARD.level) return window.ET_CARD.level;
-    try { return localStorage.getItem('et-level') || ''; } catch (e) { return ''; }
+    if (window.ET_UPDATE && window.ET_UPDATE.level) return window.ET_UPDATE.level;
+    return stored('et-level');
   }
-  // a small «Уровень: …» under the card: one tap opens the three choices again
-  function levelLink() {
-    if (!levelOn() || !getLevel() || PRACTICE || document.getElementById('et-lvl')) return;
-    var name = ''; LEVELS.forEach(function (l) { if (l[0] === getLevel()) name = l[1]; });
-    var b = document.createElement('button');
-    b.id = 'et-lvl'; b.type = 'button'; b.className = 'et-autotoggle';
-    b.textContent = 'Уровень: ' + name + ' — поменять';
-    b.addEventListener('click', function (e) {
-      e.stopPropagation();
-      try { localStorage.removeItem('et-level'); } catch (err) {}
-      if (window.ET_CARD) window.ET_CARD.level = '';
-      b.parentNode.removeChild(b);
-      levelPicker(function () { SIDE === 'back' ? renderBack() : renderFront(); levelLink(); });
-    });
-    root.parentNode.appendChild(b);
+  // only before the first lesson: nothing chosen, nothing asked yet, the card is new and no word was seen
+  function needLevel(info) {
+    if (!levelOn() || PRACTICE || getLevel() || stored('et-level-asked')) return false;
+    if (info && info.type !== 0) return false;
+    try { if (newSeen() > 0) return false; } catch (e) {}
+    return true;
+  }
+  // desktop: the installed file's level goes to the add-on once (it orders the new cards by it)
+  function syncLevel() {
+    var U = window.ET_UPDATE;
+    if (!levelOn() || !U.level || !window.ET_CARD || window.ET_CARD.level) return;
+    window.ET_CARD.level = U.level;
+    if (host() === 'desktop' && typeof window.pycmd === 'function') window.pycmd('et_level:' + U.level);
   }
   function levelOn() { return !!(window.ET_UPDATE && window.ET_UPDATE.repo); }
   function tierOf() { return / level::a1-a2 /.test(TAGS) ? 0 : / level::(b2-c1|c1-c2) /.test(TAGS) ? 2 : 1; }
@@ -558,40 +571,32 @@
   }
   function levelPicker(done) {
     root.innerHTML = '<section class="et-glass et-level et-in"><div class="et-level-title">Ваш уровень английского?</div>' +
-      '<div class="et-level-sub">Под него подстроятся уроки. Поменять можно в любой момент — внизу карточки.</div>' +
+      '<div class="et-level-sub">Под него подстроится порядок слов и упражнения. Спрашиваем один раз.</div>' +
       LEVELS.map(function (l) {
         return '<button type="button" class="et-level-btn" data-level="' + l[0] + '"><b>' + l[1] + '</b><span>' + l[2] + '</span></button>';
       }).join('') + '</section>';
     each('[data-level]', function (b) {
       b.addEventListener('click', function () {
         var lv = b.getAttribute('data-level');
-        try { localStorage.setItem('et-level', lv); } catch (e) {}
+        store('et-level', lv);
+        store('et-level-asked', '1');
+        if (window.ET_CARD) window.ET_CARD.level = lv;
         if (host() === 'desktop' && typeof window.pycmd === 'function') window.pycmd('et_level:' + lv);
         done();
       });
     });
   }
-  // a new word above the chosen level on a phone: bury it till tomorrow (it comes back later), say why
-  function deferIfAboveLevel(info) {
-    var lv = getLevel(), api = host() === 'ankidroid' ? ankiDroid() : null;
-    if (!levelOn() || !lv || lv === 'medium' || !info || info.type !== 0 || !api || typeof api.ankiBuryCard !== 'function') return false;
-    var t = tierOf(), n = newSeen();
-    var later = lv === 'beginner' ? (t === 2 && n < 150) || (t === 1 && n < 40) : (t === 0 && n < 400);
-    if (!later) return false;
-    root.innerHTML = '<section class="et-glass et-in"><div class="et-noex">Это слово ' +
-      (lv === 'beginner' ? 'посложнее — придёт, когда освоите базовые' : 'простое — придёт позже') + '.</div></section>';
-    try { api.ankiBuryCard(); } catch (e) {}
-    return true;
-  }
+  // (no burying of «too hard» words on the card any more: it flashed card after card — the order of new
+  //  words comes from the installed level file on a phone and from the add-on on a computer)
 
   function renderFront() {
-    if (levelOn() && !getLevel() && !PRACTICE) { levelPicker(renderFront); return; }
     if (PRACTICE) { cardInfo(function (info) { drawFront(PRACTICE.kind || 'choice', PRACTICE.x, info); }); return; }
+    syncLevel();
     var setting = getSetting();
     var tok = window.__etTok;
     cardInfo(function (info) {
       if (window.__etTok !== tok) return;   // Desktop already moved to another card
-      if (deferIfAboveLevel(info)) return;
+      if (needLevel(info)) { levelPicker(renderFront); return; }
       var kind = setting === 'auto' ? C.pickKind(DIR, scaleInfo(info), caps()) : setting;
       drawFront(kind, null, info);
     });
@@ -1137,5 +1142,4 @@
     root.innerHTML = '<div class="et-error">English Trainer: ошибка шаблона — ' + esc(err && err.message) + '</div>';
   }
   try { updateBanner(); } catch (e) {}
-  try { levelLink(); } catch (e) {}
 })();
