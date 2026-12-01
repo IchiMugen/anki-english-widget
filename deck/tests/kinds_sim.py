@@ -56,7 +56,11 @@ if (HOST === 'android') {
 }
 %(force)s
 show(Q);
+var PICKED = false;
 setTimeout(function () {
+  if (document.getElementById('et-lvl')) log('LVL-LINK');   // the level is never offered on a card again
+  var lp = document.querySelector('.et-level-btn');
+  if (lp) { log('PICKER'); PICKED = true; lp.click(); return; }
   var K = window.__etK; if (!K) { log('NO-K'); return; }
   log('KIND:' + K.kind + ':' + (K.x ? K.x.id : ''));
   var err = document.querySelector('.et-error'); if (err) log('ERROR:' + err.textContent);
@@ -79,6 +83,7 @@ setTimeout(function () {
   } else if (reveal) { reveal.click(); }
 }, 500);
 setTimeout(function () {
+  if (PICKED) { log(document.querySelector('.et-level-btn') ? 'PICKER-STUCK' : (window.__etK ? 'CARD-AFTER-PICK' : 'NO-K')); return; }
   var err = document.querySelector('.et-error'); if (err) log('ERROR:' + err.textContent);
   // ...and after the answer the gap is gone: the word is highlighted in its place
   var pa = document.querySelector('.et-prompt');
@@ -171,6 +176,25 @@ def main():
         p = tmp / f"p{n}.html"
         p.write_text(page("en-ru", "choice", "desktop", "right", force=FORCE_SETTING % '"choice"' + force), encoding="utf-8")
         check(f"auto-next {name}", run(p, exe), want, forbid=forbid + ["et_practice:"])
+    # the learner's level (public deck): asked once, before the very first new word, never on a card afterwards
+    # (fixed with a getter: the public template sets its own window.ET_UPDATE, the build's level)
+    PUB = ("(function () { var u = {repo: 'x/y', version: '0', level: %s}; Object.defineProperty(window, 'ET_UPDATE',"
+           " {configurable: true, get: function () { return u; }, set: function () {}}); })();"
+           " localStorage.removeItem('et-level');")
+    for name, host, force, want, forbid in (
+            ("asked on the first new word", "desktop", PUB % "''" + "ET_CARD.type = 0;",
+             ["PICKER", "et_level:beginner", "CARD-AFTER-PICK"], ["PICKER-STUCK"]),
+            ("installed file's level: not asked", "desktop", PUB % "'beginner'" + "ET_CARD.type = 0;",
+             ["KIND:", "et_level:beginner"], ["PICKER"]),
+            ("review card: not asked", "desktop", PUB % "''", ["KIND:"], ["PICKER"]),
+            ("already asked once: not asked", "desktop", PUB % "''" + "ET_CARD.type = 0; localStorage.setItem('et-level-asked', '1');",
+             ["KIND:"], ["PICKER"]),
+            ("add-on knows the level", "desktop", PUB % "''" + "ET_CARD.type = 0; ET_CARD.level = 'medium';", ["KIND:"], ["PICKER"]),
+            ("phone, level file", "android", PUB % "'beginner'", ["KIND:", "api:ans"], ["PICKER"])):
+        n += 1
+        p = tmp / f"p{n}.html"
+        p.write_text(page("en-ru", "", host, "right", force=FORCE_SETTING % '"auto"' + force), encoding="utf-8")
+        check(f"level {name}", run(p, exe), want, forbid=forbid + ["LVL-LINK", "et_practice:"])
     # a new example each time: with the first two examples shown last, the next pick is neither of them
     import html as _h
     ids = [x["id"] for x in json.loads(_h.unescape(note["Data"]))["x"]]
