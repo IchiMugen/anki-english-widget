@@ -54,7 +54,7 @@
 3. **Очистка** инструментом git-filter-repo (официально рекомендуемая замена filter-branch):
    ```
    .venv\Scripts\python.exe -m pip install git-filter-repo
-   cd C:\English\Anki Trainer
+   cd C:\Anki\English
    git filter-repo --path corpus_raw --invert-paths --force
    git tag -d pre-contract3          (локальный тег указывает на старую историю; поставить заново после)
    ```
@@ -65,7 +65,7 @@
      (`git status` чистый, `python tests\check_authentic.py`, `python tests\check_units.py` проходят).
 5. **Отправка:** `git remote add origin https://github.com/IchiMugen/english-trainer.git` (filter-repo удаляет
    remote) → `git push --force origin main`.
-6. **Основной компьютер** (`D:\English\Anki Trainer`), автосинхронизация ещё остановлена:
+6. **Основной компьютер** (`D:\Anki\English`), автосинхронизация ещё остановлена:
    ```
    git fetch origin
    git status                         (если есть незапушенные правки — сохранить их копией вне репо)
