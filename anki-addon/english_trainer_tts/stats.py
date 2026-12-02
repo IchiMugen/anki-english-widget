@@ -138,9 +138,79 @@ def render_hard(words) -> str:
             "Пришли список — придумаю ассоциации-подсказки (поле Hint).</div></div>")
 
 
+# ---------------------------------------------------------------- other language decks («Romanian Trainer» …)
+def lang_stats(col, deck_name: str) -> dict | None:
+    """Lesson decks of other languages: note types «<Deck> · слово» and «<Deck> · урок» with a Lesson field.
+    Per lesson: cards learned (interval 21+ days) / started / total; words separately."""
+    models = [m for m in col.models.all_names_and_ids() if m.name.startswith(deck_name + " · ")]
+    if not models:
+        return None
+    lessons: dict[int, dict] = {}
+    words = {"total": 0, "started": 0, "learned": 0}
+    for m in models:
+        nt = col.models.get(m.id)
+        names = [f["name"] for f in nt["flds"]]
+        if "Lesson" not in names:
+            continue
+        li, is_word = names.index("Lesson"), m.name.endswith("слово")
+        for flds, ctype, ivl in col.db.all(
+                "select n.flds, c.type, c.ivl from notes n join cards c on c.nid = n.id where n.mid = ?", m.id):
+            try:
+                lesson = int(flds.split("\x1f")[li])
+            except (ValueError, IndexError):
+                continue
+            s = lessons.setdefault(lesson, {"lesson": lesson, "total": 0, "started": 0, "learned": 0})
+            started, learned = ctype != 0, ctype == 2 and ivl >= MATURE_DAYS
+            for x in (s, words) if is_word else (s,):
+                x["total"] += 1
+                x["started"] += started
+                x["learned"] += learned
+    return {"lessons": [lessons[k] for k in sorted(lessons)], "words": words}
+
+
+def _bar(learned: int, started: int, total: int) -> str:
+    t = max(total, 1)
+    return ("<div style='height:8px;border-radius:99px;background:rgba(128,128,128,.22);overflow:hidden;display:flex;margin-top:5px'>"
+            f"<div style='width:{100 * learned / t:.1f}%;background:#16a34a'></div>"
+            f"<div style='width:{100 * (started - learned) / t:.1f}%;background:rgba(22,163,74,.38)'></div></div>")
+
+
+def render_lang(st: dict, finished: bool) -> str:
+    if not st or not st["lessons"]:
+        return ""
+    w = st["words"]
+    done = [s for s in st["lessons"] if s["started"]]
+    nxt = next((s for s in st["lessons"] if s["started"] < s["total"]), None)
+    show = [s for s in st["lessons"] if s["started"] or s is nxt]
+    rows = "".join(
+        "<div style='margin:9px 0'><div style='display:flex;justify-content:space-between;gap:12px'>"
+        f"<span>Урок {s['lesson']}</span><span style='opacity:.75'>{s['learned']} выучено · "
+        f"{s['started'] - s['learned']} в изучении · {s['total']}</span></div>{_bar(s['learned'], s['started'], s['total'])}</div>"
+        for s in show)
+    rest = len(st["lessons"]) - len(show)
+    head = ("<div style='font-weight:700;margin-bottom:6px'>На сегодня всё — следующие карточки по расписанию.</div>"
+            if finished else "")
+    return (
+        "<div style='max-width:440px;margin:22px auto 6px;text-align:left;font-size:14px'>" + head +
+        "<div style='display:flex;justify-content:space-between;font-weight:700;margin-bottom:4px'>"
+        f"<span>Слова</span><span>{w['learned']} / {w['total']}</span></div>"
+        f"<div style='opacity:.75'>{w['started'] - w['learned']} в изучении · пройдено уроков: {len(done)}</div>"
+        f"{_bar(w['learned'], w['started'], w['total'])}"
+        f"<div style='font-weight:700;margin:16px 0 2px'>Прогресс по урокам</div>{rows}"
+        + (f"<div style='opacity:.6;font-size:12px'>Дальше ещё {rest} уроков и порций слов.</div>" if rest > 0 else "") +
+        f"<div style='opacity:.6;font-size:12px;margin-top:6px'>Выучено — интервал повторения {MATURE_DAYS}+ дней.</div></div>")
+
+
+def _is_lang_deck(name: str) -> bool:
+    return "::" not in name and name.endswith(" Trainer") and name != "English Trainer"
+
+
 def _on_overview(overview, content) -> None:
     try:
         deck = mw.col.decks.current()
+        if _is_lang_deck(deck["name"]):
+            content.table += render_lang(lang_stats(mw.col, deck["name"]), _finished)
+            return
         if not mw.col.find_cards(f'did:{deck["id"]} "note:{NOTETYPE}"'):
             return
         block = render(level_stats(mw.col))
@@ -185,6 +255,42 @@ def _on_answer(reviewer, card, ease) -> None:
     except Exception as e:
         print("English Trainer hard words:", e)
 
+
+_finished = False
+
+
+def _patch_finished_screen() -> None:
+    """A language deck done for today: Anki would show only «Ура! На сегодня всё» (no progress). Show the deck screen
+    with the progress instead (read-only: the queue is not touched; the «Учить» button then shows Anki's own message)."""
+    from aqt.overview import Overview
+    if getattr(Overview, "_et_patched", False):
+        return
+    orig = Overview._renderPage
+
+    def _render(self, *a, **k):
+        global _finished
+        deck = self.mw.col.decks.current()
+        is_lang = "::" not in deck["name"] and deck["name"].endswith(" Trainer")
+        if not is_lang:
+            return orig(self, *a, **k)
+        sched = self.mw.col.sched
+        _finished = bool(sched._is_finished())
+        own = "_is_finished" in sched.__dict__
+        sched._is_finished = lambda: False
+        try:
+            return orig(self, *a, **k)
+        finally:
+            if not own:
+                del sched._is_finished
+            _finished = False
+    Overview._renderPage = _render
+    Overview._et_patched = True
+
+
+try:
+    _patch_finished_screen()
+except Exception as e:  # never break Anki: without the patch the stock screen stays
+    print("Trainer finished screen:", e)
 
 gui_hooks.overview_will_render_content.append(_on_overview)
 gui_hooks.profile_did_open.append(_tag_all)
