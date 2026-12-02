@@ -812,6 +812,7 @@ class Trainer(QObject):
     @_safe
     def on_state(self, new_state, old_state) -> None:
         _log(f"state {old_state} -> {new_state} (lesson={self.lesson}, chrome={self.chrome})")
+        self._follow_choice(new_state)
         self.update_header()
         if self.chrome and new_state == "deckBrowser" and not self.lesson:
             QTimer.singleShot(0, self.show_deck)  # the widget shows our deck, not the deck list
@@ -839,6 +840,21 @@ class Trainer(QObject):
         elif self.mode == "window":
             self.present(activate=True)
         self.sync()
+
+    def _follow_choice(self, new_state) -> None:
+        """You opened another language deck yourself (deck list, phone-style click): it becomes the
+        widget's deck, so the widget no longer drags you back to English after its cards."""
+        try:
+            if new_state not in ("overview", "review") or not mw.col:
+                return
+            top = mw.col.decks.name(mw.col.decks.get_current_id()).split("::")[0]
+            if top == current_deck() or top not in trainer_decks():
+                return
+            _LESSON_DECK.clear()
+            _cfg_set("deck", top)
+            _log(f"deck -> {top} (chosen in Anki)")
+        except Exception as e:
+            _log(f"follow choice: {e}")
 
     @_safe
     def show_deck(self) -> None:
