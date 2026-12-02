@@ -6,6 +6,9 @@
   Startup-folder watchdog that setup.bat installs. Runs windowless (pythonw).
 * keeps the study reminder (tools/reminder.py) running
 * exits when its own code changes after a pull; the watchdog restarts it with the new code
+* sibling projects: every other git folder next to this one (<drive>:/Anki/Romanian, /Korean, ...) is kept
+  in sync too, every 2 min: pull (fast-forward only); on the maintainer's computers (`git config etrainer.owner 1`
+  in that folder) local changes are committed and pushed first
 * history rewrite guard: if GitHub's history was rewritten (docs/git-history-cleanup.md) and this copy
   still holds the removed commits, it never merges them back - it switches to the new history instead
 
@@ -38,8 +41,8 @@ def log(msg):
         pass
 
 
-def git(*args):
-    r = subprocess.run(["git", *args], cwd=ROOT, capture_output=True, text=True,
+def git(*args, cwd=ROOT):
+    r = subprocess.run(["git", *args], cwd=cwd, capture_output=True, text=True,
                        encoding="utf-8", errors="replace", creationflags=NO_WINDOW)
     return r.returncode, (r.stdout + r.stderr).strip()
 
@@ -125,6 +128,49 @@ def commit_and_push():
     log("pushed" if code == 0 else "push failed: " + out[-300:])
 
 
+def siblings():
+    return [p for p in sorted(ROOT.parent.iterdir()) if p != ROOT and (p / ".git").is_dir()]
+
+
+def sync_sibling(repo: Path):
+    name = repo.name
+    owner = git("config", "--get", "etrainer.owner", cwd=repo)[1].strip() == "1"
+    if git("status", "--porcelain", cwd=repo)[1]:
+        if not owner:
+            return  # someone's local edits: leave them alone (a pull could conflict)
+        git("add", "-A", cwd=repo)
+        code, out = git("commit", "-m", f"autosync: {socket.gethostname()} {datetime.now():%Y-%m-%d %H:%M}", cwd=repo)
+        if code != 0:
+            log(f"{name}: commit failed: " + out[-300:])
+            return
+    if git("fetch", "-q", "origin", cwd=repo)[0] != 0:
+        return
+    branch = git("rev-parse", "--abbrev-ref", "HEAD", cwd=repo)[1].strip()
+    code, out = git("merge", "--ff-only", f"origin/{branch}", cwd=repo)
+    if code != 0:
+        if not owner:
+            log(f"{name}: pull failed (not fast-forward): " + out[-200:])
+            return
+        code, out = git("pull", "--no-rebase", "--no-edit", "origin", branch, cwd=repo)
+        if code != 0:
+            git("merge", "--abort", cwd=repo)
+            log(f"{name}: CONFLICT on pull - merge aborted, resolve manually: " + out[-300:])
+            return
+    elif "Already up to date" not in out:
+        log(f"{name}: pulled")
+    if owner and git("log", "--oneline", f"origin/{branch}..HEAD", cwd=repo)[1]:
+        code, out = git("push", "origin", f"HEAD:{branch}", cwd=repo)
+        log(f"{name}: pushed" if code == 0 else f"{name}: push failed: " + out[-300:])
+
+
+def sync_siblings():
+    for repo in siblings():
+        try:
+            sync_sibling(repo)
+        except Exception as e:
+            log(f"{repo.name}: error: {e}")
+
+
 def ensure_reminder():
     s = socket.socket()
     try:
@@ -151,6 +197,7 @@ def main():
     if dirty():
         commit_and_push()
     ensure_reminder()
+    sync_siblings()
     last_change, last_pull = None, time.time()
     while True:
         time.sleep(CHECK)
@@ -164,6 +211,7 @@ def main():
                 last_change = None
             if time.time() - last_pull >= PULL_EVERY:
                 pull()
+                sync_siblings()
                 last_pull = time.time()
                 ensure_reminder()
             if SELF.stat().st_mtime != code_stamp:
