@@ -61,8 +61,26 @@ def setup_voices():
     print("ok:", ", ".join(VOICES))
 
 
+def remove_legacy_addon():
+    """The old public installer (install.cmd / .ankiaddon, before 2026-12-01) put the widget into
+    addons21/english_widget. Two copies would both run, so the old one is moved out (not deleted)."""
+    legacy = ADDON_DST.parent / "english_widget"
+    if not legacy.exists() or is_junction(legacy):
+        return
+    if anki_running():
+        print("Найдено старое дополнение english_widget, но Anki открыт. Закрой Anki и запусти setup.bat ещё раз.")
+        return
+    dest = ROOT / "backups" / "old-addon-english_widget"
+    dest.parent.mkdir(exist_ok=True)
+    if dest.exists():
+        shutil.rmtree(dest)
+    shutil.move(str(legacy), str(dest))
+    print("старое дополнение english_widget убрано из Anki (копия:", dest, ")")
+
+
 def setup_addon():
     step("Дополнение Anki")
+    remove_legacy_addon()
     if is_junction(ADDON_DST) and Path(os.path.realpath(ADDON_DST)) == ADDON_SRC.resolve():
         print("ok: уже подключено к проекту")
         return
