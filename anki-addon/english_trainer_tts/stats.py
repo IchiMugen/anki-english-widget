@@ -180,7 +180,7 @@ def render_lang(st: dict, finished: bool) -> str:
         return ""
     w = st["words"]
     done = [s for s in st["lessons"] if s["started"]]
-    nxt = next((s for s in st["lessons"] if s["started"] < s["total"]), None)
+    nxt = next((s for s in st["lessons"] if not s["started"]), None)
     show = [s for s in st["lessons"] if s["started"] or s is nxt]
     rows = "".join(
         "<div style='margin:9px 0'><div style='display:flex;justify-content:space-between;gap:12px'>"
@@ -194,7 +194,7 @@ def render_lang(st: dict, finished: bool) -> str:
         "<div style='max-width:440px;margin:22px auto 6px;text-align:left;font-size:14px'>" + head +
         "<div style='display:flex;justify-content:space-between;font-weight:700;margin-bottom:4px'>"
         f"<span>Слова</span><span>{w['learned']} / {w['total']}</span></div>"
-        f"<div style='opacity:.75'>{w['started'] - w['learned']} в изучении · пройдено уроков: {len(done)}</div>"
+        f"<div style='opacity:.75'>{w['started'] - w['learned']} в изучении · начато уроков: {len(done)}</div>"
         f"{_bar(w['learned'], w['started'], w['total'])}"
         f"<div style='font-weight:700;margin:16px 0 2px'>Прогресс по урокам</div>{rows}"
         + (f"<div style='opacity:.6;font-size:12px'>Дальше ещё {rest} уроков и порций слов.</div>" if rest > 0 else "") +
