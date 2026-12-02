@@ -14,6 +14,8 @@
 
 Log: tools/autosync.log (not synced).
 """
+import os
+import re
 import socket
 import subprocess
 import sys
@@ -128,38 +130,51 @@ def commit_and_push():
     log("pushed" if code == 0 else "push failed: " + out[-300:])
 
 
+# only our own language projects next to this folder; never someone's other repos
+SIBLING_URL = re.compile(r"^https://github\.com/IchiMugen/[a-z]+-trainer(\.git)?$")
+# no repo-defined hooks / fsmonitor commands run from these folders
+SAFE = ("-c", "core.fsmonitor=false", "-c", "core.hooksPath=" + os.devnull)
+
+
 def siblings():
-    return [p for p in sorted(ROOT.parent.iterdir()) if p != ROOT and (p / ".git").is_dir()]
+    out = []
+    for p in sorted(ROOT.parent.iterdir()):
+        if p == ROOT or not (p / ".git").is_dir():
+            continue
+        url = git(*SAFE, "config", "--get", "remote.origin.url", cwd=p)[1].strip()
+        if SIBLING_URL.match(url):
+            out.append(p)
+    return out
 
 
 def sync_sibling(repo: Path):
     name = repo.name
-    owner = git("config", "--get", "etrainer.owner", cwd=repo)[1].strip() == "1"
-    if git("status", "--porcelain", cwd=repo)[1]:
+    owner = git(*SAFE, "config", "--get", "etrainer.owner", cwd=repo)[1].strip() == "1"
+    if git(*SAFE, "status", "--porcelain", cwd=repo)[1]:
         if not owner:
             return  # someone's local edits: leave them alone (a pull could conflict)
-        git("add", "-A", cwd=repo)
-        code, out = git("commit", "-m", f"autosync: {socket.gethostname()} {datetime.now():%Y-%m-%d %H:%M}", cwd=repo)
+        git(*SAFE, "add", "-A", cwd=repo)
+        code, out = git(*SAFE, "commit", "-m", f"autosync: {socket.gethostname()} {datetime.now():%Y-%m-%d %H:%M}", cwd=repo)
         if code != 0:
             log(f"{name}: commit failed: " + out[-300:])
             return
-    if git("fetch", "-q", "origin", cwd=repo)[0] != 0:
+    if git(*SAFE, "fetch", "-q", "origin", cwd=repo)[0] != 0:
         return
-    branch = git("rev-parse", "--abbrev-ref", "HEAD", cwd=repo)[1].strip()
-    code, out = git("merge", "--ff-only", f"origin/{branch}", cwd=repo)
+    branch = git(*SAFE, "rev-parse", "--abbrev-ref", "HEAD", cwd=repo)[1].strip()
+    code, out = git(*SAFE, "merge", "--ff-only", f"origin/{branch}", cwd=repo)
     if code != 0:
         if not owner:
             log(f"{name}: pull failed (not fast-forward): " + out[-200:])
             return
-        code, out = git("pull", "--no-rebase", "--no-edit", "origin", branch, cwd=repo)
+        code, out = git(*SAFE, "pull", "--no-rebase", "--no-edit", "origin", branch, cwd=repo)
         if code != 0:
-            git("merge", "--abort", cwd=repo)
+            git(*SAFE, "merge", "--abort", cwd=repo)
             log(f"{name}: CONFLICT on pull - merge aborted, resolve manually: " + out[-300:])
             return
     elif "Already up to date" not in out:
         log(f"{name}: pulled")
-    if owner and git("log", "--oneline", f"origin/{branch}..HEAD", cwd=repo)[1]:
-        code, out = git("push", "origin", f"HEAD:{branch}", cwd=repo)
+    if owner and git(*SAFE, "log", "--oneline", f"origin/{branch}..HEAD", cwd=repo)[1]:
+        code, out = git(*SAFE, "push", "origin", f"HEAD:{branch}", cwd=repo)
         log(f"{name}: pushed" if code == 0 else f"{name}: push failed: " + out[-300:])
 
 
