@@ -18,7 +18,7 @@ from aqt.utils import tooltip
 
 ADDON = __name__.split(".")[0]
 EVERY_MS = 5 * 60 * 1000
-PROJECT = Path(__file__).resolve().parents[1]     # <drive>:/Anki/English (the add-on folder is a link into it)
+PROJECT = Path(__file__).resolve().parents[2]     # <drive>:/Anki/English (the add-on folder is a link into it)
 
 
 def _log(msg: str) -> None:

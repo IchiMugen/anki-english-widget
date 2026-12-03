@@ -176,6 +176,34 @@ def sync_sibling(repo: Path):
     if owner and git(*SAFE, "log", "--oneline", f"origin/{branch}..HEAD", cwd=repo)[1]:
         code, out = git(*SAFE, "push", "origin", f"HEAD:{branch}", cwd=repo)
         log(f"{name}: pushed" if code == 0 else f"{name}: push failed: " + out[-300:])
+    build_sibling(repo)
+
+
+def build_sibling(repo: Path):
+    """New lessons arrived -> build the deck (dist/*.apkg); the add-on applies it inside Anki (lang_update.py).
+    Built once per commit (dist/.built_head). Voices need the internet; a failed build is retried next commit."""
+    name = repo.name
+    script = repo / "build_lessons.py"
+    if not script.exists():
+        return
+    head = git(*SAFE, "rev-parse", "HEAD", cwd=repo)[1].strip()
+    stamp = repo / "dist" / ".built_head"
+    if stamp.exists() and stamp.read_text(encoding="utf-8").strip() == head:
+        return
+    py = repo / ".venv" / "Scripts" / "python.exe"
+    if not py.exists():
+        py = Path(sys.executable).with_name("python.exe")   # this project's environment has genanki + edge-tts
+    env = dict(os.environ, PYTHONIOENCODING="utf-8")
+    r = subprocess.run([str(py), str(script)], cwd=repo, capture_output=True, text=True, encoding="utf-8",
+                       errors="replace", creationflags=NO_WINDOW, env=env, timeout=3600)
+    if r.returncode == 0:
+        stamp.parent.mkdir(exist_ok=True)
+        stamp.write_text(head, encoding="utf-8")
+        log(f"{name}: built - " + (r.stdout.strip().splitlines() or [""])[-1])
+    else:
+        stamp.parent.mkdir(exist_ok=True)
+        stamp.write_text(head, encoding="utf-8")   # not again and again for the same commit
+        log(f"{name}: build failed: " + (r.stdout + r.stderr)[-300:])
 
 
 def sync_siblings():
