@@ -10,6 +10,7 @@ Checked when the profile opens and every few minutes. Log: tools/trainer.log («
 from __future__ import annotations
 
 import importlib.util
+import re
 from pathlib import Path
 
 from aqt import gui_hooks, mw
@@ -39,6 +40,20 @@ def _set_applied(name: str, stamp: float) -> None:
     mw.addonManager.writeConfig(ADDON, cfg)
 
 
+# code is run only from our own language projects (same allowlist as tools/autosync.py)
+TRUSTED_URL = re.compile(r"^https://github\.com/IchiMugen/[a-z]+-trainer(\.git)?$")
+
+
+def _origin_url(repo: Path) -> str:
+    """remote.origin.url read from .git/config as text — no git process, no repo hooks."""
+    try:
+        text = (repo / ".git" / "config").read_text(encoding="utf-8", errors="replace")
+    except OSError:
+        return ""
+    m = re.search(r'\[remote "origin"\][^\[]*?^\s*url\s*=\s*(\S+)\s*$', text, re.M | re.S)
+    return m.group(1) if m else ""
+
+
 def projects() -> list[tuple[str, Path, Path]]:
     """(name, apply_lessons.py, newest apkg) for every built language project next to this one."""
     out = []
@@ -48,7 +63,7 @@ def projects() -> list[tuple[str, Path, Path]]:
         return out
     for d in dirs:
         tool = d / "tools" / "apply_lessons.py"
-        if d == PROJECT or not tool.exists():
+        if d == PROJECT or not tool.exists() or not TRUSTED_URL.match(_origin_url(d)):
             continue
         apkgs = sorted((d / "dist").glob("*_Trainer.apkg"), key=lambda p: p.stat().st_mtime)
         if apkgs:
