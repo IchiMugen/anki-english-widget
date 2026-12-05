@@ -33,7 +33,17 @@ _spec = importlib.util.spec_from_file_location(
 pacing = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(pacing)
 sys.path.insert(0, str(ROOT))
-from build import note_guid  # noqa: E402  (same GUID as the package: explicit or derived from English)
+
+
+def _row_order() -> dict:
+    """GUID -> position in words.csv. From dist/guids.txt (written by build.py; works inside Anki, which has no
+    genanki), else computed with build.note_guid."""
+    p = ROOT / "dist" / "guids.txt"
+    if p.exists():
+        return {g: i for i, g in enumerate(p.read_text(encoding="utf-8").split())}
+    from build import note_guid  # same GUID as the package: explicit or derived from English
+    with open(ROOT / "data" / "words.csv", encoding="utf-8-sig", newline="") as f:
+        return {note_guid(r): i for i, r in enumerate(csv.DictReader(f))}
 
 # Deck options, set ONCE when the preset is created (later changes in Anki are kept).
 PRESET = "English Trainer"
@@ -128,71 +138,81 @@ def remove_deleted_words(col, keep_guids):
     return cids
 
 
+def apply_to(col) -> str:
+    """Import dist/English_Trainer.apkg into an open collection (from apply() or from the add-on inside Anki)."""
+    msgs = []
+
+    def say(*a):
+        msgs.append(" ".join(str(x) for x in a))
+
+    nt = col.models.by_name(NOTETYPE)
+    before = progress(col, nt["id"]) if nt else {}
+    n_before = len(col.find_notes(f'"note:{NOTETYPE}"')) if nt else 0
+    schema_before = col.db.scalar("select scm from col")
+    col.import_anki_package(ImportAnkiPackageRequest(
+        package_path=str(ROOT / "dist" / "English_Trainer.apkg"),
+        # words.csv is the single source: notes and templates are always updated from it
+        # (with "if newer" a note-type change bumps every note's mtime and the import skips them all)
+        options=ImportAnkiPackageOptions(with_scheduling=False, merge_notetypes=True,
+                                         update_notes=UPDATE_ALWAYS, update_notetypes=UPDATE_ALWAYS)))
+    nt = col.models.by_name(NOTETYPE)
+    did = col.decks.id_for_name(DECK)
+
+    cids = list(col.find_cards(f'"note:{NOTETYPE}"'))
+    # a filtered deck («Ещё занятие») is emptied the proper way (cards go home with their schedule) and kept
+    for d in {col.get_card(c).did for c in cids} - {did}:
+        if col.decks.get(d, default=False) and col.decks.get(d).get("dyn"):
+            col.sched.empty_filtered_deck(d)
+    old_decks = {col.get_card(c).did for c in cids} - {did}
+    col.set_deck(cids, did)
+    for d in old_decks:
+        if not col.find_cards(f"did:{d}") and not col.decks.get(d).get("dyn"):
+            col.decks.remove([d])
+    preset_note = ensure_preset(col, did)
+
+    order = _row_order()
+    removed = remove_deleted_words(col, set(order))
+    for c in removed:
+        before.pop(c, None)
+    new = [col.get_card(c) for c in col.find_cards(f'"note:{NOTETYPE}" is:new')]
+    new.sort(key=lambda c: (order.get(c.note().guid, 10**6), c.ord))
+    col.sched.reposition_new_cards([c.id for c in new], starting_from=0, step_size=1,
+                                   randomize=False, shift_existing=False)
+    pace = pacing.apply(col)
+    new.sort(key=lambda c: col.get_card(c.id).due)
+
+    after = progress(col, nt["id"])
+    changed = [c for c in before if before[c] != after.get(c)]
+    assert not changed, "progress changed!"
+    n_after = len(col.find_notes(f'"note:{NOTETYPE}"'))
+    nxt = []
+    for c in new:
+        w = c.note()["English"]
+        if w not in nxt:
+            nxt.append(w)
+        if len(nxt) == 5:
+            break
+    say(f"колода '{DECK}': {n_after} слов ({n_after - n_before:+d}), изучается {len(after)} карточек — прогресс сохранён")
+    say("следующие новые слова:", ", ".join(nxt))
+    if pace:
+        say(f"сложные слова (B2-C1): примерно каждое {pace['every']}-е новое"
+              f"{' (приторможено: сейчас даются тяжело)' if pace['braked'] else ''}")
+    if preset_note:
+        say(preset_note)
+    if col.db.scalar("select scm from col") != schema_before:
+        say("")
+        say("!!! Изменилась структура карточек (новый шаблон/поле). При следующей синхронизации")
+        say("!!! Anki спросит направление: на КОМПЬЮТЕРЕ выбери «Отправить в AnkiWeb»,")
+        say("!!! затем на ТЕЛЕФОНЕ — «Загрузить из AnkiWeb».")
+    return chr(10).join(msgs)
+
+
 def apply(path):
     path = Path(path)
     print("резервная копия:", backup(path))
     col = Collection(str(path))
     try:
-        nt = col.models.by_name(NOTETYPE)
-        before = progress(col, nt["id"]) if nt else {}
-        n_before = len(col.find_notes(f'"note:{NOTETYPE}"')) if nt else 0
-        schema_before = col.db.scalar("select scm from col")
-        col.import_anki_package(ImportAnkiPackageRequest(
-            package_path=str(ROOT / "dist" / "English_Trainer.apkg"),
-            # words.csv is the single source: notes and templates are always updated from it
-            # (with "if newer" a note-type change bumps every note's mtime and the import skips them all)
-            options=ImportAnkiPackageOptions(with_scheduling=False, merge_notetypes=True,
-                                             update_notes=UPDATE_ALWAYS, update_notetypes=UPDATE_ALWAYS)))
-        nt = col.models.by_name(NOTETYPE)
-        did = col.decks.id_for_name(DECK)
-
-        cids = list(col.find_cards(f'"note:{NOTETYPE}"'))
-        # a filtered deck («Ещё занятие») is emptied the proper way (cards go home with their schedule) and kept
-        for d in {col.get_card(c).did for c in cids} - {did}:
-            if col.decks.get(d, default=False) and col.decks.get(d).get("dyn"):
-                col.sched.empty_filtered_deck(d)
-        old_decks = {col.get_card(c).did for c in cids} - {did}
-        col.set_deck(cids, did)
-        for d in old_decks:
-            if not col.find_cards(f"did:{d}") and not col.decks.get(d).get("dyn"):
-                col.decks.remove([d])
-        preset_note = ensure_preset(col, did)
-
-        with open(ROOT / "data" / "words.csv", encoding="utf-8-sig", newline="") as f:
-            order = {note_guid(r): i for i, r in enumerate(csv.DictReader(f))}
-        removed = remove_deleted_words(col, set(order))
-        for c in removed:
-            before.pop(c, None)
-        new = [col.get_card(c) for c in col.find_cards(f'"note:{NOTETYPE}" is:new')]
-        new.sort(key=lambda c: (order.get(c.note().guid, 10**6), c.ord))
-        col.sched.reposition_new_cards([c.id for c in new], starting_from=0, step_size=1,
-                                       randomize=False, shift_existing=False)
-        pace = pacing.apply(col)
-        new.sort(key=lambda c: col.get_card(c.id).due)
-
-        after = progress(col, nt["id"])
-        changed = [c for c in before if before[c] != after.get(c)]
-        assert not changed, "progress changed!"
-        n_after = len(col.find_notes(f'"note:{NOTETYPE}"'))
-        nxt = []
-        for c in new:
-            w = c.note()["English"]
-            if w not in nxt:
-                nxt.append(w)
-            if len(nxt) == 5:
-                break
-        print(f"колода '{DECK}': {n_after} слов ({n_after - n_before:+d}), изучается {len(after)} карточек — прогресс сохранён")
-        print("следующие новые слова:", ", ".join(nxt))
-        if pace:
-            print(f"сложные слова (B2-C1): примерно каждое {pace['every']}-е новое"
-                  f"{' (приторможено: сейчас даются тяжело)' if pace['braked'] else ''}")
-        if preset_note:
-            print(preset_note)
-        if col.db.scalar("select scm from col") != schema_before:
-            print()
-            print("!!! Изменилась структура карточек (новый шаблон/поле). При следующей синхронизации")
-            print("!!! Anki спросит направление: на КОМПЬЮТЕРЕ выбери «Отправить в AnkiWeb»,")
-            print("!!! затем на ТЕЛЕФОНЕ — «Загрузить из AnkiWeb».")
+        print(apply_to(col))
     finally:
         col.close()
 

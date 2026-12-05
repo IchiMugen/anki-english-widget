@@ -307,6 +307,7 @@ def main(argv):
     DIST.mkdir(exist_ok=True)
     out = DIST / OUT
     genanki.Package(deck).write_to_file(str(out))
+    (DIST / "guids.txt").write_text(chr(10).join(guids), encoding="utf-8")   # row order, for applying inside Anki
 
     tdir = DIST / "templates"
     tdir.mkdir(exist_ok=True)
