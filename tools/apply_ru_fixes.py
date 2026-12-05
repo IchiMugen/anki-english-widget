@@ -68,8 +68,8 @@ def main() -> int:
             for line in f.read_text(encoding="utf-8").splitlines():
                 if "|" in line:
                     k, t = line.split("|", 1)
-                    for i in q_ids[k.strip()]:
-                        fixes.setdefault(i, {"id": i, "do": "drop"} if t.strip() == "D" else {"id": i, "do": "ru", "ru": t.strip()})
+                    for i in q_ids[k.strip()]:   # a later file wins: r134+ redo old free translations literally
+                        fixes[i] = {"id": i, "do": "drop"} if t.strip() == "D" else {"id": i, "do": "ru", "ru": t.strip()}
     for e in rows:
         f = fixes.get(e["id"])
         if not f:
