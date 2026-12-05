@@ -1,4 +1,4 @@
-"""Other language decks update themselves: no update.bat, no closing Anki.
+"""Language decks update themselves (English too): no update.bat, no closing Anki.
 
 The language projects live next to this one (<drive>:/Anki/Romanian, /Korean ...). The auto-sync daemon
 (tools/autosync.py) pulls them and rebuilds their deck (dist/<Name>_Trainer.apkg). Here, inside the running Anki,
@@ -57,6 +57,10 @@ def _origin_url(repo: Path) -> str:
 def projects() -> list[tuple[str, Path, Path]]:
     """(name, apply_lessons.py, newest apkg) for every built language project next to this one."""
     out = []
+    # this project itself (English): the daemon builds dist/English_Trainer.apkg after new commits
+    own = PROJECT / "dist" / "English_Trainer.apkg"
+    if own.exists() and (PROJECT / "tools" / "apply_to_anki.py").exists():
+        out.append((PROJECT.name, PROJECT / "tools" / "apply_to_anki.py", own))
     try:
         dirs = sorted(PROJECT.parent.iterdir())
     except OSError:
