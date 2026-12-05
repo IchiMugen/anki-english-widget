@@ -70,6 +70,13 @@ def main() -> int:
                     k, t = line.split("|", 1)
                     for i in q_ids[k.strip()]:   # a later file wins: r134+ redo old free translations literally
                         fixes[i] = {"id": i, "do": "drop"} if t.strip() == "D" else {"id": i, "do": "ru", "ru": t.strip()}
+    # literal pass (owner, 2026-12-01/05: учебный перевод, близкий к оригиналу, слово видно в переводе):
+    # data/corpus/ru_rev/lit*.txt — `example id|перевод` or `example id|D`; read by eye, word by word; wins over all above
+    for f in sorted(RV.glob("lit*.txt")):
+        for line in f.read_text(encoding="utf-8").splitlines():
+            if "|" in line and not line.startswith("#"):
+                i, t = line.split("|", 1)
+                fixes[i.strip()] = {"id": i.strip(), "do": "drop"} if t.strip() == "D" else {"id": i.strip(), "do": "ru", "ru": t.strip()}
     for e in rows:
         f = fixes.get(e["id"])
         if not f:
