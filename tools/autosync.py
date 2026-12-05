@@ -179,6 +179,22 @@ def sync_sibling(repo: Path):
     build_sibling(repo)
 
 
+def build_self():
+    """words.csv / templates changed (a new commit) -> check + build dist/English_Trainer.apkg; the add-on
+    applies it inside Anki (lang_update.py). Once per commit (dist/.built_head)."""
+    head = git("rev-parse", "HEAD")[1].strip()
+    stamp = ROOT / "dist" / ".built_head"
+    if stamp.exists() and stamp.read_text(encoding="utf-8").strip() == head:
+        return
+    py = Path(sys.executable).with_name("python.exe")
+    env = dict(os.environ, PYTHONIOENCODING="utf-8")
+    r = subprocess.run([str(py), str(ROOT / "tools" / "update.py"), "--dry-run"], cwd=ROOT, capture_output=True,
+                       text=True, encoding="utf-8", errors="replace", creationflags=NO_WINDOW, env=env, timeout=3600)
+    stamp.parent.mkdir(exist_ok=True)
+    stamp.write_text(head, encoding="utf-8")       # not again and again for the same commit
+    log("English: built" if r.returncode == 0 else "English: build failed: " + (r.stdout + r.stderr)[-300:])
+
+
 def build_sibling(repo: Path):
     """New lessons arrived -> build the deck (dist/*.apkg); the add-on applies it inside Anki (lang_update.py).
     Built once per commit (dist/.built_head). Voices need the internet; a failed build is retried next commit."""
@@ -254,6 +270,7 @@ def main():
                 last_change = None
             if time.time() - last_pull >= PULL_EVERY:
                 pull()
+                build_self()
                 sync_siblings()
                 last_pull = time.time()
                 ensure_reminder()
