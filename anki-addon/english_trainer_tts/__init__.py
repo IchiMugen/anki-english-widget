@@ -336,3 +336,4 @@ from . import practice  # noqa: E402,F401  (Reinforcement: extra practice outsid
 from . import extra  # noqa: E402,F401  («Ещё занятие»: filtered sub-deck, filled once the lesson is done)
 from . import fsrs_auto  # noqa: E402,F401  (FSRS «Оптимизировать» by itself, monthly, every language deck)
 from . import lang_update  # noqa: E402,F401  (other language decks: a new build is applied inside Anki)
+from . import gpu_off  # noqa: E402,F401  (Anki never uses the video card: video driver = software)
