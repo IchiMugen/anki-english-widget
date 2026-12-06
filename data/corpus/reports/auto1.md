@@ -8,7 +8,7 @@
 | Слов обработано | 1234 |
 | Реальных примеров принято | 9043 |
 | Уникальных источников | 7078 |
-| Значений подтверждено (есть хотя бы 1 пример) | 1242 из 1250 |
+| Значений подтверждено (есть хотя бы 1 пример) | 1242 из 1249 |
 | Кандидатов просмотрено | 0 |
 | Отклонено (не взято из кандидатов) | 0, из них с записанной причиной: 0 |
 | Требуют ручной проверки (needs_review) | 9043 |
@@ -25,7 +25,7 @@
 |---|---|---|---|---|
 | to be | 1 | новости 1 | — |  |
 | to cut down on | 4 | сериалы 4 | — |  |
-| to have | 1 | выступления TED 1 | m1 (иметь; есть) |  |
+| to have | 1 | выступления TED 1 | m1 (иметь; обладать) |  |
 | to get rid of | 7 | сериалы 4, выступления TED 3 | — |  |
 | to assign | 8 | сериалы 3, фильмы 1, выступления TED 3, новости 1 | — |  |
 | to back up | 6 | сериалы 4, выступления TED 2 | — |  |
@@ -60,7 +60,7 @@
 | to get on with | 4 | сериалы 4 | — |  |
 | most | 8 | фильмы 1, сериалы 3, выступления TED 3, новости 1 | — |  |
 | to turn down | 2 | сериалы 1, выступления TED 1 | m2 (убавлять (звук)) |  |
-| to mean | 7 | сериалы 3, фильмы 1, выступления TED 3 | m2 (иметь в виду) |  |
+| to mean | 7 | сериалы 3, фильмы 1, выступления TED 3 | — |  |
 | to get | 6 | сериалы 3, выступления TED 3 | m2 (добираться), m3 (становиться) |  |
 | flexible | 8 | сериалы 3, фильмы 1, выступления TED 3, новости 1 | — |  |
 | even | 8 | сериалы 4, выступления TED 3, новости 1 | — |  |
@@ -1258,7 +1258,7 @@
 | How are you? | 7 | сериалы 2, фильмы 2, выступления TED 3 | — |  |
 | What time is it? | 6 | фильмы 4, выступления TED 2 | — |  |
 
-**Недостаточно материала** (меньше 3 примеров или значение без примера): to be, to have, well, just, to turn down, to mean, to get, to turn out, to take, to run out of, to give in, without, to override, to like, to address, to overwrite, to bear, to set off, to fit, whether, least, to outline, to intend, stakeholder, apart, to suit, south, to emerge, to bring sb up to speed, to freeze, user-friendly, nor, to troubleshoot, to fine-tune, whatever, aware, to pitch, to put, to touch base, eager, ETA, bandwidth, to take ownership, to raise a concern, to be used to, to be on the same page, to cut corners, to brainstorm, deliverable, to ship, not my cup of tea
+**Недостаточно материала** (меньше 3 примеров или значение без примера): to be, to have, well, just, to turn down, to get, to turn out, to take, to run out of, to give in, without, to override, to like, to address, to overwrite, to bear, to set off, to fit, whether, least, to outline, to intend, stakeholder, apart, to suit, south, to emerge, to bring sb up to speed, to freeze, user-friendly, nor, to troubleshoot, to fine-tune, whatever, aware, to pitch, to put, to touch base, eager, ETA, bandwidth, to take ownership, to raise a concern, to be used to, to be on the same page, to cut corners, to brainstorm, deliverable, to ship, not my cup of tea
 
 ## Требуют проверки
 
