@@ -6,18 +6,18 @@
 | Показатель | Значение |
 |---|---|
 | Слов обработано | 19 |
-| Реальных примеров принято | 118 |
-| Уникальных источников | 118 |
-| Значений подтверждено (есть хотя бы 1 пример) | 21 из 23 |
+| Реальных примеров принято | 115 |
+| Уникальных источников | 115 |
+| Значений подтверждено (есть хотя бы 1 пример) | 20 из 23 |
 | Кандидатов просмотрено | 424 |
-| Отклонено (не взято из кандидатов) | 306, из них с записанной причиной: 13 |
-| Требуют ручной проверки (needs_review) | 36 |
+| Отклонено (не взято из кандидатов) | 309, из них с записанной причиной: 13 |
+| Требуют ручной проверки (needs_review) | 35 |
 | Перевод из источника (переводчики TED / субтитров) | 17 |
-| Перевод сделан моделью | 101 |
+| Перевод сделан моделью | 98 |
 
-**Типы источников:** сериалы — 66, выступления TED — 21, новости — 17, фильмы — 11, книги — 3
+**Типы источников:** сериалы — 64, выступления TED — 20, новости — 17, фильмы — 11, книги — 3
 
-**Регистр:** spoken-scripted — 77, spoken-prepared — 21, written-news — 17, written-literary — 3
+**Регистр:** spoken-scripted — 75, spoken-prepared — 20, written-news — 17, written-literary — 3
 
 ## Слова
 
@@ -27,7 +27,7 @@
 | to meet a deadline | 6 | сериалы 5, фильмы 1 | — | только фильмы и сериалы; в TED, книгах и новостях не найдено |
 | to fall out | 9 | книги 1, сериалы 2, фильмы 1, выступления TED 2, новости 3 | — | «выпадать» в корпусе встречается намного чаще, чем «поссориться» |
 | to fall through | 9 | книги 1, сериалы 5, выступления TED 1, новости 2 | — |  |
-| to check in | 8 | сериалы 7, выступления TED 1 | — |  |
+| to check in | 5 | сериалы 5 | — |  |
 | to be swamped | 7 | сериалы 5, фильмы 1, новости 1 | — |  |
 | edge case | 0 | — | m1 (крайний случай; граничный случай) | в корпусах (TED, 26 млн реплик фильмов, книги, Wikinews) не найдено ни одного употребления |
 | to sync up | 5 | сериалы 3, выступления TED 1, новости 1 | m1 (созвониться; свериться) | рабочее значение «созвониться, свериться» в корпусах не найдено — m1 без реальных примеров |
@@ -59,7 +59,6 @@
 - **to be on track** — The announcement means Microsoft is on track to meet its revised release schedule. — перевод модели
 - **to be swamped** — Sorry I didn't get back to you sooner, but I've just been swamped. — перевод модели
 - **to be swamped** — We have been swamped with sessions and I am just glad that you finally got me to help you out." — перевод модели
-- **to check in** — Anyway, she wants us to go to the house and check in on Stuart because he might be "lonely." — перевод модели
 - **to fall out** — The advertisement page of a magazine fell out. — перевод модели
 - **to fall out** — Relations between Iceland and the United Kingdom are deteriorating after the two nations fell out over the current financial crisis. — перевод модели
 - **to fall out** — The pair later fell out after a dispute over franchise rights. — перевод модели
@@ -126,7 +125,6 @@
 - `sub:2263913` — IMDb tt2263913 (title not resolved) — https://www.imdb.com/title/tt2263913/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
 - `sub:2288866` — Castle: Secret's Safe With Me, 2012 — https://www.imdb.com/title/tt2288866/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
 - `sub:2307245` — Episode #1.3, 2012 — https://www.imdb.com/title/tt2307245/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
-- `sub:2341068` — Parenthood: Left Field, 2012 — https://www.imdb.com/title/tt2341068/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
 - `sub:2341731` — Episode #1.3, 2012 — https://www.imdb.com/title/tt2341731/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
 - `sub:2432308` — Hell Hath No Fury, 2013 — https://www.imdb.com/title/tt2432308/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
 - `sub:2533212` — Continuum: Second Thoughts — https://www.imdb.com/title/tt2533212/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
@@ -144,7 +142,6 @@
 - `sub:3532628` — Supernatural: Black, 2014 — https://www.imdb.com/title/tt3532628/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
 - `sub:3596108` — Elementary: Enough Nemesis to Go Around, 2014 — https://www.imdb.com/title/tt3596108/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
 - `sub:3612054` — Perception: Prologue, 2014 — https://www.imdb.com/title/tt3612054/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
-- `sub:3862710` — The Big Bang Theory: The Comic Book Store Regeneration, 2015 — https://www.imdb.com/title/tt3862710/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
 - `sub:4095380` — Death in Paradise: The Perfect Murder, 2015 — https://www.imdb.com/title/tt4095380/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
 - `sub:4108322` — Twin Peaks: Part 9, 2017 — https://www.imdb.com/title/tt4108322/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
 - `sub:4152158` — The Man in the Killer Suit, 2014 — https://www.imdb.com/title/tt4152158/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
@@ -183,7 +180,6 @@
 - `ted:406` — A foie gras parable, Dan Barber, 2008 — https://www.ted.com/talks/dan_barber_a_foie_gras_parable — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
 - `ted:44696` — You are not alone in your loneliness, Jonny Sun, 2019 — https://www.ted.com/talks/jonny_sun_you_are_not_alone_in_your_loneliness — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
 - `ted:52188` — A creative solution for the water crisis in Flint, Michigan, LaToya Ruby Frazier, 2019 — https://www.ted.com/talks/latoya_ruby_frazier_a_creative_solution_for_the_water_crisis_in_flint_michigan — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
-- `ted:52190` — How can we support the emotional well-being of teachers?, Sydney Jensen, 2019 — https://www.ted.com/talks/sydney_jensen_how_can_we_support_the_emotional_well_being_of_teachers — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
 - `ted:52462` — How does laser eye surgery work?, Dan Reinstein, 2019 — https://www.ted.com/talks/dan_reinstein_how_does_laser_eye_surgery_work — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
 - `ted:584` — New rules for rebuilding a broken nation, Paul Collier, 2009 — https://www.ted.com/talks/paul_collier_new_rules_for_rebuilding_a_broken_nation — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
 - `ted:741` — How I held my breath for 17 minutes, David Blaine, 2009 — https://www.ted.com/talks/david_blaine_how_i_held_my_breath_for_17_minutes — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators

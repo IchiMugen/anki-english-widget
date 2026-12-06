@@ -6,57 +6,54 @@
 | Показатель | Значение |
 |---|---|
 | Слов обработано | 25 |
-| Реальных примеров принято | 205 |
-| Уникальных источников | 190 |
-| Значений подтверждено (есть хотя бы 1 пример) | 33 из 26 |
+| Реальных примеров принято | 181 |
+| Уникальных источников | 172 |
+| Значений подтверждено (есть хотя бы 1 пример) | 26 из 26 |
 | Кандидатов просмотрено | 795 |
-| Отклонено (не взято из кандидатов) | 590, из них с записанной причиной: 32 |
-| Требуют ручной проверки (needs_review) | 80 |
+| Отклонено (не взято из кандидатов) | 614, из них с записанной причиной: 32 |
+| Требуют ручной проверки (needs_review) | 65 |
 | Перевод из источника (переводчики TED / субтитров) | 14 |
-| Перевод сделан моделью | 191 |
+| Перевод сделан моделью | 167 |
 
-**Типы источников:** выступления TED — 68, сериалы — 66, книги — 33, новости — 26, фильмы — 11, нон-фикшн — 1
+**Типы источников:** выступления TED — 65, сериалы — 59, новости — 24, книги — 21, фильмы — 11, нон-фикшн — 1
 
-**Регистр:** spoken-scripted — 77, spoken-prepared — 68, written-literary — 33, written-news — 26, written-nonfiction — 1
+**Регистр:** spoken-scripted — 70, spoken-prepared — 65, written-news — 24, written-literary — 21, written-nonfiction — 1
 
 ## Слова
 
 | Слово | Примеров | Источники | Значения без примеров | Заметки |
 |---|---|---|---|---|
-| approach | 10 | книги 2, сериалы 3, выступления TED 2, новости 3 | — | глагол to approach («подойти к кому-то») в фильмах встречается чаще существительного — кандидат в отдельное слово |
-| issue | 9 | книги 2, сериалы 3, выступления TED 3, новости 1 | — | глагол to issue («выпускать, издавать») встречается часто — кандидат в отдельное слово; have issues with — разговорное «у меня проблемы с…» |
+| approach | 7 | сериалы 3, выступления TED 2, новости 2 | — | глагол to approach («подойти к кому-то») в фильмах встречается чаще существительного — кандидат в отдельное слово |
+| issue | 7 | сериалы 3, выступления TED 3, новости 1 | — | глагол to issue («выпускать, издавать») встречается часто — кандидат в отдельное слово; have issues with — разговорное «у меня проблемы с…» |
 | outcome | 7 | книги 1, сериалы 3, выступления TED 2, новости 1 | — |  |
 | to improve | 7 | книги 1, сериалы 3, выступления TED 2, новости 1 | — |  |
 | to persuade | 7 | книги 1, сериалы 2, выступления TED 3, новости 1 | — |  |
 | requirement | 7 | книги 1, сериалы 3, выступления TED 2, новости 1 | — |  |
 | capable | 8 | книги 1, фильмы 1, сериалы 1, выступления TED 4, новости 1 | — |  |
-| purpose | 12 | книги 3, сериалы 4, фильмы 1, выступления TED 3, новости 1 | — |  |
-| consistent | 9 | книги 1, сериалы 3, выступления TED 3, новости 2 | — | в сериалах (криминальные, медицинские) почти всегда consistent with — «согласуется с»: это значение важнее для понимания речи |
+| purpose | 8 | книги 1, фильмы 1, сериалы 2, выступления TED 3, новости 1 | — |  |
+| consistent | 5 | книги 1, сериалы 1, выступления TED 2, новости 1 | — | в сериалах (криминальные, медицинские) почти всегда consistent with — «согласуется с»: это значение важнее для понимания речи |
 | trade-off | 6 | сериалы 2, выступления TED 4 | — | в книгах и новостях не найдено; в фильмах чаще глагол trade off — «по очереди» (другая единица) |
 | repetitive | 6 | сериалы 3, выступления TED 2, новости 1 | — | в книгах начала XX века не найдено |
 | arrogant | 7 | книги 1, сериалы 2, выступления TED 3, новости 1 | — |  |
-| constraint | 10 | книги 3, сериалы 2, фильмы 1, выступления TED 3, новости 1 | — |  |
-| pacing | 8 | книги 1, сериалы 3, выступления TED 3, новости 1 | — | значение «темп» в корпусе почти не встречается (2 примера); в речи и книгах pacing — почти всегда «ходить взад-вперёд» |
+| constraint | 7 | сериалы 2, фильмы 1, выступления TED 3, новости 1 | — |  |
+| pacing | 2 | выступления TED 1, новости 1 | — | значение «темп» в корпусе почти не встречается (2 примера); в речи и книгах pacing — почти всегда «ходить взад-вперёд» |
 | reunion | 7 | книги 1, фильмы 1, сериалы 1, выступления TED 3, новости 1 | — |  |
 | consumer | 7 | сериалы 2, фильмы 1, выступления TED 3, новости 1 | — | в книгах начала XX века не найдено |
 | to edit | 9 | книги 2, сериалы 4, выступления TED 3 | — | в фильмах и сериалах edit чаще значит «монтировать» |
 | reluctant | 7 | книги 1, сериалы 1, фильмы 1, выступления TED 3, новости 1 | — |  |
 | to come across | 11 | книги 2, фильмы 2, сериалы 2, выступления TED 3, новости 2 | — |  |
-| to come up with | 10 | книги 2, сериалы 3, фильмы 1, выступления TED 3, новости 1 | — |  |
+| to come up with | 8 | сериалы 3, фильмы 1, выступления TED 3, новости 1 | — |  |
 | to come down with | 7 | книги 1, сериалы 4, выступления TED 1, новости 1 | — |  |
 | to clarify | 7 | нон-фикшн 1, фильмы 1, сериалы 2, выступления TED 2, новости 1 | — |  |
 | to take for granted | 9 | книги 2, сериалы 5, выступления TED 2 | — |  |
 | to bring about | 9 | книги 2, фильмы 1, сериалы 2, выступления TED 3, новости 1 | — |  |
 | eventually | 9 | книги 2, сериалы 3, выступления TED 3, новости 1 | — |  |
 
-**Недостаточно материала** (меньше 3 примеров или значение без примера): нет
+**Недостаточно материала** (меньше 3 примеров или значение без примера): pacing
 
 ## Требуют проверки
 
-- **approach** — At the approach of night they had all vanished away with their din and smoke. — перевод модели
-- **approach** — He climbed on to the box shivering, with his collar up, prophesying the swift approach of bad weather. — перевод модели
 - **approach** — Obama said that Afghanistan is not another Vietnam War and that the best approach is not to leave. — перевод модели
-- **approach** — An Airblue-owned passenger plane, originating from Karachi, Pakistan, has crashed on approach to Islamabad International Airport in the Pakistani capital earlier today. — перевод модели
 - **approach** — I just had my own approach to everything. — перевод модели
 - **arrogant** — He’s reckless, and even if he is arrogant and conceited and bad-tempered, he’s awfully generous.” — перевод модели
 - **arrogant** — I think that's extremely arrogant on his part. — перевод модели
@@ -65,12 +62,7 @@
 - **capable** — Teheran already possesses Shihab-4 class missiles which are capable of hitting Israel. — перевод модели
 - **consistent** — “He appears to be a very consistent character. — перевод модели
 - **consistent** — In his book, Mr Hume says that we cannot be consistent. — перевод модели
-- **consistent** — That would be consistent with his injuries, yes. — перевод модели
 - **consistent** — Accurate valuation and transparent disclosure of assets and consistent implementation of high quality accounting standards are necessary. — перевод модели
-- **consistent** — He was also found in possession of fake IDs that were consistent with the ones he used while staying at a hostel in Manhattan, CBS News reported. — перевод модели
-- **constraint** — A terrible constraint seemed to have settled down between them. — перевод модели
-- **constraint** — Mrs. Carey could not see anything amusing in what she heard, and she smiled with constraint. — перевод модели
-- **constraint** — With the presence of Mr. Inglethorp, a sense of constraint and veiled hostility seemed to settle down upon the company. — перевод модели
 - **constraint** — The only thing that really is the constraint is the imagination. — перевод модели
 - **consumer** — They're coercing the consumer into purchasing countless "system updates." — перевод модели
 - **consumer** — Prices of consumer electronics go down, not up. — перевод модели
@@ -78,18 +70,13 @@
 - **eventually** — He has rushed about the moor in a crazy state and eventually fallen over here and broken his neck.” — перевод модели
 - **eventually** — But I eventually decided in favour of ‘a woman’s happiness’. — перевод модели
 - **eventually** — Romania, playing their first match of the tournament, led Italy just after half time but eventually fell to a 24-18 defeat. — перевод модели
-- **issue** — It strove to mention by name in each issue, as many as possible of the inhabitants of the village. — перевод модели
-- **issue** — “To be continued,” she said, tossing the magazine on the table, “in our very next issue.” — перевод модели
 - **issue** — This disproportionate impact will lead to problems for years to come unless everyone working on the aid effort addresses the issue now. — перевод модели
 - **outcome** — With his extreme nervousness there was mingled an unjustified optimism as to the outcome. — перевод модели
 - **outcome** — Some people think gender is hardwired, so whatever you do, not gonna change the outcome. — перевод модели
 - **outcome** — Paul correctly predicted the outcome of Germany's seven matches and picked Spain over the Netherlands for the World Cup final. — перевод модели
-- **pacing** — George, looking big and dishevelled, was pacing up and down the dining-room. — перевод модели
 - **pacing** — As we move across a stairway, the form dictates our pacing, our feeling, our safety and our relationship and engagement with the space around us. — перевод модели
 - **pacing** — Gates said a brief pause "is probably necessary in order to be able to assess the pacing of any subsequent drawdowns." — перевод модели
-- **purpose** — I came over to Europe on purpose to find you--and a pretty dance you’ve led me.” — перевод модели
 - **purpose** — He was willing to die, for he had fulfilled his purpose. — перевод модели
-- **purpose** — It was coffee then, for he threw it down on purpose. — перевод модели
 - **purpose** — "I have a new sense of meaning and purpose in my life." — перевод модели
 - **purpose** — A call for a boycott doesn't serve any purpose and it would be a great pity. — перевод модели
 - **reluctant** — Gatsby and I in turn leaned down and took the small reluctant hand. — перевод модели
@@ -115,8 +102,6 @@
 - **to come across** — It was a very unique experience which you don't come across every day. — перевод модели
 - **to come down with** — The next day I came down with an attack of quinsy, which kept me in the house for nearly two weeks. — перевод модели
 - **to come down with** — Danish and Japanese authorities have also identified two other people who have come down with H1N1 flu virus following anti-viral flu treatments. — перевод модели
-- **to come up with** — At Reading lock we came up with a steam launch, belonging to some friends of mine, and they towed us up to within about a mile of Streatley. — перевод модели
-- **to come up with** — In the shade of the lilacs in front of the Gougerling house he came up with her, stayed her flight by a hand on her shoulder. — перевод модели
 - **to come up with** — So... I never came up with a back-up plan, in case I lost the election. — перевод модели
 - **to come up with** — You really believe that you came up with it all on your own? — перевод модели
 - **to come up with** — The legislation will only give the government 60 days to come up with a plan that meets with the Kyoto Protocol. — перевод модели
@@ -139,19 +124,13 @@
 - `gut:1056` — Martin Eden, Jack London, 1909 — https://www.gutenberg.org/ebooks/1056 — public domain (USA)
 - `gut:1155` — The Secret Adversary, Agatha Christie, 1922 — https://www.gutenberg.org/ebooks/1155 — public domain (USA)
 - `gut:140` — The Jungle, Upton Sinclair, 1906 — https://www.gutenberg.org/ebooks/140 — public domain (USA)
-- `gut:160` — The Awakening, Kate Chopin, 1899 — https://www.gutenberg.org/ebooks/160 — public domain (USA)
 - `gut:16317` — The Art of Public Speaking, Dale Carnegie, J. Berg Esenwein, 1915 — https://www.gutenberg.org/ebooks/16317 — public domain (USA)
 - `gut:222` — The Moon and Sixpence, W. Somerset Maugham, 1919 — https://www.gutenberg.org/ebooks/222 — public domain (USA)
 - `gut:233` — Sister Carrie, Theodore Dreiser, 1900 — https://www.gutenberg.org/ebooks/233 — public domain (USA)
 - `gut:242` — My Ántonia, Willa Cather, 1918 — https://www.gutenberg.org/ebooks/242 — public domain (USA)
-- `gut:2641` — A Room with a View, E. M. Forster, 1908 — https://www.gutenberg.org/ebooks/2641 — public domain (USA)
 - `gut:2852` — The Hound of the Baskervilles, Arthur Conan Doyle, 1902 — https://www.gutenberg.org/ebooks/2852 — public domain (USA)
-- `gut:2946` — Howards End, E. M. Forster, 1910 — https://www.gutenberg.org/ebooks/2946 — public domain (USA)
-- `gut:308` — Three Men in a Boat, Jerome K. Jerome, 1889 — https://www.gutenberg.org/ebooks/308 — public domain (USA)
-- `gut:351` — Of Human Bondage, W. Somerset Maugham, 1915 — https://www.gutenberg.org/ebooks/351 — public domain (USA)
 - `gut:416` — Winesburg, Ohio, Sherwood Anderson, 1919 — https://www.gutenberg.org/ebooks/416 — public domain (USA)
 - `gut:541` — The Age of Innocence, Edith Wharton, 1920 — https://www.gutenberg.org/ebooks/541 — public domain (USA)
-- `gut:543` — Main Street, Sinclair Lewis, 1920 — https://www.gutenberg.org/ebooks/543 — public domain (USA)
 - `gut:64317` — The Great Gatsby, F. Scott Fitzgerald, 1925 — https://www.gutenberg.org/ebooks/64317 — public domain (USA)
 - `gut:67138` — The Sun Also Rises, Ernest Hemingway, 1926 — https://www.gutenberg.org/ebooks/67138 — public domain (USA)
 - `gut:8164` — My Man Jeeves, P. G. Wodehouse, 1919 — https://www.gutenberg.org/ebooks/8164 — public domain (USA)
@@ -180,7 +159,6 @@
 - `sub:1831487` — The Mentalist: Bloodstream, 2011 — https://www.imdb.com/title/tt1831487/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
 - `sub:1838191` — Outsourced: Rajiv Ties the Baraat (Part 2) — https://www.imdb.com/title/tt1838191/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
 - `sub:1850526` — Inner Truth, 2011 — https://www.imdb.com/title/tt1850526/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
-- `sub:1925861` — In Plain Sight: The Rolling Stones, 2011 — https://www.imdb.com/title/tt1925861/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
 - `sub:2051590` — Person of Interest: The Fix, 2011 — https://www.imdb.com/title/tt2051590/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
 - `sub:2121377` — The Rise and Fall of a White Collar Hooligan, 2012 — https://www.imdb.com/title/tt2121377/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
 - `sub:2121959` — House M.D.: Gut Check, 2012 — https://www.imdb.com/title/tt2121959/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
@@ -195,13 +173,11 @@
 - `sub:2402091` — The Reunion, 2013 — https://www.imdb.com/title/tt2402091/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
 - `sub:2459398` — Elementary: Lesser Evils, 2012 — https://www.imdb.com/title/tt2459398/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
 - `sub:2623290` — Comeback Player of the Year, 2013 — https://www.imdb.com/title/tt2623290/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
-- `sub:2727420` — Castle: The Lives of Others, 2013 — https://www.imdb.com/title/tt2727420/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
 - `sub:2730278` — Every Contact Leaves a Trace, 2014 — https://www.imdb.com/title/tt2730278/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
 - `sub:2846078` — Rules of Engagement: Timmy Quits, 2013 — https://www.imdb.com/title/tt2846078/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
 - `sub:3069862` — Longmire: Natural Order, 2013 — https://www.imdb.com/title/tt3069862/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
 - `sub:3121868` — White Collar: Ice Breaker, 2013 — https://www.imdb.com/title/tt3121868/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
 - `sub:3211572` — Episode 4, 2014 — https://www.imdb.com/title/tt3211572/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
-- `sub:3224268` — Da Vinci's Demons: The Enemies of Man, 2014 — https://www.imdb.com/title/tt3224268/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
 - `sub:3227112` — Mistresses: Charades, 2014 — https://www.imdb.com/title/tt3227112/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
 - `sub:3266404` — Ghost Cheaters, 2013 — https://www.imdb.com/title/tt3266404/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
 - `sub:3315612` — Sleepy Hollow: The Indispensable Man, 2014 — https://www.imdb.com/title/tt3315612/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
@@ -210,15 +186,12 @@
 - `sub:3612054` — Perception: Prologue, 2014 — https://www.imdb.com/title/tt3612054/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
 - `sub:3645016` — NCIS: Alleged, 2014 — https://www.imdb.com/title/tt3645016/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
 - `sub:3787886` — The Originals: Sanctuary, 2015 — https://www.imdb.com/title/tt3787886/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
-- `sub:3839838` — Pretty Little Liars: No One Here Can Love or Understand Me, 2014 — https://www.imdb.com/title/tt3839838/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
 - `sub:3945142` — In the Mix, on the Books, and in the Freezer, 2014 — https://www.imdb.com/title/tt3945142/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
 - `sub:4047164` — There's No Place Like Homecoming, 2014 — https://www.imdb.com/title/tt4047164/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
 - `sub:4083028` — House of Cards: Chapter 34, 2015 — https://www.imdb.com/title/tt4083028/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
 - `sub:4123848` — The Vampire Diaries: The More You Ignore Me, the Closer I Get, 2014 — https://www.imdb.com/title/tt4123848/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
 - `sub:4173036` — Blue Bloods: Baggage, 2015 — https://www.imdb.com/title/tt4173036/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
 - `sub:4191406` — Switched at Birth: I Lock the Door Upon Myself, 2015 — https://www.imdb.com/title/tt4191406/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
-- `sub:4330906` — Death in Paradise: Hidden Secrets, 2015 — https://www.imdb.com/title/tt4330906/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
-- `sub:4425334` — Castle: Resurrection, 2015 — https://www.imdb.com/title/tt4425334/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
 - `sub:4474856` — American Dad!: Manhattan Magical Murder Mystery Tour — https://www.imdb.com/title/tt4474856/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
 - `sub:4498268` — Zoo: First Blood, 2015 — https://www.imdb.com/title/tt4498268/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
 - `sub:4503862` — Suits: Denial, 2015 — https://www.imdb.com/title/tt4503862/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
@@ -230,16 +203,13 @@
 - `sub:5116980` — NCIS: New Orleans: Broken Hearted, 2015 — https://www.imdb.com/title/tt5116980/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
 - `sub:5143522` — Episode #1.8, 2016 — https://www.imdb.com/title/tt5143522/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
 - `sub:5260394` — Hawaii Five-0: One's Personal Sense of Responsibility, 2016 — https://www.imdb.com/title/tt5260394/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
-- `sub:5939102` — Murdoch Mysteries: Bend It Like Brakenreid, 2016 — https://www.imdb.com/title/tt5939102/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
 - `sub:6035884` — Blue Bloods: Whistleblowers, 2016 — https://www.imdb.com/title/tt6035884/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
 - `sub:6315744` — Seven Shadows, 2017 — https://www.imdb.com/title/tt6315744/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
 - `sub:6408790` — Orphan Black: Manacled Slim Wrists, 2017 — https://www.imdb.com/title/tt6408790/ — copyrighted film/series dialogue; short quote for personal study only; Russian: subtitle translators (opensubtitles.org)
-- `ted:1056` — The economic injustice of plastic, Van Jones, 2010 — https://www.ted.com/talks/van_jones_the_economic_injustice_of_plastic — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
 - `ted:1113` — Everyday compassion at Google, Chade-Meng Tan, 2010 — https://www.ted.com/talks/chade_meng_tan_everyday_compassion_at_google — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
 - `ted:1132` — The security mirage, Bruce Schneier, 2010 — https://www.ted.com/talks/bruce_schneier_the_security_mirage — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
 - `ted:1184` — Cooking as never seen before, Nathan Myhrvold, 2011 — https://www.ted.com/talks/nathan_myhrvold_cooking_as_never_seen_before — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
 - `ted:12352` — The hidden ways stairs shape your life, David Rockwell, 2018 — https://www.ted.com/talks/david_rockwell_the_hidden_ways_stairs_shape_your_life — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
-- `ted:1378` — We need to talk about an injustice, Bryan Stevenson, 2012 — https://www.ted.com/talks/bryan_stevenson_we_need_to_talk_about_an_injustice — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
 - `ted:1501` — The game that can give you 10 extra years of life, Jane McGonigal, 2012 — https://www.ted.com/talks/jane_mcgonigal_the_game_that_can_give_you_10_extra_years_of_life — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
 - `ted:1509` — Experiments that point to a new understanding of cancer, Mina Bissell, 2012 — https://www.ted.com/talks/mina_bissell_experiments_that_point_to_a_new_understanding_of_cancer — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
 - `ted:15536` — A teen scientist's invention to help wounds heal, Anushka Naiknaware, 2017 — https://www.ted.com/talks/anushka_naiknaware_a_teen_scientist_s_invention_to_help_wounds_heal — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
@@ -251,7 +221,6 @@
 - `ted:2` — Simple designs to save a life, Amy Smith, 2006 — https://www.ted.com/talks/amy_smith_simple_designs_to_save_a_life — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
 - `ted:20101` — Where are all the aliens?, Stephen Webb, 2018 — https://www.ted.com/talks/stephen_webb_where_are_all_the_aliens — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
 - `ted:2021` — The world's largest family reunion ... we're all invited!, A.J. Jacobs, 2014 — https://www.ted.com/talks/a_j_jacobs_the_world_s_largest_family_reunion_we_re_all_invited — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
-- `ted:2029` — Why your worst deeds don’t define you, Shaka Senghor, 2014 — https://www.ted.com/talks/shaka_senghor_why_your_worst_deeds_don_t_define_you — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
 - `ted:2032` — Why we should trust scientists, Naomi Oreskes, 2014 — https://www.ted.com/talks/naomi_oreskes_why_we_should_trust_scientists — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
 - `ted:20519` — Why we choke under pressure -- and how to avoid it, Sian Leah Beilock, 2017 — https://www.ted.com/talks/sian_leah_beilock_why_we_choke_under_pressure_and_how_to_avoid_it — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
 - `ted:2131` — Hidden music rituals around the world, Vincent Moon and Naná Vasconcelos, 2014 — https://www.ted.com/talks/vincent_moon_and_nana_vasconcelos_hidden_music_rituals_around_the_world — TED Talks Usage Policy (CC BY-NC-ND 4.0); Russian: TED volunteer translators
@@ -306,11 +275,9 @@
 - `wn:1255035` — Wikinews interviews Indiana State Senator Mike Delph, Wikinews contributors, Saturday, March 29, 2014 — https://en.wikinews.org/w/index.php?oldid=4830159 — CC BY 2.5 (Wikinews contributors)
 - `wn:128916` — Rupert Grint, Harry Potter's "Ron Weasley", recovers from H1N1 swine flu virus, Wikinews contributors, Saturday, July 4, 2009 — https://en.wikinews.org/w/index.php?oldid=4825381 — CC BY 2.5 (Wikinews contributors)
 - `wn:145185` — US President Obama delivers address on Afghanistan plan, Wikinews contributors, Wednesday, December 2, 2009 — https://en.wikinews.org/w/index.php?oldid=4828821 — CC BY 2.5 (Wikinews contributors)
-- `wn:197568` — Plane crash in Pakistani capital kills 152, Wikinews contributors, Wednesday, July 28, 2010 — https://en.wikinews.org/w/index.php?oldid=4824151 — CC BY 2.5 (Wikinews contributors)
 - `wn:197715` — Ahmadinejad criticizes Paul the octopus, Wikinews contributors, Thursday, July 29, 2010 — https://en.wikinews.org/w/index.php?oldid=4813011 — CC BY 2.5 (Wikinews contributors)
 - `wn:210940` — Bomb attack in Londonderry, Northern Ireland injures two police officers, Wikinews contributors, Friday, October 8, 2010 — https://en.wikinews.org/w/index.php?oldid=4814651 — CC BY 2.5 (Wikinews contributors)
 - `wn:2836156` — Oxfam produces action plan after revelation of prostitution scandal on Haiti, Wikinews contributors, Monday, February 19, 2018 — https://en.wikinews.org/w/index.php?oldid=5009566 — CC BY 2.5 (Wikinews contributors)
-- `wn:3005514` — Luigi Mangione, suspect in killing of US healthcare CEO, charged with terrorism, Wikinews contributors, Sunday, December 22, 2024 — https://en.wikinews.org/w/index.php?oldid=5024273 — CC BY 2.5 (Wikinews contributors)
 - `wn:39412` — Israeli report: Iran acquired missiles capable of striking Europe, Wikinews contributors, Thursday, April 27, 2006 — https://en.wikinews.org/w/index.php?oldid=1976368 — CC BY 2.5 (Wikinews contributors)
 - `wn:42042` — Reported Bigfoot sighting in Clarence, New York a hoax, Wikinews contributors, Thursday, June 1, 2006 — https://en.wikinews.org/w/index.php?oldid=4520048 — CC BY 2.5 (Wikinews contributors)
 - `wn:50757` — Complaint made against internet provider iHug upheld, Wikinews contributors, Friday, September 22, 2006 — https://en.wikinews.org/w/index.php?oldid=1985421 — CC BY 2.5 (Wikinews contributors)
