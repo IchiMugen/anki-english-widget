@@ -13,7 +13,7 @@
 | Отклонено (не взято из кандидатов) | 0, из них с записанной причиной: 1 |
 | Требуют ручной проверки (needs_review) | 20174 |
 | Перевод из источника (переводчики TED / субтитров) | 9488 |
-| Перевод сделан моделью | 9398 |
+| Перевод сделан моделью | 9666 |
 
 **Типы источников:** сериалы — 8531, выступления TED — 7161, новости — 2716, фильмы — 1766
 
@@ -2813,7 +2813,7 @@
 - **aboard** — And what he meant was, if you are voyaging and far from home, your very survival depends on everyone aboard. — нет перевода
 - **aboard** — The day after my 50th birthday, I climbed aboard a Russian capsule, in Russia, and launched into space. — нет перевода
 - **aboard** — We will have instruments aboard the plane that will sample, every three minutes, the atmosphere of Mars. — нет перевода
-- **aboard** — The newly recovered bodies were taken back to St. John's aboard the ship. — нет перевода
+- **aboard** — The newly recovered bodies were taken back to St. John's aboard the ship. — перевод модели
 - **abroad** — If she prefers going abroad to leaving the father of her child, then I'm ok. — перевод модели
 - **abroad** — My mom is allergic, but when they're abroad, it's okay. — перевод модели
 - **abroad** — Well, do you think it's something that I-I picked up abroad, like Ebola or something? — перевод модели
@@ -2953,7 +2953,7 @@
 - **accurately** — You notice some details very, very, very accurately and other things drop out. — нет перевода
 - **accurately** — Now, emergency room doctors are trained to make decisions quickly, but not always accurately. — нет перевода
 - **accurately** — Nonetheless, they may eventually be able to accurately read our emotions and respond to them. — нет перевода
-- **accurately** — Its magnitude was clearly different for all four tested substances, allowing to distinguish between them accurately. — нет перевода
+- **accurately** — Its magnitude was clearly different for all four tested substances, allowing to distinguish between them accurately. — перевод модели
 - **accusation** — You come into my house, throw around false accusations, and then you have the nerve to drink my beer? — нет перевода
 - **accusation** — 'You boys better be careful' throwing these accusations around. — нет перевода
 - **accusation** — Those are some serious accusations, and they make no sense. — нет перевода
@@ -2961,7 +2961,7 @@
 - **accusation** — The feminist label was an accusation, it was an "F" word, and not a nice one. — нет перевода
 - **accusation** — These committees review the accusations, examine the evidence, and issue a recommendation. — нет перевода
 - **accusation** — And the question isn't really so much a question as an accusation. — нет перевода
-- **accusation** — Chad promptly dismissed the accusations, claiming that Sudan was "the robber who cries thief." — нет перевода
+- **accusation** — Chad promptly dismissed the accusations, claiming that Sudan was "the robber who cries thief." — перевод модели
 - **ache** — I have fierce aches in my body. — нет перевода
 - **ache** — I will fake a stomach ache during dinner. — нет перевода
 - **ache** — And then I feel this profound, old, old ache. — нет перевода
@@ -2998,7 +2998,7 @@
 - **acre** — He let it go to seed, he took the seeds, he planted it on his 30 acres, all around. — нет перевода
 - **acre** — We were surrounded by thousands of acres of cotton fields. — нет перевода
 - **acre** — We use 12 beehives and 12 dummy hives to protect one acre of farmland. — нет перевода
-- **acre** — Molossia is situated on several acres of land in western Nevada, within driving distance of Reno. — нет перевода
+- **acre** — Molossia is situated on several acres of land in western Nevada, within driving distance of Reno. — перевод модели
 - **across** — The official charges: statutory rape and transporting a minor across state lines. — перевод модели
 - **across** — If you pay him enough, he'll sail you across the straits. — перевод модели
 - **across** — About a quarter mile across the campus, Max. — перевод модели
@@ -3022,7 +3022,7 @@
 - **ad** — Except, online, the digital technologies are not just ads. — нет перевода
 - **ad** — If you're going to put a kid in the ad, pick one that looks alive. — нет перевода
 - **ad** — But if you have, then you do, because his cheesy rainbow ads are everywhere. — нет перевода
-- **ad** — The 30 second ad (see source below) can now be viewed on YouTube. — нет перевода
+- **ad** — The 30 second ad (see source below) can now be viewed on YouTube. — перевод модели
 - **addict** — As if I would seriously believe you would hire an addict. — нет перевода
 - **addict** — My mother is an addict, and she could do it. — нет перевода
 - **addict** — She's a drug addict who just got out of jail. — нет перевода
@@ -3038,7 +3038,7 @@
 - **addiction** — And this particular one is about cigarette addiction. — нет перевода
 - **addiction** — And indeed, it has all of the characteristics of addiction. — нет перевода
 - **addiction** — I have a slight office supply addiction, but that's another talk. — нет перевода
-- **addiction** — Cullen said Smithers "perpetuated, on a massive scale, the vicious cycle of addiction, despair, and destruction." — нет перевода
+- **addiction** — Cullen said Smithers "perpetuated, on a massive scale, the vicious cycle of addiction, despair, and destruction." — перевод модели
 - **adequate** — You know, for such a handsome guy, you've got more than an adequate sense of humor. — перевод модели
 - **adequate** — We're getting concerned that Lily hasn't developed an adequate sense of empathy. — перевод модели
 - **adequate** — Listen. Ninel Nikolayevna is not capable, but still mentally adequate. — перевод модели
@@ -3070,7 +3070,7 @@
 - **adoption** — We want to accelerate adoption of sustainable building and development practices. — нет перевода
 - **adoption** — So, they said, "Fine, the permanent nature of adoption is for you." — нет перевода
 - **adoption** — They are sold in the name of adoption. — нет перевода
-- **adoption** — The Norwegian national assembly voted Wednesday to change the existing marriage and adoption laws. — нет перевода
+- **adoption** — The Norwegian national assembly voted Wednesday to change the existing marriage and adoption laws. — перевод модели
 - **adorable** — How are we supposed to compete against a bunch of adorable old people? — нет перевода
 - **adorable** — You're a smart, successful young man with an adorable, little belly. — нет перевода
 - **adorable** — Purple shells were her favorite and she had this adorable giggle. — нет перевода
@@ -3115,7 +3115,7 @@
 - **advisory** — But I think I would be better suited for an advisory role. — нет перевода
 - **advisory** — You've, uh, shifted funds away from the Cotton Advisory Committee, and the Tropical Tuna Commission. — нет перевода
 - **advisory** — Now, what I need from you tonight are volunteers for the musical's advisory committee. — нет перевода
-- **advisory** — A majority of the country's religious advisory Council of Senior Scholars had agreed with the amendments. — нет перевода
+- **advisory** — A majority of the country's religious advisory Council of Senior Scholars had agreed with the amendments. — перевод модели
 - **affair** — To stop the truth about their affair getting out. — перевод модели
 - **affair** — You were having an affair with Michael Reynolds? — нет перевода
 - **affair** — Do you think he's having an affair or something? — перевод модели
@@ -3131,7 +3131,7 @@
 - **affiliation** — Finally, there is also reputation risk to consider for individuals and organizations that continue to maintain an affiliation with the tobacco industry. — нет перевода
 - **affiliation** — You could make guesses about my ethnicity, my political affiliation, my religious beliefs. — нет перевода
 - **affiliation** — We go beyond the Government in the Sunshine Act about drug company affiliations, and we talk about how we're paid. — нет перевода
-- **affiliation** — Members of the Affiliations Committee got together for a breakfast before heading to the conference. — нет перевода
+- **affiliation** — Members of the Affiliations Committee got together for a breakfast before heading to the conference. — перевод модели
 - **aftershock** — But I should warn you that sometimes for a day or so after strange events, much like aftershocks from an earthquake. — нет перевода
 - **aftershock** — Radio New Zealand reported more than a dozen aftershocks, some as strong as 5.4, were recorded. — нет перевода
 - **afterwards** — But afterwards, after the funerals, nothing is quick. — нет перевода
@@ -3219,7 +3219,7 @@
 - **algae** — The first is that we have fossils of algae from 3.5 billion years ago. — нет перевода
 - **algae** — If you choose the right microbes, the microbes will eat the algae. — нет перевода
 - **algae** — And the algae give the corals sugar, and the corals give the algae nutrients and protection. — нет перевода
-- **algae** — The algae produces a neurotoxin that can disable nerves in both humans and fish. — нет перевода
+- **algae** — The algae produces a neurotoxin that can disable nerves in both humans and fish. — перевод модели
 - **alibi** — The nightclub will conceal my base underneath and provide an alibi for where Oliver Queen spends his nights. — нет перевода
 - **alibi** — Are you saying you want to use a goat as your alibi? — нет перевода
 - **alibi** — But now we've established my alibi, perhaps we can move on to find the real killer. — нет перевода
@@ -3234,7 +3234,7 @@
 - **alike** — No two poles alike, no straight lines, no two-by-fours here. — нет перевода
 - **alike** — Nobody noticed the gnarly stuff sort of looked alike. — нет перевода
 - **alike** — Every single grain is different. There are no two grains of sand alike in the world. — нет перевода
-- **alike** — In many of these games, non-player characters and players alike sell items to one another. — нет перевода
+- **alike** — In many of these games, non-player characters and players alike sell items to one another. — перевод модели
 - **alive** — Yeah, some guy was found in a Dumpster, barely alive. — перевод модели
 - **alive** — If I don't come back, and you get cornered, you might not wanna get taken alive. — перевод модели
 - **alive** — And if your husband wants to see you alive again, he'll have to meet my demands. — нет перевода
@@ -3339,7 +3339,7 @@
 - **ambiguity** — In addition to exploring ambiguity, kōans often ridiculed characters claiming total understanding of the world around them. — нет перевода
 - **ambiguity** — We all hate moral ambiguity in some sense, and yet it is also absolutely necessary. — нет перевода
 - **ambiguity** — We can embrace ambiguity, we understand paradox, we're conscious, we're weird, we're quirky. — нет перевода
-- **ambiguity** — McCain argued that American soldiers need clarity and "are not served by ambiguity". — нет перевода
+- **ambiguity** — McCain argued that American soldiers need clarity and "are not served by ambiguity". — перевод модели
 - **ambition** — But if you mean standing up for the truth, then yes, you are right. That is my ambition, Your Majesty. — нет перевода
 - **ambition** — You of all people should understand blind ambition. — нет перевода
 - **ambition** — When I was 15, my greatest ambition was to date a boy with a car. — нет перевода
@@ -3355,7 +3355,7 @@
 - **amendment** — I have been fighting for the Equal Rights Amendment, which has been dead for 40 years. — нет перевода
 - **amendment** — They believe deeply in the Second Amendment right to own those guns. — нет перевода
 - **amendment** — Here, they called for a constitutional amendment granting them the right to vote. — нет перевода
-- **amendment** — A majority of the country's religious advisory Council of Senior Scholars had agreed with the amendments. — нет перевода
+- **amendment** — A majority of the country's religious advisory Council of Senior Scholars had agreed with the amendments. — перевод модели
 - **amidst** — And now, amidst a day of wonders, one wonder more. — нет перевода
 - **amidst** — Your only genetic weakness amidst so many new strengths. — нет перевода
 - **amidst** — But every now and then, amidst the garbage, you stumble across that one timeless gem. — нет перевода
@@ -3363,7 +3363,7 @@
 - **amidst** — When I was in Greenland, I scattered my mother's ashes amidst the melting ice. — нет перевода
 - **amidst** — But none of these tools allow you to value high-priority information amidst all of the photos and well-wishes. — нет перевода
 - **amidst** — I am very happy and honored to be amidst very, very innovative and intelligent people. — нет перевода
-- **amidst** — Panic struck in Dendermonde amidst fears that the man would attack more crèches or schools. — нет перевода
+- **amidst** — Panic struck in Dendermonde amidst fears that the man would attack more crèches or schools. — перевод модели
 - **amongst** — I am living amongst the natives in the remote and tiny island of Kauai. — перевод модели
 - **amongst** — What's a couple of million dollars amongst friends, huh? — перевод модели
 - **amongst** — I am sure that amongst your many gifts, Moray, you have the capacity to change. — нет перевода
@@ -3467,7 +3467,7 @@
 - **antibody** — And my antibody regulates my proteins for that dramatic change. — нет перевода
 - **antibody** — And with these types of antibodies, we know humans can make them. — нет перевода
 - **antibody** — This, for example, is an antibody staining against serotonin transporters in a slice of mouse brain. — нет перевода
-- **antibody** — The antibodies of the NicVax last up to 12 months within the human body. — нет перевода
+- **antibody** — The antibodies of the NicVax last up to 12 months within the human body. — перевод модели
 - **antique** — I'm saying that Goldstein clearly had an interest in antique guns. — нет перевода
 - **antique** — But they do have these things called antique rugs that are great for peeing on. — нет перевода
 - **antique** — Um, my, uh, my circuit boards, a-a-and an antique bird cage, and hockey stuff. — нет перевода
@@ -3688,7 +3688,7 @@
 - **assembly** — The right of assembly and the right to demonstrate are restricted there. — нет перевода
 - **assembly** — So you can literally use these as the tiny components in the assembly process. — нет перевода
 - **assembly** — My mother worked on farms, then on a car assembly line, working six days, double shifts. — нет перевода
-- **assembly** — What should be the first order of business in the 39th Legislative Assembly? — нет перевода
+- **assembly** — What should be the first order of business in the 39th Legislative Assembly? — перевод модели
 - **assessment** — Well, I've hardly completed my assessment, but I do have some concerns. — перевод модели
 - **assessment** — Well, first, I don't think that's a fair assessment. — нет перевода
 - **assessment** — But she's going to need a psych assessment. — перевод модели
@@ -3760,7 +3760,7 @@
 - **attacker** — The defensive octopus tries to face away from the attacker until it's the critical moment it knows there's no way to avoid a fight. — нет перевода
 - **attacker** — Before they had crossed halfway, the water returned in a wave higher than anyone had ever seen, drowning the attackers. — нет перевода
 - **attacker** — This gives a tremendous advantage to the attacker, because the defender doesn't know who to fight back against. — нет перевода
-- **attacker** — The attackers were shot by police and the hotel security guards. — нет перевода
+- **attacker** — The attackers were shot by police and the hotel security guards. — перевод модели
 - **attendance** — Some of the biggest names in Chicago's business community will be in attendance. — перевод модели
 - **attendance** — I thank you all in advance for your unanimous support and mandatory attendance. — перевод модели
 - **attendance** — Attendance was mandatory, so no one here could have killed Garrison Boyd. — нет перевода
@@ -3928,7 +3928,7 @@
 - **balloon** — You learn that the balloons are possible because there's some material that will work for them. — нет перевода
 - **balloon** — Because in the balloon, like in life, we go very well in unforeseen directions. — нет перевода
 - **balloon** — This kind of diagram is called a balloon race. — нет перевода
-- **balloon** — The balloon climbed into the air before collapsing in a residential area in the park. — нет перевода
+- **balloon** — The balloon climbed into the air before collapsing in a residential area in the park. — перевод модели
 - **ban** — Did the way you advertise to get customers change from before the ban to now? — перевод модели
 - **ban** — We're trying to get a job done here and some pen pusher bans overtime. — перевод модели
 - **ban** — Some of my interlocutors do not accept the smoking ban. — перевод модели
@@ -4105,7 +4105,7 @@
 - **beef** — We could much better change from meat, from beef, to insects. — нет перевода
 - **beef** — We are feeding our kids antibiotics in beef and other animal protein every day. — нет перевода
 - **beef** — And because local religious beliefs prohibit eating beef, scavengers often consume cattle carcasses. — нет перевода
-- **beef** — The culture is a beef extract similar to Bovril, the ABC (Australian Broadcasting Corporation) reported. — нет перевода
+- **beef** — The culture is a beef extract similar to Bovril, the ABC (Australian Broadcasting Corporation) reported. — перевод модели
 - **beetle** — Whereas beetles seem to knock about in crowds. — нет перевода
 - **beetle** — Odds are that someone will recognize this beetle and call in a tip. — нет перевода
 - **beetle** — He has a beetle for a pet? Yes. — нет перевода
@@ -4347,7 +4347,7 @@
 - **bolt** — He said his mom put a bolt on the inside of his closet. — нет перевода
 - **bolt** — There's a bolt here, I can feel it. — нет перевода
 - **bolt** — A door. Put a plank inside the door, it's a door bolt. — нет перевода
-- **bolt** — Her tattoos have even been reproduced to the last detail, including one of a lightning bolt. — нет перевода
+- **bolt** — Her tattoos have even been reproduced to the last detail, including one of a lightning bolt. — перевод модели
 - **bomber** — Do you reckon this is connected, then, the bomber? — нет перевода
 - **bomber** — We find that person, we find the bomber. — нет перевода
 - **bomber** — Right, maybe even the skin from the suicide bomber. — нет перевода
@@ -4612,7 +4612,7 @@
 - **bubble** — They're like soap bubbles that disappear when we touch them. — нет перевода
 - **bubble** — These waves make bubbles; the bubbles break, and when they do, they make noise. — нет перевода
 - **bubble** — The bubbles will move to the target areas. — нет перевода
-- **bubble** — Four small leaks of what appear to oil bubbles were detected during this survey. — нет перевода
+- **bubble** — Four small leaks of what appear to oil bubbles were detected during this survey. — перевод модели
 - **bud** — Good to have you back, bud. — нет перевода
 - **bud** — I like my garden peaceful and quiet with big, beautiful, blooming buds. — нет перевода
 - **bud** — So, in that sense he's a bit of a worm in the bud. — нет перевода
@@ -4626,7 +4626,7 @@
 - **buddy** — My buddy Nathan has been working to hack the EEG to build a mind-reading machine. — нет перевода
 - **buddy** — He and his buddies, they were older, and they were pretty mean. — нет перевода
 - **buddy** — When a user screams into scream buddy, their scream is silenced. — нет перевода
-- **buddy** — Soldiers can also send in pictures of themselves, their buddies, or their living quarters. — нет перевода
+- **buddy** — Soldiers can also send in pictures of themselves, their buddies, or their living quarters. — перевод модели
 - **bug** — Now, to leave a nice, clean trail of bugs out of the swamp. — нет перевода
 - **bug** — And with 17 advantages, just enough to release the bugs. — нет перевода
 - **bug** — Man, she'd crush you like a damn bug. Ooh, yeah! — нет перевода
@@ -4795,7 +4795,7 @@
 - **calamity** — Not one calamity, but calamities too many to number. — нет перевода
 - **calamity** — However, I trust that by that day, we shall have passed this present financial calamity. — нет перевода
 - **calamity** — And it's also something that resides in each of us, to close what I think are the two big calamities in the world today. — нет перевода
-- **calamity** — Botolan town hit by a flash flood has been declared as in a state of calamity. — нет перевода
+- **calamity** — Botolan town hit by a flash flood has been declared as in a state of calamity. — перевод модели
 - **calf** — Calves of steel, but he has a weak spot. — нет перевода
 - **calf** — Even the calf wants out of this stupid world. — нет перевода
 - **calf** — My father is going to kill a calf and two pigs. — нет перевода
@@ -4817,7 +4817,7 @@
 - **camel** — And the fellow said, "Well, if it's large enough, there ought to be camels there." — нет перевода
 - **camel** — We rode camels in Northern Africa and mushed on dog sleds near the North Pole. — нет перевода
 - **camel** — They went back up, and the Bedouin, each Bedouin, four of them, got behind each of the camels with a little whip. — нет перевода
-- **camel** — Camels are not normally aggressive, but can become more dangerous if treated as pets. — нет перевода
+- **camel** — Camels are not normally aggressive, but can become more dangerous if treated as pets. — перевод модели
 - **cancer** — Everybody's afraid to say no to the lady with cancer. — перевод модели
 - **cancer** — The cancer had already spread when they discovered it. — нет перевода
 - **cancer** — It was really lumpy, everybody thought I had breast cancer. — перевод модели
@@ -4910,7 +4910,7 @@
 - **cargo** — The transport leaves in a few moments, with or without its cargo. — нет перевода
 - **cargo** — Seven million ship cargo containers come into the United States every year. — нет перевода
 - **cargo** — The robots can be used for transporting cargo. — нет перевода
-- **cargo** — NASA is awaiting the arrival of very precious cargo from space. — нет перевода
+- **cargo** — NASA is awaiting the arrival of very precious cargo from space. — перевод модели
 - **carpet** — Come on, Rudy, we need a carpet, not a trunk. — перевод модели
 - **carpet** — So it's not a magic carpet, it's an airplane? — перевод модели
 - **carpet** — Maybe tonight we should sneak in and shampoo her carpet. — перевод модели
@@ -5018,7 +5018,7 @@
 - **celebrity** — We are very fraught with anxiety about being watched, but then we obsess over celebrity. — нет перевода
 - **celebrity** — And what followed was a cascade of fake porn videos featuring people's favorite female celebrities. — нет перевода
 - **celebrity** — They told me a list of inspirations: blogs, celebrity news, fashion information. — нет перевода
-- **celebrity** — According to the Daily Mail the chefs cooked the celebrity tagliatelle ragu, veal, and chocolate tiramisu. — нет перевода
+- **celebrity** — According to the Daily Mail the chefs cooked the celebrity tagliatelle ragu, veal, and chocolate tiramisu. — перевод модели
 - **celestial** — To them these stars carried the celestial bureaucrat on his rounds about the sky seated on the clouds and accompanied by his eternally hopeful petitioners. — нет перевода
 - **celestial** — What were those strange and beautiful celestial visitors that appeared without warning from time to time? — нет перевода
 - **celestial** — The order comes from high up on the celestial chain of command. — нет перевода
@@ -5034,7 +5034,7 @@
 - **cemetery** — People visited cemeteries for funerals, but also for anniversaries, holidays, or simply an afternoon outdoors. — нет перевода
 - **cemetery** — But anyway, the council granted these people permission, and they're now trying to build their cemetery. — нет перевода
 - **cemetery** — This was taken under the Montparnasse Cemetery where most of the ossuaries are located. — нет перевода
-- **cemetery** — Only former Presidents are buried at the cemetery. — нет перевода
+- **cemetery** — Only former Presidents are buried at the cemetery. — перевод модели
 - **ceremony** — The only thing I need to move is the senator swearing-in ceremony, so we're good. — перевод модели
 - **ceremony** — Isn't my offering up my house for the ceremony enough, Lloyd? — перевод модели
 - **ceremony** — She was helping me look for Lucy before the ceremony started. — перевод модели
@@ -5050,7 +5050,7 @@
 - **certificate** — "I have two medical certificates to prove it." — нет перевода
 - **certificate** — It's the same way that a military medal or a wedding certificate might be. — нет перевода
 - **certificate** — They just finished their Kenyan certificate of secondary education. — нет перевода
-- **certificate** — Once tiles are completed and returned for the event, participants receive a gift certificate for $5. — нет перевода
+- **certificate** — Once tiles are completed and returned for the event, participants receive a gift certificate for $5. — перевод модели
 - **chain** — I did not start this chain of events. — перевод модели
 - **chain** — And thus began the chain of mistakes that has led us both here. — перевод модели
 - **chain** — Yeah, if you like the taste of bicycle chain. — перевод модели
@@ -5163,7 +5163,7 @@
 - **cherry** — They bought a souped-up jitney, was a cherry red '53. — нет перевода
 - **cherry** — The bean is actually inside this fruit called the coffee cherry. — нет перевода
 - **cherry** — The profound convolutions on the surface of a dried cherry. — нет перевода
-- **cherry** — The shooting occurred during the annual Cherry Blossom Festival, a busy Washington tourist season. — нет перевода
+- **cherry** — The shooting occurred during the annual Cherry Blossom Festival, a busy Washington tourist season. — перевод модели
 - **chest** — When this chest is full, it's worth shall see Ashur to even greater heights. — нет перевода
 - **chest** — Pete, we're gonna cut into your chest to place a tube that will help you breathe. — перевод модели
 - **chest** — All of a sudden you had to get this off your chest? — перевод модели
@@ -5187,7 +5187,7 @@
 - **chin** — And he lost his lower jaw, his lip, his chin and his upper jaw and teeth. — нет перевода
 - **chin** — We measure these stages by connecting electrodes to the scalp, chin and chest. — нет перевода
 - **chin** — Tears drip from a chin like raindrops from a roof. — нет перевода
-- **chin** — "I will take the comments of my angry and hurt ex-wife on the chin," Groser said. — нет перевода
+- **chin** — "I will take the comments of my angry and hurt ex-wife on the chin," Groser said. — перевод модели
 - **chip** — Photonic chips can help break open wireless bandwidth limitations, too. — перевод модели
 - **chip** — Superconducting qubit quantum computers do the same thing in a different way: using a chip with electrical circuits instead of an ion trap. — перевод модели
 - **chip** — Different chips can be printed to diagnose different diseases. — перевод модели
@@ -5289,7 +5289,7 @@
 - **clearance** — Now, are you gonna call the Harbor Master and get us clearance to leave, or not? — нет перевода
 - **clearance** — I got a security clearance. — нет перевода
 - **clearance** — Real security, security checks, security watch, security clearance. — нет перевода
-- **clearance** — For the first quarter, Traralgon doubled Maffra's centre clearances and were ahead on inside fifties. — нет перевода
+- **clearance** — For the first quarter, Traralgon doubled Maffra's centre clearances and were ahead on inside fifties. — перевод модели
 - **clever** — But you get a lot of these clever notions, do you? — нет перевода
 - **clever** — See, you're cute, and you're clever, but your timing sucks. — нет перевода
 - **clever** — Then he goes on to say we're not clever. — нет перевода
@@ -5348,7 +5348,7 @@
 - **closure** — I need a setup for a flap closure of an open chest. — нет перевода
 - **closure** — The sudden expansion of the diaphragm would raise air from the stomach, while a closure of the glottis would prevent milk from entering the lungs. — нет перевода
 - **closure** — And of course, these measures, things like school closures, and other things that just attempt to reduce the social mixing of a population. — нет перевода
-- **closure** — NUT Cymru, a Welsh teachers' union, is worried about the closure. — нет перевода
+- **closure** — NUT Cymru, a Welsh teachers' union, is worried about the closure. — перевод модели
 - **clothing** — I was just saying we've asked forensics to examine Danny's clothing in greater detail. — перевод модели
 - **clothing** — We found traces of Jewel's blood and some of her clothing burnt in your fireplace. — перевод модели
 - **clothing** — So, oftentimes, the victim's clothing can lead to clues about their identity. — перевод модели
@@ -5524,7 +5524,7 @@
 - **commonly** — Since this is how you commonly handle your disputes, we can handle it in that manner. — нет перевода
 - **commonly** — This is very commonly used in these kind of systems. — нет перевода
 - **commonly** — So these are just a few of what are commonly known as smart materials. — нет перевода
-- **commonly** — Autism commonly affects the ability to interact socially and is associated with repetitive behavior. — нет перевода
+- **commonly** — Autism commonly affects the ability to interact socially and is associated with repetitive behavior. — перевод модели
 - **comparison** — Do you want to draw a comparison between Mike Kresteva and your husband? — перевод модели
 - **comparison** — I don't know how Lebron would feel about that comparison. — перевод модели
 - **comparison** — And the DNA comparison, it tells us how. — перевод модели
@@ -5540,7 +5540,7 @@
 - **compassion** — And then if we're motivated to act on sympathy, I call that compassion. — нет перевода
 - **compassion** — So, compassion means to feel the feelings of others, and the human being actually is compassion. — нет перевода
 - **compassion** — Older people can view injustice with compassion, but not despair. — нет перевода
-- **compassion** — Joyce D'Silva, a spokesperson for Compassion in World Farming agreed with Pachuari. — нет перевода
+- **compassion** — Joyce D'Silva, a spokesperson for Compassion in World Farming agreed with Pachuari. — перевод модели
 - **compassionate** — I've been tended to with most compassionate care Within these walls. — нет перевода
 - **compassionate** — He must be courageous, strong, compassionate, and above all, relentless in the pursuit of truth. — нет перевода
 - **compassionate** — You will never find a more civilized queen, nor a more compassionate mother. — нет перевода
@@ -5622,7 +5622,7 @@
 - **comrade** — But even as he fled, he managed to slay some Scythians and rescue a few comrades. — нет перевода
 - **comrade** — Hercules held them off single-handedly, before his comrades joined the fray. — нет перевода
 - **comrade** — So every year, June 16, we will commemorate all those comrades or students who died. — нет перевода
-- **comrade** — His family is praying for his, "safe return to his comrades and then to our family." — нет перевода
+- **comrade** — His family is praying for his, "safe return to his comrades and then to our family." — перевод модели
 - **concentration** — A swirling mix of tastes and concentrations, flavours and gradients. — перевод модели
 - **concentration** — You're moving smoothly and slowly, Jack. Carrying your concentration like a brimming cup. — перевод модели
 - **concentration** — "K.Tzetnik" was the acronym KZ, short for Konzentrationslager, (concentration camp). — перевод модели
@@ -5692,7 +5692,7 @@
 - **congestion** — And with it, comes congestion, and we lose mobility, and so on and so forth. — нет перевода
 - **congestion** — We have to solve the pollution, we have to solve the congestion -- but that's not what interests me in this speech. — нет перевода
 - **congestion** — So with cities, you also have congestion and pollution and disease and all these negative things. — нет перевода
-- **congestion** — Transportation to fires is also an issue due to narrow roads, low electrical wires and congestion. — нет перевода
+- **congestion** — Transportation to fires is also an issue due to narrow roads, low electrical wires and congestion. — перевод модели
 - **consciousness** — Now the host needs to be biological, able to cognate, but without its own governing consciousness. — нет перевода
 - **consciousness** — Yeah, representing an ascent from a lower sphere of consciousness to a higher one. — нет перевода
 - **consciousness** — The Captain's consciousness is still under the control of this place. — нет перевода
@@ -5708,7 +5708,7 @@
 - **consecutive** — Now, it's no surprise that when you add consecutive Fibonacci numbers, you get the next Fibonacci number. Right? — нет перевода
 - **consecutive** — And these are consecutive slices through this very, very tiny block of tissue. — нет перевода
 - **consecutive** — And we did this for 12 hours every night for 24 consecutive nights. — нет перевода
-- **consecutive** — Dr. Scambos said "The consecutive record-low extents make it pretty certain a long-term decline is underway." — нет перевода
+- **consecutive** — Dr. Scambos said "The consecutive record-low extents make it pretty certain a long-term decline is underway." — перевод модели
 - **consent** — And then what do I do with these consent forms she just signed? — нет перевода
 - **consent** — Okay, so we need to have a serious talk about consent. — нет перевода
 - **consent** — New legislation requires us to obtain the relatives' consent if we want to dissect a corpse. — нет перевода
@@ -5750,7 +5750,7 @@
 - **consistently** — Yet we know facial recognition is not fail proof, and labeling faces consistently remains a challenge. — нет перевода
 - **consistently** — We can reward effort consistently as everything fields together. — нет перевода
 - **consistently** — They make them coherent over sustained periods of time, and they ensure that what they do is consistently implemented. — нет перевода
-- **consistently** — Are there columnists where you receive consistently positive or consistently negative responses to? — нет перевода
+- **consistently** — Are there columnists where you receive consistently positive or consistently negative responses to? — перевод модели
 - **conspiracy** — Conspiracy theories make my lips get all chapped. — перевод модели
 - **conspiracy** — He was forced to sit on a criminal conspiracy. — перевод модели
 - **conspiracy** — He saw a conspiracy when everyone else turned away. — нет перевода
@@ -5799,7 +5799,7 @@
 - **consumption** — Consumption, in that sense, is an expression of their productive potential. — нет перевода
 - **consumption** — And what it does essentially is to stimulate further consumption growth. — нет перевода
 - **consumption** — We have to come back to the right scale when it comes to energy consumption. — нет перевода
-- **consumption** — Other surveys have found that underage drinkers account for 20% of alcohol consumption. — нет перевода
+- **consumption** — Other surveys have found that underage drinkers account for 20% of alcohol consumption. — перевод модели
 - **contemporary** — The idea of using a catapult does have a contemporary parallel. — перевод модели
 - **contemporary** — Obelisk Contemporary Ballet Theater presents Flight Of The Swan. — перевод модели
 - **contemporary** — You weren't able to engage your passion for contemporary art in our little town. — перевод модели
@@ -5882,7 +5882,7 @@
 - **conversion** — I'll try anyway. It all begins with hysteria, conversion hysteria. — нет перевода
 - **conversion** — Animal protein has a tendency to block the conversion of vitamin D to the active form. — нет перевода
 - **conversion** — Your pancreas makes insulin to bring it back down, which is good, but insulin accelerates the conversion of calories into fat. — нет перевода
-- **conversion** — A try to Mils Muliaina and a subsequent Carter conversion made the score 38 to 14. — нет перевода
+- **conversion** — A try to Mils Muliaina and a subsequent Carter conversion made the score 38 to 14. — перевод модели
 - **conviction** — No convictions, nothing so much as a parking fine. — перевод модели
 - **conviction** — Multiple rape convictions, set up hidden cameras in women's restrooms. — перевод модели
 - **conviction** — She's an exotic dancer with convictions for fraud, theft and prostitution. — нет перевода
@@ -5942,7 +5942,7 @@
 - **corpse** — I became paranoid, and began to hallucinate that rotting corpses were coming towards me. — нет перевода
 - **corpse** — He survived to cut up corpses as an anatomist, studying organs shared across species. — нет перевода
 - **corpse** — And I am pleased to report that innovation has touched the world of corpse disposal. — нет перевода
-- **corpse** — Whitton claims the creature was walking "parallel" to them as they hauled out the corpse. — нет перевода
+- **corpse** — Whitton claims the creature was walking "parallel" to them as they hauled out the corpse. — перевод модели
 - **correctly** — Reading a river correctly can mean the difference between life and death. — нет перевода
 - **correctly** — If I'm understanding this correctly, they have significantly reduced the incubation and prodrome periods. — нет перевода
 - **correctly** — If I understand this correctly, this is how it works. — нет перевода
@@ -5958,10 +5958,10 @@
 - **corrupt** — Because this corrupt elite in that region has lost even the power of deception. — нет перевода
 - **corrupt** — (Music) Text: You can say a jury is corrupt. — нет перевода
 - **corrupt** — Your country talks about democracy, but you support corrupt governments like my own. — нет перевода
-- **corrupt** — Calling Thaksin "unusually rich," the committee said Thaksin had obtained the money through corrupt means. — нет перевода
+- **corrupt** — Calling Thaksin "unusually rich," the committee said Thaksin had obtained the money through corrupt means. — перевод модели
 - **costume** — You know, if our killer's dressing his victims in these costumes, I bet we can ID the manufacturer and find out where he got 'em. — нет перевода
 - **costume** — I got invited to speak to the people who dress up in big stuffed animal costumes to perform at sporting events. — нет перевода
-- **costume** — We’re like the weekend warriors who put on costumes and re-enact the Civil War. — нет перевода
+- **costume** — We’re like the weekend warriors who put on costumes and re-enact the Civil War. — перевод модели
 - **couch** — Hey, I just spilled grape juice on the couch and kind of blamed it on you. — нет перевода
 - **couch** — She sleeps face down on the couch in the teachers' lounge. — нет перевода
 - **couch** — I'm not disappointed. I'm a scientist, and mankind's greatest creation is sitting on my couch. — нет перевода
@@ -6031,7 +6031,7 @@
 - **courtroom** — And we know there are system failures happening everywhere that bring people to our courtrooms. — нет перевода
 - **courtroom** — Every addict in the courtroom lowered their head. — нет перевода
 - **courtroom** — Well I went into the courtroom. — нет перевода
-- **courtroom** — The Disney attorney reentered the courtroom in costume, with Hill in costume. — нет перевода
+- **courtroom** — The Disney attorney reentered the courtroom in costume, with Hill in costume. — перевод модели
 - **cousin** — It seems like you two are cousins. — перевод модели
 - **cousin** — My cousin called me. She has a boy at John Mac, ninth grade. — перевод модели
 - **cousin** — That's Luna's cousin on his father's side. — перевод модели
@@ -6127,7 +6127,7 @@
 - **creepy** — "Lolita" has as a creepy four in the morning. — нет перевода
 - **creepy** — I thought it would be creepy to hear my own voice coming from a computer. — нет перевода
 - **creepy** — It was a very creepy walk through the mall. — нет перевода
-- **creepy** — The cast of ghouls includes a human doll, several creepy clowns and other scary attractions. — нет перевода
+- **creepy** — The cast of ghouls includes a human doll, several creepy clowns and other scary attractions. — перевод модели
 - **crew** — Five crew, six deceased in transfer cases en route from Kandahar to Dover Air Force Base. — нет перевода
 - **crew** — This is Five, another member of our crew. — перевод модели
 - **crew** — Captain Brooke activates that device, taking the base and all her crew members with her. — перевод модели
@@ -6208,7 +6208,7 @@
 - **crutch** — The faithful come in their wheelchairs and crutches, and so on. — нет перевода
 - **crutch** — I remember, she had some sort of injury to her ankle, an Ace bandage, and she had crutches. — нет перевода
 - **crutch** — So I stand here today as you see now, walking without crutches or a cane. — нет перевода
-- **crutch** — Panek requires crutches after he was shot during his arrest by the Syrian army in Homs. — нет перевода
+- **crutch** — Panek requires crutches after he was shot during his arrest by the Syrian army in Homs. — перевод модели
 - **cryptic** — Mm, the deep web is a cryptic place. — нет перевода
 - **cryptic** — But let me be cryptic for a minute, will ya? ! — нет перевода
 - **cryptic** — Lucien's witch Alexis left her clues in a rather cryptic puzzle. — нет перевода
@@ -6287,7 +6287,7 @@
 - **custody** — The children are deemed unsafe and removed from the home, and placed in state custody for a specified period of time. — нет перевода
 - **custody** — It would be two years before she regained custody of Peter. — нет перевода
 - **custody** — He was later killed while in custody. — нет перевода
-- **custody** — They are in custody at the Hennepin County Jail pending charges. — нет перевода
+- **custody** — They are in custody at the Hennepin County Jail pending charges. — перевод модели
 - **custom** — And what are we to do with his customs? — перевод модели
 - **custom** — It's our custom to marry my brother's widow, become a father to his child. — перевод модели
 - **custom** — Maybe you trod on one of their ridiculous customs without knowing it. — нет перевода
@@ -6458,7 +6458,7 @@
 - **decent** — The most important thing is that they all get a decent education. — нет перевода
 - **decent** — Almost three-quarters say their income doesn't cover basic services like food, water, electricity, and decent housing. — нет перевода
 - **decent** — I'm talking about the amount of time we all have in order to put a decent meal on the table. — нет перевода
-- **decent** — My lads showed we have a decent team again. — нет перевода
+- **decent** — My lads showed we have a decent team again. — перевод модели
 - **deception** — He could have said it really happened without showing any signs of deception. — нет перевода
 - **deception** — A lot of things, I know, and I'm sorry for the deception. — нет перевода
 - **deception** — The system by which we call this is sexual deception. — нет перевода
@@ -6506,10 +6506,10 @@
 - **deer** — Much more significantly, they radically changed the behavior of the deer. — нет перевода
 - **deer** — Or, really, any other kind of deer. — нет перевода
 - **deer** — A deer freezes very, very still, poised to run away. — нет перевода
-- **deer** — They proposed to cull about half each year out of the estimated 1.5 million deer population. — нет перевода
+- **deer** — They proposed to cull about half each year out of the estimated 1.5 million deer population. — перевод модели
 - **default** — Then there's no need to say that the price for debt default is death. — нет перевода
 - **default** — What is the default setting if people do nothing, if they keep procrastinating, if they don't check the boxes? — нет перевода
-- **default** — The RDP is enabled by default on Windows XP Media Center Edition. — нет перевода
+- **default** — The RDP is enabled by default on Windows XP Media Center Edition. — перевод модели
 - **defeat** — So I admit defeat, and then he reaches out to start a conversation. — нет перевода
 - **defeat** — They'll chalk it up as a colossal defeat. — перевод модели
 - **defeat** — All right, fair enough. I admit defeat. You guys have the biggest icicles. — перевод модели
@@ -6549,7 +6549,7 @@
 - **defensive** — As a defensive measure, the enemy country responds by unleashing a defensive cyberattack that results in the allied nations' power grids going down. — нет перевода
 - **defensive** — The immune system relies on millions of defensive white blood cells, also known as leukocytes, that originate in our bone marrow. — нет перевода
 - **defensive** — Unlike modern turtles, it couldn’t retract its head into its shell, but had defensive spines on its neck. — нет перевода
-- **defensive** — Unlike the first game, this one was marked by impressive defensive efforts from both sides. — нет перевода
+- **defensive** — Unlike the first game, this one was marked by impressive defensive efforts from both sides. — перевод модели
 - **definition** — The black hole, you would think, is something, well, by definition, light can't escape from. — перевод модели
 - **definition** — We couldn't remember that, by definition, because we weren't there. — перевод модели
 - **definition** — Cary, what is your definition of a lie? — перевод модели
@@ -6596,7 +6596,7 @@
 - **denial** — It goes into a sort of denial -- it gates the signals. — нет перевода
 - **denial** — Denial, by the way, apparently is also one of my things. — нет перевода
 - **denial** — So, this is a topic that normally inspires fear and denial. — нет перевода
-- **denial** — French law criminalizes incitation to racial hatred, as well as the denial of the Holocaust. — нет перевода
+- **denial** — French law criminalizes incitation to racial hatred, as well as the denial of the Holocaust. — перевод модели
 - **dense** — The higgs field interacts more strongly with dense, heavy objects than light ones. — нет перевода
 - **dense** — There are other tiny creatures which take advantage of dense urban populations. — нет перевода
 - **dense** — Two-an ice bullet is only a third as dense as lead. — нет перевода
@@ -6670,7 +6670,7 @@
 - **desperate** — A desperate plea to doctors to take pain seriously in patients' lives. — нет перевода
 - **desperate** — Video: (Baby crying) When you look at patients with this condition, they seem desperate to breathe. — нет перевода
 - **desperate** — By connecting a tribe of people who are desperate to be connected to each other. — нет перевода
-- **desperate** — Instead he emphasized the desperate need of Somalians for assistance. — нет перевода
+- **desperate** — Instead he emphasized the desperate need of Somalians for assistance. — перевод модели
 - **desperately** — She desperately wanted to improve his quality of life. — нет перевода
 - **desperately** — I wanted to leave desperately, but I would have looked like a complete coward. — нет перевода
 - **desperately** — And so desperately wants to get back in. — нет перевода
@@ -6694,7 +6694,7 @@
 - **destiny** — Now, which would you rather be? A grid, or manifest destiny? — нет перевода
 - **destiny** — She believes, "Yes, this is it, this is what my destiny is about." — нет перевода
 - **destiny** — He said, "Choice, not chance, determines your destiny." — нет перевода
-- **destiny** — Wheelock was collecting biological samples to place into the Human Research Facility which is a science rack in the station's Destiny module. — нет перевода
+- **destiny** — Wheelock was collecting biological samples to place into the Human Research Facility which is a science rack in the station's Destiny module. — перевод модели
 - **destruction** — Are you so self-involved to notice the immeasurable destruction you've wrought to the country? — перевод модели
 - **destruction** — I mean, who would've thought that bringing celestial objects to Earth might lead to such destruction? — перевод модели
 - **destruction** — And will only produce further imbalance, fragmentation, distortion, and invariably, destruction. — перевод модели
@@ -6710,7 +6710,7 @@
 - **destructive** — But algorithms can go wrong, even have deeply destructive effects with good intentions. — нет перевода
 - **destructive** — Black holes are among the most destructive objects in the universe. — нет перевода
 - **destructive** — AI can be really destructive and not know it. — нет перевода
-- **destructive** — When users click an email attachment, their PCs become infected with destructive, self-replicating software. — нет перевода
+- **destructive** — When users click an email attachment, their PCs become infected with destructive, self-replicating software. — перевод модели
 - **detection** — You realize this means that Cross still has a functioning detection network. — нет перевода
 - **detection** — Well, a lot of times, these guys use public computers to avoid detection. — нет перевода
 - **detection** — Well, I'm not an expert, but I do believe there are real benefits to early detection. — нет перевода
@@ -6773,7 +6773,7 @@
 - **diary** — And then we noticed that he was also in the diary. — нет перевода
 - **diary** — Although I endorse heartily the fact that he stole her diary, it's not me. — нет перевода
 - **diary** — I read a diary of this poor senator who just keeps coming back, "Still on this subject." — нет перевода
-- **diary** — Prince Charles stirred emotions by reading extracts from a serviceman's diary. — нет перевода
+- **diary** — Prince Charles stirred emotions by reading extracts from a serviceman's diary. — перевод модели
 - **diet** — A lot of people misunderstand how a vegetarian diet works. — перевод модели
 - **diet** — No, you know, it really sucks being on a healthy diet. — перевод модели
 - **diet** — Soren, Isaac and Travis must have eaten something outside the normal diet. — перевод модели
@@ -6805,9 +6805,9 @@
 - **dignity** — We strip them of their dignity and treat them like criminals. — нет перевода
 - **dignity** — Everybody benefits from that -- those employed, of course, because they get a job and dignity. — нет перевода
 - **dignity** — The first is that dignity is more important to the human spirit than wealth. — нет перевода
-- **dignity** — Dignity in Dying, a campaign group for legalisation of assisted dying, is supporting the bill. — нет перевода
+- **dignity** — Dignity in Dying, a campaign group for legalisation of assisted dying, is supporting the bill. — перевод модели
 - **dilemma** — (Pastor) I don't know what dilemma you're facing now, but I know that you're at a crossroad and the Lord is here for you. — нет перевода
-- **dilemma** — We say: this is a fake dilemma; there is no good or bad imperialism. — нет перевода
+- **dilemma** — We say: this is a fake dilemma; there is no good or bad imperialism. — перевод модели
 - **dim** — Long did I wander the dim and icy paths of Hell. — нет перевода
 - **dim** — That means the thermostat cranked all the way up, uncomfortable furniture, dim lights that strain the eyes, and if there's food, not much of it. — нет перевода
 - **dim** — Because they're so dim, it means we can only see them if they're very close to us. — нет перевода
@@ -6858,7 +6858,7 @@
 - **disagreement** — Managing dissent is about recognizing the value of disagreement, discord and difference. — нет перевода
 - **disagreement** — You know the kinds of disagreement I mean. — нет перевода
 - **disagreement** — Now when it comes to taxes, there is more disagreement. — нет перевода
-- **disagreement** — One disagreement between the candidates concerned the issue of military strength. — нет перевода
+- **disagreement** — One disagreement between the candidates concerned the issue of military strength. — перевод модели
 - **disaster** — Well, of course I've always wanted to be a teacher, but my school's a disaster. — перевод модели
 - **disaster** — Without him, today would have been a total disaster. — перевод модели
 - **disaster** — Every time you make a call, it's a disaster! — перевод модели
@@ -6904,7 +6904,7 @@
 - **discretion** — Well, henceforth I shall be a model of discretion. — нет перевода
 - **discretion** — Despite our broad discretion, we learn to avoid risk at all cost, rendering our discretion basically useless. — нет перевода
 - **discretion** — I was then 37 years old, "an age of discretion," wrote William Trevor. — нет перевода
-- **discretion** — On the reputation of Swiss banking discretion, Thaskin was critical. — нет перевода
+- **discretion** — On the reputation of Swiss banking discretion, Thaskin was critical. — перевод модели
 - **disgust** — His hand upon my body makes me retch with disgust. — нет перевода
 - **disgust** — But that's how I express my genuine disgust for you. — нет перевода
 - **disgust** — Not if you think I could ever feel anything for you other than pure disgust. — нет перевода
@@ -7046,7 +7046,7 @@
 - **divorce** — They're terrified of the social, legal, emotional, economic consequences of divorce. — нет перевода
 - **divorce** — For one of my books, I looked at divorce data in 58 societies. — перевод модели
 - **divorce** — Otto Perez Molina, the main opposition candidate, called the divorce electoral fraud. — перевод модели
-- **dizzy** — He suffers from deafness, dizzy spells, chronic breathing difficulties and the after-effects of a disabling accident. — нет перевода
+- **dizzy** — He suffers from deafness, dizzy spells, chronic breathing difficulties and the after-effects of a disabling accident. — перевод модели
 - **dock** — I saw him once at the docks. — нет перевода
 - **dock** — I sat on the dock and waited for him. — нет перевода
 - **dock** — I came to see you... on the dock. — нет перевода
@@ -7061,7 +7061,7 @@
 - **doll** — Little girls played with Amazon dolls, and Amazons were a favorite subject on Greek vase paintings. — нет перевода
 - **doll** — It falls over, but it falls over like a rag doll, basically. — нет перевода
 - **doll** — On the right there is another robot doll, who you could get a couple of years ago. — нет перевода
-- **doll** — The cast of ghouls includes a human doll, several creepy clowns and other scary attractions. — нет перевода
+- **doll** — The cast of ghouls includes a human doll, several creepy clowns and other scary attractions. — перевод модели
 - **dome** — She thinks he must have been trapped outside the dome. — нет перевода
 - **dome** — Look, maybe if you get this thing, you could bring down the dome. — нет перевода
 - **dome** — Together, we will do this all over again, the right way, under a new dome. — нет перевода
@@ -7085,7 +7085,7 @@
 - **donation** — Imagine you can have everybody make a small donation for one pixel. — нет перевода
 - **donation** — They visibly make a living by asking for donations and by selling pairs of sticks tied with two strings. — нет перевода
 - **donation** — They will continue to secure drug donations for additional at-risk populations. — нет перевода
-- **donation** — Scores of International aid organizations are accepting donations for helping victims of the earthquake and tsunami. — нет перевода
+- **donation** — Scores of International aid organizations are accepting donations for helping victims of the earthquake and tsunami. — перевод модели
 - **donor** — It's one of the best known of these new marketplaces where a donor can go straight into a classroom and connect with what a teacher says they need. — перевод модели
 - **donor** — Allies including major donor the United States expressed reservations on a third term in Rwanda. — перевод модели
 - **doom** — We have both sinned, my son, but whose sin will bring the greatest doom upon us? — нет перевода
@@ -7219,7 +7219,7 @@
 - **duration** — It's limited in capacity, limited in duration, limited in focus. — нет перевода
 - **duration** — Some are very sharp, and some are broad, and they also have variable durations. — нет перевода
 - **duration** — So now we wanted to try to understand something about what controls the duration of this state. — нет перевода
-- **duration** — Drouin were not unimpressive as they stayed in the contest for the duration of the match. — нет перевода
+- **duration** — Drouin were not unimpressive as they stayed in the contest for the duration of the match. — перевод модели
 - **dust** — Pack her with hot rags sprinkled with wheat dust. — перевод модели
 - **dust** — Even as a boy, you needed pixie dust if you wanted to fly. — перевод модели
 - **dust** — Let's just get the dust and get out of here. — перевод модели
@@ -7431,7 +7431,7 @@
 - **elusive** — For decades, these parts were called silent areas, their function elusive. — нет перевода
 - **elusive** — Design is a slippery and elusive phenomenon, which has meant different things at different times. — нет перевода
 - **elusive** — But my point is perhaps that elusive space is what writers and artists need most. — нет перевода
-- **elusive** — Such successes proved to be increasingly elusive for Disney to manage on its own. — нет перевода
+- **elusive** — Such successes proved to be increasingly elusive for Disney to manage on its own. — перевод модели
 - **embarrassment** — Your penis has other uses besides urination and embarrassment. — нет перевода
 - **embarrassment** — You see that what you're feeling there, that's, that's embarrassment. — нет перевода
 - **embarrassment** — Yeah, for a noble purpose. To spare me the social embarrassment of having a drug-addled first cousin. — нет перевода
@@ -7916,7 +7916,7 @@
 - **explicit** — For example, I was too shy then, and I'm actually too shy now, to ask anybody to read me out loud sexually explicit material. — нет перевода
 - **explicit** — And I have to warn you, some of you might find them quite explicit. — нет перевода
 - **explicit** — And several explicit photos that he had taken of me while I was asleep, living with him in Jamaica. — нет перевода
-- **explicit** — The inside of the box included the condom and explicit instructions on how to use it. — нет перевода
+- **explicit** — The inside of the box included the condom and explicit instructions on how to use it. — перевод модели
 - **exploration** — Time, as the Doctor knows, is the key to exploration. — нет перевода
 - **exploration** — I just want this place to be about exploration. — нет перевода
 - **exploration** — People wanted to join this stream of exploration. — нет перевода
@@ -7924,7 +7924,7 @@
 - **exploration** — And this is essential to the progress of science, or exploration of what is possible. — нет перевода
 - **exploration** — This professor used state-of-the-art photography equipment to record the site, forever changing the face of exploration. — нет перевода
 - **exploration** — Is there any other use to exploration and science, other than just a sense of wonder? — нет перевода
-- **exploration** — The Japan Aerospace Exploration Agency has successfully launched another of their H-IIA space rockets. — нет перевода
+- **exploration** — The Japan Aerospace Exploration Agency has successfully launched another of their H-IIA space rockets. — перевод модели
 - **exponential** — It was continual slow, sort of exponential climb. — нет перевода
 - **exposure** — I threatened him with exposure if he failed to cooperate. — нет перевода
 - **exposure** — Allowing exposure of the right ulnea nerve just between the lower triceps and the bicep. — перевод модели
@@ -7939,7 +7939,7 @@
 - **expulsion** — From now on, zero suspensions, zero detentions, and for damn sure, zero expulsions. — нет перевода
 - **expulsion** — Any future involvement by our students in The Streets will lead to expulsion. — нет перевода
 - **expulsion** — And so I started in schools, because suspensions and expulsions have been fueling the pathway to prison for decades. — нет перевода
-- **expulsion** — Felony conviction would have resulted in an immediate expulsion from the New York State Senate. — нет перевода
+- **expulsion** — Felony conviction would have resulted in an immediate expulsion from the New York State Senate. — перевод модели
 - **exquisite** — So, if i win, i spend a night of passion with your exquisite wife. Archer: my what? — нет перевода
 - **exquisite** — I fear I have nothing so exquisite to give in return. — нет перевода
 - **exquisite** — Those exquisite Castellis are my only liquid assets of any note. — нет перевода
@@ -7991,7 +7991,7 @@
 - **extraordinarily** — Now, race is one of those topics in America that makes people extraordinarily uncomfortable. — нет перевода
 - **extraordinarily** — Regenerative medicine is an extraordinarily simple concept that everybody can understand. — нет перевода
 - **extraordinarily** — Now in an urban environment, that's extraordinarily difficult. — нет перевода
-- **extraordinarily** — Negotiations were characterized by host country's Prime Minister Tony Blair as "extraordinarily complicated". — нет перевода
+- **extraordinarily** — Negotiations were characterized by host country's Prime Minister Tony Blair as "extraordinarily complicated". — перевод модели
 - **extraordinary** — I am under extraordinary pressures on this picture, and the least you could do is give me your full support. — перевод модели
 - **extraordinary** — Well, you got my height... my extraordinary good looks. — перевод модели
 - **extraordinary** — In the circumstances, I believe I exerted an extraordinary amount of restraint. — нет перевода
@@ -8046,7 +8046,7 @@
 - **faculty** — We believe that reason is the highest of the faculties. — нет перевода
 - **faculty** — The ability to distinguish this importance makes elephant memory a complex and adaptable faculty beyond rote memorization. — нет перевода
 - **faculty** — So we could think of adding on different, new sensory capacities and mental faculties. — нет перевода
-- **faculty** — The list of schools offering accommodation to faculty, graduate, and professional students has moved. — нет перевода
+- **faculty** — The list of schools offering accommodation to faculty, graduate, and professional students has moved. — перевод модели
 - **faint** — It is not for the faint of heart. — нет перевода
 - **faint** — Ok, uh, this case is not for the faint of heart. — нет перевода
 - **faint** — It is not for the faint of heart, though. — нет перевода
@@ -8102,7 +8102,7 @@
 - **faithful** — And I was raised to believe that soldiers were strong and wise and brave and faithful; they didn't lie, cheat, steal or abandon their comrades. — нет перевода
 - **faithful** — We manage this because we use our limited resources very carefully, and because we stay faithful to the core mission of GNH, which is development with values. — нет перевода
 - **faithful** — Her occupancy, her absolute, faithful attendance. — нет перевода
-- **faithful** — He remained distant from major literary events and faithful to his first editor José Corti. — нет перевода
+- **faithful** — He remained distant from major literary events and faithful to his first editor José Corti. — перевод модели
 - **faithfully** — If the charge is true, he serves a foreign power but he serves it faithfully. — перевод модели
 - **faithfully** — You're a stewardess who served your employer faithfully for 25 years. — перевод модели
 - **faithfully** — And that, after working faithfully all those years, you were turned out without a word. — перевод модели
@@ -8271,7 +8271,7 @@
 - **felony** — Our idiot brother committed a felony buying houses. — нет перевода
 - **felony** — Superior Court will be officially dropping felony murder charges against Oscar Keaton. — нет перевода
 - **felony** — By the time I was 15 years old, I had been incarcerated in juvy three times for three felonies. — нет перевода
-- **felony** — Felony conviction would have resulted in an immediate expulsion from the New York State Senate. — нет перевода
+- **felony** — Felony conviction would have resulted in an immediate expulsion from the New York State Senate. — перевод модели
 - **female** — You can sustain your plateau state during multiple episodes of female orgasm, can't you? — перевод модели
 - **female** — I call dibs on arguably the most important female role in the history of the world. — перевод модели
 - **female** — And I thought Juniper Tower was a female block. — перевод модели
@@ -8332,7 +8332,7 @@
 - **fierce** — And Moi belongs to the Huaorani tribe, and they're known as very fierce, they're known as "auca." — нет перевода
 - **fierce** — It might be difficult to fathom how every Pomeranian, Chihuahua, and Poodle are descended from fierce wolves. — нет перевода
 - **fierce** — Some of them are fierce; some of them are wrathful; some of them are tender; some of them are wise. — нет перевода
-- **fierce** — After fierce close-quarters fighting, he staggered backwards and fell, hand to his left temple. — нет перевода
+- **fierce** — After fierce close-quarters fighting, he staggered backwards and fell, hand to his left temple. — перевод модели
 - **fighter** — Most car designers, for their inspiration, go to big cats and bats and jet fighters. — нет перевода
 - **fighter** — Oh. Oh, you are. You are a fighter. — нет перевода
 - **fighter** — We could always use a good fighter around here. — нет перевода
@@ -8412,7 +8412,7 @@
 - **fitness** — Yeah, I'd hate to stand between you and physical fitness. — нет перевода
 - **fitness** — Or maybe we could design streets with the cobblestone of the 21st century, something that captures kinetic energy, melts snow, helps you with your fitness when you walk. — нет перевода
 - **fitness** — We designed this exercise in particular to be moderately challenging but not impossible, like most exercises that actually improve our fitness. — нет перевода
-- **fitness** — After this, the 3G Stepper became a functional bicycle with fitness and transportation. — нет перевода
+- **fitness** — After this, the 3G Stepper became a functional bicycle with fitness and transportation. — перевод модели
 - **flame** — So those flames are not in the thing that's burning, they're in the air around it. — перевод модели
 - **flame** — I'd rather walk naked through the fiery flames of hell. — перевод модели
 - **flame** — I don't want to look in the damn flames. — перевод модели
@@ -8460,7 +8460,7 @@
 - **flawless** — Person A: Ivy League, 4.0, flawless resume, great recommendations. — нет перевода
 - **flawless** — In the companies I consult with, I often see flawless execution cultures which leaders foster to encourage great work. — нет перевода
 - **flawless** — And this is like -- this is sort of a flawless system in terms of maximizing your resources, because this -- super cheap. — нет перевода
-- **flawless** — "The child on camera should be flawless in image, internal feeling and expression." — нет перевода
+- **flawless** — "The child on camera should be flawless in image, internal feeling and expression." — перевод модели
 - **flea** — You lie down with dogs, you end up with fleas. — нет перевода
 - **flea** — Tiny machines, smaller than the hair on a flea. — нет перевода
 - **flea** — When the host dies the body cools and the fleas leave to find a new victim. — нет перевода
@@ -8520,7 +8520,7 @@
 - **follower** — Then, with my cell phone, I flipped the internet against itself and began to broadcast these live conversations to my online followers. — нет перевода
 - **follower** — I never considered myself a follower of the prosperity gospel. — нет перевода
 - **follower** — The first follower is what transforms a lone nut into a leader. — нет перевода
-- **follower** — He is due to lead a mass prayer for the Buddhist followers on the island. — нет перевода
+- **follower** — He is due to lead a mass prayer for the Buddhist followers on the island. — перевод модели
 - **fool** — She just loves a good story where I make a fool out of myself. — перевод модели
 - **fool** — When I'm done with this fool, he might. — перевод модели
 - **fool** — Do you think your old man is a fool? — перевод модели
@@ -8560,7 +8560,7 @@
 - **forecaster** — These space forecasters are on high alert for solar storms that might disrupt life on earth. — нет перевода
 - **forecaster** — Gerald Celente is recognized as one of the world's foremost trends forecasters and is founder of the Trends Research Institute. — нет перевода
 - **forecaster** — It's why experts and forecasters are reluctant to predict anything more than 400 days out. — нет перевода
-- **forecaster** — Forecasters also warn that Bill could target parts of eastern Canada. — нет перевода
+- **forecaster** — Forecasters also warn that Bill could target parts of eastern Canada. — перевод модели
 - **forehead** — But I would like to kiss you on your forehead. — нет перевода
 - **forehead** — Today, I'm profiling a guy who claims to have the largest forehead in Glendale. — нет перевода
 - **forehead** — Yes, I promise not to wrinkle my forehead anymore. — нет перевода
@@ -8688,7 +8688,7 @@
 - **fracture** — They're also, number three, the most efficient repairers of fractures that we've ever encountered. — нет перевода
 - **fracture** — They're in fact designed and tested for their ability to protect against skull fracture. — нет перевода
 - **fracture** — Classic. Hip fracture often leads to institutionalization of a senior. — нет перевода
-- **fracture** — His hands were cut off at the wrists and the head had received numerous fractures. — нет перевода
+- **fracture** — His hands were cut off at the wrists and the head had received numerous fractures. — перевод модели
 - **fragile** — It's a fragile organ, and I need a strong one. — нет перевода
 - **fragile** — He holds my life in his hand like a fragile little bird. — нет перевода
 - **fragile** — I'm not as fragile as my brother suggests. — нет перевода
@@ -8828,7 +8828,7 @@
 - **fume** — Oh, yes, breathe in the toxic fumes and you'll probably die. — нет перевода
 - **fume** — I had to wear a gas mask because of the toxic fumes -- I guess, except for in this picture. — нет перевода
 - **fume** — There are volumes of volatile petroleum fumes coming off that water, plus the Corexit, which has solvent in it. — нет перевода
-- **fume** — Buildings have been evacuated and residents have been advised to stay inside to avoid fumes. — нет перевода
+- **fume** — Buildings have been evacuated and residents have been advised to stay inside to avoid fumes. — перевод модели
 - **fundamental** — It's against the fundamental laws of magic. — перевод модели
 - **fundamental** — It was an early prototype of my fundamental interconnectedness of all things theory. — перевод модели
 - **fundamental** — Instead, the light barrier is a fundamental law of nature as basic as gravity. — перевод модели
@@ -8844,7 +8844,7 @@
 - **fundamentally** — But it's fundamentally different than what's happening in classrooms right now. — нет перевода
 - **fundamentally** — This fundamentally shifts traditional thinking on climate solutions. — нет перевода
 - **fundamentally** — So this kind of leap in resolution would require fundamentally new scanning technology. — нет перевода
-- **fundamentally** — I'm afraid that question is fundamentally confused by use of the vague over-generalisation "intellectual property". — нет перевода
+- **fundamentally** — I'm afraid that question is fundamentally confused by use of the vague over-generalisation "intellectual property". — перевод модели
 - **fundraiser** — You come in to my fundraiser and dump this into my lap? — нет перевода
 - **fundraiser** — Do you know how many fundraisers I organize to support the arts? — нет перевода
 - **fundraiser** — Now, everyone's gonna be in attendance tomorrow night for the fundraiser. — нет перевода
@@ -8937,7 +8937,7 @@
 - **garbage** — So the restaurant in the garbage dump? What does that turn into? — нет перевода
 - **garbage** — These kits were spilling out of large, black garbage bags and empty oil drums. — нет перевода
 - **garbage** — People burn trash to get rid of the garbage, and they dig their own sewer channels. — нет перевода
-- **garbage** — Traffic tie-ups caused by large machinery and garbage bins is inevitable. — нет перевода
+- **garbage** — Traffic tie-ups caused by large machinery and garbage bins is inevitable. — перевод модели
 - **garment** — Miss Enid, you appear to be wearing... an un-skirted garment. — нет перевода
 - **garment** — Perhaps these garments should have remained lost. — нет перевода
 - **garment** — Every garment has a political message. — нет перевода
@@ -9021,7 +9021,7 @@
 - **ghoul** — Just tell me -- the ghouls, are they with us? — нет перевода
 - **ghoul** — The ghouls were after the feather to bring it back to you? — нет перевода
 - **ghoul** — Stay away from my grandchildren, you love-sucking ghouls. — нет перевода
-- **ghoul** — The cast of ghouls includes a human doll, several creepy clowns and other scary attractions. — нет перевода
+- **ghoul** — The cast of ghouls includes a human doll, several creepy clowns and other scary attractions. — перевод модели
 - **giant** — The wound impression looks like a giant bar code. — перевод модели
 - **giant** — You are peasant people throwing rocks at a giant! — перевод модели
 - **giant** — Wouldn't worry about it, honey, with that giant zit on your face? — перевод модели
@@ -9438,7 +9438,7 @@
 - **handler** — Alex, he has a handler for a reason. — нет перевода
 - **handler** — Hey, uh, my new handler, is he in there? — нет перевода
 - **handler** — You disobeyed a direct order from your handler. — нет перевода
-- **handler** — The unnamed dog handler police officer stabbed in the head is in his 30s. — нет перевода
+- **handler** — The unnamed dog handler police officer stabbed in the head is in his 30s. — перевод модели
 - **handsome** — So do you, by the way. You look handsome. — нет перевода
 - **handsome** — Every man who walks inside is young and handsome. — нет перевода
 - **handsome** — And I want my friends to see that I have this handsome, rich boyfriend. — нет перевода
@@ -9511,7 +9511,7 @@
 - **hater** — You can try to hide it, but face it-- you are a hater. — нет перевода
 - **hater** — A lot of red velvet haters out there all of a sudden. — нет перевода
 - **hater** — I mean, best haters? who wants that, right? — нет перевода
-- **hater** — The RCMP had identified Daganais as a police hater. — нет перевода
+- **hater** — The RCMP had identified Daganais as a police hater. — перевод модели
 - **hatred** — The anger and the hatred that you poured into me for years made it impossible. — нет перевода
 - **hatred** — Its hatred is so strong, it makes the devil seem weak! — нет перевода
 - **hatred** — Well, it just shows how far he'll go to demonstrate his hatred. — нет перевода
@@ -9519,7 +9519,7 @@
 - **hatred** — If we live out loud, we can trounce the hatred, and expand everyone's lives. — нет перевода
 - **hatred** — I lost my hatred of my father. — нет перевода
 - **hatred** — He finally faced the hatred that had defined his life. — нет перевода
-- **hatred** — French law criminalizes incitation to racial hatred, as well as the denial of the Holocaust. — нет перевода
+- **hatred** — French law criminalizes incitation to racial hatred, as well as the denial of the Holocaust. — перевод модели
 - **headache** — My tongue is numb but my headache is gone. — нет перевода
 - **headache** — You know, there was this case of this guy with a headache. — нет перевода
 - **headache** — Just the headache I get when I watch it. — нет перевода
@@ -9527,7 +9527,7 @@
 - **headache** — The next day, Hannah wakes up with a pounding headache. — нет перевода
 - **headache** — And when it hits the mid-brain, that's when the headache begins. — нет перевода
 - **headache** — Institutional barriers were another serious headache in the project. — нет перевода
-- **headache** — His withdrawal leaves Poland's coach Leo Beenhakker with a serious selection headache to solve. — нет перевода
+- **headache** — His withdrawal leaves Poland's coach Leo Beenhakker with a serious selection headache to solve. — перевод модели
 - **headline** — Can you imagine the headlines we would cause if you co-hosted my event with me tonight? — нет перевода
 - **headline** — Now go out and get me some headlines, damn it! — нет перевода
 - **headline** — Get it out of the headlines once and for all. — нет перевода
@@ -9535,7 +9535,7 @@
 - **headline** — I'll just tell you quickly about two stories drawn from recent headlines. — нет перевода
 - **headline** — Research shows that some of us don't even read beyond headlines before we share stories. — нет перевода
 - **headline** — A headline certainly shouldn’t claim the results of this research are generally applicable. — нет перевода
-- **headline** — The newspaper Times of India ran the headline "Big(ot) Brother bullies Shilpa". — нет перевода
+- **headline** — The newspaper Times of India ran the headline "Big(ot) Brother bullies Shilpa". — перевод модели
 - **healing** — Unprecedented shutdown of India's leper colonies, after what many are calling a miracle healing. — нет перевода
 - **healing** — "My money cannot buy you happiness, "but it may buy you both some hope and healing. — нет перевода
 - **healing** — But father, a dance would encourage socialization, and music has such a power for healing. — нет перевода
@@ -9580,7 +9580,7 @@
 - **heel** — I learned how to dance in heels, which means I can walk in heels. — нет перевода
 - **heel** — She now wants to walk in high heels. — нет перевода
 - **heel** — Wear shoes with low heels and good arch support, and use a headset for phone calls. — нет перевода
-- **heel** — This announcement comes on the heels of Merriam-Webster adding 'IM' as both a noun and a verb. — нет перевода
+- **heel** — This announcement comes on the heels of Merriam-Webster adding 'IM' as both a noun and a verb. — перевод модели
 - **height** — Arlo givens -- white hair, good height, 65. — перевод модели
 - **height** — Raise the height of the plank by two inches. — перевод модели
 - **height** — And I'm scared of heights and cloak people and being killed. — перевод модели
@@ -9593,7 +9593,7 @@
 - **heinous** — I suspect you know how to play a heinous character quite well. — нет перевода
 - **heinous** — Do you disagree with the notion that they committed heinous acts before they were identified by the survey? — нет перевода
 - **heinous** — I suspect that I took part in a heinous crime. — нет перевода
-- **heinous** — Marios Garoyan called the act a "heinous and terrible crime". — нет перевода
+- **heinous** — Marios Garoyan called the act a "heinous and terrible crime". — перевод модели
 - **helicopter** — Christ, we don't even know if that helicopter made it out of South African airspace. — нет перевода
 - **helicopter** — Four years with Helicopter Sea Combat Squadron 24. — перевод модели
 - **helicopter** — And the door of the helicopter was open. — нет перевода
@@ -9675,7 +9675,7 @@
 - **hideout** — I found their hideout, they attacked the police, they killed that detective! — нет перевода
 - **hideout** — We think this map indicates the secret hideouts of the Court. — нет перевода
 - **hideout** — The dark net is no longer a den for dealers and a hideout for whistle-blowers. — нет перевода
-- **hideout** — Official sources claimed four such hideouts were demolished. — нет перевода
+- **hideout** — Official sources claimed four such hideouts were demolished. — перевод модели
 - **highway** — 'Buoyed by yet another victory, we rolled on up our equivalent of Highway 1 towards Blackpool.' — нет перевода
 - **highway** — Theoretically, to travel through time, one merely needs to find a way onto the highway. — нет перевода
 - **highway** — To get to the highway, you have to cross that river. — нет перевода
@@ -9723,7 +9723,7 @@
 - **hoax** — I mean, this whole thing could be a hoax. — нет перевода
 - **hoax** — Gentlemen, there's still a possibility that this is a hoax. — нет перевода
 - **hoax** — If you understand Orgel's Second Rule, then you understand why the Intelligent Design movement is basically a hoax. — нет перевода
-- **hoax** — After this revelation, media newswires branded the original story a hoax. — нет перевода
+- **hoax** — After this revelation, media newswires branded the original story a hoax. — перевод модели
 - **holder** — Numbered, as in we can't see the identity of the account holder? — перевод модели
 - **holder** — That advertisement implies that a policy holder can depend on you, correct? — перевод модели
 - **holder** — I don't even need my over-the-shoulder Boulder holder. — перевод модели
@@ -9962,7 +9962,7 @@
 - **hydrogen** — We tasted organics -- carbon, hydrogen, oxygen, nitrogen, phosphorus, sulfur -- they were all there. — нет перевода
 - **hydrogen** — We might say something like water has two parts hydrogen and one parts oxygen, right? — нет перевода
 - **hydrogen** — Hydrogen makes one bond, oxygen always makes two, nitrogen makes three and carbon makes four. — нет перевода
-- **hydrogen** — He lent his car to The Hydrogen Road Tour. — нет перевода
+- **hydrogen** — He lent his car to The Hydrogen Road Tour. — перевод модели
 - **hypothesis** — Aha. Well, that would fit my hypothesis on you. — перевод модели
 - **hypothesis** — My hypothesis is that the killer used a knife with a unique engraving on the handle. — нет перевода
 - **hypothesis** — My core hypothesis that monsters are fake will be vindicated. — перевод модели
@@ -10034,7 +10034,7 @@
 - **ignorant** — The others -- they are stupid, brainwashed, ignorant. — нет перевода
 - **ignorant** — If you don't see what's in front of you, you're not dumb, you're not ignorant, you're human. — нет перевода
 - **ignorant** — If Americans are so fat, stupid and ignorant, my dear friends from Birmingham, how come they rule the world? — нет перевода
-- **ignorant** — The Northern Territory Police Association says Mr Brough's comments are offensive and ignorant. — нет перевода
+- **ignorant** — The Northern Territory Police Association says Mr Brough's comments are offensive and ignorant. — перевод модели
 - **ill** — Remember the love and patience I showed when you were ill. — перевод модели
 - **ill** — You know, back in Wales, where I'm from, there was a boy who was ill. — перевод модели
 - **ill** — He said that his wife was ill and he needed to tend her. — перевод модели
@@ -10119,7 +10119,7 @@
 - **immense** — The depth of understanding of the immense risks of climate change are not there yet. — нет перевода
 - **immense** — And I'm certainly looking forward with immense excitement to it being turned on. — нет перевода
 - **immense** — I research students who have overcome immense obstacles related to their background. — нет перевода
-- **immense** — I measure the importance and the responsibility of the immense task which I embrace today. — нет перевода
+- **immense** — I measure the importance and the responsibility of the immense task which I embrace today. — перевод модели
 - **immigrant** — Przybylo supposedly threatened to have the plaintiff's mother, a Polish immigrant, deported if he resisted. — перевод модели
 - **immortality** — Yes, anything less than immortality is a complete waste of time. — нет перевода
 - **immortality** — Well, in his case, reproduction meant a stab at immortality. — нет перевода
@@ -10208,7 +10208,7 @@
 - **imprisonment** — Of course, imprisonment is a necessary part of the criminal justice system and of protecting society. — нет перевода
 - **imprisonment** — During his two-year imprisonment, he protested the segregated facilities from within. — нет перевода
 - **imprisonment** — They include dengue fever, imprisonment, army service, women not allowed to be photographed for religious and cultural reasons. — нет перевода
-- **imprisonment** — Michael Jackson continues to deny 10 counts of abuse and false imprisonment. — нет перевода
+- **imprisonment** — Michael Jackson continues to deny 10 counts of abuse and false imprisonment. — перевод модели
 - **inaccessible** — Predators like you go to ground in inaccessible places. — нет перевода
 - **inaccessible** — Its rules were, like its knowledge, inaccessible to us. — нет перевода
 - **inaccessible** — Someone who lives in an inaccessible or unknown location, then. — нет перевода
@@ -10301,7 +10301,7 @@
 - **incurable** — But for me, I have another reason to be an incurable optimist. — нет перевода
 - **incurable** — It's my science fiction fantasy cure of my own incurable disorder. — нет перевода
 - **incurable** — Instead, she diagnosed me with an incurable neurological disorder, Tourette syndrome. — нет перевода
-- **incurable** — The cancer is incurable, and can manifest over 40 years after the initial exposure to asbestos. — нет перевода
+- **incurable** — The cancer is incurable, and can manifest over 40 years after the initial exposure to asbestos. — перевод модели
 - **independence** — Carmichael Industries. The independence and freedom to do what we want when we want. — перевод модели
 - **independence** — The backside has the front of Independence Hall, not the rear. — перевод модели
 - **independence** — In fact, in a way, America owes its independence to a sniper. — перевод модели
@@ -10454,7 +10454,7 @@
 - **ink** — It just would erase my brush strokes like invisible ink. — нет перевода
 - **ink** — Now, there's more to this pen and this ink than just the popular and pop-culture artworks. — нет перевода
 - **ink** — They are scaling up their capacities, and so are we, with the inks. — нет перевода
-- **ink** — Wong's father taught him the art of calligraphy using water instead of ink on newspapers. — нет перевода
+- **ink** — Wong's father taught him the art of calligraphy using water instead of ink on newspapers. — перевод модели
 - **inmate** — Henry just found a match to an inmate you talked to. — нет перевода
 - **inmate** — This one was killed by another inmate in Tallahassee in a labor camp. — нет перевода
 - **inmate** — Not to mention multiple assault charges for female inmates at Rikers Island. — нет перевода
@@ -10509,7 +10509,7 @@
 - **insect** — Insects see green, blue and ultraviolet, and they see various shades of ultraviolet. — нет перевода
 - **insect** — Like other flowers, most orchids need to attract insects to gather their pollen and carry it between plants. — нет перевода
 - **insect** — I was afraid of lightning, insects, loud noises and costumed characters. — нет перевода
-- **insect** — The research focused on insects because of the relatively "unhealthy" environments they often live in. — нет перевода
+- **insect** — The research focused on insects because of the relatively "unhealthy" environments they often live in. — перевод модели
 - **inspection** — Instead of doing road tests before exhibitions, I do thorough inspections. — нет перевода
 - **inspection** — All right, day tour, fall in for inspection. — нет перевода
 - **inspection** — You want to meet me there for the inspections? — нет перевода
@@ -10565,7 +10565,7 @@
 - **intact** — ALS robs the human of all their physical parts, but the brain stays intact. — нет перевода
 - **intact** — We found this incredible false door, mostly intact. — нет перевода
 - **intact** — And you can see the vascular tree that remains intact. — нет перевода
-- **intact** — We need to keep our precious resources intact and available for future generations. — нет перевода
+- **intact** — We need to keep our precious resources intact and available for future generations. — перевод модели
 - **intelligence** — Tell me, why does the Minister of Agriculture sign off on intelligence matters? — перевод модели
 - **intelligence** — It was our agents, our intelligence, that made the difference. — перевод модели
 - **intelligence** — You'd need approval from Captain Meeks and he's on a call with Naval Intelligence. — перевод модели
@@ -10690,7 +10690,7 @@
 - **intimidation** — One morning, a month before the election, Mary's village was called to another intimidation meeting. — нет перевода
 - **intimidation** — But people, like cities, are resilient, and no amount of legislation or intimidation or violence can fully eliminate any of us. — нет перевода
 - **intimidation** — There were claims of intimidation at the polling stations, of ballot boxes being stolen. — нет перевода
-- **intimidation** — In his address, Qarase refused to resign and said that he would not bow to intimidation. — нет перевода
+- **intimidation** — In his address, Qarase refused to resign and said that he would not bow to intimidation. — перевод модели
 - **intolerance** — We will tolerate intelligent debate, but we will not tolerate intolerance in this building. — нет перевода
 - **intolerance** — So much ignorance and intolerance for just one day. So many people. — нет перевода
 - **intolerance** — Jeremiah, may you be blessed with a life free from intolerance and free from shame. — нет перевода
@@ -10698,7 +10698,7 @@
 - **intolerance** — What if that could be a vaccine against religious intolerance? — нет перевода
 - **intolerance** — Adorno used to say, "Intolerance of ambiguity is the sign of an authoritarian personality." — нет перевода
 - **intolerance** — And his desire is to rescue Islam from images of intolerance, all in a child-friendly format. — нет перевода
-- **intolerance** — In almost all comments about the Wikipedia I perceive in the background some jealousy and intolerance. — нет перевода
+- **intolerance** — In almost all comments about the Wikipedia I perceive in the background some jealousy and intolerance. — перевод модели
 - **intricate** — For all its intricate mathematics, the standard model has flaws. — нет перевода
 - **intricate** — They set you down and express through intricate prancing directions to the tower. — нет перевода
 - **intricate** — Now, I believe this chart makes clear the intricate web of deceit. — нет перевода
@@ -10734,7 +10734,7 @@
 - **invisible** — It just would erase my brush strokes like invisible ink. — нет перевода
 - **invisible** — Real beauty is when the invisible joins the visible, coming on surface. — нет перевода
 - **invisible** — And support shouldn't be invisible just because you're less affected. — нет перевода
-- **invisible** — Dark energy is a completely invisible force that is constantly acting upon the universe. — нет перевода
+- **invisible** — Dark energy is a completely invisible force that is constantly acting upon the universe. — перевод модели
 - **invitation** — This is the first family invitation I've been able to say no to. — перевод модели
 - **invitation** — When I got your letter, I assumed it was an invitation to come and see you. — перевод модели
 - **invitation** — Clearly my dinner invitation meant nothing to you. — перевод модели
@@ -10812,7 +10812,7 @@
 - **jar** — And apparently, an octopus can also open a jar. — нет перевода
 - **jar** — Losing of labels, because we are not jam jars. — нет перевода
 - **jar** — She would put it in the jar and then use it when it was needed. — нет перевода
-- **jar** — Do you know when the newly discovered mermaid skink species was put into the jar? — нет перевода
+- **jar** — Do you know when the newly discovered mermaid skink species was put into the jar? — перевод модели
 - **jaw** — Decrease the size of the upper and lower jaw. — нет перевода
 - **jaw** — For someone whose jaw is about to unhinge, you're sure flapping it a lot. — нет перевода
 - **jaw** — You should maybe actually fly in one before you start flapping your jaws. — нет перевода
@@ -10825,7 +10825,7 @@
 - **jawline** — We need the illusion of a youthful jawline. — нет перевода
 - **jawline** — Your boy has a jawline for days. — нет перевода
 - **jawline** — It's all in here is the same. Same jawline and chin... — нет перевода
-- **jawline** — The personal resemblances are the eyes, facial shape, asymmetric jawline, ears, nose and short hair. — нет перевода
+- **jawline** — The personal resemblances are the eyes, facial shape, asymmetric jawline, ears, nose and short hair. — перевод модели
 - **jealous** — We should hunt down that super fake jealous lady. — нет перевода
 - **jealous** — With whom I don't know, but from what I could glean, he sounded the jealous type. — нет перевода
 - **jealous** — Okay, I'm not a jealous person by nature, but I really hate this story. — нет перевода
@@ -10841,7 +10841,7 @@
 - **jealousy** — Jealousy prompts us to behave in ways that are wildly inventive. — нет перевода
 - **jealousy** — For me, the human voice is the vessel on which all emotions travel -- except, perhaps, jealousy. — нет перевода
 - **jealousy** — A third marker of unhealthy love is extreme jealousy. — нет перевода
-- **jealousy** — In almost all comments about the Wikipedia I perceive in the background some jealousy and intolerance. — нет перевода
+- **jealousy** — In almost all comments about the Wikipedia I perceive in the background some jealousy and intolerance. — перевод модели
 - **jerk** — Why are you being such a jerk, man? — нет перевода
 - **jerk** — You do realize that it's possible not to be a jerk all the time, right? — нет перевода
 - **jerk** — The good news is, that jerk who stood you up? — нет перевода
@@ -11022,7 +11022,7 @@
 - **kingdom** — African kingdoms prospered from the slave trade, but meeting the European's massive demand created intense competition. — нет перевода
 - **kingdom** — To the outside world, I clearly didn't belong in the kingdom of the sick anymore. — нет перевода
 - **kingdom** — "Whoever defeats my daughter shall have half my kingdom and her hand in marriage!" — нет перевода
-- **kingdom** — Two British footwear chains have entered administration, a form of company liquidation in the United Kingdom. — нет перевода
+- **kingdom** — Two British footwear chains have entered administration, a form of company liquidation in the United Kingdom. — перевод модели
 - **kit** — I need some nail glue, a sewing kit, anything. — нет перевода
 - **kit** — This is what the disaster kit is for. — нет перевода
 - **kit** — Run blood for tox, get scrapings and trace, and then do a sexual assault kit, stat. — нет перевода
@@ -11276,7 +11276,7 @@
 - **lesion** — Do these cells also help a monkey to recover after a lesion? — нет перевода
 - **lesion** — Firstly, as the years pass, our bodies accumulate genetic damage in the form of DNA lesions. — нет перевода
 - **lesion** — Either one would kill you; in only one of them will you find a major lesion. — нет перевода
-- **lesion** — The two workers with skin lesions were hospitalized for radiation exposure. — нет перевода
+- **lesion** — The two workers with skin lesions were hospitalized for radiation exposure. — перевод модели
 - **lever** — How many of you might pull that lever? — нет перевода
 - **lever** — So, yeah, you want to pull the top lever there. — нет перевода
 - **lever** — If you pull that lever, these people will die. — нет перевода
@@ -11284,7 +11284,7 @@
 - **lever** — I think if you give them the right levers, they can move mountains. — нет перевода
 - **lever** — They will press the lever to get cocaine until they die. — нет перевода
 - **lever** — When anyone presses the button, the robot will bring everyone who pulled a lever back home. — нет перевода
-- **lever** — And when you increase the reward, they are less willing to switch to the other lever. — нет перевода
+- **lever** — And when you increase the reward, they are less willing to switch to the other lever. — перевод модели
 - **leverage** — Okay, dude, trust me when I tell you that you have no leverage, all right? — нет перевода
 - **leverage** — We finally get some leverage with the mayor and you're not gonna use it? — нет перевода
 - **leverage** — Nowhere to go, and you got zero leverage because I know you. — нет перевода
@@ -11307,7 +11307,7 @@
 - **liar** — I come to you today to speak of liars, lawsuits and laughter. — нет перевода
 - **liar** — And because we’ve already identified the two liars, Rikku must have the Earth crystal. — нет перевода
 - **liar** — We know that liars will unconsciously distance themselves from their subject, using language as their tool. — нет перевода
-- **liar** — Richardson replied, "I hate to call him a liar, but he's a liar." — нет перевода
+- **liar** — Richardson replied, "I hate to call him a liar, but he's a liar." — перевод модели
 - **lifelong** — You want vicarious immortality more than you want a lifelong burden. — нет перевода
 - **lifelong** — Except for a mountain of unpayable lifelong crippling debt. — нет перевода
 - **lifelong** — Knowing it and having a lifelong diagnosis are two very different things. — нет перевода
@@ -11361,7 +11361,7 @@
 - **likelihood** — Chronic loneliness increases your likelihood of an early death by 14 percent. — нет перевода
 - **likelihood** — Which meant a greater likelihood to get funded. — нет перевода
 - **likelihood** — And we could generate an equation that could predict the likelihood of an attack. — нет перевода
-- **likelihood** — This reduces the prospect of life, although the presence of liquid does increase the likelihood. — нет перевода
+- **likelihood** — This reduces the prospect of life, although the presence of liquid does increase the likelihood. — перевод модели
 - **likeness** — The likeness is vague,but it may help spark a memory. — нет перевода
 - **likeness** — So draw as close a likeness as you can. — нет перевода
 - **likeness** — Sir Andrew, would you like me to do a likeness of all of you together? — нет перевода
@@ -11409,7 +11409,7 @@
 - **lineup** — I think she would be a great addition to this lineup. — нет перевода
 - **lineup** — We're still a few members short of the original lineup. — нет перевода
 - **lineup** — The Warriors were down two games to one when Kerr made the decision to change the starting lineup; a bold move by any measure. — нет перевода
-- **lineup** — Currently 26 films have been selected for competition, including a relatively large lineup of American films. — нет перевода
+- **lineup** — Currently 26 films have been selected for competition, including a relatively large lineup of American films. — перевод модели
 - **lion** — I mean, look, there's a lion in overalls on the aluminum foil. — перевод модели
 - **lion** — That's why you feel as though a lion were on the verge of devouring you. — перевод модели
 - **lion** — Give us common folk one taste of power, we're like the lion who tasted man. — перевод модели
@@ -11481,7 +11481,7 @@
 - **lizard** — Horned lizards readily consume harvester ants, resisting their envenomed sting with specialized blood plasma. — нет перевода
 - **lizard** — The same is true when we looked at this lizard running on fluidized sand. — нет перевода
 - **lizard** — People that have type 2 diabetes can be monitored using, actually, the toxin produced by a lizard from North America. — нет перевода
-- **lizard** — This species of Monitor lizard is common to West and Central Africa. — нет перевода
+- **lizard** — This species of Monitor lizard is common to West and Central Africa. — перевод модели
 - **load** — I told you to leave the load, pick it up in two hours. — перевод модели
 - **load** — Load up the bodies as quickly as you can, and let's get out of here. — перевод модели
 - **load** — We blow the other 4, this won't take a load. — перевод модели
@@ -11551,7 +11551,7 @@
 - **lonely** — But, you know, I find reading with machines a very lonely process. — нет перевода
 - **lonely** — How many of you heard that saying that leadership is lonely? — нет перевода
 - **lonely** — Now, for many people, the internet can feel like a lonely place. — нет перевода
-- **lonely** — (Nolan) was lonely, she was depressed, she was heartbroken. — нет перевода
+- **lonely** — (Nolan) was lonely, she was depressed, she was heartbroken. — перевод модели
 - **loose** — Can you cut him loose for me? — перевод модели
 - **loose** — Who else besides Carter would be so reckless as to let that nut case loose on this party? — перевод модели
 - **loose** — Looking for loose change in the budget. — перевод модели
@@ -11566,7 +11566,7 @@
 - **lord** — He was dragging guys out of bars and saving those lives for the Lord. — нет перевода
 - **lord** — (Video) Woman's voice: Dear Lord, protect us from evil, for you are the Lord, the light. — нет перевода
 - **lord** — And in that moment, you are praying, "Oh Lord, please let this bear be passing through." — нет перевода
-- **lord** — "The family is grateful for the prayers of her many friends," Lord said. — нет перевода
+- **lord** — "The family is grateful for the prayers of her many friends," Lord said. — перевод модели
 - **loser** — Not having roommates is for real losers, you know that? — перевод модели
 - **loser** — I mean, that's probably why they didn't come tonight, because they think I'm an unsuccessful loser. — перевод модели
 - **loser** — When I just thought you were a bunch of sad losers. — перевод модели
@@ -11679,7 +11679,7 @@
 - **lyric** — I've heard that song so many damn times, even I know every chord and lyric. — нет перевода
 - **lyric** — Those are the lyrics from one of Jack's favorite metal bands. — нет перевода
 - **lyric** — If you listen to the lyrics, they mention the word "prayer" quite a few times. — нет перевода
-- **lyric** — But what some people may not appreciate is the lyrics to his songs were incredible. — нет перевода
+- **lyric** — But what some people may not appreciate is the lyrics to his songs were incredible. — перевод модели
 - **machinery** — The machinery has to be oiled with money. — нет перевода
 - **machinery** — This thing asks you if you wear a seat belt and if you operate machinery. — нет перевода
 - **machinery** — Excuse me, I'd like a license to operate heavy machinery. — нет перевода
@@ -11687,7 +11687,7 @@
 - **machinery** — This device consists of a large, round table and some machinery. — нет перевода
 - **machinery** — We have to engage with the machinery of government. — нет перевода
 - **machinery** — See, I think of calculating, in a sense, as the machinery of math. — нет перевода
-- **machinery** — Rescuers used shovels and heavy machinery to dig through the rubble. — нет перевода
+- **machinery** — Rescuers used shovels and heavy machinery to dig through the rubble. — перевод модели
 - **mad** — And he was followed by his son Aerys, whom they called the Mad King. — перевод модели
 - **mad** — Many times have I marveled at mad scheme sprung from fevered mind. — перевод модели
 - **mad** — You got all, like, mad and sweaty. — перевод модели
@@ -11743,7 +11743,7 @@
 - **mainstream** — Am I right in saying, do you think, that the good-looking cars these days are the mainstream ones? — нет перевода
 - **mainstream** — If you want to find the big new ideas, it's often difficult to find them in mainstream markets, in big organizations. — нет перевода
 - **mainstream** — Rather than designing my own collection, I knew if I was really going to make a difference, I had to go mainstream. — нет перевода
-- **mainstream** — NATO, the European Union and international mainstream media stayed almost completely silent about this accident. — нет перевода
+- **mainstream** — NATO, the European Union and international mainstream media stayed almost completely silent about this accident. — перевод модели
 - **majority** — Now, the majority of smartphones and digital cameras nowadays use some version of instant upload software. — перевод модели
 - **majority** — There's only one way to replace a name partner-- a majority vot of the equity partners. — перевод модели
 - **majority** — We know AMI is far more intelligent than the majority of suspects you've interrogated. — перевод модели
@@ -11774,7 +11774,7 @@
 - **malfunction** — No signs of malfunction as far as we can tell. — нет перевода
 - **malfunction** — Now imagine that one day, Mary's black and white screen malfunctions and an apple appears in color. — нет перевода
 - **malfunction** — But I was only able to start changing my life when I realized your depression is not a malfunction. — нет перевода
-- **malfunction** — This game was delayed for a short time due to a zamboni malfunction. — нет перевода
+- **malfunction** — This game was delayed for a short time due to a zamboni malfunction. — перевод модели
 - **malignant** — It looks to be low-grade, so it's probably not malignant. — нет перевода
 - **malignant** — I'd rather die from a malignant tumor than continue to live like one. — нет перевода
 - **malignant** — His biopsy has revealed that the tumor is malignant. — нет перевода
@@ -11782,7 +11782,7 @@
 - **malignant** — The PET scan here shows over 20 malignant tumors jumping out like fireballs, melting away my ambition. — нет перевода
 - **malignant** — What we would we do to stop the malignant growth of these cells? — нет перевода
 - **malignant** — You know, a malignant tumor you extract altogether, and a benign tumor you just keep under surveillance. — нет перевода
-- **malignant** — Successful surgery removed a malignant tumour, radiotherapy followed for a total of six weeks. — нет перевода
+- **malignant** — Successful surgery removed a malignant tumour, radiotherapy followed for a total of six weeks. — перевод модели
 - **mall** — "Representative Bookman greets young voters at Warwick mall." — нет перевода
 - **mall** — So I could abandon it at a mall. — нет перевода
 - **mall** — Red Robin has doors on the inside that go right out into the mall. — нет перевода
@@ -11858,7 +11858,7 @@
 - **marrow** — Cancer had invaded her bone marrow, her liver, her spleen. — нет перевода
 - **marrow** — Cancer cells share a characteristic with bone marrow: both replicate rapidly. — нет перевода
 - **marrow** — So why should you care? Bone marrow is a very rich source of adult stem cells. — нет перевода
-- **marrow** — He suffered from bone marrow cancer and heart disease. — нет перевода
+- **marrow** — He suffered from bone marrow cancer and heart disease. — перевод модели
 - **massive** — Level-3 contagion facilities are designed with massive exhaust systems to quickly remove harmful gases in case of an emergency. — перевод модели
 - **massive** — Indonesia received a massive loan to stabilise the economy. — перевод модели
 - **massive** — Could have triggered a massive sympathetic discharge. — перевод модели
@@ -11883,7 +11883,7 @@
 - **masterpiece** — And what if you want to see how Van Gogh actually created this masterpiece? — нет перевода
 - **masterpiece** — They just quite happily show their masterpiece to whoever wants to look at it. — нет перевода
 - **masterpiece** — This is one of the true masterpieces in puzzle design besides Rubik's cube. — нет перевода
-- **masterpiece** — Maybe Wikipedia should ask "Gazeta" for permission to use this little masterpiece. — нет перевода
+- **masterpiece** — Maybe Wikipedia should ask "Gazeta" for permission to use this little masterpiece. — перевод модели
 - **mate** — Mate, I think you just need to bite the bullet. — перевод модели
 - **mate** — Yeah, so my cousin, his mate, said he ran into her over New Year's. — перевод модели
 - **mate** — Mate, just be a bit more alert, OK? — перевод модели
@@ -11959,7 +11959,7 @@
 - **memo** — It's a memo signed by fine authorizing the false reports. — нет перевода
 - **memo** — Then, we articulate it in a conversation, in a memo, in a text, in an email. — нет перевода
 - **memo** — Do you think he, like, just didn't get the memo? — нет перевода
-- **memo** — The accuracy of the memo is not being disputed by either government. — нет перевода
+- **memo** — The accuracy of the memo is not being disputed by either government. — перевод модели
 - **mental** — He wasn't suffering from any mental disease or defect, he simply wanted revenge. — перевод модели
 - **mental** — Yes, mental illness can be hereditary, but it can also be treated. — перевод модели
 - **mental** — Are you still concerned about her mental health? — перевод модели
@@ -11983,7 +11983,7 @@
 - **mercy** — By forgiving Stroman publicly in the name of Islam and its doctrine of mercy. — нет перевода
 - **mercy** — "The 99." The characters are meant to embody the 99 attributes of Allah: justice, wisdom, mercy, among others. — нет перевода
 - **mercy** — We need to start acting as agents of compassion and mercy. — нет перевода
-- **mercy** — “It is part of the mercy of Allah that dost deal gently with them. — нет перевода
+- **mercy** — “It is part of the mercy of Allah that dost deal gently with them. — перевод модели
 - **mere** — I came to see you because you know I'm not a mere mortal. — перевод модели
 - **mere** — In any case, no is a mere rumor. — перевод модели
 - **mere** — Or were you a mere spectator when he entered your heart? — перевод модели
@@ -12007,7 +12007,7 @@
 - **mermaid** — He says, "You look like a mermaid, but you walk like a waltz." — нет перевода
 - **mermaid** — The big tourist attraction in Denmark is The Little Mermaid. — нет перевода
 - **mermaid** — "Listen, I'm going back to the swamp mermaid. Can you call me in a little while?" — нет перевода
-- **mermaid** — Do you know when the newly discovered mermaid skink species was put into the jar? — нет перевода
+- **mermaid** — Do you know when the newly discovered mermaid skink species was put into the jar? — перевод модели
 - **mess** — He's not gonna be happy they're being used to clean up Mexico's mess. Copy that. — перевод модели
 - **mess** — He already chewed me out after the MTAC mess, so he's not gonna fire me, right? — перевод модели
 - **mess** — Don't look at the back. It's a mess. — перевод модели
@@ -12036,7 +12036,7 @@
 - **midst** — Our archers shall be placed in the midst. — нет перевода
 - **midst** — "And out of the midst came the likeness of four living creatures." "And they had the likeness of a man." — нет перевода
 - **midst** — Actually I think you sound quite confident for a man in the midst of a... what did you call it? — нет перевода
-- **midst** — In the midst of the confrontation, the TV show cut to a commercial break. — нет перевода
+- **midst** — In the midst of the confrontation, the TV show cut to a commercial break. — перевод модели
 - **midwife** — The doctor and the midwife will be right here. — нет перевода
 - **midwife** — Mr Warren, you should call the doctor, not a midwife! — нет перевода
 - **midwife** — Yeah, that midwife and the lady from extra! Told me. — нет перевода
@@ -12082,7 +12082,7 @@
 - **millennium** — Millennium Development Goal rates for child mortality is fully possible. — нет перевода
 - **millennium** — There is a Millennium Development called Three that focuses on girls. — нет перевода
 - **millennium** — How would the government at the turn of the millennium approach today? Well, we all know. — нет перевода
-- **millennium** — The route, which will run through the Greenwich Millennium Village, is being prepared for the Départ. — нет перевода
+- **millennium** — The route, which will run through the Greenwich Millennium Village, is being prepared for the Départ. — перевод модели
 - **mind** — My mind is freed up to think about more important things. — перевод модели
 - **mind** — Get him to go into his own mind, cast out Croatoan, and destroy him. — перевод модели
 - **mind** — Wow. What are you, the guy from "A Beautiful Mind"? — перевод модели
@@ -12201,7 +12201,7 @@
 - **mob** — Third, online discussions quickly descend into angry mobs. — нет перевода
 - **mob** — And Fury wields the weapons of the mob, the stone and knife. — нет перевода
 - **mob** — And I went through it. I went through those mobs. — нет перевода
-- **mob** — "Crowd control police had to exercise extreme patience in dealing with such a misbehaved mob." — нет перевода
+- **mob** — "Crowd control police had to exercise extreme patience in dealing with such a misbehaved mob." — перевод модели
 - **moderate** — I converted to Islam, was eventually accepted by one of the more moderate tribes. — перевод модели
 - **moderate** — Cardinal Spencer is a conservative, a moderate one, but a conservative nonetheless. — перевод модели
 - **moderate** — This guy's a moderate and can't be bought. — перевод модели
@@ -12225,7 +12225,7 @@
 - **moisture** — This dense forest condenses the moist air and retains its moisture. — нет перевода
 - **moisture** — And pressure gradients create surface wind, which moves the moisture through the atmosphere. — нет перевода
 - **moisture** — And what we are concerned about is the oxygen and the moisture that is trapped inside. — нет перевода
-- **moisture** — Clouds form when moisture gathers around airborne particles, such as pollen or dust. — нет перевода
+- **moisture** — Clouds form when moisture gathers around airborne particles, such as pollen or dust. — перевод модели
 - **mold** — The remains have been completely devoured by mold. — нет перевода
 - **mold** — At least the black mold made the other mold move out of the neighborhood. — нет перевода
 - **mold** — That means that the mold is in the sexual phase of reproduction. — нет перевода
@@ -12233,7 +12233,7 @@
 - **mold** — And around this colony of mold is a zone completely and unexpectedly clear of bacteria. — нет перевода
 - **mold** — Forgeries were painted over it, and it suffered very badly from mold. — нет перевода
 - **mold** — At least 60 percent of the homes on the reservation are infested with black mold. — нет перевода
-- **mold** — Both he and the county's Police and Crime Commissioner Stephen Mold, urged the immunity be waived. — нет перевода
+- **mold** — Both he and the county's Police and Crime Commissioner Stephen Mold, urged the immunity be waived. — перевод модели
 - **momentous** — I-I wanted to warn you of the most momentous changes that are occurring. — нет перевода
 - **momentous** — This is the most momentous moment for you... for us. — нет перевода
 - **momentous** — In honor of this most momentous achievement, uh, we wanted to play a song that he just wrote. — нет перевода
@@ -12301,7 +12301,7 @@
 - **morally** — Such a God would be morally inferior to the highest ideals of humanity. — нет перевода
 - **morally** — But we're not going to end war by telling people that violence is morally wrong. — нет перевода
 - **morally** — What you call them actually affects how you react to them, viscerally and morally. — нет перевода
-- **morally** — While this is legal, it is not morally acceptable. — нет перевода
+- **morally** — While this is legal, it is not morally acceptable. — перевод модели
 - **mortgage** — And to cap it all, hasn't paid the mortgage in two months. — перевод модели
 - **mortgage** — Just tell me you didn't take out a second mortgage to pay for it. — нет перевода
 - **mortgage** — Now, according to his bank records, he's about three months behind on his mortgage. — перевод модели
@@ -12390,7 +12390,7 @@
 - **mushroom** — This is what I call the information mushroom. — нет перевода
 - **mushroom** — Our mushroom strains were in the highly active range. — нет перевода
 - **mushroom** — As the mushrooms grow, I pick the best feeders to become Infinity Mushrooms. — нет перевода
-- **mushroom** — Serotonin is also found in many mushrooms and plants, including fruits and vegetables. — нет перевода
+- **mushroom** — Serotonin is also found in many mushrooms and plants, including fruits and vegetables. — перевод модели
 - **musician** — And that's both guys talking the musician and the guy who just needs you. — перевод модели
 - **musician** — New Orleans, they hype the music, But they don't love the musicians. — перевод модели
 - **musician** — You traded musicians for titans of industry, upgraded from a tour bus to a corporate jet. — перевод модели
@@ -12438,7 +12438,7 @@
 - **naked** — Adam and Eve one day in the Garden of Eden realize they are naked. — нет перевода
 - **naked** — And she told me that one time, a man walked in completely naked. — нет перевода
 - **naked** — When you go out of an airplane, you are almost naked. — нет перевода
-- **naked** — "Now he has been exposed as being naked when it comes to understanding the tax system." — нет перевода
+- **naked** — "Now he has been exposed as being naked when it comes to understanding the tax system." — перевод модели
 - **namely** — Namely, all the best detectives I have, all over this thing, all their days and nights. — нет перевода
 - **namely** — Namely that it is a waste of time. — нет перевода
 - **namely** — Namely to sneak in a plastic gun and kill someone. — нет перевода
@@ -12494,7 +12494,7 @@
 - **naval** — Now, the Tor browser was originally a U.S. Naval intelligence project. — нет перевода
 - **naval** — Another of my favorite dishes: General Tso's Chicken -- which, by the way, in the US Naval Academy is called Admiral Tso's Chicken. — нет перевода
 - **naval** — It happened while I was working as a research fellow at the US Naval Academy. — нет перевода
-- **naval** — The Islamic Republic of Iran says it is conducting naval drills in the Strait of Hormuz. — нет перевода
+- **naval** — The Islamic Republic of Iran says it is conducting naval drills in the Strait of Hormuz. — перевод модели
 - **nearby** — Isn't there military nearby who can do that? — нет перевода
 - **nearby** — Then he kills her, he kills himself and anyone else nearby. — перевод модели
 - **nearby** — Well, then there must be a water source nearby. — перевод модели
@@ -12582,7 +12582,7 @@
 - **nephew** — I will always regret that I couldn't be there for my nephew. — нет перевода
 - **nephew** — How many of us have children or grandchildren, nieces, nephews? — нет перевода
 - **nephew** — This, by the way, is my two-year-old nephew, Guy. — нет перевода
-- **nephew** — The Prime Minister has defended his nephew saying that he trusts him. — нет перевода
+- **nephew** — The Prime Minister has defended his nephew saying that he trusts him. — перевод модели
 - **nerve** — She had the nerve to say that he told her to put her digits in his phone. — перевод модели
 - **nerve** — You come into my house, throw around false accusations, and then you have the nerve to drink my beer? — нет перевода
 - **nerve** — Where did the Protestants get the nerve? — нет перевода
@@ -12778,7 +12778,7 @@
 - **nut** — You can do gears and nuts and bolts -- that you can buy at Whole Foods. — нет перевода
 - **nut** — And if they really were intelligent, why would they crack open nuts with a rock? — нет перевода
 - **nut** — That's how you stop the nuts coming off at high speed on the wheel. — нет перевода
-- **nut** — NUT Cymru, a Welsh teachers' union, is worried about the closure. — нет перевода
+- **nut** — NUT Cymru, a Welsh teachers' union, is worried about the closure. — перевод модели
 - **nutrient** — Pumping nutrients and oxygen and keep the cells alive. — нет перевода
 - **nutrient** — I combine those nutrients to make a dish. — нет перевода
 - **nutrient** — This is where we absorb most of nutrients. — нет перевода
@@ -12809,7 +12809,7 @@
 - **obedience** — Thank goodness I am used to the vow of Obedience. — нет перевода
 - **obedience** — I taught my girls, I taught my girl students, to unlearn the lesson of obedience. — нет перевода
 - **obedience** — I found that everyone else in charge around me loved nothing more than perfection, obedience, submission. — нет перевода
-- **obedience** — The perception of supine obedience to directives from the U.S. is difficult to accept. — нет перевода
+- **obedience** — The perception of supine obedience to directives from the U.S. is difficult to accept. — перевод модели
 - **objective** — Our objective is to protect Japan's culture with our ﬂesh. — перевод модели
 - **objective** — Their only objective is the stability of the republic. — перевод модели
 - **objective** — Well, Python's objective is to get Grace to release her grip, right? — перевод модели
@@ -12849,7 +12849,7 @@
 - **obstacle** — It's intelligent and has cameras, lidar and radar, so it can detect and avoid unexpected obstacles. — нет перевода
 - **obstacle** — His biggest obstacle, really, was the marketplace, which demands these days bright yellow foie gras. — нет перевода
 - **obstacle** — From their new vantage, these smart eyes will probe and see more thoroughly than anything nature could’ve imagined— and help navigate any number of obstacles. — нет перевода
-- **obstacle** — The biggest obstacle we have run into is underestimating the scale and complexity of an RTS game. — нет перевода
+- **obstacle** — The biggest obstacle we have run into is underestimating the scale and complexity of an RTS game. — перевод модели
 - **obstruction** — Do you know what the bit for an obstruction of justice charge is? — нет перевода
 - **obstruction** — I leave you alone for half an hour, and you get arrested for obstruction of justice? — нет перевода
 - **obstruction** — Obstruction of an investigation, and possibly, accessory to murder. — нет перевода
@@ -12887,7 +12887,7 @@
 - **occupation** — Would you tell us what your occupation is, please? — нет перевода
 - **occupation** — The principal occupation of the Hon'ami clan is to appraise and to sharpen swords. — нет перевода
 - **occupation** — Less than one month after the first physical occupation in Zuccotti Park, a global protest was held in about 82 countries, 950 cities. — нет перевода
-- **occupation** — MST's most visible tactic has been their armed occupation of mostly privately-held plantations and landholdings. — нет перевода
+- **occupation** — MST's most visible tactic has been their armed occupation of mostly privately-held plantations and landholdings. — перевод модели
 - **octopus** — You could get an octopus to hold it, like that! — нет перевода
 - **octopus** — Well, one of us does have an octopus tattoo. — нет перевода
 - **octopus** — A little Japanese god lurking in the octopus stopped me. — нет перевода
@@ -13006,7 +13006,7 @@
 - **openly** — Now, governments, private institutions, hospitals, physicians -- everyone responds openly and quickly. — нет перевода
 - **openly** — Yet, unfortunately, too often, it's not talked about openly and honestly. — нет перевода
 - **openly** — The teams need to communicate openly and transparently as well. — нет перевода
-- **openly** — Cappuccino spoke openly about his friendship with notorious boxer Mike Tyson. — нет перевода
+- **openly** — Cappuccino spoke openly about his friendship with notorious boxer Mike Tyson. — перевод модели
 - **opponent** — Achieving goals, mastering skills, the opponent isn't the other team, it's really just yourself. — нет перевода
 - **opponent** — Together, with your father, they could be a formidable opponent. — перевод модели
 - **opponent** — Sent many an unworthy opponent to the afterlife. — перевод модели
@@ -13038,7 +13038,7 @@
 - **optimism** — We've got this interesting balance going where we allow our unchecked optimism to fuel our visions. — нет перевода
 - **optimism** — I have one more reason for optimism: climate change. — нет перевода
 - **optimism** — In fact if you look at world history you can see some reasons for optimism. — нет перевода
-- **optimism** — Scientists cautioned against an excess of optimism for the species. — нет перевода
+- **optimism** — Scientists cautioned against an excess of optimism for the species. — перевод модели
 - **orderly** — I know what it took for you to call the orderlies. — нет перевода
 - **orderly** — Jane joins us in a new role, as medical orderly. — нет перевода
 - **orderly** — He currently works as an orderly at the same hospital as Dr. Braga. — нет перевода
@@ -13098,7 +13098,7 @@
 - **outdoor** — And we found that once we planted this false memory, people didn't want to eat the foods as much at an outdoor picnic. — нет перевода
 - **outdoor** — It is emphatically an outdoor public room. — нет перевода
 - **outdoor** — People would feel really fine in an open outdoor environment. — нет перевода
-- **outdoor** — By Monday afternoon, temperatures above freezing had greatly damaged the outdoor sculptures. — нет перевода
+- **outdoor** — By Monday afternoon, temperatures above freezing had greatly damaged the outdoor sculptures. — перевод модели
 - **outdoors** — And out in the outdoors like that, who knows what kind of crazy things could happen. — нет перевода
 - **outdoors** — I say, who needs the outdoors when you ladies are such a breath of fresh air? — нет перевода
 - **outdoors** — Though the economy seems to bring people to the outdoors. — нет перевода
@@ -13146,7 +13146,7 @@
 - **outstanding** — So that leaves us with staffing, operations, outstanding loans, equipment rentals. — нет перевода
 - **outstanding** — We have an outstanding record sheltering civilians from the worst of local conflicts. — нет перевода
 - **outstanding** — He is an outstanding person, because he's a small entrepreneur. — нет перевода
-- **outstanding** — We were outstanding going forward and with a bit more luck we'd have been 4-0 up. — нет перевода
+- **outstanding** — We were outstanding going forward and with a bit more luck we'd have been 4-0 up. — перевод модели
 - **oven** — Walter, there's nothing in there except lab equipment and your Easy-Bake oven. — перевод модели
 - **oven** — Not a bad oven for such a small kitchen. — нет перевода
 - **oven** — Fully-equipped kitchen with automatic self-cleaning oven and breakfast nook. — перевод модели
@@ -13247,7 +13247,7 @@
 - **palm** — You can see it can fit into the palm of my hand. — нет перевода
 - **palm** — Just my palms sweating and the robot's new servos heating up. — нет перевода
 - **palm** — Here is a lump of flesh, about three pounds, which you can hold in the palm of your hand. — нет перевода
-- **palm** — "Whenever there are signs of sending a palm branch," wrote student protester Joshua Wong on Twitter. — нет перевода
+- **palm** — "Whenever there are signs of sending a palm branch," wrote student protester Joshua Wong on Twitter. — перевод модели
 - **pan** — Wooden pans, A massive glass eyes and now no doorknob! — нет перевода
 - **pan** — A pan of custard is hardly a nutritional crime. — нет перевода
 - **pan** — Do you remember where you put the pans? — нет перевода
@@ -13263,7 +13263,7 @@
 - **paperwork** — That paperwork became a tangible part of our love story. — нет перевода
 - **paperwork** — Respect is the difference between saying, "Ma'am, are you having difficulty understanding the information in the paperwork?" — нет перевода
 - **paperwork** — He was a college professor at a state school; he knows what paperwork looks like. — нет перевода
-- **paperwork** — There's so much bureaucracy here I knew the paperwork would be endless otherwise. — нет перевода
+- **paperwork** — There's so much bureaucracy here I knew the paperwork would be endless otherwise. — перевод модели
 - **paragraph** — You read me that paragraph and I'll let you move back in. — перевод модели
 - **paragraph** — There are entire paragraphs in horse language, and the stuff in English makes even less sense. — перевод модели
 - **paragraph** — Look, it's right there in the second paragraph. — нет перевода
@@ -13303,7 +13303,7 @@
 - **partially** — These algorithms can identify protesters even if their faces are partially concealed. — нет перевода
 - **partially** — Some of them are partially implemented already, the ones at the top. — нет перевода
 - **partially** — So whether you find yourself in the middle or on the edge is also partially heritable. — нет перевода
-- **partially** — At least four 3-ton ceiling panels fell on their car, partially crushing it. — нет перевода
+- **partially** — At least four 3-ton ceiling panels fell on their car, partially crushing it. — перевод модели
 - **participant** — It spinned around chaotically, giving some participants terrible migraines. — перевод модели
 - **participant** — Say we were to pay you overtime for guarding the Give Back participants in the woods. — перевод модели
 - **participant** — You'll be one of eight participants in today's test. — перевод модели
@@ -13327,7 +13327,7 @@
 - **partition** — So I proposed to the mayor while I was making partitions. — нет перевода
 - **partition** — Call it the partition and compare it to every other book. — нет перевода
 - **partition** — This is a 3D-printed cabin partition that's been designed by a computer. — нет перевода
-- **partition** — After the partition is created, the user must load a Microsoft Windows install disc. — нет перевода
+- **partition** — After the partition is created, the user must load a Microsoft Windows install disc. — перевод модели
 - **partly** — And the acoustic is legendary. That's partly by design, partly by happy accident. — перевод модели
 - **partly** — And the bodies partly buried in his barn. — перевод модели
 - **partly** — I think it was partly due to the fact I'm not really very good at figures. — перевод модели
@@ -13407,7 +13407,7 @@
 - **peacefully** — (Speaks Spanish) In Venezuela, many young people have been killed for protesting peacefully. — нет перевода
 - **peacefully** — Islam came peacefully to the south, slightly more differently complicated history in the north. — нет перевода
 - **peacefully** — And the children, both humans and bear cubs can live peacefully. Thank you. — нет перевода
-- **peacefully** — Prime Minister Koirala said he was glad the transition occurred peacefully. — нет перевода
+- **peacefully** — Prime Minister Koirala said he was glad the transition occurred peacefully. — перевод модели
 - **peak** — You're 33 films, you're 30, I think this is the peak of your career now. — перевод модели
 - **peak** — Now, when you get to Piston Peak Air Attack, you're gonna ask for Blade Ranger. — перевод модели
 - **peak** — The celebrations of our victory at Calais will reach their peak. — перевод модели
@@ -13620,7 +13620,7 @@
 - **petty** — This is not petty fraud. — нет перевода
 - **petty** — As a parent, my mother worked very hard, combining farming, petty trading and taking care of my siblings and me. — нет перевода
 - **petty** — And so they started following and watching petty thefts, summonses, all kinds of things -- charting the future essentially. — нет перевода
-- **petty** — The crash site has proved difficult to secure from onlookers and petty criminals. — нет перевода
+- **petty** — The crash site has proved difficult to secure from onlookers and petty criminals. — перевод модели
 - **pie** — Sir, would you like to buy a pi pie? — нет перевода
 - **pie** — Any thoughts on the menu? How about chicken pot pie? — нет перевода
 - **pie** — Then, she ate the apple pie on the plate. — нет перевода
@@ -13742,7 +13742,7 @@
 - **plaque** — For that I won a big old plaque -- Man of the Year in Education. — нет перевода
 - **plaque** — There's a little plaque on the end that, you know, each buyer gets their name engraved on it. — нет перевода
 - **plaque** — You know, at the end of your time in Washington, they're going to take this plaque off the door. — нет перевода
-- **plaque** — A 1.4 tonne stainless steel plaque with the names of the people killed was also unveiled. — нет перевода
+- **plaque** — A 1.4 tonne stainless steel plaque with the names of the people killed was also unveiled. — перевод модели
 - **plate** — We are on a white plate on the size of the universe. — перевод модели
 - **plate** — Well, look, the point is you can't just take the bar based on a paper plate. — перевод модели
 - **plate** — Then, she ate the apple pie on the plate. — перевод модели
@@ -13938,7 +13938,7 @@
 - **poultry** — I expect you're used to better than a bit of poultry now. — нет перевода
 - **poultry** — And then when they hit the eastern end of Cheapside, that's where they were sold, which is why it's called Poultry. — нет перевода
 - **poultry** — You could see an avian strain that would infect the poultry flocks, and then we would have no eggs for our vaccines. — нет перевода
-- **poultry** — Dr York Chow says new laws will be introduced to restrict movement of poultry. — нет перевода
+- **poultry** — Dr York Chow says new laws will be introduced to restrict movement of poultry. — перевод модели
 - **poverty** — The largest demographic of Americans living in poverty are children. — перевод модели
 - **poverty** — Our Lord asks for poverty, chastity and obedience. — перевод модели
 - **poverty** — I'm on a poster for a poverty campaign. — перевод модели
@@ -14047,7 +14047,7 @@
 - **prejudice** — They were greeted back on the White House Lawn by President Truman, who said to them, "You fought not only the enemy but prejudice, and you won." — нет перевода
 - **prejudice** — So, I hope to pierce that prejudice forever with this group. — нет перевода
 - **prejudice** — Bullying is a disease. Prejudice is a disease. — нет перевода
-- **prejudice** — The Romani, or Roma, have faced considerable prejudice in Europe and North America. — нет перевода
+- **prejudice** — The Romani, or Roma, have faced considerable prejudice in Europe and North America. — перевод модели
 - **premature** — I wanted to say thank you, but obviously that would be premature. — нет перевода
 - **premature** — If it's about you becoming senior partner, I think it's a little premature. — нет перевода
 - **premature** — Quite a party, but, um, maybe a little premature. — нет перевода
@@ -14161,7 +14161,7 @@
 - **prince** — They only talk about kings and princes and elite white male people doing stuff. — нет перевода
 - **prince** — Or a mad prince creating courtly chaos? — нет перевода
 - **prince** — Till finally one prince said, "Princess, I accept, you have defeated me." — нет перевода
-- **prince** — The families themselves laid roses and then met the prince and the duchess. — нет перевода
+- **prince** — The families themselves laid roses and then met the prince and the duchess. — перевод модели
 - **principal** — Well, all this makes Wesley Duke our principal lead. — перевод модели
 - **principal** — There is no protection, none, for any brother who violates the principal oath. — перевод модели
 - **principal** — I never expected Kai Winn to make me one of her principal advisors. — нет перевода
@@ -14245,7 +14245,7 @@
 - **productivity** — Productivity is the principal driver of the prosperity of a society. — нет перевода
 - **productivity** — And it also has one of the higher productivity rates as well. — нет перевода
 - **productivity** — Productivity is at an all time high, but fewer people now have jobs. — нет перевода
-- **productivity** — Back to my childhood observation &mdash; the numbers do count in creativity and productivity. — нет перевода
+- **productivity** — Back to my childhood observation &mdash; the numbers do count in creativity and productivity. — перевод модели
 - **profound** — DMT is one of the most profound and potent psychedelics known. — перевод модели
 - **profound** — Living here has had a profound effect on all of us. — перевод модели
 - **profound** — Another moment in remand amongst hardened criminals could have a profound psychological impact on him. — перевод модели
@@ -14261,7 +14261,7 @@
 - **profoundly** — That one moment profoundly affected how I think about art, design and engineering. — нет перевода
 - **profoundly** — So for people from the vast majority of cultures, globalization remains profoundly alienating. — нет перевода
 - **profoundly** — There are those individuals who are profoundly intellectually disabled but there are those that are gifted. — нет перевода
-- **profoundly** — In his speech, McGuinty told supporters "For this great privilege I am profoundly grateful." — нет перевода
+- **profoundly** — In his speech, McGuinty told supporters "For this great privilege I am profoundly grateful." — перевод модели
 - **projection** — Actually, Andrew, all the data for those projections is here. — нет перевода
 - **projection** — The details on the disaster projections are very inside baseball. — нет перевода
 - **projection** — Yes, but some of these projections have it turning back to sea. — нет перевода
@@ -14269,7 +14269,7 @@
 - **projection** — All of those combine, and they send projections down to the brain stem here. — нет перевода
 - **projection** — But the self is a projection based on other people's projections. — нет перевода
 - **projection** — And these are two projections from the world. — нет перевода
-- **projection** — Current projections show that it could intensify slightly before entering unfavorable conditions and weakening. — нет перевода
+- **projection** — Current projections show that it could intensify slightly before entering unfavorable conditions and weakening. — перевод модели
 - **promotion** — Yes, we're, uh, we're doing a story on your husband's promotion. — перевод модели
 - **promotion** — I understand there are some questions about my opponent's hiring and promotion practices over at the state's attorney's office. — нет перевода
 - **promotion** — I got this promotion locked! Mmm-hmm. — перевод модели
@@ -14286,7 +14286,7 @@
 - **promptly** — No, the director said that he promptly accepted the offer. — нет перевода
 - **promptly** — Thank you for flying in so promptly and thank you for your discretion. — нет перевода
 - **promptly** — So, we put it back to VD and promptly got arrested. — нет перевода
-- **promptly** — Mr Collins said that police will respond promptly to any trouble. — нет перевода
+- **promptly** — Mr Collins said that police will respond promptly to any trouble. — перевод модели
 - **prone** — She was prone to mood swings and acts of violence. — нет перевода
 - **prone** — It seems we are both prone to resurrection. — нет перевода
 - **prone** — Have you found yourself prone to mood swings, violent impulses? — нет перевода
@@ -14331,7 +14331,7 @@
 - **proprietary** — They stole data, a cache of proprietary files detailing how verdiant modifies its corn genome. — нет перевода
 - **proprietary** — Here's the issue: commercial scaffolds can be really expensive and problematic, because they're sourced from proprietary products, animals or cadavers. — нет перевода
 - **proprietary** — This proprietary principle of vendor lock-in would go on to be perfected with great success as one of the enduring principles of windowing systems everywhere. — нет перевода
-- **proprietary** — I read that at least one proprietary software package, Reaktor, was used for the sound effects. — нет перевода
+- **proprietary** — I read that at least one proprietary software package, Reaktor, was used for the sound effects. — перевод модели
 - **prosecution** — Which will force the prosecution to drop the case. — нет перевода
 - **prosecution** — For example, men tend to be punishment-oriented And favor the prosecution. — нет перевода
 - **prosecution** — We send a list of witnesses to the prosecution. — нет перевода
@@ -14385,7 +14385,7 @@
 - **protester** — These are everyday people, like these protesters in Italy who spontaneously climbed over barbed wire fences to rescue beagles from animal testing. — нет перевода
 - **protester** — Protester: This is a peaceful march. — нет перевода
 - **protester** — Now, he had been -- he wasn't a protester, he'd been trying to find his way home from work through the demonstrations. — нет перевода
-- **protester** — "Whenever there are signs of sending a palm branch," wrote student protester Joshua Wong on Twitter. — нет перевода
+- **protester** — "Whenever there are signs of sending a palm branch," wrote student protester Joshua Wong on Twitter. — перевод модели
 - **proud** — So just forget everything else and be proud and powerful. — нет перевода
 - **proud** — You have so much to be proud of. — нет перевода
 - **proud** — I could lie to myself, but I felt proud. — перевод модели
@@ -14503,7 +14503,7 @@
 - **purely** — So the color in this jacket is coming purely from green tea. — нет перевода
 - **purely** — And that problem is now, in a purely engineering way, solved. — нет перевода
 - **purely** — And I understand that, on an individual level, it's purely symbolic. — нет перевода
-- **purely** — Ogilvy didn't win purely by Mickelson's double bogey, though. — нет перевода
+- **purely** — Ogilvy didn't win purely by Mickelson's double bogey, though. — перевод модели
 - **purple** — He twisted her arm so bad it was purple for a week. — перевод модели
 - **purple** — It's funny how we never get tired of the word "purple." Never. — перевод модели
 - **purple** — But don't worry, the Eriksen men are repping the purple and gold like two bosses. — перевод модели
@@ -14558,7 +14558,7 @@
 - **quarterly** — Oh, I, uh, also have the quarterly reports for you to sign. — нет перевода
 - **quarterly** — "Skeptic" is the quarterly publication. Each one has a particular theme. — нет перевода
 - **quarterly** — Stewart Brand is here, and one of the ideas for this game came from him with a CoEvolution Quarterly article on a peace force. — нет перевода
-- **quarterly** — He commented that a quarterly evaluation had uncovered "violations that could put passengers' safety at risk". — нет перевода
+- **quarterly** — He commented that a quarterly evaluation had uncovered "violations that could put passengers' safety at risk". — перевод модели
 - **quest** — Brand was determined to persevere with his quest for gold. — перевод модели
 - **quest** — And then you'll go back to the Seeker and his quest? — перевод модели
 - **quest** — Building alliances in her quest to destroy us, I imagine. — перевод модели
@@ -14582,7 +14582,7 @@
 - **quiz** — The way I do this is, I call a time-out, I give students a pop quiz -- ungraded, of course. — нет перевода
 - **quiz** — This quiz, "Pick an Outfit and We'll Guess Your Exact Age and Height," went very viral: 10 million views. — нет перевода
 - **quiz** — He won the quiz show "Jeopardy!" 74 times in a row. — нет перевода
-- **quiz** — The call-in quiz show is a staple of cheap programming throughout Europe. — нет перевода
+- **quiz** — The call-in quiz show is a staple of cheap programming throughout Europe. — перевод модели
 - **quote** — "All of your quotes are getting on my nerves." — перевод модели
 - **quote** — And, hey, a lot of the saucy texts are direct quotes from the book. — перевод модели
 - **quote** — And I want attributable quotes, no press releases. — перевод модели
@@ -14619,7 +14619,7 @@
 - **raft** — The second friends says, I'm going to build a raft. — нет перевода
 - **raft** — The third lion takes the raft back to the right bank where the wildebeest are waiting. — нет перевода
 - **raft** — And this glorious, readily available device is basically a floating raft with an oyster nursery below. — нет перевода
-- **raft** — Rescuers soon discovered that the life rafts were empty. — нет перевода
+- **raft** — Rescuers soon discovered that the life rafts were empty. — перевод модели
 - **rage** — Well, I imagine she harbors a certain degree of rage toward you. — нет перевода
 - **rage** — They say my rage is inside of you. — нет перевода
 - **rage** — These were all the rage in the eighties. — нет перевода
@@ -14875,7 +14875,7 @@
 - **reduction** — Now I had my nine groups, but, I mean, it's already quite a reduction. — перевод модели
 - **reduction** — I know that the number of overdose deaths would be far higher without harm reduction. — нет перевода
 - **reduction** — This includes setting, for industrialized nations, targets for reductions of greenhouse gas (GHG) emissions. — перевод модели
-- **referee** — The goal was confirmed after referring to the video assistant referee. — нет перевода
+- **referee** — The goal was confirmed after referring to the video assistant referee. — перевод модели
 - **reference** — That's a Beatles reference, by the way. — перевод модели
 - **reference** — He gets to allow the reference or delete it. — нет перевода
 - **reference** — I'm granting the discovery motion and limiting it to items related to racist references and Chummy Maps. — нет перевода
@@ -14945,7 +14945,7 @@
 - **reliability** — The best word I have for this is reliability, or the lack thereof. — нет перевода
 - **reliability** — Just in case though, to increase reliability, we also added a distance sensor. — нет перевода
 - **reliability** — On the one hand, our need for security, for predictability, for safety, for dependability, for reliability, for permanence. — нет перевода
-- **reliability** — The ruling cast doubt on the reliability of evidence against Lahcen, who was released on bail. — нет перевода
+- **reliability** — The ruling cast doubt on the reliability of evidence against Lahcen, who was released on bail. — перевод модели
 - **relief** — Theo needs some pain relief for the pain. — перевод модели
 - **relief** — I think it's a relief to get English. — перевод модели
 - **relief** — And he sort of breathed this sigh of relief, kind of nodded, and smiled. — перевод модели
@@ -15071,7 +15071,7 @@
 - **rescuer** — Inmates can be scientists and beekeepers, dog rescuers. — нет перевода
 - **rescuer** — We have those people that are vital rescuers, people you want to be there when you're in dire straits. — нет перевода
 - **rescuer** — When you have a tsunami, an earthquake or a typhoon, you see teams of rescuers coming from all over the world, searching for survivors for weeks. — нет перевода
-- **rescuer** — Rescuers soon discovered that the life rafts were empty. — нет перевода
+- **rescuer** — Rescuers soon discovered that the life rafts were empty. — перевод модели
 - **researcher** — He's a researcher at a government think tank. — перевод модели
 - **researcher** — The Brooklyn Museum is closed to the public on Tuesdays, but researchers are admitted. — перевод модели
 - **researcher** — Weeks passed and the team of researchers found nothing unusual. — перевод модели
@@ -15169,7 +15169,7 @@
 - **respectable** — What I found instead were people parading as respectable academics. — нет перевода
 - **respectable** — Our country feels more polarized than ever, yet we are still being told to pull up our pants, be respectable, be less angry, smile more and work harder. — нет перевода
 - **respectable** — They are now, actually, respectable professors at Michigan State University, but I can assure you, back in the day, we were not a respectable team. — нет перевода
-- **respectable** — Citizens are being told they "must faithfully revere respectable comrade Kim Jong-un. — нет перевода
+- **respectable** — Citizens are being told they "must faithfully revere respectable comrade Kim Jong-un. — перевод модели
 - **respectively** — Cirrhosis and advanced hepatitis, respectively, and Mrs. Friedman here was suffering from Wilson's disease. — перевод модели
 - **respectively** — They joined the Euskadi Ta Askatasuna together at the ages of 18 and 16 respectively. — нет перевода
 - **respectively** — Stab wounds to the back have pierced the right lung and the heart respectively. — перевод модели
@@ -15224,7 +15224,7 @@
 - **revelation** — It teaches them to accept authority, revelation and faith, instead of always insisting on evidence. — нет перевода
 - **revelation** — I had my private revelation that night at 24, but mostly went on with my life. — нет перевода
 - **revelation** — Surely some revelation is at hand; Surely the Second Coming is at hand. — нет перевода
-- **revelation** — After this revelation, media newswires branded the original story a hoax. — нет перевода
+- **revelation** — After this revelation, media newswires branded the original story a hoax. — перевод модели
 - **revenge** — I'm sure we can all think of examples where revenge has worked splendidly. — нет перевода
 - **revenge** — Looks like my brother ripped out a page of my revenge sex handbook. — перевод модели
 - **revenge** — I did work for the government, and I do want revenge. — перевод модели
@@ -15349,7 +15349,7 @@
 - **rocky** — Here's a gentleman running up a rocky pathway. — нет перевода
 - **rocky** — Rocky planets like our Earth are significantly more complex than stars because they contain a much greater diversity of materials. — нет перевода
 - **rocky** — But what Galileo saw was a rocky, barren world, which he expressed through his watercolor painting. — нет перевода
-- **rocky** — The small island group is rocky from its volcanic geological origins, and uninhabited. — нет перевода
+- **rocky** — The small island group is rocky from its volcanic geological origins, and uninhabited. — перевод модели
 - **rogue** — I spent my entire career chasing down rogue traders, only to see my agency get defanged when the country needed us watching the closest. — нет перевода
 - **rogue** — Rogue Group, use your harpoons and tow cables. — нет перевода
 - **rogue** — I'm a rogue paranormal using my powers in public. — нет перевода
@@ -15481,7 +15481,7 @@
 - **rumor** — Rumors that confirm people's biases are now believed and spread among millions of people. — нет перевода
 - **rumor** — So, a few years ago I heard an interesting rumor. — нет перевода
 - **rumor** — But from February to April this year, Weibo really became a marketplace of rumors. — нет перевода
-- **rumor** — Despite this, some of the other rumors of looting have proven to be false. — нет перевода
+- **rumor** — Despite this, some of the other rumors of looting have proven to be false. — перевод модели
 - **runway** — You are to meet Heidi on the Runway right now. — нет перевода
 - **runway** — It's definitely one of the most stressful runway days thus far. — нет перевода
 - **runway** — No, wait, it's still on the runway, we can make it. — нет перевода
@@ -15489,7 +15489,7 @@
 - **runway** — As you can see, some people sort of miss the runway. — нет перевода
 - **runway** — Would you eat something that looks like an airport runway? — нет перевода
 - **runway** — You can look at color, and sizes, and how it appeared on the runway, or whatever. — нет перевода
-- **runway** — The industry publication stated the aircraft overran the runway and broke through a perimeter barrier. — нет перевода
+- **runway** — The industry publication stated the aircraft overran the runway and broke through a perimeter barrier. — перевод модели
 - **rural** — Oh, it's rural, all right, but we didn't see anything even close to Clayton's Sanctuary. — нет перевода
 - **rural** — I'll be in some hospital in rural Nebraska. — перевод модели
 - **rural** — One in Iowa City, the other in rural Illinois. — перевод модели
@@ -15505,7 +15505,7 @@
 - **sack** — The anglerfish can't glow there by itself, so it holds a sack of glowing bacteria instead. — нет перевода
 - **sack** — And there are also two hair-lined sacks filled with fluid. — нет перевода
 - **sack** — This is the Monterey Pine, which has little air sacks to make the pollen carry even further. — нет перевода
-- **sack** — The court said that Bhoir had not been aware that the sacks contained explosive material. — нет перевода
+- **sack** — The court said that Bhoir had not been aware that the sacks contained explosive material. — перевод модели
 - **sacrifice** — Legend has, he personally conducted hundreds of human sacrifices. — нет перевода
 - **sacrifice** — Then villagers then questioned using their own people as sacrifices. — нет перевода
 - **sacrifice** — Unless we appease the gods' anger with a human sacrifice. — нет перевода
@@ -15545,7 +15545,7 @@
 - **sailor** — But in fact, pilots and sailors out on the ocean still claim to see the moon illusion. — нет перевода
 - **sailor** — The sailors got back to the main island and they told everyone what had happened. — нет перевода
 - **sailor** — He was a really keen sailor. And he had this beautiful boat. — нет перевода
-- **sailor** — Some of the Iranian sailors were becoming deliberately aggressive and unstable. — нет перевода
+- **sailor** — Some of the Iranian sailors were becoming deliberately aggressive and unstable. — перевод модели
 - **salesman** — What do you want, a driver or a brush salesman? — нет перевода
 - **salesman** — You can stay on as a salesman, Andy. — нет перевода
 - **salesman** — Kind of feel like a salesman standing here. — нет перевода
@@ -15652,7 +15652,7 @@
 - **scholarly** — I can't change the title of scholarly articles. — нет перевода
 - **scholarly** — The Adventures of Huckleberry Finn, and countless essays, both literary and scholarly. — нет перевода
 - **scholarly** — So in my scholarly exploration, I genuinely tried to understand: Was pornography bad for you or was it good for you? — нет перевода
-- **scholarly** — It's not a scholarly reference book, and I don't know anyone who treats it like one. — нет перевода
+- **scholarly** — It's not a scholarly reference book, and I don't know anyone who treats it like one. — перевод модели
 - **science** — Forgery is as much science as it is art. — перевод модели
 - **science** — I want the contract to build Queen Consolidated's new Applied Sciences Division. — перевод модели
 - **science** — All of our subjects know they're advancing the cause of science. — перевод модели
@@ -15815,7 +15815,7 @@
 - **sensitivity** — Now, a hallmark of computer programs is just this kind of sensitivity to small changes. — нет перевода
 - **sensitivity** — Problem number two was, I couldn't exactly control the sensitivity of my sensors. — нет перевода
 - **sensitivity** — If you ask enough of these, you can get a general overall score of disgust sensitivity. — нет перевода
-- **sensitivity** — But then only a proportion of individuals really show that sensitivity, and others do not. — нет перевода
+- **sensitivity** — But then only a proportion of individuals really show that sensitivity, and others do not. — перевод модели
 - **sentiment** — Concentrate on how you can express the sentiments. — нет перевода
 - **sentiment** — I bear them no ill sentiment, but the races were not meant to comingle. — нет перевода
 - **sentiment** — And now I know that my sentiments are returned. — нет перевода
@@ -15891,7 +15891,7 @@
 - **setup** — What, that whole thing at the house was a setup? — нет перевода
 - **setup** — All from the simple setup that I actually described. — нет перевода
 - **setup** — This is what their setup looks like for the first model, where you get to have access to the car. — нет перевода
-- **setup** — Setup for the relics display can take about four hours depending on the venue. — нет перевода
+- **setup** — Setup for the relics display can take about four hours depending on the venue. — перевод модели
 - **severe** — There's no way anyone could live long enough To develop tumors this severe. — перевод модели
 - **severe** — It was a drug overdose, but it wasn't severe. — перевод модели
 - **severe** — It was a severe head trauma, as bad as if she was struck with a sledgehammer. — перевод модели
@@ -15999,7 +15999,7 @@
 - **sheer** — They climbed all night long on that sheer cliff. — нет перевода
 - **sheer** — By sheer coincidence, one of my daughters has a form of pediatric arthritis. — нет перевода
 - **sheer** — What we get from this adventure is just sheer joy, and joy, after all, is the end of life. — нет перевода
-- **sheer** — This is an irrelevant and wrong statement; it is a sheer lie. — нет перевода
+- **sheer** — This is an irrelevant and wrong statement; it is a sheer lie. — перевод модели
 - **sheet** — Let me go see if I can rustle up some clean sheets. — перевод модели
 - **sheet** — For the record, I slept on top of the sheets. — перевод модели
 - **sheet** — He soaks the sheets with sweat at night. — перевод модели
@@ -16098,7 +16098,7 @@
 - **shovel** — With shovels in hand, they started to dig. — нет перевода
 - **shovel** — So grandpa ran up with his shovel to rescue the poor dog. — нет перевода
 - **shovel** — With the help of the locals and using just shovels and picks, I made my way. — нет перевода
-- **shovel** — Rescuers used shovels and heavy machinery to dig through the rubble. — нет перевода
+- **shovel** — Rescuers used shovels and heavy machinery to dig through the rubble. — перевод модели
 - **shower** — Jones, when you're finished up in here, the showers need cleaning. — перевод модели
 - **shower** — I set up three cameras in Nell's bedroom, one in the shower. — перевод модели
 - **shower** — Wait, are you telling me I could lose my shower? — перевод модели
@@ -16118,7 +16118,7 @@
 - **shrapnel** — An EGO gets split into shrapnel and implanted in different soldiers. — нет перевода
 - **shrapnel** — At autopsy, I'll likely be able to pull chemical traces off of the shrapnel. — нет перевода
 - **shrapnel** — In 1971, he was medically retired because he had so much shrapnel in his body that he was setting off metal detectors. — нет перевода
-- **shrapnel** — Pieces of shrapnel covered the street in front of the embassy building. — нет перевода
+- **shrapnel** — Pieces of shrapnel covered the street in front of the embassy building. — перевод модели
 - **shrimp** — I ate some bad shrimp and went crazy. — нет перевода
 - **shrimp** — Now, we wait to boil the shrimp until the customer arrives. — нет перевода
 - **shrimp** — Do you remember how we once ate potted shrimps with a paper knife? — нет перевода
@@ -16139,7 +16139,7 @@
 - **shutdown** — We're on the verge of a governmental shutdown. — нет перевода
 - **shutdown** — We were enrolled in the clinical drug trials, and they were halted during the government shutdown. — нет перевода
 - **shutdown** — Airport shutdowns, power grid failures, financial meltdowns, nuclear war-- take your pick. — нет перевода
-- **shutdown** — During the government shutdown, some CFPB staff have voiced their opinions on Twitter. — нет перевода
+- **shutdown** — During the government shutdown, some CFPB staff have voiced their opinions on Twitter. — перевод модели
 - **shy** — Well, for myself, I'm a little shy, and so it's hard for me to make alliances. — нет перевода
 - **shy** — "A combination of being incredibly shy and being an egomaniac, too." — нет перевода
 - **shy** — Though Gayle was extremely beautiful, she was also extremely shy. — нет перевода
@@ -16355,7 +16355,7 @@
 - **sketch** — So this is just a partial sketch of a fast-moving and dynamic and complex situation. — нет перевода
 - **sketch** — I always make several sketches, where I'll try different ideas or change elements. — нет перевода
 - **sketch** — And if I could summarize that all up into one single sketch it would be this. — нет перевода
-- **sketch** — Do you have diagrams, sketches, or drawings of electric field around a bee and a flower? — нет перевода
+- **sketch** — Do you have diagrams, sketches, or drawings of electric field around a bee and a flower? — перевод модели
 - **skin** — Distant and as brown as their skin may be, they still are a part of you. — перевод модели
 - **skin** — The DNA shows that the skin under the victim's fingernails is female. — перевод модели
 - **skin** — My skin was flawless on my wedding day. — перевод модели
@@ -16438,7 +16438,7 @@
 - **slim** — I want to see the girl that was brought here from the Belgard estate this morning. Young, slim, pretty. — нет перевода
 - **slim** — Well, I suppose it was a fairly slim lead. — нет перевода
 - **slim** — She's sexy, slim and tall, with a deep tan. — нет перевода
-- **slim** — His party captured a slim majority of seats in the election. — нет перевода
+- **slim** — His party captured a slim majority of seats in the election. — перевод модели
 - **slime** — A slime mold is really thousands of independent single-cell units. — нет перевода
 - **slime** — I mean, seriously, where would they be without the bug and slime guy, right? — нет перевода
 - **slime** — Various slimes, mystery slimes and things come in. — нет перевода
@@ -16587,7 +16587,7 @@
 - **sodium** — For example, oxygen gas snatched up some of the dark red light, and sodium grabbed two bands of yellow. — нет перевода
 - **sodium** — Trace amounts of the minerals iron, copper, zinc, and sodium are also fundamental to brain health and early cognitive development. — нет перевода
 - **sodium** — Sodium flows in, and potassium flows out. — нет перевода
-- **sodium** — The move means that the United States is without a viable supplier for sodium thiopental. — нет перевода
+- **sodium** — The move means that the United States is without a viable supplier for sodium thiopental. — перевод модели
 - **soft** — You must draw the line, not be so soft. — перевод модели
 - **soft** — It's too much weight to give a soft landing. — перевод модели
 - **soft** — Soft, entitled, mistaking wealth for success, privilege for power. — перевод модели
@@ -16663,7 +16663,7 @@
 - **sore** — And I was sore from all the waxing. — нет перевода
 - **sore** — Sticks out like a sore thumb, and the wall around the compound blocks most of our field of fire. — нет перевода
 - **sore** — (Laughter) I stopped blaming my sore knee on being 64. — нет перевода
-- **sore** — The venue, Metro Radio Arena, have announced that the singer had a sore throat. — нет перевода
+- **sore** — The venue, Metro Radio Arena, have announced that the singer had a sore throat. — перевод модели
 - **sort** — W-what sort of website would want a video of you cycling? — перевод модели
 - **sort** — So I could, sort of, change the kind of stability with a little control there on the dial, and I can sort of watch it flip around. — перевод модели
 - **sort** — Making it sort of a continuous preview of what's to come for RHEL. — перевод модели
@@ -16744,7 +16744,7 @@
 - **spider** — Well, first of all, my students and I have to capture a lot of spiders. — нет перевода
 - **spider** — While hibernating in compost piles and underground burrows, many sleeping queens were eaten by spiders. — нет перевода
 - **spider** — Now, it's really convenient that spiders use their silk completely outside their body. — нет перевода
-- **spider** — The web is expected to begin to disintegrate soon, as the spiders die out over Autumn. — нет перевода
+- **spider** — The web is expected to begin to disintegrate soon, as the spiders die out over Autumn. — перевод модели
 - **spine** — Every indication told me that the spine was transected, which would have been incurable. — нет перевода
 - **spine** — Needle in the base of the spine and into the brain. — нет перевода
 - **spine** — What if someone does something irksome and I decide to remove his spine? — нет перевода
@@ -16760,7 +16760,7 @@
 - **spleen** — The heart, stomach, spleen, and pancreas lie towards the left. — нет перевода
 - **spleen** — A blockage in the spleen, part of the immune system, puts patients at risk for dangerous infections. — нет перевода
 - **spleen** — Cancer had invaded her bone marrow, her liver, her spleen. — нет перевода
-- **spleen** — His spleen was removed but no vital organs have been damaged. — нет перевода
+- **spleen** — His spleen was removed but no vital organs have been damaged. — перевод модели
 - **spokesman** — They're dropping you as their spokesman. — перевод модели
 - **spokesman** — According to a spokesman for the Home Office, new elections.. ..will be held as soon as the situation is normal. — перевод модели
 - **spokesman** — Colonel Stanley Owlen, spokesman for CENTCOM in Afghanistan. — нет перевода
@@ -16770,7 +16770,7 @@
 - **spokesperson** — Okay, who does Sweetums want as their spokesperson? — нет перевода
 - **spokesperson** — "The IDF spokesperson announced "that Israeli Air Force planes attacked the nuclear plant in Iraq. — нет перевода
 - **spokesperson** — Thich Nhat Hanh is an international spokesperson for mindfulness meditation. — нет перевода
-- **spokesperson** — Joyce D'Silva, a spokesperson for Compassion in World Farming agreed with Pachuari. — нет перевода
+- **spokesperson** — Joyce D'Silva, a spokesperson for Compassion in World Farming agreed with Pachuari. — перевод модели
 - **spokeswoman** — All right, give this to Frank, but move the quote from the Boeing spokeswoman up. — нет перевода
 - **spokeswoman** — The police spokeswoman added that police are pursuing several lines of inquiry. — нет перевода
 - **spontaneously** — It's causing the machine to turn off spontaneously. — нет перевода
@@ -16780,7 +16780,7 @@
 - **spontaneously** — Well, you see self-organizing patterns that spontaneously occur in this board game. — нет перевода
 - **spontaneously** — Most of them explode spontaneously in contact with air, and when you call up the companies, they only give you minimum ten tons, OK? — нет перевода
 - **spontaneously** — And so we said, well, what would the monkeys spontaneously do if this was really their currency, if they were really using it like money? — нет перевода
-- **spontaneously** — White phosphorus is a spontaneously flammable chemical used in battlefield illumination or to generate smoke screens. — нет перевода
+- **spontaneously** — White phosphorus is a spontaneously flammable chemical used in battlefield illumination or to generate smoke screens. — перевод модели
 - **spoon** — And a spoon for Issy to bite on. — нет перевода
 - **spoon** — Kilmer to Belfry, I'm currently examining a spoon, only I'm not really examining it. — нет перевода
 - **spoon** — A spoon a guard overlooked one time in a thousand. — нет перевода
@@ -16878,7 +16878,7 @@
 - **staple** — Well, actually, insects are a dietary staple in many cultures. — нет перевода
 - **staple** — In the densely populated city-states of Mesopotamia, cheese became a staple of culinary and religious life. — нет перевода
 - **staple** — And that is bread -- something which is as simple as our basic, most fundamental human staple. — нет перевода
-- **staple** — The call-in quiz show is a staple of cheap programming throughout Europe. — нет перевода
+- **staple** — The call-in quiz show is a staple of cheap programming throughout Europe. — перевод модели
 - **starch** — The name of the starch on top of the cage is a starch. — нет перевода
 - **starch** — Just like the corn starch we found on the murder weapon. — нет перевода
 - **starch** — Starch absorbs fluid which reduces the amount of vomit available for violent expulsion. — нет перевода
@@ -16951,7 +16951,7 @@
 - **sticker** — So I put little stickers on the light switch and on the water faucet, and every time I turned it on, water. — нет перевода
 - **sticker** — And then comes the ultimate scientific test, the stickers test. — нет перевода
 - **sticker** — All he needs is that sticker device to interface with the AI and the internet. — нет перевода
-- **sticker** — I’m reminded of that wonderful teachers’ union bumper sticker: ‘if you think education’s expensive, try ignorance’. — нет перевода
+- **sticker** — I’m reminded of that wonderful teachers’ union bumper sticker: ‘if you think education’s expensive, try ignorance’. — перевод модели
 - **sticky** — Careful not to lose it on the way, Sticky Fingers. — нет перевода
 - **sticky** — We also found trace amounts of this thick, sticky substance. — нет перевода
 - **sticky** — But the hot butter drizzling down my chin was my sticky reward. — нет перевода
@@ -16959,7 +16959,7 @@
 - **sticky** — But sometimes things go wrong, and some sticky bits are on the outside. — нет перевода
 - **sticky** — The second victim faces off with the sticky sundew plant. — нет перевода
 - **sticky** — They have sticky bits on their ribs that prevent their enormous stomach from crushing their lungs. — нет перевода
-- **sticky** — Today the chicken is served across the US as fried chicken in a sweet, sticky sauce. — нет перевода
+- **sticky** — Today the chicken is served across the US as fried chicken in a sweet, sticky sauce. — перевод модели
 - **stiff** — I'm going to write a stiff letter to the Bishop. — нет перевода
 - **stiff** — I just felt the whole thing to be a bit stiff, uptight, not really user-friendly. — нет перевода
 - **stiff** — Light as a feather, stiff as a board. — нет перевода
@@ -17063,7 +17063,7 @@
 - **streak** — We announced to the world that we know what these streaks are. — нет перевода
 - **streak** — So the streaks that you see, all these streaks, are actually distorted images of galaxies that are much further away. — нет перевода
 - **streak** — As they approach the village walls, a bright streak shoots across the sky— another omen, but of what? — нет перевода
-- **streak** — United States stock indexes posted gains on Friday, marking a four-week long positive streak. — нет перевода
+- **streak** — United States stock indexes posted gains on Friday, marking a four-week long positive streak. — перевод модели
 - **stream** — Now, I'm going to send a continuous stream of data to your comm device. — перевод модели
 - **stream** — Why don't we find a stream, try to look for some fish? — перевод модели
 - **stream** — Let justice roll on like a river, righteousness like a never-failing stream. — перевод модели
@@ -17247,7 +17247,7 @@
 - **suitcase** — How many of you think it would be an amount about the size of this suitcase? — нет перевода
 - **suitcase** — These were money taken out in suitcases or in containers, in cash of course. — нет перевода
 - **suitcase** — And I rushed upstairs and started packing my suitcase. — нет перевода
-- **suitcase** — They were uncovered by inspectors beneath a false bottom in a suitcase. — нет перевода
+- **suitcase** — They were uncovered by inspectors beneath a false bottom in a suitcase. — перевод модели
 - **sulfur** — Same vic profiles, same forensics, crime scene dusted with sulfur. — нет перевода
 - **sulfur** — Well, there was that one moment when we ran out of sulfur. — нет перевода
 - **sulfur** — Carbon, oxygen, hydrogen, nitrogen, sulfur and phosphorus. — нет перевода
@@ -17272,7 +17272,7 @@
 - **superintendent** — As of this moment, I am resigning as Governor of Ma'an Province and as superintendent of this camp. — нет перевода
 - **superintendent** — I'm a public school teacher, and I just want to share a story of my superintendent. — нет перевода
 - **superintendent** — When I said it got out of control, I was the prison superintendent. — нет перевода
-- **superintendent** — Ian Wylie, who is police superintendent for the Bristol district commented on the incident. — нет перевода
+- **superintendent** — Ian Wylie, who is police superintendent for the Bristol district commented on the incident. — перевод модели
 - **superior** — All men are reduced in years, when faced with superior mind. — перевод модели
 - **superior** — Whether it's a gun or a superior intellect. — перевод модели
 - **superior** — However,the females,with limited eggs, were more selective in their attempts to find genetically superior males. — перевод модели
@@ -17324,7 +17324,7 @@
 - **supposedly** — All right, here it is backwards, and see if you can hear the hidden messages that are supposedly in there. — нет перевода
 - **supposedly** — So don't let a fraudulent myth make you guilty about your supposedly lazy brain. — нет перевода
 - **supposedly** — Had being transgender somehow precluded me from love and monogamy because I was supposedly born in the wrong body? — нет перевода
-- **supposedly** — Supposedly her grandmother had a change of heart after two minutes, accepting De Rossi's sexuality. — нет перевода
+- **supposedly** — Supposedly her grandmother had a change of heart after two minutes, accepting De Rossi's sexuality. — перевод модели
 - **surely** — Surely someone with your experience would know that taking these drugs together might kill him. — перевод модели
 - **surely** — Surely that's the only reason he'd insult us with his absence today. — перевод модели
 - **surely** — Surely it's not normal to behave like this at his age, do you think? — перевод модели
@@ -17436,7 +17436,7 @@
 - **swine** — A nice example of this came from last year and swine flu. — нет перевода
 - **swine** — You know that any day, one of your pigs can catch the flu, the swine flu. — нет перевода
 - **swine** — The swine flu virus, at the moment, is a symmetrical object. — нет перевода
-- **swine** — Several days later, he presented symptoms of swine flu, and was hospitalized on April 13. — нет перевода
+- **swine** — Several days later, he presented symptoms of swine flu, and was hospitalized on April 13. — перевод модели
 - **sword** — Silly child, why do you need a sword? — нет перевода
 - **sword** — Where did you learn all this stuff about Visenya and her Valyrian Steel sword? — нет перевода
 - **sword** — Shall I put swords in the hands of my son? — нет перевода
@@ -17534,7 +17534,7 @@
 - **teammate** — His teammate Chris Bosh got a rebound, passed it to another teammate named Ray Allen. — нет перевода
 - **teammate** — Your teammates phase back into your home dimension one at a time. — нет перевода
 - **teammate** — Other teams, we give them money to spend on their dodgeball teammates. — нет перевода
-- **teammate** — The race was eventually won by Michael Schumacher from his Ferrari teammate Rubens Barrichello. — нет перевода
+- **teammate** — The race was eventually won by Michael Schumacher from his Ferrari teammate Rubens Barrichello. — перевод модели
 - **tear** — Richard may be close to finding the Stone of Tears. — перевод модели
 - **tear** — We came to find out what we're supposed to do with the Stone of Tears. — перевод модели
 - **tear** — I'd feel his tears falling on me face, like salty rain. — нет перевода
@@ -17574,7 +17574,7 @@
 - **temple** — Nowhere is that truer at Burning Man than at the Temple. — нет перевода
 - **temple** — All worship at the temple of possibility that one discovery might change history. — нет перевода
 - **temple** — So, when you go to the temple, all you seek is an audience with God. — нет перевода
-- **temple** — The clash took place near the Al-Aqsa Mosque, the site Jews call the Temple Mount. — нет перевода
+- **temple** — The clash took place near the Al-Aqsa Mosque, the site Jews call the Temple Mount. — перевод модели
 - **temporary** — We have temporary guardianship, and the rest is in the works. — перевод модели
 - **temporary** — You've had a temporary contract for the last 10 years. — перевод модели
 - **temporary** — But the incident sent representatives from 13 of the world's oil-exporting nations into temporary lockdown. — перевод модели
@@ -17623,7 +17623,7 @@
 - **tent** — We were just hunkered down in our tents at Camp Three. — перевод модели
 - **tent** — WAIS Divide itself though, is a circle of tents in the snow. — перевод модели
 - **tent** — A tent was placed over the crime scene to ensure that evidence was kept intact. — перевод модели
-- **tenure** — During Giuliani's tenure, Washington was in charge of the cleaning up the market of mafia influence. — нет перевода
+- **tenure** — During Giuliani's tenure, Washington was in charge of the cleaning up the market of mafia influence. — перевод модели
 - **terrain** — You can get there by a helicopter or a seven-hour jeep ride over some nasty terrain. — нет перевода
 - **terrain** — Where it is, how big, what's the terrain? — нет перевода
 - **terrain** — Show you the terrain outsie the walls, see how you o. — нет перевода
@@ -17703,7 +17703,7 @@
 - **thief** — Isolation, which is tied to depression, is another memory thief. — нет перевода
 - **thief** — You and the police burst into the house, catching the thief fish-handed. — нет перевода
 - **thief** — Now this dolphin, we call her "the scarf thief," because over the years she's absconded with about 12 scarves. — нет перевода
-- **thief** — Chad promptly dismissed the accusations, claiming that Sudan was "the robber who cries thief." — нет перевода
+- **thief** — Chad promptly dismissed the accusations, claiming that Sudan was "the robber who cries thief." — перевод модели
 - **thin** — I'm the thin one, this is my husband he's the fat one. — перевод модели
 - **thin** — This is the ending of a chapter of a very thin book that nobody enjoyed reading. — перевод модели
 - **thin** — I think it's better for you to do with something thin and sharp like this. — перевод модели
@@ -17739,13 +17739,13 @@
 - **thread** — The impossible challenge involved stringing a thread through a conch shell. — нет перевода
 - **thread** — Clean needle and thread, if you have it. — нет перевода
 - **thread** — Because we know we see needles, but people aren't familiar with the eye of a needle apart from putting a thread through it. — нет перевода
-- **thread** — It’s tenuous, like a tooth hanging by a thread. — нет перевода
+- **thread** — It’s tenuous, like a tooth hanging by a thread. — перевод модели
 - **thrice** — Welcome, welcome, and thrice welcome to the home of highbrow know-how that we call QI. — нет перевода
 - **thrice** — Thrice I bind thee, subject to my will. — нет перевода
 - **thrice** — You do not have to tell me twice, or should I say thrice? — нет перевода
 - **thrice** — You called her "wife" thrice in front of everyone! — нет перевода
 - **thrice** — Because I had to read everything twice or thrice, to begin to understand what was written there. — нет перевода
-- **thrice** — The initial deadline for the peace talks was Sunday at midnight, but was extended thrice. — нет перевода
+- **thrice** — The initial deadline for the peace talks was Sunday at midnight, but was extended thrice. — перевод модели
 - **thrill** — Well, I mean, it's like a vicarious thrill. — перевод модели
 - **thrill** — The thrill of the chase, the excitement of the big score. — перевод модели
 - **thrill** — And I experienced the unsettling thrill of realizing that you would defeat me. — перевод модели
@@ -17893,7 +17893,7 @@
 - **to accommodate** — We're no longer accommodating any bullshit allergy requests. — нет перевода
 - **to accommodate** — If I don't return safely to Navarre, my wife Jeanne will be understandably upset... and all the more eager to accommodate England. — нет перевода
 - **to accommodate** — So,to accommodate the location,we'll have to keep the guest list at about 200. — нет перевода
-- **to accommodate** — "At the end of the day, we decided we couldn't accommodate that request," Mulloy said. — нет перевода
+- **to accommodate** — "At the end of the day, we decided we couldn't accommodate that request," Mulloy said. — перевод модели
 - **to accompany** — It wasn't until the American Civil War that canines actually accompanied soldiers into battle. — перевод модели
 - **to accompany** — Actually, I'm the caretaker assigned to accompany your mother tonight. — перевод модели
 - **to accompany** — But as it happens, you've had two guards accompanying me wherever I go. — перевод модели
@@ -17939,7 +17939,7 @@
 - **to administer** — She had to administer what little was left, and began to sew for everyone. — нет перевода
 - **to administer** — They run part of a territory, they administer all their functions, they pick up the garbage, they run the sewage system. — нет перевода
 - **to administer** — A nurse joins him and actually administers the drug at the patient's home. — нет перевода
-- **to administer** — One of them distracted him while the other administered a fast-acting poison. — нет перевода
+- **to administer** — One of them distracted him while the other administered a fast-acting poison. — перевод модели
 - **to admire** — A trait to be admired. — перевод модели
 - **to admire** — Soon as you're done admiring your handiwork, we can get the hell out of here. — перевод модели
 - **to admire** — He wants to admire his work. — перевод модели
@@ -17986,7 +17986,7 @@
 - **to animate** — Color can animate simple blocks, simple materials: walking in New York, I'll stop. — нет перевода
 - **to animate** — I feel an obligation to animate and humanize these spaces continually in order to preserve their memories in a creative way -- before they're lost forever. — нет перевода
 - **to animate** — It's the power of bringing ourselves to the attention of something that so animates you, so moves you, that something even like cancer becomes insignificant. — нет перевода
-- **to animate** — Contador and Rasmussen had an animated discussion about how to share the workload up the final climb. — нет перевода
+- **to animate** — Contador and Rasmussen had an animated discussion about how to share the workload up the final climb. — перевод модели
 - **to annoy** — No, I know. And these annoying notes he keeps leaving around? — перевод модели
 - **to annoy** — Not as annoying as having your ass saved by a girl. — перевод модели
 - **to annoy** — Am I annoyed that Hayes picked this case just to piss people off? — перевод модели
@@ -18025,7 +18025,7 @@
 - **to ascend** — It must be ascending vertically. — нет перевода
 - **to ascend** — You enter a gate made of rock... east of Bukhara... and begin to ascend into the Pamir Mountains. — нет перевода
 - **to ascend** — It's so easy to become fixated on the rungs, both the one you're on now, and the one you're ascending to. — нет перевода
-- **to ascend** — Per current law, Hisahito is qualified to ascend after his uncle Naruhito and his father. — нет перевода
+- **to ascend** — Per current law, Hisahito is qualified to ascend after his uncle Naruhito and his father. — перевод модели
 - **to assemble** — I've assembled that rifle a million times. — перевод модели
 - **to assemble** — No evidence the bomb was assembled here. — нет перевода
 - **to assemble** — Last time you were going to assemble them in one of 3 locations, and you're too compulsive to deviate. — перевод модели
@@ -18492,7 +18492,7 @@
 - **to condemn** — He condemns the murder of our nobles, who accompanied you here in good faith. — нет перевода
 - **to condemn** — For the victims of terrorism, I will speak out against these senseless acts and condemn my father's actions. — нет перевода
 - **to condemn** — Now, just to be clear: I am not condemning rationality. — нет перевода
-- **to condemn** — He was condemned by opponents over many of his strict home policies. — нет перевода
+- **to condemn** — He was condemned by opponents over many of his strict home policies. — перевод модели
 - **to condense** — I mean, they have to have heated it before they condensed it, right? — нет перевода
 - **to condense** — Althou that last one would be kind of hard to condense. — нет перевода
 - **to condense** — Beyond the Higgs, the universe continues to condense. — нет перевода
@@ -18550,7 +18550,7 @@
 - **to constrain** — You cannot be constrained by the public's opinion. — нет перевода
 - **to constrain** — It's not constrained by living within the body that gave rise to it. — нет перевода
 - **to constrain** — Cities used to be constrained by geography; they used to have to get their food through very difficult physical means. — нет перевода
-- **to constrain** — A minority government would be constrained as to its ability to legislate. — нет перевода
+- **to constrain** — A minority government would be constrained as to its ability to legislate. — перевод модели
 - **to construct** — We construct our first ideas on them based on their appearance. — перевод модели
 - **to construct** — When one is constructing a geometric proof, one must occasionally review the givens. — перевод модели
 - **to construct** — I'm having a scale replica of the Hall of Names at Yad Vashem constructed right next to the bike shop. — перевод модели
@@ -18571,7 +18571,7 @@
 - **to contaminate** — Those thrusters left foreign chemicals on the ground, contaminating soil samples. — нет перевода
 - **to contaminate** — These are blooms of toxin-producing phytoplankton that can contaminate food webs and accumulate in shellfish and fish that are harvested for human consumption. — нет перевода
 - **to contaminate** — These carcasses contaminate drinking water, while feral dogs and rats carry the diseases into human communities. — нет перевода
-- **to contaminate** — Cholera is frequently spread by contaminated, untreated water. — нет перевода
+- **to contaminate** — Cholera is frequently spread by contaminated, untreated water. — перевод модели
 - **to convert** — We have other businesses that we're converting into corporations. — перевод модели
 - **to convert** — Let's see, uh, converting to base 10, assuming for the birth of Jesus, invent and then carry the leap year, and the world will end in 2012! — перевод модели
 - **to convert** — Say hydrogen or nitrogen entering the cell... where it's converted to necessary molecules. — перевод модели
@@ -18634,12 +18634,12 @@
 - **to crush** — If you hold it too tightly, you crush it. — перевод модели
 - **to crush** — At least four 3-ton ceiling panels fell on their car, partially crushing it. — перевод модели
 - **to cull** — Does he really blow up rabbits? They would have been culled anyway. — нет перевода
-- **to cull** — They proposed to cull about half each year out of the estimated 1.5 million deer population. — нет перевода
+- **to cull** — They proposed to cull about half each year out of the estimated 1.5 million deer population. — перевод модели
 - **to curl** — What do you think of media coverage for curling in general and wheelchair curling specifically? — нет перевода
 - **to customize** — Adam's also been busy, uh, customizing his rear end. — нет перевода
 - **to customize** — Serious users want to customize, they wanna modify, they wanna jack it up. — нет перевода
 - **to customize** — We send people to the moon, we make phones that talk to us or customize radio stations that can play only music we like. — нет перевода
-- **to customize** — Mingling, sampling, and customizing their collection, they also received a pre-packaged gift bag. — нет перевода
+- **to customize** — Mingling, sampling, and customizing their collection, they also received a pre-packaged gift bag. — перевод модели
 - **to cut** — He didn't like me cutting into his profits. — перевод модели
 - **to cut** — I'm not gonna cut you. — перевод модели
 - **to cut** — Our very first tool only cut where we struck it. — перевод модели
@@ -18713,7 +18713,7 @@
 - **to demolish** — You just said everything Underwood touches gets demolished. — нет перевода
 - **to demolish** — So first, we demolish it. — нет перевода
 - **to demolish** — Stories cannot demolish frontiers, but they can punch holes in our mental walls. — нет перевода
-- **to demolish** — Either that, or they try to demolish your intellect and cast doubt on your probity. — нет перевода
+- **to demolish** — Either that, or they try to demolish your intellect and cast doubt on your probity. — перевод модели
 - **to deny** — Why deny that just because it's what your mother does? — перевод модели
 - **to deny** — Do you deny that these are your glasses? — нет перевода
 - **to deny** — You would beg mercy for me yet deny it to my people and Mordecai? — перевод модели
@@ -18728,7 +18728,7 @@
 - **to deploy** — The Dominion is deploying its fleet in preparation for a final offensive. — нет перевода
 - **to deploy** — Now, this has to be made very precisely, literally, the petals to microns and they have to deploy to millimeters. — нет перевода
 - **to deploy** — So that, you know, the residences make sense deployed in relation to the places of business, of culture and of governance. — нет перевода
-- **to deploy** — Police responded to protestors by deploying rubber bullets, tear gas, and water cannons. — нет перевода
+- **to deploy** — Police responded to protestors by deploying rubber bullets, tear gas, and water cannons. — перевод модели
 - **to depress** — I was thinking, your dark hoodies depress the rest of our clothes, so unless you object, I'll toss a couple in the church donation box. — перевод модели
 - **to depress** — You know what depresses me? — нет перевода
 - **to depress** — Yeah, the news is depressing. — перевод модели
@@ -18858,9 +18858,9 @@
 - **to discharge** — If you have epilepsy, there is an instance of billions of brain cells, or at least millions, discharging in pathological concert. — нет перевода
 - **to discharge** — When the crew turned the gun in order to investigate the trouble, the weapon discharged. — нет перевода
 - **to disembark** — Marta, or someone resembling her disembarked at the next port of call — нет перевода
-- **to disembark** — All passengers disembarked safely after about three hours. — нет перевода
+- **to disembark** — All passengers disembarked safely after about three hours. — перевод модели
 - **to disintegrate** — It's like your ego begins to disintegrate until you... have no ego. — нет перевода
-- **to disintegrate** — The web is expected to begin to disintegrate soon, as the spiders die out over Autumn. — нет перевода
+- **to disintegrate** — The web is expected to begin to disintegrate soon, as the spiders die out over Autumn. — перевод модели
 - **to dismiss** — For exampIe, when a manager dismissed a worker for misconduct or generating losses, etc., — перевод модели
 - **to dismiss** — I'm not dismissing the charges. — перевод модели
 - **to dismiss** — We get dismissed or demeaned or even ostracized. — перевод модели
@@ -18893,7 +18893,7 @@
 - **to distract** — Its focus, instead, is to distract us at every turn on the road. — нет перевода
 - **to distract** — Because the pain would distract you from the task. — нет перевода
 - **to distract** — It takes a huge amount of time and effort; lots of people would call it distracting. — нет перевода
-- **to distract** — One of them distracted him while the other administered a fast-acting poison. — нет перевода
+- **to distract** — One of them distracted him while the other administered a fast-acting poison. — перевод модели
 - **to distribute** — Peter Mill distributes his surplus pecan crop as food for livestock through a local co-op. — перевод модели
 - **to distribute** — The good sisters have made linen ones which Sister Mair will distribute. — перевод модели
 - **to distribute** — What line were we in when they were distributing testicles? — перевод модели
@@ -19057,7 +19057,7 @@
 - **to enable** — This novel understanding of disease mechanisms then enable us to discover effective therapeutics to target that. — перевод модели
 - **to enable** — And I like that definition, because it enabled me to transfer their mindset into the dataset. — перевод модели
 - **to enable** — The RDP is enabled by default on Windows XP Media Center Edition. — перевод модели
-- **to enact** — So when future government can enact direct vote, the great people of Australia can easily follow. — нет перевода
+- **to enact** — So when future government can enact direct vote, the great people of Australia can easily follow. — перевод модели
 - **to encounter** — We encounter them by the side of the road. — нет перевода
 - **to encounter** — She opened something she shouldn't have releasing a metahuman more powerful than any we've encountered. — перевод модели
 - **to encounter** — The Jem'Hadar are the most brutal and efficient soldiers I've ever encountered. — перевод модели
@@ -19078,7 +19078,7 @@
 - **to endure** — By staying tightly focused in one place, Jonas tapped into the soul and the enduring human spirit that underlies this community. — нет перевода
 - **to endure** — But many more, like Aki’s parents, endured. — нет перевода
 - **to endure** — It was Leni Riefenstahl in her elegant Nazi propaganda who gave context to what the family had to endure. — нет перевода
-- **to endure** — We enjoyed and endured his public service experiences. — нет перевода
+- **to endure** — We enjoyed and endured his public service experiences. — перевод модели
 - **to engrave** — She couldn't wear it while it was being engraved. — нет перевода
 - **to engrave** — Engraving other people's names is an act of self-abnegation. — нет перевода
 - **to engrave** — But the first modern tattooing machine was modeled after Thomas Edison's engraving machine and ran on electricity. — нет перевода
@@ -19183,7 +19183,7 @@
 - **to exhibit** — Now, this may seem obvious, but a child who exhibits a growth mindset and a sense of self-control is self-confident. — перевод модели
 - **to exhibit** — And I like to exhibit these paintings in the exhibition halls without labels, and then I ask people, "Which one do you prefer?" — перевод модели
 - **to exhibit** — Four college teams and two individuals exhibited their work. — перевод модели
-- **to explode** — Not all the bombs exploded fully; Bomb Squad officers are working on making them safe. — нет перевода
+- **to explode** — Not all the bombs exploded fully; Bomb Squad officers are working on making them safe. — перевод модели
 - **to exploit** — You are suggesting the Admiral violated every regulation he vowed to uphold simply because he wanted to exploit your intellect. — перевод модели
 - **to exploit** — One trojan horse exploiting the hole has already been discovered online. — перевод модели
 - **to explore** — Every kid wants to explore the world, okay? — нет перевода
@@ -19605,7 +19605,7 @@
 - **to ingest** — So my prediction is that we are going to ingest information You're going to swallow a pill and know English. — нет перевода
 - **to ingest** — It's not something you smell or inhale; it's something you ingest. — нет перевода
 - **to ingest** — We ingest nutrients. We excrete nutrients as well. — нет перевода
-- **to ingest** — While most adults do not ingest toothpaste, it is often swallowed by young children. — нет перевода
+- **to ingest** — While most adults do not ingest toothpaste, it is often swallowed by young children. — перевод модели
 - **to inhale** — You grind the bones, boil the blood, inhale the smoke and have a vision. — нет перевода
 - **to inhale** — But he spent a significant amount of time around drugs, inhaling fumes. — нет перевода
 - **to inhale** — Now when you inhale, make sure to contract your lower abs and squeeze your Kegels. — нет перевода
@@ -19628,7 +19628,7 @@
 - **to insert** — And then inserts these long, thin instruments and a camera, and actually does the procedure inside the patient. — нет перевода
 - **to insert** — My wife started to fine me one dollar for every irrelevant fact I inserted into conversation. — нет перевода
 - **to insert** — And all these needles are inserted in parallel. — нет перевода
-- **to insert** — Although somewhat uncomfortable when inserted, there is no anesthesia required for this procedure. — нет перевода
+- **to insert** — Although somewhat uncomfortable when inserted, there is no anesthesia required for this procedure. — перевод модели
 - **to insist** — He insisted on money orders and cashier's checks. — перевод модели
 - **to insist** — Exactly, the computer. Our client insists that he took it with him into the hotel room. — перевод модели
 - **to insist** — Well, you were the one who insisted on the Western Church, right? — перевод модели
@@ -19812,7 +19812,7 @@
 - **to legislate** — You can not legislate morality, or music, or people's minds. — нет перевода
 - **to legislate** — This isn't the time to start legislating morality or ethics, fairness. — нет перевода
 - **to legislate** — I'm just not sure it's right to legislate against how people think. — нет перевода
-- **to legislate** — A minority government would be constrained as to its ability to legislate. — нет перевода
+- **to legislate** — A minority government would be constrained as to its ability to legislate. — перевод модели
 - **to lend** — You lent the Clark family some camping equipment. — нет перевода
 - **to lend** — The basic principle is, I lend you money, and after an agreed upon period of time, you return it with interest. — перевод модели
 - **to lend** — Guy lends me Juliette and in exchange I lend you to Guy. — перевод модели
@@ -19846,7 +19846,7 @@
 - **to loot** — Maybe if we'd shot the first five guys who looted the National Museum, everything would have been different. — нет перевода
 - **to loot** — If Washington scores, happy fans will be looting... and turning over cars in our nation's capital tonight. — нет перевода
 - **to loot** — He wanted to play earthquake, so I shook the couch, I showed him how to turn off the gas, then we looted Matthew's room. — нет перевода
-- **to loot** — Despite this, some of the other rumors of looting have proven to be false. — нет перевода
+- **to loot** — Despite this, some of the other rumors of looting have proven to be false. — перевод модели
 - **to lurk** — Uh... I prefer to lurk in the shadows and appear creepy and weird, do my thing from afar. — нет перевода
 - **to lurk** — I mean, if he really wanted a relationship, he wouldn't be lurking around. — нет перевода
 - **to lurk** — I will live in the shadows, just slithering, lurking, trolling the darkness. — нет перевода
@@ -19894,7 +19894,7 @@
 - **to mock** — We started a hashtag on Twitter mocking the study, and it made headlines around the world. — нет перевода
 - **to mock** — Maybe instead of gleefully flaunting her privilege, she was mocking the gleeful flaunting of privilege. — нет перевода
 - **to mock** — I was mocked publicly on national television. — нет перевода
-- **to mock** — Often, he joked of his age and at one point seemed to mock his opponent. — нет перевода
+- **to mock** — Often, he joked of his age and at one point seemed to mock his opponent. — перевод модели
 - **to modify** — The latest version of my serum modified the organisms in my test subjects in quite an unexpected way. — перевод модели
 - **to modify** — "Don't struggle to get what you want, but modify your wanting." — перевод модели
 - **to modify** — It could also modify them, or create new ones. — нет перевода
@@ -19993,7 +19993,7 @@
 - **to originate** — Well, it didn't-- it originated in my computer. — нет перевода
 - **to originate** — And here's an interesting thing: folk music can tell you an awful lot about the cultural DNA of the country from which it originates. — нет перевода
 - **to originate** — At least some appear to originate in massive star explosions. — нет перевода
-- **to oscillate** — On rare occasions these eruptions of plasma may hit the Earth's magnetic field, setting it oscillating. — нет перевода
+- **to oscillate** — On rare occasions these eruptions of plasma may hit the Earth's magnetic field, setting it oscillating. — перевод модели
 - **to overrun** — We've got one day, maybe two, before the whole city is overrun. — нет перевода
 - **to overrun** — My state is being overrun by aliens. — нет перевода
 - **to overrun** — Each cell can hold 10^80 nano-rabbits – that’s a 1 followed by 80 zeros – before they break free and overrun the world. — нет перевода
@@ -20034,7 +20034,7 @@
 - **to penetrate** — After HIV penetrates the body's mucosal barriers, it infects immune cells to replicate. — нет перевода
 - **to penetrate** — There's a lovely color blue that penetrates right inside you. — нет перевода
 - **to penetrate** — We penetrate the mysteries of the cosmos, including life and mind. — нет перевода
-- **to penetrate** — The room of the dental office penetrated by the sedan was used as a storage space. — нет перевода
+- **to penetrate** — The room of the dental office penetrated by the sedan was used as a storage space. — перевод модели
 - **to perceive** — Your scores would go down because you'd be perceived as weak. — перевод модели
 - **to perceive** — "Number three, work and play well with others so I'm not perceived as a douche." — нет перевода
 - **to perceive** — A philosopher is worried by others' existence, perceiving the revolutionary force of signs. — перевод модели
@@ -20054,7 +20054,7 @@
 - **to perpetuate** — They established a workable point of view and tend to perpetuate that. — нет перевода
 - **to perpetuate** — However, the financial gain of perpetuating the myth that PMS is a common mental disorder and is treatable is quite substantial. — нет перевода
 - **to perpetuate** — Media plays a large role in perpetuating the objectification of women. — нет перевода
-- **to perpetuate** — Cullen said Smithers "perpetuated, on a massive scale, the vicious cycle of addiction, despair, and destruction." — нет перевода
+- **to perpetuate** — Cullen said Smithers "perpetuated, on a massive scale, the vicious cycle of addiction, despair, and destruction." — перевод модели
 - **to pick** — So... How you gonna pick? — нет перевода
 - **to pick** — And don't pick a signature when you know that my John Hancocks are clearly better than yours. — нет перевода
 - **to pick** — It's a text adventure, which is the old-school adventure game format, where you're exploring, going north, east, south and west, picking up items and using them. — перевод модели
@@ -20175,7 +20175,7 @@
 - **to prohibit** — Do we pick the action with the best outcome or stick to a moral code that prohibits causing someone's death? — нет перевода
 - **to prohibit** — Since the Roman government largely prohibited working with human cadavers, Galen conducted countless dissections of animals instead. — нет перевода
 - **to prohibit** — Rather, it prohibits all forms of sex discrimination, including sexual violence and harassment within educational programs that accept federal funding. — нет перевода
-- **to prohibit** — As with NSW, Victoria also has laws prohibiting nuclear power generation. — нет перевода
+- **to prohibit** — As with NSW, Victoria also has laws prohibiting nuclear power generation. — перевод модели
 - **to prolong** — Perhaps my scraps are prolonging a life that shouldn't be prolonged. — нет перевода
 - **to prolong** — He prolongs the torture because the more he does, the more powerful he feels. — нет перевода
 - **to prolong** — And yet, I'm just prolonging the inevitable. Glutton for punishment. — нет перевода
@@ -20190,7 +20190,7 @@
 - **to prosper** — If families prosper, the village prospers, and eventually so does the whole country. — нет перевода
 - **to prosper** — And so we prospered in a way that no other animal has. — нет перевода
 - **to prosper** — Years passed, and while Pohjola prospered, Ilmarinen and Väinämöinen were without wives or great wealth. — нет перевода
-- **to prosper** — We seek a path where all the constituent elements of our society can grow and prosper. — нет перевода
+- **to prosper** — We seek a path where all the constituent elements of our society can grow and prosper. — перевод модели
 - **to publish** — What would it take to get you to let us publish your work? — перевод модели
 - **to publish** — Have breakfast with your father and tell him all about how you'll soon be a published surgeon. — перевод модели
 - **to publish** — He'll know how I got the code and will refuse to publish. — перевод модели
@@ -20312,7 +20312,7 @@
 - **to recuperate** — But, Granny, a convalescent home is where people rest and recuperate. — нет перевода
 - **to recuperate** — Actually, Victoria, I think I'd prefer to recuperate in the beach house with my husband. — нет перевода
 - **to recuperate** — So while she recuperates, the air nation will reclaim its nomadic roots and roam the earth. — нет перевода
-- **to recuperate** — Doctors advised him to recuperate as he rests his shoulder. — нет перевода
+- **to recuperate** — Doctors advised him to recuperate as he rests his shoulder. — перевод модели
 - **to recycle** — There is nothing wrong with a man who recycles. — нет перевода
 - **to recycle** — The whale must have some kind of MÃ¶bius colon that endlessly recycles time and space. — нет перевода
 - **to recycle** — Lot of security for a place recycling cereal boxes and soup cans. — нет перевода
@@ -20387,7 +20387,7 @@
 - **to reproduce** — We weren't even sure if they could still reproduce, or if they were still reproducing. — нет перевода
 - **to reproduce** — Living organisms have to be able to grow, reproduce, and feed themselves, among other things. — нет перевода
 - **to reproduce** — And in order to grow and reproduce, all life needs a source of energy. — нет перевода
-- **to reproduce** — Her tattoos have even been reproduced to the last detail, including one of a lightning bolt. — нет перевода
+- **to reproduce** — Her tattoos have even been reproduced to the last detail, including one of a lightning bolt. — перевод модели
 - **to rescue** — When they come to rescue me you'll be sorry! — перевод модели
 - **to rescue** — It was you who rushed in to rescue him against the boss's orders. — перевод модели
 - **to rescue** — You fly around, rescuing people, like you're just pure of heart. — перевод модели
@@ -20462,7 +20462,7 @@
 - **to revise** — The revised SOP manual makes considerable progress on documenting procedures, even those that are remote possibilities. — перевод модели
 - **to revolve** — Did the world stop revolving around you for one second? — нет перевода
 - **to revolve** — That is so self-obsessed, as if everything revolved around you. — нет перевода
-- **to revolve** — The case revolved around allegations Port drugged, raped, and murdered men at his London flat. — нет перевода
+- **to revolve** — The case revolved around allegations Port drugged, raped, and murdered men at his London flat. — перевод модели
 - **to rip** — You may not have gotten the commercial, but you need to stop ripping the ads for the product! — нет перевода
 - **to rip** — Over the next four decades, Spain's conquistadors ripped into Central America, asset-stripping the Aztecs and everybody else they found. — нет перевода
 - **to rip** — Must have been a thrill ripping off her shirt, — нет перевода
@@ -20536,7 +20536,7 @@
 - **to scatter** — It hits both target and shooter, tearing the body apart, scattering to the far corners of the universe, taking the Shadow Kin with it. — нет перевода
 - **to scatter** — So after a while I decided to have a little fun, and before leaving the room each day I'd scatter a few things around the space. — нет перевода
 - **to scatter** — And I suppose that's because, at an end, my thoughts gather more than they scatter. — нет перевода
-- **to scatter** — "The debris is scattered so rescue work is even more complicated." — нет перевода
+- **to scatter** — "The debris is scattered so rescue work is even more complicated." — перевод модели
 - **to scold** — Exactly, and there are no scolding dads, either. — нет перевода
 - **to scold** — Now, while you scold us, I'm going to get a knife and a fork. — нет перевода
 - **to scold** — He told me to not scold you too much because you were with him all night. — нет перевода
@@ -20550,7 +20550,7 @@
 - **to scrape** — (Laughter) "Don't burp, and when you're eating, make sure you don't scrape your utensils on the plate." — нет перевода
 - **to scrape** — Women over 21 can undergo a regular pap smear, where a sample of tissue is gently scraped from the lining of the cervix to test for abnormal cells. — нет перевода
 - **to scrape** — And the pinhead I've made green around there by scraping the particles off a green shirt and then pressed onto the needle. — нет перевода
-- **to scrape** — Nevertheless, South Africa held their nerve to scrape home by one wicket. — нет перевода
+- **to scrape** — Nevertheless, South Africa held their nerve to scrape home by one wicket. — перевод модели
 - **to scratch** — You remember Daddy scratching your bottom? — перевод модели
 - **to scratch** — No, my son, I was scratching it. — перевод модели
 - **to scratch** — Laurent, your thumb! Alice, blow your nose! Luc, don't scratch yourself! — перевод модели
@@ -20581,7 +20581,7 @@
 - **to sew** — In the 1950s, Hong Kong was a place where millions of people could go, from the mainland, to start in jobs like sewing shirts, making toys. — нет перевода
 - **to sew** — And if we could just teach her to sew and get her a nice job in a factory, all would be well. — нет перевода
 - **to sew** — The YARID programs for support evolve in stages, progressing from soccer community, to English language to sewing livelihoods. — нет перевода
-- **to sew** — We know they didn't have anything sophisticated, like needles for sewing anything tailored. — нет перевода
+- **to sew** — We know they didn't have anything sophisticated, like needles for sewing anything tailored. — перевод модели
 - **to shake** — You know, where fellas shake it for money and whatnot. — перевод модели
 - **to shake** — You're sweating, you're glassy-eyed, and your hands are shaking. — перевод модели
 - **to shake** — When I found Libby, she was just standing there... shivering, shaking. — перевод модели
@@ -20591,7 +20591,7 @@
 - **to shake** — The cartoon shows a prisoner shaking the bars, desperately trying to get out. — перевод модели
 - **to shake** — In the hours following the initial earthquake, Kütahya was shaken by several aftershocks. — перевод модели
 - **to shatter** — Infidelity shatters the grand ambition of love. — нет перевода
-- **to shatter** — The explosion was strong enough to shatter nearby windows. — нет перевода
+- **to shatter** — The explosion was strong enough to shatter nearby windows. — перевод модели
 - **to shave** — He's got a shaving cream that is ridiculous. — нет перевода
 - **to shave** — How did Indians shave if they didn't have razors? — нет перевода
 - **to shave** — And also that they use the badgers' hair for shaving brushes. — нет перевода
@@ -20628,7 +20628,7 @@
 - **to shrink** — The cancer begins to shrink, and for the third time, we've dodged death. — нет перевода
 - **to shrink** — A technique called the thin film lithography process allowed engineers to shrink the reader and writer. — нет перевода
 - **to shrink** — That hit a wall. They couldn't shrink them and keep the vacuum. — нет перевода
-- **to shrink** — The Museum of Contemporary Art Detroit and Cranbrook Art Museum debut Shrinking Cities. — нет перевода
+- **to shrink** — The Museum of Contemporary Art Detroit and Cranbrook Art Museum debut Shrinking Cities. — перевод модели
 - **to shut** — Now every time I shut my eyes... I see him. — перевод модели
 - **to shut** — Shut it and come on! — перевод модели
 - **to shut** — You weren't going to put tollbooths around the city of London and open and shut those gates. — перевод модели
@@ -20649,7 +20649,7 @@
 - **to situate** — The evacuation center is situated in the gymnasium. — нет перевода
 - **to situate** — All right, let's get these people situated. — нет перевода
 - **to situate** — But if it were, the source would be situated somewhere within the failed sector. — нет перевода
-- **to situate** — Molossia is situated on several acres of land in western Nevada, within driving distance of Reno. — нет перевода
+- **to situate** — Molossia is situated on several acres of land in western Nevada, within driving distance of Reno. — перевод модели
 - **to skip** — I know this might come as a shock, but maybe she didn't want to skip class. — нет перевода
 - **to skip** — So you've been skipping dinners because you're sad there's not gonna be any more dinners? — нет перевода
 - **to skip** — I guess sometimes family traditions skip generations. — нет перевода
@@ -20666,7 +20666,7 @@
 - **to slam** — When I heard those bars slam hard, I knew it was for real. — нет перевода
 - **to slam** — The heavy, metal door slammed behind me, and I heard the key turn in the lock. — нет перевода
 - **to slam** — Almost immediately after, a third train slammed into carriages derailed from the first crash. — нет перевода
-- **to slaughter** — Seven million animals were slaughtered, and tourism was also badly hit. — нет перевода
+- **to slaughter** — Seven million animals were slaughtered, and tourism was also badly hit. — перевод модели
 - **to slide** — In March, a B-1 slid off a runway at Anderson Air Force Base in Guam. — перевод модели
 - **to slip** — The inside of it was coated with ice, so we had to wear big spikes on our feet called crampons so we could walk around without slipping. — перевод модели
 - **to slip** — That if you wear your socks on the outside rather than the inside, you're much more likely to survive and not slip and fall. — перевод модели
@@ -20679,7 +20679,7 @@
 - **to smash** — Because if your city is designed around cars, it's really good at smashing them into each other. — нет перевода
 - **to smash** — So this is the place where some of the largest, the most violent storms in the world send huge waves smashing into the coastline. — нет перевода
 - **to smash** — Using a large rock, he smashes one open for a well-earned meal— though he’ll circle back to the gazelle once the larger birds are gone. — нет перевода
-- **to smash** — Fred was then given a yellow for cruelly smashing Chivu in the face with his arm. — нет перевода
+- **to smash** — Fred was then given a yellow for cruelly smashing Chivu in the face with his arm. — перевод модели
 - **to smell** — It costs 50 soles and smells the same. — перевод модели
 - **to smell** — That smells delicious. What did you make? — перевод модели
 - **to smell** — Smelled like body spray, always bullying people. — перевод модели
@@ -20693,7 +20693,7 @@
 - **to snap** — Sometimes I get wound up so tight I could just snap. — нет перевода
 - **to snap** — Now, I want you to be aware that in a moment, when I snap my fingers, your eyes will open, again. — перевод модели
 - **to snap** — They held on to snap Anaheim's 10 game home winning streak. — перевод модели
-- **to snatch** — When she refused, they tied her up and snatched the articles through the glass planes themselves. — нет перевода
+- **to snatch** — When she refused, they tied her up and snatched the articles through the glass planes themselves. — перевод модели
 - **to sneak** — Apaches like to sneak up and pick off strays. — нет перевода
 - **to sneak** — "We are not trying to sneak anything through under the cover of the COAG agreement." — нет перевода
 - **to soak** — Tropical forests soak up vast amounts of carbon dioxide; burning timber to clear land releases it. — нет перевода
@@ -20714,7 +20714,7 @@
 - **to sob** — The third set was won 6-4 by Federer who fell to the ground, sobbing. — нет перевода
 - **to spawn** — I guess my urge to spawn soldiers For satan's dark army made me lose perspective. — нет перевода
 - **to spawn** — This queen must not be permitted to spawn again. — нет перевода
-- **to spawn** — Environmental activism organizations like Greenpeace were spawned by the negative effects of the Petrochemical era. — нет перевода
+- **to spawn** — Environmental activism organizations like Greenpeace were spawned by the negative effects of the Petrochemical era. — перевод модели
 - **to specify** — I can give it without ever specifying precisely what your work here has been. — перевод модели
 - **to specify** — But technically, You didn't specify the size of the free pizza. — перевод модели
 - **to specify** — I didn't specify when I was going to ask. — перевод модели
@@ -20763,7 +20763,7 @@
 - **to spray** — And we of course can spray insecticides from planes. — нет перевода
 - **to spray** — You can spray; the problem is there are environmental issues. — нет перевода
 - **to spray** — That's going to spray cells over that area. — нет перевода
-- **to spray** — Demonstrators livid at government cuts had sprayed graffiti on the four bronze lions. — нет перевода
+- **to spray** — Demonstrators livid at government cuts had sprayed graffiti on the four bronze lions. — перевод модели
 - **to squeeze** — He still has the strength to squeeze it? — нет перевода
 - **to squeeze** — I mean, when we cuddle, wh-when he squeezes me here, it makes me cringe. — нет перевода
 - **to squeeze** — That's when you squeeze too hard at the bottom of your Calippo. — нет перевода
@@ -20787,7 +20787,7 @@
 - **to stagger** — And the numbers here are really rather staggering. — нет перевода
 - **to stagger** — That picture on the left is just staggering to me. — нет перевода
 - **to stagger** — And the number, as you might expect, is pretty staggering. — нет перевода
-- **to stagger** — After fierce close-quarters fighting, he staggered backwards and fell, hand to his left temple. — нет перевода
+- **to stagger** — After fierce close-quarters fighting, he staggered backwards and fell, hand to his left temple. — перевод модели
 - **to stare** — Everyone is staring at me. — перевод модели
 - **to stare** — Because she's been stared at her entire life. — перевод модели
 - **to stare** — I was staring up at the top and I could not see the top rows. — перевод модели
@@ -21077,7 +21077,7 @@
 - **to uncover** — Jin skips town because this family dispute uncovers his once invisible gang. — нет перевода
 - **to uncover** — Understanding hard choices uncovers a hidden power each of us possesses. — нет перевода
 - **to uncover** — Unfortunately, we've also begun to uncover large-scale looting at sites, like what you see here. — нет перевода
-- **to uncover** — They were uncovered by inspectors beneath a false bottom in a suitcase. — нет перевода
+- **to uncover** — They were uncovered by inspectors beneath a false bottom in a suitcase. — перевод модели
 - **to underestimate** — Mhmm, just don't underestimate how difficult that is. — перевод модели
 - **to underestimate** — Hey, never underestimate the power of a desperate woman-- In love. — перевод модели
 - **to underestimate** — Four older brothers. Stop underestimating me and fix this. — перевод модели
@@ -21106,7 +21106,7 @@
 - **to undermine** — It could create a landscape of rival warlords undermining rule of law and civil society. — нет перевода
 - **to undermine** — Corruption is widespread and undermines the system and its moral legitimacy. — нет перевода
 - **to undermine** — It undermines our fixed truths and what we believe to be our culture and their culture. — нет перевода
-- **to undermine** — Palestinian officials accused Israel of undermining their efforts to form a broad government coalition. — нет перевода
+- **to undermine** — Palestinian officials accused Israel of undermining their efforts to form a broad government coalition. — перевод модели
 - **to undertake** — Well, I believe we have apprehended the responsible party undertaking all necessary steps to ensure that the sensitive information is contained. — перевод модели
 - **to undertake** — My firm is making it a priority to identify a number of city youths... who are in crisis, and to undertake efforts to reorder their lives. — перевод модели
 - **to undertake** — North Korea has conducted missile test launches and undertaken a nuclear test. — перевод модели
@@ -21174,7 +21174,7 @@
 - **to wander** — Unlike their stellar cousins, supermassive black holes aren’t wandering through space. — перевод модели
 - **to wander** — Do you remember wandering as a child through those dark wooden storefront galleries? — перевод модели
 - **to wander** — "He wandered in off the street with a TV film crew," said Greymouth Sergeant David Cross. — перевод модели
-- **to weaken** — The retails sales figures also resulted in Government bonds being weakened. — нет перевода
+- **to weaken** — The retails sales figures also resulted in Government bonds being weakened. — перевод модели
 - **to wear** — Go out to early bird dinners wearing matching jumpsuits... Okay. — перевод модели
 - **to wear** — Anytime you see a movie or a TV-show where there's people from the future or another planet they're all wearing the same outfit. — нет перевода
 - **to wear** — She passed away this year, and until the day she died, she continued to wear only white. — нет перевода
@@ -21339,7 +21339,7 @@
 - **toothpaste** — That's food, fuel, clothes, even toilet roll and toothpaste. — нет перевода
 - **toothpaste** — Mayonnaise, toothpaste, blood, paint, peanut butter and lots of other fluids respond to force non-linearly. — нет перевода
 - **toothpaste** — In most toothpastes and many water supplies, we use tiny amounts of fluoride. — нет перевода
-- **toothpaste** — While most adults do not ingest toothpaste, it is often swallowed by young children. — нет перевода
+- **toothpaste** — While most adults do not ingest toothpaste, it is often swallowed by young children. — перевод модели
 - **torture** — I guess he needed the privacy to complete the torture. — нет перевода
 - **torture** — Miles being on the wrong end of drug dealers would explain the torture and the murder. — нет перевода
 - **torture** — I mean, you should know torture almost never produces good information. — нет перевода
@@ -21507,7 +21507,7 @@
 - **treasure** — ASL is such a rich treasure that I'd like you to have the same experience. — нет перевода
 - **treasure** — And we used this technique again during the Treasure rescue. — нет перевода
 - **treasure** — Everybody had the key to the treasure chest. — нет перевода
-- **treasure** — The six vaults containing the treasure have been undisturbed for over a century. — нет перевода
+- **treasure** — The six vaults containing the treasure have been undisturbed for over a century. — перевод модели
 - **tremendous** — You're talking about a tremendous amount of energy. — перевод модели
 - **tremendous** — In fact, your father had tremendous sexual appetites. — перевод модели
 - **tremendous** — Your talk was a tremendous success, by all accounts. — перевод модели
@@ -21579,7 +21579,7 @@
 - **trophy** — Yeah, well, you can take your crummy cheer and your stupid trophy and stick 'em where the sun don't shine. — нет перевода
 - **trophy** — All right, guys, time to put our new trophy in the case. — нет перевода
 - **trophy** — Dad knows you successfully sold off all the trophies at a tremendous profit? — нет перевода
-- **trophy** — Kyle Snyder held up the trophy for all on Boylston Street to gaze at the reward the Sox fought so hard for. — нет перевода
+- **trophy** — Kyle Snyder held up the trophy for all on Boylston Street to gaze at the reward the Sox fought so hard for. — перевод модели
 - **truck** — But if it's all the same, I'd just as soon have a job driving a truck. — перевод модели
 - **truck** — Why would I spend my hard-earned truck driver money on an Earth house? — перевод модели
 - **truck** — My detachment's pinned down at a rock formation 50 yards from our truck. — перевод модели
@@ -21769,7 +21769,7 @@
 - **uncomfortably** — You regard each other uncomfortably. — нет перевода
 - **uncomfortably** — And the director was silent for an uncomfortably long amount of time. — нет перевода
 - **uncomfortably** — Loki the mischief-maker, was writhing uncomfortably in Thor’s iron grip. — нет перевода
-- **uncomfortably** — He said the coalition must operate "dramatically differently &mdash; even uncomfortably differently." — нет перевода
+- **uncomfortably** — He said the coalition must operate "dramatically differently &mdash; even uncomfortably differently." — перевод модели
 - **unconscious** — The unconscious imagery will repeat itself infinitely, leading Jacob into his own depths. — нет перевода
 - **unconscious** — You finished a couple of moments after a dude went unconscious. — нет перевода
 - **unconscious** — Dustin Maker, senior at Whitman, unconscious in the lockup wing at St. Ignatius. — нет перевода
@@ -21854,7 +21854,7 @@
 - **unfavorable** — In the medical context that it comes from, it is about testing the limits of thriving in an unfavorable environment. — нет перевода
 - **unfavorable** — In unfavorable conditions, female kangaroos can pause their pregnancies. — нет перевода
 - **unfavorable** — I do not wish to invest the money in Senegal due to unfavorable economic climate, and so close to my country. — нет перевода
-- **unfavorable** — Current projections show that it could intensify slightly before entering unfavorable conditions and weakening. — нет перевода
+- **unfavorable** — Current projections show that it could intensify slightly before entering unfavorable conditions and weakening. — перевод модели
 - **unhappy** — Sutton, you're my goddaughter, and the last thing I want is to see you unhappy. — перевод модели
 - **unhappy** — She's dwelling on the past because she's unhappy in the present. — перевод модели
 - **unhappy** — But I've learned that it's better to be honestly unhappy than dishonestly so. — нет перевода
@@ -21870,7 +21870,7 @@
 - **unhealthy** — A third marker of unhealthy love is extreme jealousy. — нет перевода
 - **unhealthy** — We made the ocean unhappy; we made people very unhappy, and we made them unhealthy. — нет перевода
 - **unhealthy** — The unhealthy shame I'm talking about is the one that makes you so sick inside. — нет перевода
-- **unhealthy** — The research focused on insects because of the relatively "unhealthy" environments they often live in. — нет перевода
+- **unhealthy** — The research focused on insects because of the relatively "unhealthy" environments they often live in. — перевод модели
 - **unheard** — What you're offering this deal, I mean, this is unheard of. — нет перевода
 - **unheard** — Unlikely, though it is an all-girls school, so sneaking off campus is not unheard of. — нет перевода
 - **unheard** — This kind of cooperation between a defense investigator and the prosecution is unheard of. — нет перевода
@@ -21878,13 +21878,13 @@
 - **unheard** — So we did something unheard of in the security industry. — нет перевода
 - **unheard** — And this is really unheard of stuff, and this is all because of this technology. — нет перевода
 - **unheard** — This is unheard of, both for us the publisher, and the author. — нет перевода
-- **unheard** — This may be the missing unheard words, but that is not clear from the post. — нет перевода
+- **unheard** — This may be the missing unheard words, but that is not clear from the post. — перевод модели
 - **unidentified** — OK. We have a deceased, as yet unidentified female through there. — нет перевода
 - **unidentified** — Unidentified flight, you must divert immediately to vector 0-2-0. — нет перевода
 - **unidentified** — He has an unidentified female in the vehicle. — нет перевода
 - **unidentified** — I have personally catalogued every set of unidentified remains. — нет перевода
 - **unidentified** — By definition, UFOs -- including the one I saw -- are unidentified. — нет перевода
-- **unidentified** — However, all of this information came from a single, unidentified source. — нет перевода
+- **unidentified** — However, all of this information came from a single, unidentified source. — перевод модели
 - **uniform** — President Pervez Musharraf of Pakistan gave up his uniform in a ceremony yesterday in Rawalpindi. — перевод модели
 - **union** — The Union said our dad's accident was his fault because he'd been drinking on the job. — перевод модели
 - **union** — We go after the union on a cost of living increase. — перевод модели
@@ -21968,7 +21968,7 @@
 - **unprecedented** — That would create unprecedented flash floods in my country. — нет перевода
 - **unprecedented** — The larger context of this is that are two unprecedented revolutions that are going on today. — нет перевода
 - **unprecedented** — And the disasters around the world have been increasing at an absolutely extraordinary and unprecedented rate. — нет перевода
-- **unprecedented** — President Obama announced what he called a meaningful and unprecedented breakthrough. — нет перевода
+- **unprecedented** — President Obama announced what he called a meaningful and unprecedented breakthrough. — перевод модели
 - **unsustainable** — As I said, Sarah crazy, but simply unsustainable. — нет перевода
 - **unsustainable** — Oh, well, his advisers told him the record industry's an unsustainable business model and he should get out now. — нет перевода
 - **unsustainable** — Some economists believe that business activity from a market’s expansion can occasionally reach an unsustainable level. — нет перевода
@@ -21982,7 +21982,7 @@
 - **untreated** — Untreated bamboo gets eaten to dust. — нет перевода
 - **untreated** — The subjects reported that the treated finger hurt less than the untreated one. — нет перевода
 - **untreated** — Potholes can be things like trauma, abuse, unemployment, neglect, untreated mental health conditions, even privilege. — нет перевода
-- **untreated** — Cholera is frequently spread by contaminated, untreated water. — нет перевода
+- **untreated** — Cholera is frequently spread by contaminated, untreated water. — перевод модели
 - **unusual** — It's an unusual formulation of copper salts frequently used to clean and disinfect pools and fountains. — перевод модели
 - **unusual** — Your case is the most unusual because I always assist the patient during the procedure. — перевод модели
 - **unusual** — And in your experience, is a young, black male an unusual description for a rape suspect? — перевод модели
@@ -21998,7 +21998,7 @@
 - **unusually** — And then, in the postwar period, you had unusually high growth rate, partly due to the reconstruction. — нет перевода
 - **unusually** — And the spatial memory is unusually good. — нет перевода
 - **unusually** — That week, I took a photograph of the unusually blue sky in Beijing. — нет перевода
-- **unusually** — Magnetars are a rare type of neutron star with unusually strong magnetic fields. — нет перевода
+- **unusually** — Magnetars are a rare type of neutron star with unusually strong magnetic fields. — перевод модели
 - **unwilling** — I love the triangle of your smile, your fair and messy hair, unwilling to surrender. — нет перевода
 - **unwilling** — We are both unwilling to speak unless we expect to say something that will amaze the whole room. — нет перевода
 - **unwilling** — Jaffa prisoners, unwilling to serve their Goa'uld masters, are worked to death. — нет перевода
@@ -22154,7 +22154,7 @@
 - **vault** — Anything special about the particular vault they opened? — нет перевода
 - **vault** — The innovation was to build a clay vault. — нет перевода
 - **vault** — There's very little room in the cranial vault, only a few millimeters, and it's filled entirely with cerebral spinal fluid, which acts as a protective layer. — нет перевода
-- **vault** — The six vaults containing the treasure have been undisturbed for over a century. — нет перевода
+- **vault** — The six vaults containing the treasure have been undisturbed for over a century. — перевод модели
 - **vegetable** — How'd you eat the meat without the vegetables? — перевод модели
 - **vegetable** — I love everything about this city, even its vegetables. — нет перевода
 - **vegetable** — Give him plenty of fresh fruit, vegetables, mother's milk and sunlight. — перевод модели
@@ -22199,7 +22199,7 @@
 - **verb** — For an average noun or an average verb, an average mind can quickly create reference. — нет перевода
 - **verb** — Like the verb "to wed" that you see here has become regular. — нет перевода
 - **verb** — An intransitive verb, such as "dine," for example, can't take a direct object. — нет перевода
-- **verb** — This announcement comes on the heels of Merriam-Webster adding 'IM' as both a noun and a verb. — нет перевода
+- **verb** — This announcement comes on the heels of Merriam-Webster adding 'IM' as both a noun and a verb. — перевод модели
 - **verdict** — You have the right to say anything you want after the verdict. — нет перевода
 - **verdict** — Return to us upon delivery of a verdict. — нет перевода
 - **verdict** — The judge delivered a false verdict when he accepted a bribe. — нет перевода
@@ -22237,7 +22237,7 @@
 - **vet** — So I don't blame the vets for feeling annoyed by my profession's condescension and ignorance. — нет перевода
 - **vet** — She took him to the vet and the vet discovered something quite disgusting. — нет перевода
 - **vet** — Government cut through all the red tape, we got foreign vets on it. It was great. — нет перевода
-- **vet** — One was a vet involved in culling sick poultry. — нет перевода
+- **vet** — One was a vet involved in culling sick poultry. — перевод модели
 - **via** — No, sir. I came back via the chase. — перевод модели
 - **via** — Betsy Ross was leading Patriot refugees off the island via a series of hidden tunnels. — перевод модели
 - **via** — Midnight. "Creon via London small shadow." What's that? — перевод модели
@@ -22261,7 +22261,7 @@
 - **vicious** — Child marriages prolong the vicious cycle of poverty, poor health, lack of education. — нет перевода
 - **vicious** — That can lead to a vicious cycle as cost cuts eventually lower wages, leading to even lower demand. — нет перевода
 - **vicious** — But that puts us into a vicious cycle, because without revealing empathy, it makes everything harder. — нет перевода
-- **vicious** — Cullen said Smithers "perpetuated, on a massive scale, the vicious cycle of addiction, despair, and destruction." — нет перевода
+- **vicious** — Cullen said Smithers "perpetuated, on a massive scale, the vicious cycle of addiction, despair, and destruction." — перевод модели
 - **victim** — If he knew the first victim, it's a good chance he knew them all. — нет перевода
 - **victim** — So the trigger man was probably a Snake Eye, same as the victims. — перевод модели
 - **victim** — Were there any victims of Cory Wardell that weren't part of the trial? — перевод модели
@@ -22445,7 +22445,7 @@
 - **vulture** — I ate snails, vultures, rabbits, snakes, and anything that had life. — нет перевода
 - **vulture** — Vultures are amongst the most threatened group of birds. — нет перевода
 - **vulture** — We look up and to the left and see vultures circling round and round. — нет перевода
-- **vulture** — Vultures have shown an ability to adapt to residential and business settings. — нет перевода
+- **vulture** — Vultures have shown an ability to adapt to residential and business settings. — перевод модели
 - **wage** — Union Pacific offers free rail passage and a week's wages on arrival. — перевод модели
 - **wage** — Now, what do you think the average wage was per year? — перевод модели
 - **wage** — I believe that's the new minimum wage. — перевод модели
@@ -22533,7 +22533,7 @@
 - **wavelength** — Red light has lower energy and longer wavelengths. — нет перевода
 - **wavelength** — A fast-moving object has lots of momentum, which corresponds to a very short wavelength. — нет перевода
 - **wavelength** — So it exists in many different wavelengths at the same time. — нет перевода
-- **wavelength** — And these signatures &mdash; you usually assume they have a fixed wavelength. — нет перевода
+- **wavelength** — And these signatures &mdash; you usually assume they have a fixed wavelength. — перевод модели
 - **wax** — Crime lab confirmed the presence of candle wax. — нет перевода
 - **wax** — That passage in the Bible, the page with the candle wax on it? — нет перевода
 - **wax** — Why should I help resurrect the man who put me in this wax prison? — нет перевода
@@ -22641,7 +22641,7 @@
 - **whatsoever** — There seems to be no consequence whatsoever for attacks against humanitarian aid workers. — нет перевода
 - **whatsoever** — I have no chance to make any policy whatsoever once they start playing. — нет перевода
 - **whatsoever** — And we run clinics in these very remote regions where there's no medical care whatsoever. — нет перевода
-- **whatsoever** — Said statement, according to Short, contained no hint that Goldsmith had previously had any doubts whatsoever. — нет перевода
+- **whatsoever** — Said statement, according to Short, contained no hint that Goldsmith had previously had any doubts whatsoever. — перевод модели
 - **wheat** — Pack her with hot rags sprinkled with wheat dust. — нет перевода
 - **wheat** — Brain cells are growing like winter wheat and spring has sprung. — нет перевода
 - **wheat** — He knows about wheat and what can kill it. — нет перевода
@@ -22679,7 +22679,7 @@
 - **whereabouts** — Do you know anyone who might have knowledge of her whereabouts? — нет перевода
 - **whereabouts** — All are being questioned about the whereabouts of the Man in the High Castle. — нет перевода
 - **whereabouts** — Which of those parents here in the room might not lie concerning the whereabouts of your son or daughter in an investigation of a killing? — нет перевода
-- **whereabouts** — It was last seen floating downstream with the current; its present whereabouts are unknown. — нет перевода
+- **whereabouts** — It was last seen floating downstream with the current; its present whereabouts are unknown. — перевод модели
 - **wherever** — Because until tomorrow morning, wherever Shana goes, Jenna goes. — перевод модели
 - **wherever** — Oh, wherever did I leave my banana peel? — перевод модели
 - **wherever** — I tried, but she goes wherever I want to be. — перевод модели
@@ -22885,7 +22885,7 @@
 - **worm** — You could also use conventional worm technology for spreading. — нет перевода
 - **worm** — Finding that worm connectome took over a dozen years of tedious labor. — нет перевода
 - **worm** — But what good is this for the worm? — нет перевода
-- **worm** — Closely following were "Plasma," "Robust," "WORM" and "Emoticon." — нет перевода
+- **worm** — Closely following were "Plasma," "Robust," "WORM" and "Emoticon." — перевод модели
 - **worthy** — You better become worthy of our Catholic values. — нет перевода
 - **worthy** — I shall do my best to be a worthy successor. — нет перевода
 - **worthy** — You finally feel worthy of the power I offer you. — нет перевода
@@ -22927,7 +22927,7 @@
 - **wrist** — If you do this, the common, the logic says you must turn the wrist. — нет перевода
 - **wrist** — You see the keyboard strapped to my wrist. — нет перевода
 - **wrist** — Also note that the skin has a cut-like tear near the wrist. — нет перевода
-- **wrist** — His hands were cut off at the wrists and the head had received numerous fractures. — нет перевода
+- **wrist** — His hands were cut off at the wrists and the head had received numerous fractures. — перевод модели
 - **wrongful** — I used the settlement I got from my wrongful incarceration to acquire the extra property. — нет перевода
 - **wrongful** — This is going to be a compensation claim for wrongful arrest. — нет перевода
 - **wrongful** — Especially since your last wrongful prosecution resulted in the death of an attorney and a witness. — нет перевода
@@ -22950,7 +22950,7 @@
 - **yeast** — So basically now we're eating yeast sweats -- sweat, burps and starch guts. — нет перевода
 - **yeast** — There are microbes, you know -- go back to yeast. — нет перевода
 - **yeast** — The sugars in overripe fruit attract microscopic organisms known as yeasts. — нет перевода
-- **yeast** — In atmospheres lacking oxygen to produce these chemicals, yeast fungi have stunted growth rate. — нет перевода
+- **yeast** — In atmospheres lacking oxygen to produce these chemicals, yeast fungi have stunted growth rate. — перевод модели
 - **youth** — Jesper established a foundation that supports youth that counteract crime. — перевод модели
 - **youth** — Well, it's, it's true, in my youth I was a bit of a, a rapscallion. — перевод модели
 - **youth** — I spent my youth to fight against you. — перевод модели
